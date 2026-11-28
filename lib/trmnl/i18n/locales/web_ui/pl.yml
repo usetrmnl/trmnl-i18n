@@ -244,6 +244,8 @@ pl:
       stopped_emails_on: Włączone dla wszystkich pluginów i mashupów. Każda wiadomość zawiera link pozwalający wyłączyć powiadomienia dla danego elementu.
       stopped_emails_off_for: 'Włączone dla wszystkich pluginów i mashupów z wyjątkiem:'
       api_key_revoke_confirm: Unieważnić ten klucz? Wszystko, co go używa, przestanie działać.
+      saved_playlists: Saved playlists
+      saved_playlists_hint: Adds a Saved playlists button to the playlist page. Save a playlist to put it back later on any device, and switch between saved playlists at set times each week.
     update:
       success: Pomyślnie zaktualizowano profil
     reset_api_key:
@@ -1532,6 +1534,9 @@ pl:
       side_panels: Panele boczne
       starting_with: Począwszy od
       time_ago: "%{time} temu"
+      history: History
+      history_and_logs: History and JS logs
+      resize_code_and_history: Resize code, History and JS Logs
     ai_assistant_inline:
       model_locked: Twój model AI jest ustawiany przez TRMNL
       composition_prefill: Dostosuj ten plugin do Vestaboard
@@ -1633,6 +1638,8 @@ pl:
       visual_preview_title: 'Podgląd edytora wizualnego: %{layout}'
       write_markup_hint: Wpisz kod szablonu w panelu Kod
       zoom_in_hint: Powiększ widok, aby rozpocząć
+      phone_panel: Show the preview or the code
+      phone_panel_preview: Preview
   mfa:
     disable_otp:
       success: Uwierzytelnianie dwuskładnikowe (2FA) wyłączone
@@ -1809,6 +1816,7 @@ pl:
       window_option: "%{count} godz."
       render_marker: Renderuje
       asleep_window: Uśpione %{from} → %{to} (%{duration})
+      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
     action_items:
       no_plugins_available: Brak dostępnych pluginów
     appearance:
@@ -1832,6 +1840,30 @@ pl:
     repeat:
       success: Urządzenie będzie powtarzać ten ekran od następnego odświeżenia.
       unavailable: Tego ekranu nie można powtarzać.
+    saved_playlists:
+      button: Saved playlists
+      title: Saved playlists
+      description: Save this playlist to put it back later, on this device or any other.
+      name_label: Name
+      name_placeholder: Weekdays
+      save: Save this playlist
+      empty: No saved playlists yet.
+      item_count:
+        one: 1 item
+        other: "%{count} items"
+      restore: Restore
+      restore_confirm: Replace %{device}'s playlist with %{name}? Its current items will be removed.
+      delete: Delete
+      delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
+      switches_title: Switch automatically
+      switches_description: Each switch puts a saved playlist on this device at a set time. It shows until the next switch, and changes you make in between are kept in that saved playlist.
+      on_device: This device shows %{name}.
+      switch_summary: "%{days} from %{time}"
+      switch_playlist_label: Saved playlist
+      switch_time_label: From
+      switch_days_label: Days
+      add_switch: Add switch
+      remove_switch: Remove
   plugins:
     index:
       title: Pluginy
@@ -6795,6 +6827,7 @@ pl:
     plugin_settings_added_today: Konto może dodać najwyżej %{count} pluginów dziennie. Spróbuj ponownie jutro.
     mashups_held: Konto może zawierać najwyżej %{count} mashupów. Usuń jeden przed dodaniem kolejnego.
     playlist_items_held: Urządzenie może zawierać najwyżej %{count} elementów playlisty. Usuń jeden przed dodaniem kolejnego.
+    saved_playlists_held: An account can hold at most %{count} saved playlists. Remove one before adding another.
   catalog_installations:
     choices:
       install: Zainstaluj
@@ -8426,3 +8459,12 @@ pl:
       delete_confirm: Delete this link? Anyone who has it will see a missing page.
       made_by: Made by %{name}
       open_picture: Open the full-size picture
+  saved_playlist_switches:
+    turned_off: Saved playlists are off for this account. Turn them on in Account > Preferences, or with updateMe and saved_playlists_enabled.
+  saved_playlists:
+    create:
+      success: Saved this playlist as %{name}.
+    restore:
+      started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+    destroy:
+      success: Deleted the saved playlist %{name}.

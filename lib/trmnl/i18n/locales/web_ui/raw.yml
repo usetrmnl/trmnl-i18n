@@ -222,6 +222,8 @@ raw:
       stopped_emails_on: account.index.stopped_emails_on
       stopped_emails_off_for: account.index.stopped_emails_off_for
       api_key_revoke_confirm: account.index.api_key_revoke_confirm
+      saved_playlists: account.index.saved_playlists
+      saved_playlists_hint: account.index.saved_playlists_hint
     update:
       success: account.update.success
     reset_api_key:
@@ -1510,6 +1512,9 @@ raw:
       side_panels: markups.visual_editor.side_panels
       starting_with: markups.visual_editor.starting_with
       time_ago: markups.visual_editor.time_ago
+      history: markups.visual_editor.history
+      history_and_logs: markups.visual_editor.history_and_logs
+      resize_code_and_history: markups.visual_editor.resize_code_and_history
     ai_assistant_inline:
       model_locked: markups.ai_assistant_inline.model_locked
       composition_prefill: markups.ai_assistant_inline.composition_prefill
@@ -1611,6 +1616,8 @@ raw:
       visual_preview_title: markups.markup_editor.visual_preview_title
       write_markup_hint: markups.markup_editor.write_markup_hint
       zoom_in_hint: markups.markup_editor.zoom_in_hint
+      phone_panel: markups.markup_editor.phone_panel
+      phone_panel_preview: markups.markup_editor.phone_panel_preview
   mfa:
     disable_otp:
       success: mfa.disable_otp.success
@@ -1787,6 +1794,7 @@ raw:
       window_option: playlist_items.day_ahead.window_option
       render_marker: playlist_items.day_ahead.render_marker
       asleep_window: playlist_items.day_ahead.asleep_window
+      then_switches: playlist_items.day_ahead.then_switches
     action_items:
       no_plugins_available: playlist_items.action_items.no_plugins_available
     appearance:
@@ -1810,6 +1818,30 @@ raw:
     repeat:
       success: playlist_items.repeat.success
       unavailable: playlist_items.repeat.unavailable
+    saved_playlists:
+      button: playlist_items.saved_playlists.button
+      title: playlist_items.saved_playlists.title
+      description: playlist_items.saved_playlists.description
+      name_label: playlist_items.saved_playlists.name_label
+      name_placeholder: playlist_items.saved_playlists.name_placeholder
+      save: playlist_items.saved_playlists.save
+      empty: playlist_items.saved_playlists.empty
+      item_count:
+        one: playlist_items.saved_playlists.item_count.one
+        other: playlist_items.saved_playlists.item_count.other
+      restore: playlist_items.saved_playlists.restore
+      restore_confirm: playlist_items.saved_playlists.restore_confirm
+      delete: playlist_items.saved_playlists.delete
+      delete_confirm: playlist_items.saved_playlists.delete_confirm
+      switches_title: playlist_items.saved_playlists.switches_title
+      switches_description: playlist_items.saved_playlists.switches_description
+      on_device: playlist_items.saved_playlists.on_device
+      switch_summary: playlist_items.saved_playlists.switch_summary
+      switch_playlist_label: playlist_items.saved_playlists.switch_playlist_label
+      switch_time_label: playlist_items.saved_playlists.switch_time_label
+      switch_days_label: playlist_items.saved_playlists.switch_days_label
+      add_switch: playlist_items.saved_playlists.add_switch
+      remove_switch: playlist_items.saved_playlists.remove_switch
   plugins:
     index:
       title: plugins.index.title
@@ -6752,6 +6784,7 @@ raw:
     plugin_settings_added_today: account_limits.plugin_settings_added_today
     mashups_held: account_limits.mashups_held
     playlist_items_held: account_limits.playlist_items_held
+    saved_playlists_held: account_limits.saved_playlists_held
   catalog_installations:
     choices:
       install: catalog_installations.choices.install
@@ -8085,3 +8118,12 @@ raw:
       delete_confirm: wall_shares.show.delete_confirm
       made_by: wall_shares.show.made_by
       open_picture: wall_shares.show.open_picture
+  saved_playlist_switches:
+    turned_off: saved_playlist_switches.turned_off
+  saved_playlists:
+    create:
+      success: saved_playlists.create.success
+    restore:
+      started: saved_playlists.restore.started
+    destroy:
+      success: saved_playlists.destroy.success
