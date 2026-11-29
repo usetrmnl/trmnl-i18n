@@ -224,10 +224,12 @@ raw:
       api_key_revoke_confirm: account.index.api_key_revoke_confirm
       saved_playlists: account.index.saved_playlists
       saved_playlists_hint: account.index.saved_playlists_hint
+      api_key_generate: account.index.api_key_generate
     update:
       success: account.update.success
     reset_api_key:
       success: account.reset_api_key.success
+      generated: account.reset_api_key.generated
     ai_agent_settings:
       title: account.ai_agent_settings.title
       tagline: account.ai_agent_settings.tagline
@@ -673,6 +675,10 @@ raw:
       error: devices.associate.error
       success: devices.associate.success
       virtual_after_physical: devices.associate.virtual_after_physical
+      already_on_account: devices.associate.already_on_account
+      too_many_failures: devices.associate.too_many_failures
+      unknown_device: devices.associate.unknown_device
+      unknown_device_byod: devices.associate.unknown_device_byod
     dissociate:
       error: devices.dissociate.error
       success: devices.dissociate.success
@@ -8119,7 +8125,10 @@ raw:
   saved_playlists:
     create:
       success: saved_playlists.create.success
+      updated: saved_playlists.create.updated
     restore:
       started: saved_playlists.restore.started
     destroy:
       success: saved_playlists.destroy.success
+  advanced_section:
+    title: advanced_section.title

@@ -224,10 +224,12 @@ es-ES:
       api_key_revoke_confirm: "¿Revocar esta clave? Todo lo que dependa de ella dejará de funcionar."
       saved_playlists: Saved playlists
       saved_playlists_hint: Adds a Saved playlists button to the playlist page. Save a playlist to put it back later on any device, and switch between saved playlists at set times each week.
+      api_key_generate: Generate
     update:
       success: Perfil actualizado correctamente
     reset_api_key:
       success: La clave API se ha regenerado correctamente
+      generated: API key was generated successfully
     ai_agent_settings:
       title: Agente de IA
       tagline: Configura tu agente de IA. Está diseñado para Claude Sonnet 5.5, pero también funciona bien con otros modelos.
@@ -673,6 +675,10 @@ es-ES:
       error: Error al vincular el dispositivo
       success: Dispositivo vinculado con éxito
       virtual_after_physical: Can't add a virtual device if physical one already exists
+      already_on_account: That device is already on your account.
+      too_many_failures: Too many tries. Wait an hour, then try again.
+      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
+      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
     dissociate:
       error: Error al desconectar el dispositivo
       success: Dispositivo desvinculado correctamente
@@ -1817,7 +1823,7 @@ es-ES:
     saved_playlists:
       button: Saved playlists
       title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other.
+      description: Save this playlist to put it back later, on this device or any other. Saving under a name you already have updates that one.
       name_label: Name
       name_placeholder: Weekdays
       save: Save this playlist
@@ -8436,7 +8442,10 @@ es-ES:
   saved_playlists:
     create:
       success: Saved this playlist as %{name}.
+      updated: Updated %{name} with this playlist.
     restore:
       started: Restoring %{name} to %{device}. The playlist updates here when it is done.
     destroy:
       success: Deleted the saved playlist %{name}.
+  advanced_section:
+    title: Advanced
