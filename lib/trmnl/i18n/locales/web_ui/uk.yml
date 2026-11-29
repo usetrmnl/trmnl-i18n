@@ -250,6 +250,8 @@ uk:
       stopped_emails_on: Увімкнено для всіх плагінів і міксів. Кожен лист містить посилання, щоб вимкнути їх для відповідного плагіна чи міксу.
       stopped_emails_off_for: 'Увімкнено для всіх плагінів і міксів, окрім:'
       api_key_revoke_confirm: Revoke this key? Anything that uses it stops working.
+      saved_playlists: Saved playlists
+      saved_playlists_hint: Adds a Saved playlists button to the playlist page. Save a playlist to put it back later on any device, and switch between saved playlists at set times each week.
     update:
       success: Профіль успішно оновлено
     reset_api_key:
@@ -1551,6 +1553,9 @@ uk:
       side_panels: Side panels
       starting_with: Starting with
       time_ago: "%{time} ago"
+      history: History
+      history_and_logs: History and JS logs
+      resize_code_and_history: Resize code, History and JS Logs
     ai_assistant_inline:
       model_locked: Вашу модель ШІ встановлено TRMNL
       composition_prefill: Адаптуй цей плагін для Vestaboard
@@ -1649,6 +1654,8 @@ uk:
       visual_preview_title: "%{layout} visual editor preview"
       write_markup_hint: Write markup in the Code panel
       zoom_in_hint: Zoom in to get started
+      phone_panel: Show the preview or the code
+      phone_panel_preview: Preview
   mfa:
     disable_otp:
       success: 2FA вимкнено
@@ -1829,6 +1836,7 @@ uk:
       window_option: "%{count} год"
       render_marker: Рендеринг
       asleep_window: Сон %{from} → %{to} (%{duration})
+      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
     action_items:
       no_plugins_available: No plugins available
     appearance:
@@ -1852,6 +1860,30 @@ uk:
     repeat:
       success: Your device repeats this screen from its next refresh.
       unavailable: This screen cannot be repeated.
+    saved_playlists:
+      button: Saved playlists
+      title: Saved playlists
+      description: Save this playlist to put it back later, on this device or any other.
+      name_label: Name
+      name_placeholder: Weekdays
+      save: Save this playlist
+      empty: No saved playlists yet.
+      item_count:
+        one: 1 item
+        other: "%{count} items"
+      restore: Restore
+      restore_confirm: Replace %{device}'s playlist with %{name}? Its current items will be removed.
+      delete: Delete
+      delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
+      switches_title: Switch automatically
+      switches_description: Each switch puts a saved playlist on this device at a set time. It shows until the next switch, and changes you make in between are kept in that saved playlist.
+      on_device: This device shows %{name}.
+      switch_summary: "%{days} from %{time}"
+      switch_playlist_label: Saved playlist
+      switch_time_label: From
+      switch_days_label: Days
+      add_switch: Add switch
+      remove_switch: Remove
   plugins:
     index:
       title: Плагіни
@@ -6859,6 +6891,7 @@ uk:
     plugin_settings_added_today: Акаунт може додавати щонайбільше %{count} плагінів на день. Спробуйте завтра.
     mashups_held: Акаунт може містити щонайбільше %{count} комбінацій. Видаліть одну, перш ніж додавати іншу.
     playlist_items_held: Пристрій може містити щонайбільше %{count} елементів списку відтворення. Видаліть один, перш ніж додавати інший.
+    saved_playlists_held: An account can hold at most %{count} saved playlists. Remove one before adding another.
   catalog_installations:
     choices:
       install: Установити
@@ -8490,3 +8523,12 @@ uk:
       delete_confirm: Delete this link? Anyone who has it will see a missing page.
       made_by: Made by %{name}
       open_picture: Open the full-size picture
+  saved_playlist_switches:
+    turned_off: Saved playlists are off for this account. Turn them on in Account > Preferences, or with updateMe and saved_playlists_enabled.
+  saved_playlists:
+    create:
+      success: Saved this playlist as %{name}.
+    restore:
+      started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+    destroy:
+      success: Deleted the saved playlist %{name}.
