@@ -329,37 +329,37 @@ zh-CN:
       greeting: 你好，%{name}
       greeting_blank: 你好
     homey:
-      'on': 'On'
-      'off': 'Off'
-      offline: Offline
-      all_offline: Every device is offline
+      'on': 开
+      'off': 关
+      offline: 离线
+      all_offline: 所有设备都离线
       all_offline_hint:
-        one: One device is unreachable
-        other: All %{count} devices are unreachable
+        one: 有 1 个设备无法连接
+        other: 全部 %{count} 个设备都无法连接
       batteries_healthy:
-        one: Battery
-        other: Batteries
+        one: 电池
+        other: 电池
       batteries_low:
-        one: Needs a cell
-        other: Need a cell
-      no_batteries: No batteries to watch
-      no_batteries_hint: Nothing here reports a battery level
-      insights: Insights
-      no_chart: No chart
-      no_insights: No series pushed yet
-      no_insights_hint: A Homey app can push an Insights log to chart here
-      no_devices: Waiting for your first devices
-      no_devices_hint: They appear after the first push or cloud sync
-      state: State
-      closed: Closed
-      open: Open
-      locked: Locked
-      unlocked: Unlocked
+        one: 需要换电池
+        other: 需要换电池
+      no_batteries: 没有要关注的电池
+      no_batteries_hint: 这里没有设备上报电量
+      insights: 数据洞察
+      no_chart: 暂无图表
+      no_insights: 还没有推送任何数据序列
+      no_insights_hint: Homey 应用推送 Insights 日志后会在这里画成图表
+      no_devices: 等待添加第一批设备
+      no_devices_hint: 首次推送或云端同步后就会显示
+      state: 状态
+      closed: 已关闭
+      open: 已打开
+      locked: 已上锁
+      unlocked: 未上锁
       errors:
-        choose_homey: Choose which Homey to display in plugin settings.
-        connect: Connect your Homey account, or push a snapshot from a Homey app — in plugin settings.
-        session_expired: Your Homey session expired. Please reconnect in plugin settings.
-        unreachable: Unable to reach Homey right now. Please try again shortly.
+        choose_homey: 请在插件设置中选择要显示的 Homey。
+        connect: 请在插件设置中连接 Homey 账户，或从 Homey 应用推送一份快照。
+        session_expired: Homey 登录已过期，请在插件设置中重新连接。
+        unreachable: 暂时无法连接 Homey，请稍后再试。
     mazevo:
       in_use: In use
       available: Available
@@ -385,31 +385,31 @@ zh-CN:
       target: 'Target: %{date}'
       title: Days Left Until...
     home_assistant:
-      no_area: No area
-      lights_on: Lights on
-      unlocked: Unlocked
-      open: Open
-      no_entities: Nothing to show yet
-      no_entities_hint: Pick entities in Home Assistant to show them here
-      no_message: No messages yet
-      no_message_hint: Messages from Home Assistant show here
+      no_area: 未分区域
+      lights_on: 亮着的灯
+      unlocked: 未上锁
+      open: 已打开
+      no_entities: 暂时没有可显示的内容
+      no_entities_hint: 在 Home Assistant 中选择实体后会显示在这里
+      no_message: 暂无消息
+      no_message_hint: 来自 Home Assistant 的消息会显示在这里
       states:
-        'on': 'On'
-        'off': 'Off'
-        open: Open
-        closed: Closed
-        locked: Locked
-        unlocked: Unlocked
-        detected: Detected
-        clear: Clear
-        home: Home
-        away: Away
-        wet: Wet
-        dry: Dry
-        playing: Playing
-        paused: Paused
-        idle: Idle
-        unavailable: Unavailable
+        'on': 开
+        'off': 关
+        open: 已打开
+        closed: 已关闭
+        locked: 已上锁
+        unlocked: 未上锁
+        detected: 检测到
+        clear: 无异常
+        home: 在家
+        away: 外出
+        wet: 潮湿
+        dry: 干燥
+        playing: 播放中
+        paused: 已暂停
+        idle: 空闲
+        unavailable: 不可用
     mashup:
       empty_slot_message: Please add a plugin to this mashup.
       empty_slot_title: Empty Slot
@@ -501,17 +501,17 @@ zh-CN:
     dropbox_photo_album:
       add_images: Please add images to your Dropbox account under /Apps/usetrmnl.com
     eight_sleep:
-      deep_sleep: Deep Sleep
-      quality: Quality
+      deep_sleep: 深睡
+      quality: 睡眠质量
       ratings:
-        fair: Fair
-        good: Good
-        low: Low
-        pay_attention: Pay Attention
-      rem_sleep: REM Sleep
-      sleep_duration: Sleep Duration
-      snoring: Snoring
-      time_to_sleep: Time to Sleep
+        fair: 一般
+        good: 良好
+        low: 偏低
+        pay_attention: 需留意
+      rem_sleep: 快速眼动睡眠
+      sleep_duration: 睡眠时长
+      snoring: 打鼾
+      time_to_sleep: 入睡用时
     email_meter:
       average_response_time: Avg Response Time
       messages_received: Messages Received
@@ -519,22 +519,22 @@ zh-CN:
       recipients: Recipients
       senders: Senders
     enphase:
-      instance_updated: "%{instance} (updated %{time})"
-      no_production_today: No production data yet today
+      instance_updated: "%{instance}（%{time} 更新）"
+      no_production_today: 今天还没有发电数据
       labels:
-        battery: Battery
-        battery_charge: Battery · %{percent}%
-        consumed: Consumed
-        current_power: Producing now
-        exported: Exported
-        grid_dependence: Grid dependence
-        imported: Imported
-        lifetime: Lifetime
-        net_export: Net export
-        net_import: Net import
-        peak_power: Peak today
-        produced: Produced
-        solar_offset: Solar offset
+        battery: 电池
+        battery_charge: 电池 · %{percent}%
+        consumed: 用电
+        current_power: 当前发电
+        exported: 上网电量
+        grid_dependence: 电网依赖度
+        imported: 购电量
+        lifetime: 累计
+        net_export: 净上网
+        net_import: 净购电
+        peak_power: 今日峰值
+        produced: 发电
+        solar_offset: 光伏自给率
     ethereum_wallet_balance:
       change_7_days: 7 day change
       change_90_days: 90 day change
@@ -750,21 +750,21 @@ zh-CN:
     wiki_random_article:
       article_of_the_day: Article of the day
     withings:
-      average_suffix: " (%{value} avg)"
-      body_fat: Body-fat %
-      current_weight: Current Weight
-      daily_sleep_goal: Daily Sleep Goal
-      daily_step_goal: Daily Step Goal
-      hours: "%{hours} hrs"
-      hours_slept: Hours Slept
-      last_measurement: Last Measurement
-      muscle: Muscle %
-      sleep_efficiency: Sleep Efficiency
-      sleep_goal: Sleep Goal
-      sleep_score: Sleep Score
-      step_goal: Step Goal
-      steps_today: Steps Today
-      this_period: This Period
+      average_suffix: "（平均 %{value}）"
+      body_fat: 体脂率（%）
+      current_weight: 当前体重
+      daily_sleep_goal: 每日睡眠目标
+      daily_step_goal: 每日步数目标
+      hours: "%{hours} 小时"
+      hours_slept: 睡眠时长
+      last_measurement: 最近一次测量
+      muscle: 肌肉率（%）
+      sleep_efficiency: 睡眠效率
+      sleep_goal: 睡眠目标
+      sleep_score: 睡眠评分
+      step_goal: 步数目标
+      steps_today: 今日步数
+      this_period: 本周期
     workflowy:
       no_items: No items to display
     youtube_analytics:
@@ -782,44 +782,44 @@ zh-CN:
       total_views: Total Views
     system_screens:
       byod_error:
-        title: License needed
-        message_html: To use this feature, you need a physical device<br>or a BYOD (Bring Your Own Device) license.
+        title: 需要许可证
+        message_html: 要使用此功能，需要一台实体设备<br>或自带设备（BYOD）许可证。
       byod_trial_expired:
-        title: BYOD trial ended
-        message: Visit trmnl.com to convert your license and reactivate this device.
+        title: BYOD 试用已结束
+        message: 请前往 trmnl.com 转换许可证并重新激活此设备。
       empty_state:
-        title: You're caught up!
-        message: Add more plugins to your playlist, or go enjoy the outdoors
+        title: 都看完了！
+        message: 往播放列表里加些插件，或者出门走走吧
       identify:
-        message: Your Friendly ID
+        message: 您的设备 ID
       low_battery:
-        title: Low battery
-        message: Please charge your TRMNL
+        title: 电量低
+        message: 请给 TRMNL 充电
       mac_not_found:
-        title: MAC Address not registered
-        message: Visit trmnl.com/go/byod for next steps
+        title: MAC 地址未注册
+        message: 下一步请前往 trmnl.com/go/byod
       mfa_reset:
-        title: New MFA code
+        title: 新的双重验证码
       rate_limit:
-        title: Rate limit exceeded (429)
-        message: Please refresh your device less often
+        title: 请求过于频繁（429）
+        message: 请降低设备的刷新频率
       needs_setup:
-        title: Finish setting up %{name}
-        message: Fill in %{fields} at trmnl.com
+        title: 完成 %{name} 的设置
+        message: 请在 trmnl.com 填写 %{fields}
       redirect_erroring:
-        title: Redirect plugin error
-        message: Please fix the plugin settings to resume
+        title: 重定向插件出错
+        message: 请修正插件设置后恢复
       refresh_failed:
-        title: Couldn't get an update
-        message: Showing your last screen while we try again
+        title: 无法获取更新
+        message: 正在重试，先显示上一屏内容
       refreshing:
-        title: Catching you up
-        message: Your screen will update automatically
+        title: 正在更新
+        message: 屏幕会自动更新
       setup:
-        message: Add this Device ID at trmnl.com/start
+        message: 请在 trmnl.com/start 添加此设备 ID
       technical_difficulties:
-        title: We're having technical difficulties
-        message: Our team is investigating. Scan the QR code for details
+        title: 我们遇到了技术问题
+        message: 团队正在排查，扫描二维码查看详情
     google_analytics:
       chart_label: "%{stat}, last %{days} days"
       event_option: 'Event: %{name}'
