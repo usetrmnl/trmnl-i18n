@@ -1527,8 +1527,8 @@ pl:
         version_loading: Wczytywanie...
         version_load_failed: Nie udało się wczytać tej wersji.
         version_no_changes: Brak zmian w stosunku do poprzedniej wersji.
-        version_as_opened: As opened
-        version_unsaved_edits: Your unsaved edits
+        version_as_opened: Oryginalny stan
+        version_unsaved_edits: Twoje niezapisane zmiany
       page_title: Edytor wizualny - %{name}
       plugin_documentation: Dokumentacja pluginu
       pop_out_preview_label: Podgląd w nowym oknie
@@ -1575,7 +1575,7 @@ pl:
       push_title: 3. Wyślij na GitHub
       secret_body_html: W nowym repozytorium otwórz %{settings_path} i dodaj sekret o nazwie %{secret_name}.
       secret_title: 4. Dodaj klucz API jako sekret
-      trmnlp_readme: trmnlp README
+      trmnlp_readme: README trmnlp 
       view_api_key: Wyświetl swój klucz API
     preview:
       get_started_html: Zacznij od %{link}. Możesz też wybrać jeden z gotowych przykładów powyżej.
@@ -1972,10 +1972,10 @@ pl:
       open_settings: Otwórz ustawienia
       fork_this_recipe: Utwórz własną wersję tej receptury
       strategies:
-        async_polling: Asynchroniczny polling
+        async_polling: Asynchroniczne odpytywanie
         none: Brak
         plugin_merge: Scalanie pluginów
-        polling: Polling
+        polling: Odpytywanie
         static: Statyczna
         webhook: Webhook
     added_to_playlist: Dodano do playlisty. Sprawdź ustawienia poniżej.
@@ -2263,7 +2263,7 @@ pl:
       justification_placeholder: Tekst na TRMNL X jest celowo mniejszy, aby cały tydzień zmieścił się na jednym ekranie.
       justification_submit: Zapisz moje uzasadnienie
       your_reason: Twoje uzasadnienie. Możesz teraz przesłać recepturę, a nasz zespół zapozna się z nim podczas weryfikacji.
-      failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
+      failed_too_large: trmy nie dała rady tego sprawdzić, bo receptura zawiera ponad %{size} kB tekstu. Zmniejsz jej objętość i spróbuj ponownie lub wyślij do zatwierdzenia, gdy będzie gotowa, aby ktoś z naszego zespołu ją przejrzał.
     data_flow:
       title: Przepływ danych
       markup: Kod szablonu
@@ -2366,7 +2366,7 @@ pl:
       broken_hint: Dostawca odrzuca nasze próby odświeżania tokenu dostępu, dlatego pobieranie danych i listy rozwijane opcji nie działają. Połącz ponownie, aby odnowić autoryzację.
       connect: Połącz za pomocą OAuth
       connected: Połączono przez OAuth
-      connected_hint_html: Użyj <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_access_token }}</code> i <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_client_id }}</code> w nagłówkach pollingu dla uwierzytelnionych zapytań.
+      connected_hint_html: Użyj <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_access_token }}</code> i <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_client_id }}</code> w nagłówkach odpytywania dla uwierzytelnionych zapytań.
       disconnect: Rozłącz OAuth
       disconnect_confirm: Czy na pewno chcesz rozłączyć OAuth?
       not_connected: Nie połączono przez OAuth
@@ -2432,14 +2432,14 @@ pl:
         tidbyt_canvas: Obszar roboczy Tidbyt
         vestaboard_canvas: Obszar roboczy Vestaboard
     wall_picture:
-      share: Share on a wall
-      hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
-      confirm_button: Make public page
-      confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
-      making: Making picture…
+      share: Udostępnij zdjęcie na ścianie
+      hint: Utwórz publiczną stronę przedstawiającą ten ekran na urządzeniu TRMNL zawieszonym na ścianie, aby móc udostępnić go w dowolnym miejscu.
+      confirm_button: Utwórz publiczną stronę
+      confirm: Spowoduje to utworzenie publicznej strony z tym ekranem. Każdy, kto posiada link, będzie mógł ją wyświetlić, a wyszukiwarki mogą ją indeksować.
+      making: Tworzenie obrazu...
     wall_shares:
       create:
-        not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+        not_landscape: Ten ekran ma orientację pionową lub jest obrócony, dlatego obecnie nie można umieścić go na zdjęciu ściany.
   recipes:
     index:
       newest_to_oldest: Od najnowszych do najstarszych
@@ -2501,8 +2501,8 @@ pl:
         artist_name: Twoje imię
         artist_email: E-mail
         image: Obraz
-        link_kind: Typ linku
-        link_url: Link
+        link_kind: Typ łącza
+        link_url: Łącze
         medium: Technika
         region: Miasto
         requested_city: Miasto
@@ -3370,7 +3370,7 @@ pl:
           wifi: Łączy się bezpośrednio z siecią Wi-Fi klienta
           mounting: Wieszany za pomocą otworu montażowego, bez przewodu do drzwi
         capabilities:
-          battery: 'Battery-powered ePaper: 4 to 8 months per charge at the default 15-minute refresh, recharged over USB-C'
+          battery: 'E-papier zasilany bateryjnie: 4–8 miesięcy na jednym ładowaniu przy typowych (15-minutowych) interwałach odświeżania, ładowanie przez USB-C'
           wifi: Łączy się bezpośrednio z Wi-Fi, bez lokalnej bramy
           enterprise_wifi: 'Łączy się z sieciami WPA2-Enterprise (802.1X): TRMNL OG i TRMNL X w paśmie 2,4 GHz'
           calendars: Google (konta osobiste i Workspace), Microsoft (Outlook, sale Exchange Online i przestrzenie robocze Microsoft Places) oraz dowolny kanał iCal
@@ -3458,7 +3458,7 @@ pl:
             answer: Administrator IT klienta zatwierdza połączenie kalendarza i dostęp do Wi-Fi. Partner i klient ustalają podział zadań dla każdego projektu.
           battery:
             question: Jak długo działa bateria?
-            answer: 4 to 8 months per charge at the default 15-minute refresh. Faster refresh uses more battery, so a display next to a busy room can stay plugged in over USB-C.
+            answer: 4–8 miesięcy na jednym ładowaniu przy typowych (15-minutowych) interwałach odświeżania. Częstsze odświeżanie zużywa więcej baterii, więc wyświetlacz obok obleganej sali może pozostać podłączony przez USB-C.
           dealer:
             question: Czy sprzedawca mebli biurowych może go sprzedawać?
             answer: Tak, w ramach polecenia lub wspomaganej odsprzedaży, gdzie konfigurację IT wykonuje wykwalifikowany technik. Uzgadniamy warunki i wdrożenie z każdym partnerem.
@@ -3789,7 +3789,7 @@ pl:
             answer: Tak. Otwórz dowolną salę lub kolekcję pod jej prywatnym adresem URL w przeglądarce na tablecie, telewizorze lub ekranie LCD. Nie wymaga logowania ani aplikacji i odświeża się automatycznie. Wyświetlacz ePaper TRMNL jest opcjonalny i stanowi jednorazowy zakup.
           power_at_door:
             question: Czy wyświetlacze TRMNL wymagają zasilania przy drzwiach?
-            answer: No. A TRMNL runs 4 to 8 months per charge at the default 15-minute refresh, and hangs from its hook recess. Recharge it over USB-C a few times a year.
+            answer: Nie. Przy typowych (15-minutowych) częstotliwościach odświeżania TRMNL działa od 4 do 8 miesięcy na jednym ładowaniu i można go zawiesić za pomocą otworu montażowego. Wystarczy naładować go przez USB-C kilka razy w roku.
           switch:
             question: Czy mogę przejść z Envoy bez przenoszenia danych?
             answer: Tak. Booking odczytuje te same kalendarze sal Google lub Microsoft, więc rezerwacje pozostają na swoim miejscu. Możesz korzystać z obu rozwiązań do końca umowy z Envoy.
@@ -3974,7 +3974,7 @@ pl:
           android_battery: Nie działa miesiącami na baterii, a montaż nie jest tak prosty jak w przypadku ePaper
           android_best_for: Wdrożenia wymagające kolorowego tabletu, w których można spełnić jego wymagania instalacyjne.
           epaper_title: 'ePaper: stworzony do wyświetlania dostępności sal'
-          epaper_power: 'Very low power use: 4–8 months between charges at the default 15-minute refresh'
+          epaper_power: 'Bardzo niskie zużycie energii: 4–8 miesięcy między ładowaniami przy typowych (15-minutowych) częstotliwościach odświeżania'
           epaper_mounting: Możliwość montażu tam, gdzie nie ma gniazdka ani kabla
           epaper_no_mdm: Nie wymaga konfiguracji trybu kiosku ani rejestracji w systemie zarządzania urządzeniami mobilnymi (MDM)
           epaper_reading: Czytelny jak papier pod każdym kątem, nie emituje światła
@@ -3992,7 +3992,7 @@ pl:
           trmnl_refresh: Około 2 sekund na przerysowanie obrazu
           power: Zasilanie
           tablet_power: Zasilanie sieciowe, stale włączone
-          trmnl_power: Battery, 4–8 months a charge, USB-C
+          trmnl_power: Bateria, 4–8 miesięcy na jednym ładowaniu, USB-C
           wall_mounting: Montaż ścienny
           tablet_wall_mounting: Zamykana obudowa oraz kabel zasilający lub PoE
           trmnl_wall_mounting: Otwór montażowy, bez kabla przy drzwiach
@@ -4054,7 +4054,7 @@ pl:
             answer: Tak. Otwórz dowolną salę lub kolekcję pod jej prywatnym adresem URL w przeglądarce tabletu. Nie wymaga logowania ani aplikacji i odświeża się automatycznie. Aby pozostawić stronę na ekranie, użyj Dostępu nadzorowanego na iPadzie lub przypinania aplikacji na Androidzie.
           battery:
             question: Jak długo wyświetlacz TRMNL działa na baterii?
-            answer: 4 to 8 months per charge at the default 15-minute refresh. Faster refresh uses more battery, so a display next to a busy room can stay plugged in over USB-C.
+            answer: Od 4 do 8 miesięcy na jednym ładowaniu przy typowych (15-minutowych) częstotliwościach odświeżania. Częstsze odświeżanie zużywa więcej energii, więc wyświetlacz przy często używanej sali może pozostać podłączony przez USB-C.
           screen_updates:
             question: Jak szybko nowa rezerwacja pojawi się na ekranie?
             answer: W przeglądarce w ciągu minuty. Na ePaper generujemy obraz każdej sali co pięć minut, a urządzenie wyświetla go zgodnie z własną częstotliwością odświeżania.
@@ -4527,7 +4527,7 @@ pl:
       x_position: Pozycja X
       y_position: Pozycja Y
       too_large_to_preview: Za duże, aby wyświetlić tutaj podgląd. Nadal możesz wstawić to do swojego markupu.
-      too_large_for_tree: Too large to show as a tree. The start of its JSON is below, and you can still insert it into your markup.
+      too_large_for_tree: Dane są zbyt obszerne, aby wyświetlić je w formie drzewa. Poniżej znajduje się początkowy fragment danych JSON, które nadal możesz wstawić do swojego kodu szablonu.
     editor_labels:
       composition_not_ready: Kompozycja nie jest jeszcze gotowa.
       could_not_load_selected_image: Nie udało się wczytać wybranego obrazu.
@@ -4804,11 +4804,11 @@ pl:
       subject_google_photos: 'Wymagane działanie: wybierz ponownie zdjęcia TRMNL'
       transitioned_html: Twój %{noun} „<strong>%{name}</strong>” ma teraz stan <strong>%{state}</strong>.
     recipe_review_failed:
-      subject: trmy couldn't review %{name}
-      greeting: Hi,
-      failed: trmy, our internal review agent, couldn't review %{name}.
-      read: Open your review
-      next: You can still submit it when you're ready, and a person on our team will look at it.
+      subject: trmy nie zdołała zweryfikować %{name}
+      greeting: Cześć,
+      failed: trmy, nasza wewnętrzna asystentka ds. weryfikacji, nie zdołała zweryfikować %{name}.
+      read: Otwórz weryfikację
+      next: Nadal możesz przesłać swoją Recepturę, gdy będzie gotowa, a jeden z członków naszego zespołu ją sprawdzi.
   pages:
     flash_firmware:
       linux_warning: Flashowanie z Linuksa często kończy się niepowodzeniem, ponieważ Chrome nie może otworzyć portu szeregowego. Dodaj użytkownika do grupy dialout (sudo usermod -aG dialout $USER), wyloguj się i zaloguj ponownie, a następnie spróbuj jeszcze raz. Jeśli to nie pomoże, użyj Chrome lub Edge na komputerze Mac albo z Windows.
@@ -5045,8 +5045,8 @@ pl:
       build_playlist: Utwórz playlistę
       layouts_alt: Przykładowe układy pulpitu TRMNL
       layouts: Wybierz jeden z 8 układów, aby stworzyć idealny pulpit. Twórz grupy na różne pory dnia. Wystarczy wskazać i kliknąć.
-      charge: Charge every 4-8 months
-      charge_alt: TRMNL battery lasts 4-8 months per charge
+      charge: Ładuj co 4-8 miesięcy
+      charge_alt: TRMNL wytrzymuje na jednym ładowaniu baterii od 4 do 8 miesięcy
       no_fuss: Nie chcesz zajmować się kolejnym urządzeniem. TRMNL przynosi korzyści bez zbędnych komplikacji. Nawet sam przechodzi w stan uśpienia.
     about:
       meta_title: O nas
@@ -5153,7 +5153,7 @@ pl:
       order_number_title: Musi to być numer zamówienia TRMNL. Składa się z 4 lub 5 cyfr i znajduje się w wiadomości potwierdzającej zamówienie.
       first_name_label: Jakie jest Twoje imię lub adres e-mail?
       first_name_hint: Podaj dane wprowadzone przy finalizacji zakupu.
-      first_name_placeholder: Sarah
+      first_name_placeholder: Magdalena
       submit: Odbierz urządzenie
       meta_description: Zacznij tworzyć z identyfikatorem urządzenia wirtualnego.
       kickstart: Rozpocznij przygodę z TRMNL dzięki urządzeniu wirtualnemu, czekając na przesyłkę.
@@ -5379,7 +5379,7 @@ pl:
         browse_integrations: Przeglądaj integracje
         custom_description: Korzystaj z naszej hostowanej platformy, a my zajmiemy się resztą. Chcesz więcej kontroli? Hostuj cały stos samodzielnie lub wstępnie skonfiguruj własne pluginy na każdym zakupionym urządzeniu.
         custom_title: Pod klucz lub całkowicie na zamówienie
-        deploy_description: 4–8 months per charge — and information that stays current. No cables. No outlets. Our hardware only draws power when the screen refreshes.
+        deploy_description: 4–8 miesięcy na jednym ładowaniu i stale aktualne informacje. Bez kabli i gniazdek. Nasz sprzęt pobiera energię tylko podczas odświeżania ekranu.
         deploy_title: Wdróż i zapomnij
         description: TRMNL dostosowuje się do sposobu działania Twojej organizacji. Umieść swoją markę na urządzeniu, połącz narzędzia, wyświetlaj dane. Niezależnie od tego, czy potrzebujesz gotowego wdrożenia, czy całkowicie własnego ekosystemu, platforma się dostosuje.
         eyebrow: Dopasowane do Twojej organizacji
@@ -5417,7 +5417,7 @@ pl:
         required_fees: Obowiązkowe opłaty miesięczne
         title: Twoje dane już istnieją.
       operations:
-        battery: 4-8 month battery
+        battery: Bateria na 4–8 miesięcy
         battery_description: Bez kabli, gniazdek i elektryków. Prawdziwie bezprzewodowe wdrożenie.
         body: Dostępność sal, ogłoszenia zespołu, menu obiadowe, kalendarze wydarzeń. Zasilanie bateryjne, bez okablowania, montaż w dowolnym miejscu. Zastąp statyczne oznakowanie spokojnymi cyfrowymi menu. TRMNL pozwala łatwo wyróżniać nowe pozycje menu, sezonowe promocje i wydarzenia specjalne bez rozpraszania uwagi.
         eyebrow: Oznakowanie cyfrowe
@@ -5450,7 +5450,7 @@ pl:
         addons_note: Każdy wybrany dodatek jest mnożony przez łączną liczbę urządzeń.
         addons_subheading: Opcjonalne dodatki, cena za urządzenie.
         address: Adres
-        address_placeholder: 123 Main Street, lokal 400
+        address_placeholder: Ul. Główna 21, lokal 37
         back: Wstecz
         black: Czarny
         buy_now: Kup teraz
@@ -5626,7 +5626,7 @@ pl:
         title: Najczęściej zadawane pytania
         wifi_answer: Nie, OG łączy się wyłącznie przez Wi-Fi 2,4 GHz. Jeśli potrzebujesz 5 GHz, rozważ TRMNL X.
         wifi_question: Czy OG działa z Wi-Fi 5 GHz?
-      hero_description: TRMNL OG is a 7.5" ambient display that keeps you informed without taking over your workspace. Charge it every 4-5 months. Set it and forget it.
+      hero_description: TRMNL OG to 7,5-calowy wyświetlacz, który informuje Cię na bieżąco, nie zajmując całej przestrzeni roboczej. Ładuj co 4–5 miesięcy. Ustaw i zapomnij.
       hero_title: Kompaktowy wyświetlacz e-papierowy na biurko.
       meta_title: TRMNL OG | Kompaktowy wyświetlacz e-papierowy na biurko
       pricing:
@@ -5639,7 +5639,7 @@ pl:
         title: Cennik
       specs:
         battery: Bateria
-        battery_value: 1,800 mAh (about 4 months) / 2,500 mAh upgrade (about 5 months), at a 15-minute refresh
+        battery_value: 1800 mAh (ok. 4 miesięcy) / opcjonalnie 2500 mAh (ok. 5 miesięcy) przy odświeżaniu 15-minutowym
         build: Konstrukcja
         build_value: Wysokiej jakości tworzywo ABS o miękkim wykończeniu, chromowana stalowa podstawka
         charging: Ładowanie
@@ -5674,7 +5674,7 @@ pl:
         title: Zawartość opakowania
         usb_cable: Przewód USB-C
       why_og:
-        battery: 4-5 month battery life
+        battery: Bateria na 4–5 miesięcy
         battery_body: Ładuj dwa razy w roku
         body: TRMNL OG zaprojektowano tak, aby stał na biurku, nie domagając się uwagi ani miejsca. Przy wymiarach 6,7 × 4,5 cala jest mniejszy od książki w miękkiej oprawie. Wbudowana metalowa podstawka zapewnia idealny kąt nachylenia. Otwór montażowy pozwala powiesić go na ścianie, jeśli brakuje miejsca na biurku.
         compact: Kompaktowy i dyskretny
@@ -5730,7 +5730,7 @@ pl:
         title: Cennik
       specs:
         battery: Bateria
-        battery_value: 4-8 months between charges (6,000 or 12,000 mAh)
+        battery_value: 4-8 miesięcy między ładowaniami (6,000 lub 12,000 mAh)
         compatibility: Kompatybilność
         compatibility_value: Ten sam ekosystem ponad %{plugin_count} pluginów co OG
         connectivity: Łączność
@@ -5755,7 +5755,7 @@ pl:
         wall_display: Wyświetlacz ścienny
         wall_display_body: Centrum informacji w przedpokoju, sztuka w salonie lub harmonogram sali spotkań.
       why_x:
-        battery: 4-8 month battery
+        battery: Bateria na 4–8 miesięcy
         battery_body: Ten sam imponujący czas pracy co w OG
         body: TRMNL X rozwija wszystko, co najlepsze w OG. Wyświetlacz 10,3 cala daje więcej miejsca na informacje. 16 odcieni szarości (zamiast 4 w OG) znacznie poprawia wygląd zdjęć i wykresów. Wodoodporna konstrukcja pozwala korzystać z niego w kuchni lub łazience. Sterowanie gestami umożliwia interakcję bez dotykania ekranu.
         display: 10,3-calowy wyświetlacz o wysokiej gęstości pikseli
@@ -6103,7 +6103,7 @@ pl:
         sizes: Rozmiary
         title: Kolofon
         weights: Grubości
-        weights_value: Regular (400) / Bold (700)
+        weights_value: Standardowa (400) / Pogrubiona (700)
         year: Rok
       cover:
         download: Pobierz
@@ -6146,8 +6146,8 @@ pl:
         use: Zastosowanie
         use_value: Interfejsy e-papierowe
         weights: Grubości
-        weights_value: Regular / Bold
-        zip_contents: ZIP zawiera wszystkie trzy rodziny TRMNL w odmianach Regular i Bold
+        weights_value: Standardowa / Pogrubiona
+        zip_contents: ZIP zawiera wszystkie trzy rodziny TRMNL w odmianach Standardowej i Pogrubionej
       feature_architecture:
         bold: Pogrubienie
         features:
@@ -6173,7 +6173,7 @@ pl:
             copy: 'Trzy rozmiary obsługują typowe treści: podpisy, tekst główny i tekst nagłówkowy'
             label: System rozmiarów
           weight_axis:
-            copy: Wszystkie trzy rozmiary dostępne są w odmianach Regular i Bold
+            copy: Wszystkie trzy rozmiary dostępne są w odmianach Standardowej i Pogrubionej
             label: Oś grubości
         footer_left: Tagi funkcji / rozmiary natywne / renderowanie w pełnych pikselach
         footer_right: Ciemna siatka
@@ -6185,11 +6185,11 @@ pl:
       font_cuts:
         bold: Pogrubienie
         bold_3x: 3× Bold
-        description: 12 / 16 / 21 pikseli natywnie / Regular + Bold
+        description: 12 / 16 / 21 pikseli natywnie / Standardowa + Pogrubiona
         footer_left: Każda rodzina jest prezentowana w rozmiarze natywnym i w skali wzornika 3×
         native_size: Natywnie %{size} px
         regular: Standardowa
-        regular_3x: 3× Regular
+        regular_3x: Standardowa x3
         title: Odmiany TRMNL
       font_features:
         description: Ułamki, liczniki, mianowniki
@@ -6198,10 +6198,10 @@ pl:
         on_frac: Włączone / frac
       glyph_tables:
         bold: Pogrubienie
-        description: Rzeczywiste rozmiary natywne / odmiany Regular i Bold
+        description: Rzeczywiste rozmiary natywne / odmiany Standardowa i Pogrubiona
         footer_left: Wielkie i małe litery, cyfry, interpunkcja i znaki we wszystkich trzech rozmiarach
-        footer_right: Regular i Bold
-        native_size: Natywnie %{size} px
+        footer_right: Standardowa i Pogrubiona
+        native_size: "Natywnie %{size} px"
         regular: Standardowa
         title: Tabele glifów
       icons_symbols:
@@ -6273,9 +6273,9 @@ pl:
           weight: Grubość
           weight_label: Wybierz grubość czcionki
         weight_overlay:
-          description: Boczne kreski Regular 2 px / boczne kreski Bold 3 px
-          footer_left: Sprawdź, jak każda para liter zmienia się z Regular na Bold w TRMNL12, TRMNL16 i TRMNL21
-          footer_right: Środkowy widok pokazuje dodatkowe piksele Bold; użyj suwaka, aby wyświetlić tylko wybraną odmianę
+          description: Boczne kreski Standardowa 2 px / boczne kreski Pogrubiona 3 px
+          footer_left: Sprawdź, jak każda para liter zmienia się ze Standardowej na Pogrubioną w TRMNL12, TRMNL16 i TRMNL21
+          footer_right: Środkowy widok pokazuje dodatkowe piksele Pogrubione; użyj suwaka, aby wyświetlić tylko wybraną odmianę
           glyph_pair: Para glifów
           glyph_pair_label: Wybierz parę glifów do porównania nakładanych grubości
           lines:
@@ -6284,8 +6284,8 @@ pl:
             cap: Linia wielkich liter
             descender: Linia wydłużeń dolnych
             median: Linia średnia
-          mode_label: Wybierz widok Regular, nakładanie lub Bold
-          overlay_description: Regular na pierwszym planie na tle szarego Bold. Szare piksele oznaczają obszar występujący tylko w Bold
+          mode_label: Wybierz widok Standardowy, nakładanie lub Pogrubiony
+          overlay_description: Standardowy na pierwszym planie na tle szarego Pogrubionego. Szare piksele oznaczają obszar występujący tylko w Pogrubionym
           presented_at_scale: Prezentacja w skali powiększenia %{scale}×
           title: Nakładanie grubości
       plate_atlanta_airport_identity:
@@ -6299,12 +6299,12 @@ pl:
         footer_right: Tekst nagłówkowy, tekst główny, etykiety i metadane w jednym układzie
         title: Wspólne zastosowanie odmian
       plate_atlanta_departures:
-        description: Wiersz lotu TRMNL21 Bold / bramka i status TRMNL12
+        description: Wiersz lotu TRMNL21 Pogrubiony / bramka i status TRMNL12
         footer_left: Kod celu podróży wykorzystuje największą czcionkę w wierszu odlotu
         footer_right: Numer lotu / kod celu podróży / bramka i status
         title: Odloty ATL
       plate_charlottenburg_departures:
-        description: Godzina i cel podróży TRMNL21 Bold / szczegóły peronu TRMNL12
+        description: Godzina i cel podróży TRMNL21 Pogrubiony / szczegóły peronu TRMNL12
         footer_left: Godzina odjazdu, trasa, cel podróży i peron wykorzystują osobne poziomy rozmiaru
         footer_right: Trasa / kierunek / szczegóły peronu
       plate_s_charlottenburg:
@@ -6312,13 +6312,13 @@ pl:
         footer_left: Nazwa stacji wykorzystuje TRMNL21, a oznaczenia tras pełnią rolę pomocniczych etykiet
         footer_right: Symbol S-Bahn / stacja TRMNL21 / etykiety TRMNL12
       plate_ss01:
-        bold_cut: Odmiana Bold
+        bold_cut: Odmiana Pogrubiona
         default_uppercase: Domyślne wielkie litery
         description: 'Ustawienia funkcji czcionki: "ss01" 1'
         footer_left: Zwarte alternatywne formy zaokrąglonych wielkich liter
         footer_right: Porównanie funkcji
         narrow_rounds_active: Aktywne wąskie formy zaokrąglone
-        regular_cut: Odmiana Regular
+        regular_cut: Odmiana Standardowa
         title: SS01 / Wąskie zaokrąglone wielkie litery
       section_applied_specimens:
         description: Przykłady transportowe i lotniskowe wykorzystujące czcionki w kompletnych układach
@@ -7121,7 +7121,7 @@ pl:
     private_plugin: |-
       Zbuduj własny ekran dla wyświetlacza ePapierowego TRMNL. Napisz go w HTML z szablonami Liquid i frameworkiem projektowym TRMNL, a następnie zdecyduj, jak trafiają do niego dane: TRMNL odpytuje URL zwracający JSON, XML lub zwykły tekst, Twój kod wysyła dane do webhooka, wpisujesz statyczny JSON albo korzystasz ponownie z danych innych pluginów TRMNL.
 
-      Polling obsługuje GET lub POST, własne nagłówki, treść żądania oraz OAuth dla usług wymagających logowania. Dodaj własne pola formularza, aby inni mogli konfigurować plugin bez dotykania kodu, przekształcaj dane skryptem w Node, PHP, Pythonie lub Ruby, a po ukończeniu udostępnij plugin jako recepturę.
+      Odpytywanie obsługuje GET lub POST, własne nagłówki, treść żądania oraz OAuth dla usług wymagających logowania. Dodaj własne pola formularza, aby inni mogli konfigurować plugin bez dotykania kodu, przekształcaj dane skryptem w Node, PHP, Pythonie lub Ruby, a po ukończeniu udostępnij plugin jako recepturę.
     product_hunt: |-
       Wyróżnione premiery z Product Hunt na wyświetlaczu ePapierowym TRMNL. Każda pozycja pokazuje nazwę, krótki opis i liczbę głosów w numerowanej liście.
 
@@ -7460,7 +7460,7 @@ pl:
       region: Miejsce zamieszkania
       region_not_listed: Mojego miasta nie ma na liście
       requested_city: Twoje miasto
-      requested_city_placeholder: Atlanta, Georgia
+      requested_city_placeholder: Katowice
       image: Obraz
       image_hint: JPEG lub PNG, do 25 MB, co najmniej 1440 pikseli na krótszym boku.
       link_url: Link (opcjonalny)
@@ -7787,7 +7787,7 @@ pl:
     labels:
       account_settings: Ustawienia konta
       api_key_setup: Skonfiguruj swój klucz API w sekcji %{link}, aby rozpocząć.
-      capability_api_search: Znajdź zewnętrzne API do pollingu
+      capability_api_search: Znajdź zewnętrzne API do odpytywania
       capability_markup: Twórz lub edytuj kod szablonu dla dowolnego rozmiaru
       capability_preview: Renderuj podglądy z rzeczywistymi danymi
       capability_refresh: Pobieraj i odświeżaj scalone zmienne
@@ -8289,7 +8289,7 @@ pl:
       send_privately: Wyślij prywatnie
       private_target_html: Serwer wykonuje <strong>%{action}</strong> z tymi wartościami i Twoim sekretem.
       playlist_item_on_device: "%{item} na %{device}"
-      confirm_all: Confirm all %{count}
+      confirm_all: Potwierdź wszystkie %{count}
     field_list:
       'yes': Tak
       'no': Nie
@@ -8449,27 +8449,27 @@ pl:
     select_time_zone: Wybierz strefę czasową
   wall_shares:
     show:
-      title: "%{name} on a TRMNL"
-      title_without_name: A screen on a TRMNL
-      description: A TRMNL owner's screen, shown on a TRMNL ePaper display. See how it is made and get your own.
-      how_it_is_made: See how it is made
-      get_a_trmnl: Get a TRMNL
-      owner_hint: Only you see this row. This page is public, and search engines may index it.
-      copy_link: Copy link
-      download: Download picture
-      delete: Delete link
-      delete_confirm: Delete this link? Anyone who has it will see a missing page.
-      made_by: Made by %{name}
-      open_picture: Open the full-size picture
+      title: "%{name} na urządzeniu TRMNL"
+      title_without_name: Ekran na urządzeniu TRMNL
+      description: Ekran użytkownika TRMNL prezentowany na wyświetlaczu e-papierowym TRMNL. Zobacz, jak powstaje, i zdobądź własne urządzenie.
+      how_it_is_made: Zobacz, jak powstaje
+      get_a_trmnl: Kup TRMNL
+      owner_hint: Tylko Ty widzisz ten wiersz. Strona jest publiczna i może być indeksowana przez wyszukiwarki.
+      copy_link: Skopiuj link
+      download: Pobierz zdjęcie
+      delete: Usuń link
+      delete_confirm: Usunąć ten link? Osoby, które go posiadają, zobaczą komunikat o braku strony.
+      made_by: Autor - %{name}
+      open_picture: Otwórz zdjęcie w pełnym rozmiarze
   saved_playlist_switches:
-    turned_off: Saved playlists are off for this account. Turn them on in Account > Preferences, or with updateMe and saved_playlists_enabled.
+    turned_off: Funkcja zapisywania playlist jest wyłączona dla tego konta. Włącz ją w sekcji Konto > Preferencje lub za pomocą updateMe i saved_playlists_enabled.
   saved_playlists:
     create:
-      success: Saved this playlist as %{name}.
+      success: Zapisano playlistę jako %{name}.
       updated: Updated %{name} with this playlist.
     restore:
-      started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+      started: Przywracanie playlisty %{name} na urządzeniu %{device}. Playlista zostanie tutaj zaktualizowana po zakończeniu operacji.
     destroy:
-      success: Deleted the saved playlist %{name}.
+      success: Usunięto zapisaną playlistę %{name}.
   advanced_section:
     title: Advanced
