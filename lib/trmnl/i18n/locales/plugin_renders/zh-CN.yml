@@ -361,25 +361,25 @@ zh-CN:
         session_expired: Homey 登录已过期，请在插件设置中重新连接。
         unreachable: 暂时无法连接 Homey，请稍后再试。
     mazevo:
-      in_use: In use
-      available: Available
-      available_until: Available until %{time}
-      available_all_day: Available for the rest of the day
-      coming_up: Coming up
-      later_today: Later today
-      nothing_later: Nothing else today
-      earlier_today: Earlier today
-      no_bookings: No bookings today
-      private_booking: Private booking
+      in_use: 使用中
+      available: 空闲
+      available_until: 空闲至 %{time}
+      available_all_day: 今天剩余时间都空闲
+      coming_up: 即将开始
+      later_today: 今天稍后
+      nothing_later: 今天没有其他预订
+      earlier_today: 今天早些时候
+      no_bookings: 今天没有预订
+      private_booking: 私人预订
       time_range: "%{start} – %{end}"
-      updated_at: Updated %{time}
+      updated_at: 更新于 %{time}
     ai_dashboard:
       out_of_credit:
-        title: Out of AI credit
-        description: Subscribe to TRMNL+ for AI credits, or top up your account to use this plugin.
-        own_api_key_off: Or turn on "Use my own AI key" in this dashboard's settings.
+        title: AI 额度已用完
+        description: 订阅 TRMNL+ 获取 AI 额度，或为账户充值后即可使用此插件。
+        own_api_key_off: 也可以在此仪表盘的设置中开启“使用我自己的 AI 密钥”。
       ai_key_refused:
-        title: Your AI provider refused your key
+        title: 你的 AI 服务商拒绝了你的密钥
     days_left_until:
       today: 'Today: %{date}'
       target: 'Target: %{date}'
@@ -411,12 +411,12 @@ zh-CN:
         idle: 空闲
         unavailable: 不可用
     mashup:
-      empty_slot_message: Please add a plugin to this mashup.
-      empty_slot_title: Empty Slot
-      failed_message: Something went wrong with the %{plugin} plugin. Please check your plugin settings or contact support for help.
-      failed_title: Mashup Generation Failed
-      paused_message: The %{plugin} plugin was paused after repeated render errors. Fix its settings and reset its health to resume.
-      paused_title: Plugin Paused
+      empty_slot_message: 请为此混搭添加一个插件。
+      empty_slot_title: 空位
+      failed_message: "%{plugin} 插件出了问题。请检查插件设置，或联系客服寻求帮助。"
+      failed_title: 混搭生成失败
+      paused_message: "%{plugin} 插件因多次渲染出错已暂停。请修正其设置并重置健康状态以恢复。"
+      paused_title: 插件已暂停
     notion:
       untitled: 无标题
       database_view: 数据库视图
@@ -449,7 +449,7 @@ zh-CN:
         overdue: 已逾期
         priority: 优先级 %{priority}
     apple_photos:
-      setup_album: Please set up your album.
+      setup_album: 请先设置你的相册。
     asana:
       due: due %{date}
     beehiiv:
@@ -469,7 +469,7 @@ zh-CN:
       change_90_days: 90 day change
       title: Bitcoin Wallet
     changelog:
-      title: TRMNL News
+      title: TRMNL 动态
     clicky:
       metrics:
         mins_on_page: Mins On Page
@@ -499,7 +499,7 @@ zh-CN:
       start_date: Start Date
       title: Days Since...
     dropbox_photo_album:
-      add_images: Please add images to your Dropbox account under /Apps/usetrmnl.com
+      add_images: 请把图片放到你 Dropbox 账户的 /Apps/usetrmnl.com 目录下
     eight_sleep:
       deep_sleep: 深睡
       quality: 睡眠质量
@@ -577,14 +577,14 @@ zh-CN:
       user: 用户
     google_photos:
       expired:
-        message: Google access expired. Reselect your photos in plugin settings.
-        title: Photos Need Reselecting
+        message: Google 授权已过期，请在插件设置中重新选择照片。
+        title: 需要重新选择照片
       not_connected:
-        message: Pick photos in plugin settings to get started.
-        title: No Photos Selected
+        message: 在插件设置中选择照片即可开始。
+        title: 未选择照片
       reconnect:
-        message: Your Google account needs reconnecting in plugin settings.
-        title: Reconnect Google
+        message: 需要在插件设置中重新连接你的 Google 账户。
+        title: 重新连接 Google
     gumroad_analytics:
       sales_count: Sales Count
       sales_value: Sales Value
@@ -594,8 +594,8 @@ zh-CN:
         one: "%{score} 票"
         other: "%{score} 票"
     home_assistant_screenshot:
-      no_image: No Image
-      upload_screenshot: Upload a screenshot from Home Assistant.
+      no_image: 无图片
+      upload_screenshot: 请从 Home Assistant 上传一张截图。
     hubspot:
       via: via %{user}
     huckleberry:
@@ -644,13 +644,13 @@ zh-CN:
       unsubscribers: 退订者
     managed_display:
       needs_setup:
-        description: Assign this device to a room in your TRMNL apps.
-        title: Set up this display
+        description: 请在 TRMNL 应用中将此设备分配到一个房间。
+        title: 设置此显示屏
     motivational_quote:
       title: Motivational Quote
       title_short: Quote of the day!
     nano_banana_dashboard:
-      generation_failed: Generation Failed
+      generation_failed: 生成失败
     poetry_today:
       by_author: by %{author}
       title: Poem of the Day
@@ -669,7 +669,7 @@ zh-CN:
       spam_complaints: 垃圾邮件投诉
       unique_opens: 独立打开数
     private_plugin:
-      view_not_available: "%{view} view not available."
+      view_not_available: "%{view} 视图不可用。"
     product_hunt:
       votes:
         one: "%{votes} vote"
@@ -713,27 +713,27 @@ zh-CN:
       daily_change: Daily Change
       title: Stock Prices
     theme_sample:
-      all_components: All components
-      color_art: Color art
-      first_row: First row
-      gray_art: Gray art
-      gray_text: Gray text
-      item_description: Secondary description text sits here.
-      item_with_meta: Item with meta rail
+      all_components: 全部组件
+      color_art: 彩色图片
+      first_row: 第一行
+      gray_art: 灰度图片
+      gray_text: 灰色文字
+      item_description: 次要描述文字显示在这里。
+      item_with_meta: 带元信息栏的条目
       labels:
-        filled: Filled
-        gray: Gray
-        inverted: Inverted
-        outline: Outline
-        underlined: Underlined
-      progress_bar: Progress bar
-      progress_bar_small: Small, emphasis 2
-      progress_dots: Progress dots
-      red_text: Red text
-      second_row: Second row
-      table: Table
-      title: Theme Sample
-      value: Value
+        filled: 填充
+        gray: 灰色
+        inverted: 反色
+        outline: 描边
+        underlined: 下划线
+      progress_bar: 进度条
+      progress_bar_small: 小号，强调 2
+      progress_dots: 进度点
+      red_text: 红色文字
+      second_row: 第二行
+      table: 表格
+      title: 主题示例
+      value: 数值
     todo_list:
       title: Todo List
     todolist:
@@ -744,9 +744,9 @@ zh-CN:
       release_date: 'Release Date: %{date}'
       title: Movies
     webhook_image:
-      no_image: No Image
-      no_image_hint: Upload an image to display it here.
-      title: Webhook Image
+      no_image: 无图片
+      no_image_hint: 上传一张图片即可在此显示。
+      title: Webhook 图片
     wiki_random_article:
       article_of_the_day: Article of the day
     withings:
@@ -832,6 +832,6 @@ zh-CN:
         visitors: 访客
       visitors_option: 访客（活跃用户）
     plugin_stopped:
-      title: "%{name} stopped updating"
-      message: Last updated %{date}. Fix it at trmnl.com
-      message_undated: This screen is out of date. Fix it at trmnl.com
+      title: "%{name} 已停止更新"
+      message: 最后更新于 %{date}。请到 trmnl.com 修复
+      message_undated: 此屏幕内容已过期。请到 trmnl.com 修复
