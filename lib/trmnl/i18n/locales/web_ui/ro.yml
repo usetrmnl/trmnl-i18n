@@ -664,6 +664,22 @@ ro:
       reveal_preview_replay: Redă din nou
       reveal_preview_image_alt: Un ecran afișat recent pe acest dispozitiv
       reveal_preview_empty: Niciun ecran recent nu are rânduri, casete sau grafice care să poată apărea pe rând.
+      refresh_preference: Screen Refresh
+      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
+      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+      refresh_preferences:
+        best_quality:
+          name: Best Quality
+          hint: No ghosting, but always flashes on refresh
+        balanced:
+          name: Balanced
+          hint: Faster refresh with less flashing, but occasional ghosting
+        fastest:
+          name: Fastest
+          hint: Fastest refresh with minimal flashing, but black and white
+        custom:
+          name: Custom
+          hint: Fine-grained control over bit depth and individual screens
     discover_persona:
       label: Profil de utilizare și Descoperă
       disabled_hint: Dezactivat pentru dispozitivele TRMNL oglindite. Gestionează recomandările pe dispozitivul principal.
@@ -2515,6 +2531,8 @@ ro:
         requested_city: Oraș
         rights_confirmed_at: Confirmare
         title: Titlu
+      device:
+        refresh_preference: Screen Refresh
     errors:
       models:
         account_membership:

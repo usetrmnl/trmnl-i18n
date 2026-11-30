@@ -643,6 +643,22 @@ pt-BR:
       reveal_preview_replay: Repetir
       reveal_preview_image_alt: Uma tela recente deste dispositivo
       reveal_preview_empty: Nenhuma das telas recentes deste dispositivo tem linhas, blocos ou gráficos para preencher ainda.
+      refresh_preference: Screen Refresh
+      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
+      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+      refresh_preferences:
+        best_quality:
+          name: Best Quality
+          hint: No ghosting, but always flashes on refresh
+        balanced:
+          name: Balanced
+          hint: Faster refresh with less flashing, but occasional ghosting
+        fastest:
+          name: Fastest
+          hint: Fastest refresh with minimal flashing, but black and white
+        custom:
+          name: Custom
+          hint: Fine-grained control over bit depth and individual screens
     discover_persona:
       label: Persona e Descobrir
       disabled_hint: Desativado em TRMNLs espelhados. Gerencie as recomendações no dispositivo principal.
@@ -2486,6 +2502,8 @@ pt-BR:
         requested_city: City
         rights_confirmed_at: Confirmation
         title: Title
+      device:
+        refresh_preference: Screen Refresh
     errors:
       models:
         account_membership:
