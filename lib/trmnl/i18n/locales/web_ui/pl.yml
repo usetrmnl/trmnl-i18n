@@ -246,10 +246,12 @@ pl:
       api_key_revoke_confirm: Unieważnić ten klucz? Wszystko, co go używa, przestanie działać.
       saved_playlists: Saved playlists
       saved_playlists_hint: Adds a Saved playlists button to the playlist page. Save a playlist to put it back later on any device, and switch between saved playlists at set times each week.
+      api_key_generate: Generate
     update:
       success: Pomyślnie zaktualizowano profil
     reset_api_key:
       success: Regeneracja klucza API powiodła się
+      generated: API key was generated successfully
     ai_agent_settings:
       title: Agent AI
       tagline: Skonfiguruj swojego agenta AI. Został przygotowany z myślą o Claude Sonnet 5.5, ale inne modele też dobrze działają.
@@ -695,6 +697,10 @@ pl:
       error: Błąd przy podłączaniu urządzenia
       success: Pomyślnie podłączono urządzenie
       virtual_after_physical: Nie można dodać urządzenia wirtualnego, jeśli istnieje już urządzenie fizyczne
+      already_on_account: That device is already on your account.
+      too_many_failures: Too many tries. Wait an hour, then try again.
+      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
+      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
     dissociate:
       error: Błąd przy odłączaniu urządzenia
       success: Pomyślnie odłączono urządzenie
@@ -1839,7 +1845,7 @@ pl:
     saved_playlists:
       button: Saved playlists
       title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other.
+      description: Save this playlist to put it back later, on this device or any other. Saving under a name you already have updates that one.
       name_label: Name
       name_placeholder: Weekdays
       save: Save this playlist
@@ -8460,7 +8466,10 @@ pl:
   saved_playlists:
     create:
       success: Zapisano playlistę jako %{name}.
+      updated: Updated %{name} with this playlist.
     restore:
       started: Przywracanie playlisty %{name} na urządzeniu %{device}. Playlista zostanie tutaj zaktualizowana po zakończeniu operacji.
     destroy:
-      success: Usunięto zapisaną playlistę %{name}.	   
+      success: Usunięto zapisaną playlistę %{name}.
+  advanced_section:
+    title: Advanced
