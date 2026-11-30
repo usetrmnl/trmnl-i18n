@@ -7,55 +7,55 @@ zh-CN:
     activity: 活动
     done: 完成
     due: 到期
-    weather: Weather
-    temperature: Temperature
-    air_temperature: Air Temperature
-    feels_like: Feels Like
-    wet_bulb_temperature: Wet-Bulb Temperature
-    wet_bulb_temperature_short: WBT
-    wet_bulb_globe_temperature: Wet-Bulb Globe Temperature
+    weather: 天气
+    temperature: 温度
+    air_temperature: 气温
+    feels_like: 体感温度
+    wet_bulb_temperature: 湿球温度
+    wet_bulb_temperature_short: 湿球
+    wet_bulb_globe_temperature: 湿球黑球温度
     wet_bulb_globe_temperature_short: WBGT
-    dew_point: Dew Point
-    delta_t: Delta T
-    humidity: Humidity
-    air_density: Air Density
-    pressure: Pressure
-    station_pressure: Station Pressure
-    sea_level_pressure: Sea-Level Pressure
-    pressure_trend: Pressure Trend
-    pressure_rising: Pressure Rising
-    pressure_steady: Pressure Steady
-    pressure_falling: Pressure Falling
-    wind: Wind
-    wind_average: Average Wind
-    wind_gust: Wind Gust
-    wind_direction: Wind Direction
-    precipitation: Precipitation
-    precipitation_probability: Precipitation Probability
-    precipitation_today: Precipitation Today
-    precipitation_yesterday: Precipitation Yesterday
-    precipitation_duration_today: Precipitation Duration Today
-    precipitation_duration_yesterday: Precipitation Duration Yesterday
-    uv: UV Index
+    dew_point: 露点
+    delta_t: 干湿球温差
+    humidity: 湿度
+    air_density: 空气密度
+    pressure: 气压
+    station_pressure: 本站气压
+    sea_level_pressure: 海平面气压
+    pressure_trend: 气压趋势
+    pressure_rising: 气压上升
+    pressure_steady: 气压平稳
+    pressure_falling: 气压下降
+    wind: 风
+    wind_average: 平均风速
+    wind_gust: 阵风
+    wind_direction: 风向
+    precipitation: 降水
+    precipitation_probability: 降水概率
+    precipitation_today: 今日降水
+    precipitation_yesterday: 昨日降水
+    precipitation_duration_today: 今日降水时长
+    precipitation_duration_yesterday: 昨日降水时长
+    uv: 紫外线指数
     uv_short: UV
-    solar_radiation: Solar Radiation
-    brightness: Brightness
-    solar_radiation_and_brightness: Solar Radiation & Brightness
-    lightning: Lightning
-    lightning_activity: Lightning Activity
-    last_lightning_strike: Last Lightning Strike
-    lightning_distance: Lightning Distance
-    lightning_strikes_1h: Lightning Strikes (1 h)
-    lightning_strikes_3h: Lightning Strikes (3 h)
-    conditions: Conditions
-    right_now: Right Now
-    sunrise: Sunrise
-    sunset: Sunset
-    low: Low
-    high: High
-    min: Min.
-    max: Max.
-    refreshed: Refreshed
+    solar_radiation: 太阳辐射
+    brightness: 亮度
+    solar_radiation_and_brightness: 太阳辐射与亮度
+    lightning: 闪电
+    lightning_activity: 雷电活动
+    last_lightning_strike: 最近一次雷击
+    lightning_distance: 雷击距离
+    lightning_strikes_1h: 雷击次数（1 小时）
+    lightning_strikes_3h: 雷击次数（3 小时）
+    conditions: 天气状况
+    right_now: 当前
+    sunrise: 日出
+    sunset: 日落
+    low: 最低
+    high: 最高
+    min: 最小
+    max: 最大
+    refreshed: 已刷新
     deutsche_bahn_departures:
       departures: 出港
       time: 时间
@@ -300,4 +300,4 @@ zh-CN:
       today_only: "{#mainLabel}今天是{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
       next_only: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}明天是{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} 2 {{ {#mainLabel}后天是{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} * {{ {#mainLabel}距离{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue}{#br/}{#mainLabel}还有 {/mainLabel}{#mainValue}{$nextDays}{/mainValue}{#mainLabel} 天{/mainLabel} }}"
       no_holidays: "{#subLabel}已添加的节日已全部结束。{/subLabel}"
-    sun_chart: Sun Chart
+    sun_chart: 日照图
