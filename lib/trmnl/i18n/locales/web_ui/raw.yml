@@ -643,6 +643,22 @@ raw:
       reveal_preview_replay: devices.edit.reveal_preview_replay
       reveal_preview_image_alt: devices.edit.reveal_preview_image_alt
       reveal_preview_empty: devices.edit.reveal_preview_empty
+      refresh_preference: devices.edit.refresh_preference
+      refresh_preference_hint: devices.edit.refresh_preference_hint
+      choose_custom_for_item_palette: devices.edit.choose_custom_for_item_palette
+      refresh_preferences:
+        best_quality:
+          name: devices.edit.refresh_preferences.best_quality.name
+          hint: devices.edit.refresh_preferences.best_quality.hint
+        balanced:
+          name: devices.edit.refresh_preferences.balanced.name
+          hint: devices.edit.refresh_preferences.balanced.hint
+        fastest:
+          name: devices.edit.refresh_preferences.fastest.name
+          hint: devices.edit.refresh_preferences.fastest.hint
+        custom:
+          name: devices.edit.refresh_preferences.custom.name
+          hint: devices.edit.refresh_preferences.custom.hint
     discover_persona:
       label: devices.discover_persona.label
       disabled_hint: devices.discover_persona.disabled_hint
@@ -2486,6 +2502,8 @@ raw:
         requested_city: activerecord.attributes.artwork.requested_city
         rights_confirmed_at: activerecord.attributes.artwork.rights_confirmed_at
         title: activerecord.attributes.artwork.title
+      device:
+        refresh_preference: activerecord.attributes.device.refresh_preference
     errors:
       models:
         account_membership:

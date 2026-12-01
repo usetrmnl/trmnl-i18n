@@ -665,6 +665,22 @@ pl:
       reveal_preview_replay: Odtwórz ponownie
       reveal_preview_image_alt: Jeden z ostatnio wyświetlanych ekranów urządzenia
       reveal_preview_empty: Żaden z ostatnio wyświetlanych ekranów tego urządzenia nie zawiera jeszcze wierszy, kafelków ani wykresów, które można wyświetlać.
+      refresh_preference: Screen Refresh
+      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
+      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+      refresh_preferences:
+        best_quality:
+          name: Best Quality
+          hint: No ghosting, but always flashes on refresh
+        balanced:
+          name: Balanced
+          hint: Faster refresh with less flashing, but occasional ghosting
+        fastest:
+          name: Fastest
+          hint: Fastest refresh with minimal flashing, but black and white
+        custom:
+          name: Custom
+          hint: Fine-grained control over bit depth and individual screens
     discover_persona:
       label: Persona i Odkrywaj
       disabled_hint: Wyłączone dla urządzeń TRMNL będących kopiami lustrzanymi. Zamiast tego zarządzaj rekomendacjami na urządzeniu nadrzędnym.
@@ -1575,7 +1591,7 @@ pl:
       push_title: 3. Wyślij na GitHub
       secret_body_html: W nowym repozytorium otwórz %{settings_path} i dodaj sekret o nazwie %{secret_name}.
       secret_title: 4. Dodaj klucz API jako sekret
-      trmnlp_readme: README trmnlp 
+      trmnlp_readme: README trmnlp
       view_api_key: Wyświetl swój klucz API
     preview:
       get_started_html: Zacznij od %{link}. Możesz też wybrać jeden z gotowych przykładów powyżej.
@@ -2510,6 +2526,8 @@ pl:
         requested_city: Miasto
         rights_confirmed_at: Potwierdzenie
         title: Tytuł
+      device:
+        refresh_preference: Screen Refresh
     errors:
       models:
         account_membership:
@@ -6203,7 +6221,7 @@ pl:
         description: Rzeczywiste rozmiary natywne / odmiany Standardowa i Pogrubiona
         footer_left: Wielkie i małe litery, cyfry, interpunkcja i znaki we wszystkich trzech rozmiarach
         footer_right: Standardowa i Pogrubiona
-        native_size: "Natywnie %{size} px"
+        native_size: Natywnie %{size} px
         regular: Standardowa
         title: Tabele glifów
       icons_symbols:
