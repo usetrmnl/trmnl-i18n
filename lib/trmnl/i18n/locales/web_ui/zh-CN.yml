@@ -2,7 +2,6 @@
 zh-CN:
   locale_name: 简体中文
   about: 关于
-  actions: Actions
   add: 添加
   add_new: 新增
   already_have_account: 已经有账号？
@@ -222,8 +221,6 @@ zh-CN:
       stopped_emails_on: On for every plugin and mashup. Each email has a link to turn it off for that one.
       stopped_emails_off_for: 'On for every plugin and mashup except:'
       api_key_revoke_confirm: Revoke this key? Anything that uses it stops working.
-      saved_playlists: Saved playlists
-      saved_playlists_hint: Adds a Saved playlists button to the playlist page. Save a playlist to put it back later on any device, and switch between saved playlists at set times each week.
       api_key_generate: Generate
     update:
       success: 账户修改成功
@@ -2042,7 +2039,6 @@ zh-CN:
       refresh_rate_not_configurable: "%{refresh_rate}同步（不可配置）"
       refreshed: 已刷新
       remove_plugin: 移除插件
-      remove_plugin_hint: 移除插件的同时也会将其从播放列表中删除
       synced: 已同步
       refresh_paused: 刷新已暂停
       refresh_paused_hint: 自动刷新已暂停。添加到播放列表以重新开始。
@@ -4405,7 +4401,6 @@ zh-CN:
       health_notifications_checkbox: Email me when this mashup starts failing
       refresh_rate_hint: Renders %{refresh_rate}, set by the fastest of its plugins.
       remove: Remove mashup
-      remove_hint: Removing a mashup takes it off your playlist. Its plugins stay installed.
       name_hint: Give it a name for easy reference, or leave it empty to show the names of its plugins.
       stopped_notifications_checkbox: Email me when this mashup stops refreshing
     new:
@@ -8465,8 +8460,6 @@ zh-CN:
       delete_confirm: Delete this link? Anyone who has it will see a missing page.
       made_by: Made by %{name}
       open_picture: Open the full-size picture
-  saved_playlist_switches:
-    turned_off: Saved playlists are off for this account. Turn them on in Account > Preferences, or with updateMe and saved_playlists_enabled.
   saved_playlists:
     create:
       success: Saved this playlist as %{name}.
