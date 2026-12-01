@@ -3,77 +3,77 @@ ja:
   custom_plugins:
     today: 今日
     tomorrow: 明日
-    updated: Updated
-    activity: Activity
-    done: Done
-    due: Due
-    weather: Weather
-    temperature: Temperature
-    air_temperature: Air Temperature
-    feels_like: Feels Like
-    wet_bulb_temperature: Wet-Bulb Temperature
-    wet_bulb_temperature_short: WBT
-    wet_bulb_globe_temperature: Wet-Bulb Globe Temperature
+    updated: 更新
+    activity: アクティビティ
+    done: 完了
+    due: 期限
+    weather: 天気
+    temperature: 温度
+    air_temperature: 気温
+    feels_like: 体感温度
+    wet_bulb_temperature: 湿球温度
+    wet_bulb_temperature_short: 湿球
+    wet_bulb_globe_temperature: 暑さ指数（WBGT）
     wet_bulb_globe_temperature_short: WBGT
-    dew_point: Dew Point
-    delta_t: Delta T
-    humidity: Humidity
-    air_density: Air Density
-    pressure: Pressure
-    station_pressure: Station Pressure
-    sea_level_pressure: Sea-Level Pressure
-    pressure_trend: Pressure Trend
-    pressure_rising: Pressure Rising
-    pressure_steady: Pressure Steady
-    pressure_falling: Pressure Falling
-    wind: Wind
-    wind_average: Average Wind
-    wind_gust: Wind Gust
-    wind_direction: Wind Direction
-    precipitation: Precipitation
-    precipitation_probability: Precipitation Probability
-    precipitation_today: Precipitation Today
-    precipitation_yesterday: Precipitation Yesterday
-    precipitation_duration_today: Precipitation Duration Today
-    precipitation_duration_yesterday: Precipitation Duration Yesterday
-    uv: UV Index
+    dew_point: 露点温度
+    delta_t: 乾湿差
+    humidity: 湿度
+    air_density: 空気密度
+    pressure: 気圧
+    station_pressure: 現地気圧
+    sea_level_pressure: 海面気圧
+    pressure_trend: 気圧傾向
+    pressure_rising: 気圧上昇
+    pressure_steady: 気圧横ばい
+    pressure_falling: 気圧下降
+    wind: 風
+    wind_average: 平均風速
+    wind_gust: 最大瞬間風速
+    wind_direction: 風向
+    precipitation: 降水量
+    precipitation_probability: 降水確率
+    precipitation_today: 今日の降水量
+    precipitation_yesterday: 昨日の降水量
+    precipitation_duration_today: 今日の降水時間
+    precipitation_duration_yesterday: 昨日の降水時間
+    uv: UVインデックス
     uv_short: UV
-    solar_radiation: Solar Radiation
-    brightness: Brightness
-    solar_radiation_and_brightness: Solar Radiation & Brightness
-    lightning: Lightning
-    lightning_activity: Lightning Activity
-    last_lightning_strike: Last Lightning Strike
-    lightning_distance: Lightning Distance
-    lightning_strikes_1h: Lightning Strikes (1 h)
-    lightning_strikes_3h: Lightning Strikes (3 h)
-    conditions: Conditions
-    right_now: Right Now
-    sunrise: Sunrise
-    sunset: Sunset
-    low: Low
-    high: High
-    min: Min.
-    max: Max.
-    refreshed: Refreshed
+    solar_radiation: 日射量
+    brightness: 明るさ
+    solar_radiation_and_brightness: 日射量と明るさ
+    lightning: 雷
+    lightning_activity: 雷の活動
+    last_lightning_strike: 最後の落雷
+    lightning_distance: 落雷までの距離
+    lightning_strikes_1h: 落雷回数（1 時間）
+    lightning_strikes_3h: 落雷回数（3 時間）
+    conditions: 天候
+    right_now: 現在
+    sunrise: 日の出
+    sunset: 日の入り
+    low: 最低
+    high: 最高
+    min: 最小
+    max: 最大
+    refreshed: 更新
     deutsche_bahn_departures:
-      departures: Departures
-      time: Time
-      line: Line
-      destination: Destination
-      platform: Platform
-      delay: Delay
-      train: Train
-      on_time: On time
-      cancelled: Cancelled
-      minutes: m
-      refreshed: Refreshed
+      departures: 発車案内
+      time: 時刻
+      line: 路線
+      destination: 行先
+      platform: 番線
+      delay: 遅延
+      train: 列車
+      on_time: 定刻
+      cancelled: 運休
+      minutes: 分
+      refreshed: 更新
     simple_calendar:
       title: カレンダー
       ym_format: "%Y年%-m月"
       chinese_korean:
         leap_format: 閏%{month_label}
-        leap_format_short: LM%{alt_month}
+        leap_format_short: 閏%{alt_month}月
         ym_format: ", %{heavenly_stem}%{earthly_branch}年%{leap_month_label}"
         month_labels:
         -
@@ -276,28 +276,28 @@ ja:
         - Magha
         - Phalguna
     public_recipe_stats:
-      connections: ".input {$value :number} .match $value zero {{No connection}} one {{{$value :number} connection}} * {{{$value :number} connections}}"
-      forks: ".input {$value :number} .match $value zero {{No fork}} one {{{$value :number} fork}} * {{{$value :number} forks}}"
-      installs: ".input {$value :number} .match $value zero {{No install}} one {{{$value :number} install}} * {{{$value :number} installs}}"
-      and_more: and {$value :number} more
-      error_keyword_title: "“{$keyword}” did not match any result."
-      error_keyword_subtitle: Try searching for something else.
-      error_new_title: No new recipe is found.
-      error_new_subtitle: This shouldn’t happen.
-      error_self_title: You did not publish any recipe.
-      error_self_subtitle: Learn how to publish your first one at https://help.trmnl.com/en/articles/9510536-private-plugins
-      error_author_id_title: 'User #{$authorId} did not publish any recipe.'
-      error_author_id_subtitle: No recipe is found associated with this ID.
-      error_recipe_ids_title: No recipe ID is found.
-      error_recipe_ids_subtitle: Add a recipe ID to get started.
+      connections: .input {$value :number} .match $value 0 {{接続なし}} * {{{$value :number} 件の接続}}
+      forks: .input {$value :number} .match $value 0 {{フォークなし}} * {{{$value :number} 件のフォーク}}
+      installs: .input {$value :number} .match $value 0 {{インストールなし}} * {{{$value :number} 件のインストール}}
+      and_more: ほか {$value :number} 件
+      error_keyword_title: 「{$keyword}」に一致する結果はありません。
+      error_keyword_subtitle: 別のキーワードで検索してください。
+      error_new_title: 新しいレシピが見つかりません。
+      error_new_subtitle: 通常は起こらないはずのエラーです。
+      error_self_title: 公開したレシピはまだありません。
+      error_self_subtitle: 最初のレシピの公開方法はこちら：https://help.trmnl.com/en/articles/9510536-private-plugins
+      error_author_id_title: 'ユーザー #{$authorId} が公開したレシピはありません。'
+      error_author_id_subtitle: この ID に関連付けられたレシピは見つかりません。
+      error_recipe_ids_title: レシピ ID が見つかりません。
+      error_recipe_ids_subtitle: レシピ ID を追加して始めましょう。
     horizontal_world_clock:
-      name: World clock
+      name: 世界時計
     language_learning_sentences:
-      from_to: "{$from :langName} to {$to :langNameList}"
+      from_to: '{$from :langName} → {$to :langNameList}'
     custom_next_holiday:
       next_holiday: 次の祝日
       today_and_next: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}今日は{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}明日は{$nextName}です。{/subLabel} }} 2 {{ {#mainLabel}今日は{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}明後日は{$nextName}です。{/subLabel} }} * {{ {#mainLabel}今日は{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}次の祝日の{$nextName}まであと {$nextDays} 日です。{/subLabel} }}"
       today_only: "{#mainLabel}今日は{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#mainLabel}です{/mainLabel}"
       next_only: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}明日は{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue}{#br/}{#mainLabel}です{/mainLabel} }} 2 {{ {#mainLabel}明後日は{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue}{#br/}{#mainLabel}です{/mainLabel} }} * {{ {#mainValue}{$nextName}{/mainValue}{#br/}{#mainLabel}まであと {/mainLabel}{#mainValue}{$nextDays}{/mainValue}{#mainLabel} 日{/mainLabel} }}"
       no_holidays: "{#subLabel}登録された祝日はすべて終了しました。{/subLabel}"
-    sun_chart: Sun Chart
+    sun_chart: 日照チャート
