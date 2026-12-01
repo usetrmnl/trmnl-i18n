@@ -6930,6 +6930,7 @@ raw:
     workflowy: integration_overviews.workflowy
     youtube_analytics: integration_overviews.youtube_analytics
     linkedin_page: integration_overviews.linkedin_page
+    google_search_console: integration_overviews.google_search_console
   ai_credit_topups:
     fee_line_item: ai_credit_topups.fee_line_item
     create:
@@ -7917,6 +7918,10 @@ raw:
       unavailable: plugin_errors.withings.unavailable
     workflowy:
       api_error: plugin_errors.workflowy.api_error
+    google_search_console:
+      replied: plugin_errors.google_search_console.replied
+      request_failed: plugin_errors.google_search_console.request_failed
+      select_site: plugin_errors.google_search_console.select_site
   assistants:
     chat_list:
       label: assistants.chat_list.label

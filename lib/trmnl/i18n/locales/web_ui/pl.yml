@@ -1868,9 +1868,9 @@ pl:
       empty: Nie masz jeszcze żadnych zapisanych playlist.
       item_count:
         one: 1 element
+        other: "%{count} elementów"
         few: "%{count} elementy"
         many: "%{count} elementów"
-        other: "%{count} elementów"
       restore: Przywróć
       restore_confirm: Zastąpić playlistę urządzenia %{device} playlistą %{name}? Jej obecne elementy zostaną usunięte.
       delete: Usuń
@@ -7266,6 +7266,10 @@ pl:
       Statystyki firmowej strony LinkedIn na wyświetlaczu e-papierowym TRMNL. Sprawdzaj liczbę obserwujących, nowych obserwujących, wyświetleń, kliknięć, współczynnik zaangażowania, reakcje, komentarze i udostępnienia, a także wykres dzienny wybranego wskaźnika.
 
       Połącz konto LinkedIn z uprawnieniami administratora strony firmowej, wybierz stronę, a następnie okres ostatnich 7, 30 lub 90 dni. LinkedIn udostępnia te dane z dwudniowym opóźnieniem, więc wykres kończy się na danych sprzed dwóch dni. Zarządzasz więcej niż jedną stroną? Dodaj plugin osobno dla każdej z nich.
+    google_search_console: |-
+      Your Google Search Console stats, on a TRMNL ePaper display. See clicks, impressions, click-through rate and average position, with a daily chart of the metric you choose or your top queries or pages.
+
+      Connect the Google account that can see your site in Search Console, pick the property, then choose a lookback of 7, 28 or 90 days. Search Console reports these numbers with a 3 day delay, so the screen ends 3 days ago. Run more than 1 site? Add the plugin once per site.
   ai_credit_topups:
     fee_line_item: Opłata serwisowa
     create:
@@ -8260,6 +8264,10 @@ pl:
       unavailable: API Withings jest niedostępne
     workflowy:
       api_error: 'Błąd API Workflowy: %{code} - %{message}'
+    google_search_console:
+      replied: 'Google replied %{code}: %{message}'
+      request_failed: 'Search Console request failed: %{reason}'
+      select_site: Select a Search Console property in the plugin settings
   assistants:
     chat_list:
       label: Czaty
