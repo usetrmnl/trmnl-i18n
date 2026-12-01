@@ -276,11 +276,11 @@ ja:
         - Magha
         - Phalguna
     public_recipe_stats:
-      connections: .input {$value :number} .match $value 0 {{接続なし}} * {{{$value :number} 件の接続}}
-      forks: .input {$value :number} .match $value 0 {{フォークなし}} * {{{$value :number} 件のフォーク}}
-      installs: .input {$value :number} .match $value 0 {{インストールなし}} * {{{$value :number} 件のインストール}}
+      connections: ".input {$value :number} .match $value 0 {{接続なし}} * {{{$value :number} 件の接続}}"
+      forks: ".input {$value :number} .match $value 0 {{フォークなし}} * {{{$value :number} 件のフォーク}}"
+      installs: ".input {$value :number} .match $value 0 {{インストールなし}} * {{{$value :number} 件のインストール}}"
       and_more: ほか {$value :number} 件
-      error_keyword_title: 「{$keyword}」に一致する結果はありません。
+      error_keyword_title: "「{$keyword}」に一致する結果はありません。"
       error_keyword_subtitle: 別のキーワードで検索してください。
       error_new_title: 新しいレシピが見つかりません。
       error_new_subtitle: 通常は起こらないはずのエラーです。
@@ -293,7 +293,7 @@ ja:
     horizontal_world_clock:
       name: 世界時計
     language_learning_sentences:
-      from_to: '{$from :langName} → {$to :langNameList}'
+      from_to: "{$from :langName} → {$to :langNameList}"
     custom_next_holiday:
       next_holiday: 次の祝日
       today_and_next: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}今日は{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}明日は{$nextName}です。{/subLabel} }} 2 {{ {#mainLabel}今日は{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}明後日は{$nextName}です。{/subLabel} }} * {{ {#mainLabel}今日は{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}次の祝日の{$nextName}まであと {$nextDays} 日です。{/subLabel} }}"

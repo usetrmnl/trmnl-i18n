@@ -278,7 +278,7 @@ zh-HK:
     public_recipe_stats:
       connections: "{$value :number} 個連接"
       forks: "{$value :number} 個分叉"
-      installs: '{$value :number} 次安裝'
+      installs: "{$value :number} 次安裝"
       and_more: 還有 {$value :number} 個
       error_keyword_title: 找不到與「{$keyword}」相符的結果。
       error_keyword_subtitle: 請嘗試搜尋其他關鍵字。
@@ -293,7 +293,7 @@ zh-HK:
     horizontal_world_clock:
       name: 世界時鐘
     language_learning_sentences:
-      from_to: '{$from :langName}至{$to :langNameList}'
+      from_to: "{$from :langName}至{$to :langNameList}"
     custom_next_holiday:
       next_holiday: 下一個假期
       today_and_next: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}今日是{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}明日是{$nextName}。{/subLabel} }} 2 {{ {#mainLabel}今日是{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}後日是{$nextName}。{/subLabel} }} * {{ {#mainLabel}今日是{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}距離下一個假期{$nextName}還有 {$nextDays} 日。{/subLabel} }}"
