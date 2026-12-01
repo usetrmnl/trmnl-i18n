@@ -329,37 +329,37 @@ ja:
       greeting: こんにちは、%{name}さん
       greeting_blank: こんにちは
     homey:
-      'on': 'On'
-      'off': 'Off'
-      offline: Offline
-      all_offline: Every device is offline
+      'on': オン
+      'off': オフ
+      offline: オフライン
+      all_offline: すべてのデバイスがオフラインです
       all_offline_hint:
-        one: One device is unreachable
-        other: All %{count} devices are unreachable
+        one: 1 台のデバイスに接続できません
+        other: '%{count} 台すべてのデバイスに接続できません'
       batteries_healthy:
-        one: Battery
-        other: Batteries
+        one: バッテリー
+        other: バッテリー
       batteries_low:
-        one: Needs a cell
-        other: Need a cell
-      no_batteries: No batteries to watch
-      no_batteries_hint: Nothing here reports a battery level
-      insights: Insights
-      no_chart: No chart
-      no_insights: No series pushed yet
-      no_insights_hint: A Homey app can push an Insights log to chart here
-      no_devices: Waiting for your first devices
-      no_devices_hint: They appear after the first push or cloud sync
-      state: State
-      closed: Closed
-      open: Open
-      locked: Locked
-      unlocked: Unlocked
+        one: 電池交換が必要
+        other: 電池交換が必要
+      no_batteries: 監視するバッテリーはありません
+      no_batteries_hint: バッテリー残量を報告するデバイスがありません
+      insights: インサイト
+      no_chart: グラフなし
+      no_insights: まだデータ系列が送られていません
+      no_insights_hint: Homey アプリから Insights のログを送ると、ここにグラフが表示されます
+      no_devices: 最初のデバイスを待っています
+      no_devices_hint: 最初の送信またはクラウド同期の後に表示されます
+      state: 状態
+      closed: 閉
+      open: 開
+      locked: 施錠
+      unlocked: 解錠
       errors:
-        choose_homey: Choose which Homey to display in plugin settings.
-        connect: Connect your Homey account, or push a snapshot from a Homey app — in plugin settings.
-        session_expired: Your Homey session expired. Please reconnect in plugin settings.
-        unreachable: Unable to reach Homey right now. Please try again shortly.
+        choose_homey: プラグインの設定で、表示する Homey を選んでください。
+        connect: プラグインの設定で Homey アカウントを接続するか、Homey アプリからスナップショットを送信してください。
+        session_expired: Homey のセッションが切れました。プラグインの設定で再接続してください。
+        unreachable: 現在 Homey に接続できません。しばらくしてからもう一度お試しください。
     mazevo:
       in_use: In use
       available: Available
@@ -385,31 +385,31 @@ ja:
       target: 'Target: %{date}'
       title: Days Left Until...
     home_assistant:
-      no_area: No area
-      lights_on: Lights on
-      unlocked: Unlocked
-      open: Open
-      no_entities: Nothing to show yet
-      no_entities_hint: Pick entities in Home Assistant to show them here
-      no_message: No messages yet
-      no_message_hint: Messages from Home Assistant show here
+      no_area: エリアなし
+      lights_on: 点灯中の照明
+      unlocked: 解錠
+      open: 開
+      no_entities: まだ表示するものがありません
+      no_entities_hint: Home Assistant でエンティティを選ぶと、ここに表示されます
+      no_message: メッセージはまだありません
+      no_message_hint: Home Assistant からのメッセージがここに表示されます
       states:
-        'on': 'On'
-        'off': 'Off'
-        open: Open
-        closed: Closed
-        locked: Locked
-        unlocked: Unlocked
-        detected: Detected
-        clear: Clear
-        home: Home
-        away: Away
-        wet: Wet
-        dry: Dry
-        playing: Playing
-        paused: Paused
-        idle: Idle
-        unavailable: Unavailable
+        'on': オン
+        'off': オフ
+        open: 開
+        closed: 閉
+        locked: 施錠
+        unlocked: 解錠
+        detected: 検知
+        clear: 検知なし
+        home: 在宅
+        away: 外出
+        wet: 濡れ
+        dry: 乾燥
+        playing: 再生中
+        paused: 一時停止
+        idle: 待機中
+        unavailable: 利用不可
     mashup:
       empty_slot_message: Please add a plugin to this mashup.
       empty_slot_title: Empty Slot
@@ -594,8 +594,8 @@ ja:
         one: "%{score} vote"
         other: "%{score} votes"
     home_assistant_screenshot:
-      no_image: No Image
-      upload_screenshot: Upload a screenshot from Home Assistant.
+      no_image: 画像なし
+      upload_screenshot: Home Assistant からスクリーンショットをアップロードしてください。
     hubspot:
       via: via %{user}
     huckleberry:
@@ -782,44 +782,44 @@ ja:
       total_views: Total Views
     system_screens:
       byod_error:
-        title: License needed
-        message_html: To use this feature, you need a physical device<br>or a BYOD (Bring Your Own Device) license.
+        title: ライセンスが必要です
+        message_html: この機能を使うには、実機デバイスか<br>BYOD（Bring Your Own Device）ライセンスが必要です。
       byod_trial_expired:
-        title: BYOD trial ended
-        message: Visit trmnl.com to convert your license and reactivate this device.
+        title: BYOD の試用期間が終了しました
+        message: trmnl.com でライセンスを切り替えて、このデバイスを再度有効にしてください。
       empty_state:
-        title: You're caught up!
-        message: Add more plugins to your playlist, or go enjoy the outdoors
+        title: すべて表示しました！
+        message: プレイリストにプラグインを追加するか、外の空気を楽しんでください
       identify:
-        message: Your Friendly ID
+        message: あなたのデバイス ID
       low_battery:
-        title: Low battery
-        message: Please charge your TRMNL
+        title: バッテリー残量が少なくなっています
+        message: TRMNL を充電してください
       mac_not_found:
-        title: MAC Address not registered
-        message: Visit trmnl.com/go/byod for next steps
+        title: MAC アドレスが登録されていません
+        message: 次の手順は trmnl.com/go/byod をご覧ください
       mfa_reset:
-        title: New MFA code
+        title: 新しい二要素認証コード
       rate_limit:
-        title: Rate limit exceeded (429)
-        message: Please refresh your device less often
+        title: リクエストの上限を超えました（429）
+        message: デバイスの更新頻度を下げてください
       needs_setup:
-        title: Finish setting up %{name}
-        message: Fill in %{fields} at trmnl.com
+        title: '%{name} の設定を完了してください'
+        message: trmnl.com で %{fields} を入力してください
       redirect_erroring:
-        title: Redirect plugin error
-        message: Please fix the plugin settings to resume
+        title: リダイレクトプラグインのエラー
+        message: 再開するにはプラグインの設定を修正してください
       refresh_failed:
-        title: Couldn't get an update
-        message: Showing your last screen while we try again
+        title: 更新できませんでした
+        message: 再試行中のため、前回の画面を表示しています
       refreshing:
-        title: Catching you up
-        message: Your screen will update automatically
+        title: 更新しています
+        message: 画面は自動で更新されます
       setup:
-        message: Add this Device ID at trmnl.com/start
+        message: trmnl.com/start でこのデバイス ID を追加してください
       technical_difficulties:
-        title: We're having technical difficulties
-        message: Our team is investigating. Scan the QR code for details
+        title: 技術的な問題が発生しています
+        message: 現在調査中です。詳しくは QR コードを読み取ってください
     google_analytics:
       chart_label: "%{stat}, last %{days} days"
       event_option: 'Event: %{name}'
