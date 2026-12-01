@@ -7,55 +7,55 @@ zh-HK:
     activity: 活動
     done: 完成
     due: 限期
-    weather: Weather
-    temperature: Temperature
-    air_temperature: Air Temperature
-    feels_like: Feels Like
-    wet_bulb_temperature: Wet-Bulb Temperature
-    wet_bulb_temperature_short: WBT
-    wet_bulb_globe_temperature: Wet-Bulb Globe Temperature
+    weather: 天氣
+    temperature: 溫度
+    air_temperature: 氣溫
+    feels_like: 體感溫度
+    wet_bulb_temperature: 濕球溫度
+    wet_bulb_temperature_short: 濕球
+    wet_bulb_globe_temperature: 濕球黑球溫度
     wet_bulb_globe_temperature_short: WBGT
-    dew_point: Dew Point
-    delta_t: Delta T
-    humidity: Humidity
-    air_density: Air Density
-    pressure: Pressure
-    station_pressure: Station Pressure
-    sea_level_pressure: Sea-Level Pressure
-    pressure_trend: Pressure Trend
-    pressure_rising: Pressure Rising
-    pressure_steady: Pressure Steady
-    pressure_falling: Pressure Falling
-    wind: Wind
-    wind_average: Average Wind
-    wind_gust: Wind Gust
-    wind_direction: Wind Direction
-    precipitation: Precipitation
-    precipitation_probability: Precipitation Probability
-    precipitation_today: Precipitation Today
-    precipitation_yesterday: Precipitation Yesterday
-    precipitation_duration_today: Precipitation Duration Today
-    precipitation_duration_yesterday: Precipitation Duration Yesterday
-    uv: UV Index
-    uv_short: UV
-    solar_radiation: Solar Radiation
-    brightness: Brightness
-    solar_radiation_and_brightness: Solar Radiation & Brightness
-    lightning: Lightning
-    lightning_activity: Lightning Activity
-    last_lightning_strike: Last Lightning Strike
-    lightning_distance: Lightning Distance
-    lightning_strikes_1h: Lightning Strikes (1 h)
-    lightning_strikes_3h: Lightning Strikes (3 h)
-    conditions: Conditions
-    right_now: Right Now
-    sunrise: Sunrise
-    sunset: Sunset
-    low: Low
-    high: High
-    min: Min.
-    max: Max.
-    refreshed: Refreshed
+    dew_point: 露點
+    delta_t: 乾濕球溫差
+    humidity: 濕度
+    air_density: 空氣密度
+    pressure: 氣壓
+    station_pressure: 測站氣壓
+    sea_level_pressure: 海平面氣壓
+    pressure_trend: 氣壓趨勢
+    pressure_rising: 氣壓上升
+    pressure_steady: 氣壓平穩
+    pressure_falling: 氣壓下降
+    wind: 風
+    wind_average: 平均風速
+    wind_gust: 陣風
+    wind_direction: 風向
+    precipitation: 雨量
+    precipitation_probability: 降雨概率
+    precipitation_today: 今日雨量
+    precipitation_yesterday: 昨日雨量
+    precipitation_duration_today: 今日降雨時長
+    precipitation_duration_yesterday: 昨日降雨時長
+    uv: 紫外線指數
+    uv_short: 紫外線
+    solar_radiation: 太陽輻射
+    brightness: 亮度
+    solar_radiation_and_brightness: 太陽輻射及亮度
+    lightning: 閃電
+    lightning_activity: 閃電活動
+    last_lightning_strike: 最近一次雷擊
+    lightning_distance: 閃電距離
+    lightning_strikes_1h: 雷擊次數（1 小時）
+    lightning_strikes_3h: 雷擊次數（3 小時）
+    conditions: 天氣狀況
+    right_now: 現時
+    sunrise: 日出
+    sunset: 日落
+    low: 最低
+    high: 最高
+    min: 最低
+    max: 最高
+    refreshed: 更新時間
     deutsche_bahn_departures:
       departures: 出發
       time: 時間
@@ -278,26 +278,26 @@ zh-HK:
     public_recipe_stats:
       connections: "{$value :number} 個連接"
       forks: "{$value :number} 個分叉"
-      installs: ".input {$value :number} .match $value zero {{No install}} one {{{$value :number} install}} * {{{$value :number} installs}}"
+      installs: '{$value :number} 次安裝'
       and_more: 還有 {$value :number} 個
-      error_keyword_title: "“{$keyword}” did not match any result."
-      error_keyword_subtitle: Try searching for something else.
-      error_new_title: No new recipe is found.
-      error_new_subtitle: This shouldn’t happen.
-      error_self_title: You did not publish any recipe.
-      error_self_subtitle: Learn how to publish your first one at https://help.trmnl.com/en/articles/9510536-private-plugins
-      error_author_id_title: 'User #{$authorId} did not publish any recipe.'
-      error_author_id_subtitle: No recipe is found associated with this ID.
-      error_recipe_ids_title: No recipe ID is found.
-      error_recipe_ids_subtitle: Add a recipe ID to get started.
+      error_keyword_title: 找不到與「{$keyword}」相符的結果。
+      error_keyword_subtitle: 請嘗試搜尋其他關鍵字。
+      error_new_title: 找不到新模板。
+      error_new_subtitle: 這情況不應出現。
+      error_self_title: 你尚未發佈任何模板。
+      error_self_subtitle: 了解如何發佈你的第一個模板：https://help.trmnl.com/en/articles/9510536-private-plugins
+      error_author_id_title: '用戶 #{$authorId} 尚未發佈任何模板。'
+      error_author_id_subtitle: 找不到與此 ID 相關的模板。
+      error_recipe_ids_title: 找不到模板 ID。
+      error_recipe_ids_subtitle: 加入模板 ID 即可開始。
     horizontal_world_clock:
-      name: World clock
+      name: 世界時鐘
     language_learning_sentences:
-      from_to: "{$from :langName} to {$to :langNameList}"
+      from_to: '{$from :langName}至{$to :langNameList}'
     custom_next_holiday:
       next_holiday: 下一個假期
       today_and_next: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}今日是{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}明日是{$nextName}。{/subLabel} }} 2 {{ {#mainLabel}今日是{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}後日是{$nextName}。{/subLabel} }} * {{ {#mainLabel}今日是{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}距離下一個假期{$nextName}還有 {$nextDays} 日。{/subLabel} }}"
       today_only: "{#mainLabel}今日是{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
       next_only: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}明日是{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} 2 {{ {#mainLabel}後日是{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} * {{ {#mainValue}{$nextName}{/mainValue}{#br/}{#mainLabel}還有 {/mainLabel}{#mainValue}{$nextDays}{/mainValue}{#mainLabel} 日{/mainLabel} }}"
       no_holidays: "{#subLabel}已添加的假期已全部結束。{/subLabel}"
-    sun_chart: Sun Chart
+    sun_chart: 太陽軌跡圖
