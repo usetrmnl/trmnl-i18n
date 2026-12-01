@@ -7,55 +7,55 @@ ko:
     activity: 활동
     done: 완료
     due: 마감
-    weather: Weather
-    temperature: Temperature
-    air_temperature: Air Temperature
-    feels_like: Feels Like
-    wet_bulb_temperature: Wet-Bulb Temperature
-    wet_bulb_temperature_short: WBT
-    wet_bulb_globe_temperature: Wet-Bulb Globe Temperature
+    weather: 날씨
+    temperature: 온도
+    air_temperature: 기온
+    feels_like: 체감온도
+    wet_bulb_temperature: 습구온도
+    wet_bulb_temperature_short: 습구
+    wet_bulb_globe_temperature: 습구흑구온도
     wet_bulb_globe_temperature_short: WBGT
-    dew_point: Dew Point
-    delta_t: Delta T
-    humidity: Humidity
-    air_density: Air Density
-    pressure: Pressure
-    station_pressure: Station Pressure
-    sea_level_pressure: Sea-Level Pressure
-    pressure_trend: Pressure Trend
-    pressure_rising: Pressure Rising
-    pressure_steady: Pressure Steady
-    pressure_falling: Pressure Falling
-    wind: Wind
-    wind_average: Average Wind
-    wind_gust: Wind Gust
-    wind_direction: Wind Direction
-    precipitation: Precipitation
-    precipitation_probability: Precipitation Probability
-    precipitation_today: Precipitation Today
-    precipitation_yesterday: Precipitation Yesterday
-    precipitation_duration_today: Precipitation Duration Today
-    precipitation_duration_yesterday: Precipitation Duration Yesterday
-    uv: UV Index
+    dew_point: 이슬점
+    delta_t: 델타 T
+    humidity: 습도
+    air_density: 공기 밀도
+    pressure: 기압
+    station_pressure: 현지기압
+    sea_level_pressure: 해면기압
+    pressure_trend: 기압 변화
+    pressure_rising: 기압 상승
+    pressure_steady: 기압 유지
+    pressure_falling: 기압 하강
+    wind: 바람
+    wind_average: 평균 풍속
+    wind_gust: 돌풍
+    wind_direction: 풍향
+    precipitation: 강수
+    precipitation_probability: 강수확률
+    precipitation_today: 오늘 강수량
+    precipitation_yesterday: 어제 강수량
+    precipitation_duration_today: 오늘 강수 시간
+    precipitation_duration_yesterday: 어제 강수 시간
+    uv: 자외선 지수
     uv_short: UV
-    solar_radiation: Solar Radiation
-    brightness: Brightness
-    solar_radiation_and_brightness: Solar Radiation & Brightness
-    lightning: Lightning
-    lightning_activity: Lightning Activity
-    last_lightning_strike: Last Lightning Strike
-    lightning_distance: Lightning Distance
-    lightning_strikes_1h: Lightning Strikes (1 h)
-    lightning_strikes_3h: Lightning Strikes (3 h)
-    conditions: Conditions
-    right_now: Right Now
-    sunrise: Sunrise
-    sunset: Sunset
-    low: Low
-    high: High
-    min: Min.
-    max: Max.
-    refreshed: Refreshed
+    solar_radiation: 일사량
+    brightness: 조도
+    solar_radiation_and_brightness: 일사량 및 조도
+    lightning: 낙뢰
+    lightning_activity: 낙뢰 활동
+    last_lightning_strike: 마지막 낙뢰
+    lightning_distance: 낙뢰 거리
+    lightning_strikes_1h: 낙뢰 횟수 (1시간)
+    lightning_strikes_3h: 낙뢰 횟수 (3시간)
+    conditions: 날씨 상태
+    right_now: 지금
+    sunrise: 일출
+    sunset: 일몰
+    low: 최저
+    high: 최고
+    min: 최소
+    max: 최대
+    refreshed: 새로고침됨
     deutsche_bahn_departures:
       departures: 출발
       time: 시간
@@ -73,7 +73,7 @@ ko:
       ym_format: "%Y년 %-m월"
       chinese_korean:
         leap_format: 윤%{month_label}
-        leap_format_short: LM%{alt_month}
+        leap_format_short: 윤%{alt_month}월
         ym_format: ", %{heavenly_stem}%{earthly_branch}년 %{leap_month_label}"
         month_labels:
         -
@@ -295,9 +295,9 @@ ko:
     language_learning_sentences:
       from_to: "{$from :langName}에서 {$to :langNameList}(으)로"
     custom_next_holiday:
-      next_holiday: Next holiday
-      today_and_next: ".input {$nextDays :number} .match $nextDays one {{ {#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Tomorrow is {$nextName}.{/subLabel} }}* {{ {#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Next holiday is {$nextName} in {$nextDays} days.{/subLabel} }}"
-      today_only: "{#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
-      next_only: ".input {$nextDays :number} .match $nextDays one {{ {#mainLabel}Tomorrow is{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} days until{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}"
-      no_holidays: "{#subLabel}End of added holidays.{/subLabel}"
-    sun_chart: Sun Chart
+      next_holiday: 다음 휴일
+      today_and_next: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}내일은 {$nextName}{/subLabel} }} 2 {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}모레는 {$nextName}{/subLabel} }} * {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}다음 휴일 {$nextName}까지 {$nextDays}일 남았어요.{/subLabel} }}
+      today_only: '{#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}'
+      next_only: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}내일은{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} 2 {{ {#mainLabel}모레는{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} * {{ {#mainValue}{$nextName}{/mainValue}{#mainLabel}까지{/mainLabel}{#br/}{#mainValue}{$nextDays}{/mainValue}{#mainLabel}일 남음{/mainLabel} }}
+      no_holidays: '{#subLabel}추가한 휴일이 모두 지났어요.{/subLabel}'
+    sun_chart: 태양 차트
