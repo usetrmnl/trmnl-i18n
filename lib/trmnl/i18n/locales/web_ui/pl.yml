@@ -662,22 +662,22 @@ pl:
       reveal_preview_replay: Odtwórz ponownie
       reveal_preview_image_alt: Jeden z ostatnio wyświetlanych ekranów urządzenia
       reveal_preview_empty: Żaden z ostatnio wyświetlanych ekranów tego urządzenia nie zawiera jeszcze wierszy, kafelków ani wykresów, które można wyświetlać.
-      refresh_preference: Screen Refresh
-      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
-      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+      refresh_preference: Odświeżanie ekranu
+      refresh_preference_hint: Określa kompromis między jakością obrazu a miganiem ekranu podczas odświeżania.
+      choose_custom_for_item_palette: Aby przypisać elementowi playlisty własną paletę kolorów, wybierz Niestandardowy tryb odświeżania ekranu.
       refresh_preferences:
         best_quality:
-          name: Best Quality
-          hint: No ghosting, but always flashes on refresh
+          name: Najlepsza jakość
+          hint: Brak efektu duchów, ale ekran miga przy każdym odświeżaniu
         balanced:
-          name: Balanced
-          hint: Faster refresh with less flashing, but occasional ghosting
+          name: Zrównoważony
+          hint: Szybsze odświeżanie i rzadsze miganie, ale sporadycznie występuje efekt duchów
         fastest:
-          name: Fastest
-          hint: Fastest refresh with minimal flashing, but black and white
+          name: Najszybszy
+          hint: Najszybsze odświeżanie z minimalnym miganiem, ale tylko w czerni i bieli
         custom:
-          name: Custom
-          hint: Fine-grained control over bit depth and individual screens
+          name: Niestandardowy
+          hint: Szczegółowa kontrola głębi bitowej i poszczególnych ekranów
     discover_persona:
       label: Persona i Odkrywaj
       disabled_hint: Wyłączone dla urządzeń TRMNL będących kopiami lustrzanymi. Zamiast tego zarządzaj rekomendacjami na urządzeniu nadrzędnym.
@@ -1552,9 +1552,9 @@ pl:
       side_panels: Panele boczne
       starting_with: Począwszy od
       time_ago: "%{time} temu"
-      history: History
-      history_and_logs: History and JS logs
-      resize_code_and_history: Resize code, History and JS Logs
+      history: Historia
+      history_and_logs: Historia i logi JS
+      resize_code_and_history: Zmień rozmiar kodu, historii i logów JS
     ai_assistant_inline:
       model_locked: Twój model AI jest ustawiany przez TRMNL
       composition_prefill: Dostosuj ten plugin do Vestaboard
@@ -1653,8 +1653,8 @@ pl:
       visual_preview_title: 'Podgląd edytora wizualnego: %{layout}'
       write_markup_hint: Wpisz kod szablonu w panelu Kod
       zoom_in_hint: Powiększ widok, aby rozpocząć
-      phone_panel: Show the preview or the code
-      phone_panel_preview: Preview
+      phone_panel: Pokaż podgląd lub kod
+      phone_panel_preview: Podgląd
   mfa:
     disable_otp:
       success: Uwierzytelnianie dwuskładnikowe (2FA) wyłączone
@@ -1831,7 +1831,7 @@ pl:
       window_option: "%{count} godz."
       render_marker: Renderuje
       asleep_window: Uśpione %{from} → %{to} (%{duration})
-      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
+      then_switches: Następnie playlista %{name} od %{day} %{time}, zgodnie z regułą automatycznego przełączania playlist.
     action_items:
       no_plugins_available: Brak dostępnych pluginów
     appearance:
@@ -4243,7 +4243,7 @@ pl:
       sync:
         in_sync: Zsynchronizowano
         never_pushed: Nigdy nie wysłano
-      firmware_version: fw %{version}
+      firmware_version: Firmware %{version}
     bookings:
       read_only_booking_error: Ten kalendarz jest tylko do odczytu. Połączone konto Google wymaga uprawnień do zmiany wydarzeń, zanim będzie mogło przyjmować rezerwacje.
     chess:
@@ -6844,7 +6844,7 @@ pl:
     plugin_settings_added_today: Konto może dodać najwyżej %{count} pluginów dziennie. Spróbuj ponownie jutro.
     mashups_held: Konto może zawierać najwyżej %{count} mashupów. Usuń jeden przed dodaniem kolejnego.
     playlist_items_held: Urządzenie może zawierać najwyżej %{count} elementów playlisty. Usuń jeden przed dodaniem kolejnego.
-    saved_playlists_held: An account can hold at most %{count} saved playlists. Remove one before adding another.
+    saved_playlists_held: Na koncie można przechowywać maksymalnie %{count} zapisanych playlist. Usuń jedną z nich przed dodaniem kolejnej.
   catalog_installations:
     choices:
       install: Zainstaluj
@@ -7262,9 +7262,9 @@ pl:
 
       Połącz konto LinkedIn z uprawnieniami administratora strony firmowej, wybierz stronę, a następnie okres ostatnich 7, 30 lub 90 dni. LinkedIn udostępnia te dane z dwudniowym opóźnieniem, więc wykres kończy się na danych sprzed dwóch dni. Zarządzasz więcej niż jedną stroną? Dodaj plugin osobno dla każdej z nich.
     google_search_console: |-
-      Your Google Search Console stats, on a TRMNL ePaper display. See clicks, impressions, click-through rate and average position, with a daily chart of the metric you choose or your top queries or pages.
+      Statystyki Google Search Console na wyświetlaczu e-papierowym TRMNL. Sprawdzaj liczbę kliknięć, wyświetleń, współczynnik klikalności (CTR) i średnią pozycję. Wyświetlaj wykres dzienny wybranego wskaźnika lub najpopularniejsze zapytania bądź strony.
 
-      Connect the Google account that can see your site in Search Console, pick the property, then choose a lookback of 7, 28 or 90 days. Search Console reports these numbers with a 3 day delay, so the screen ends 3 days ago. Run more than 1 site? Add the plugin once per site.
+      Połącz konto Google, które ma dostęp do Twojej witryny w Search Console, wybierz usługę, a następnie zakres ostatnich 7, 28 lub 90 dni. Search Console udostępnia te dane z 3-dniowym opóźnieniem, dlatego najnowsze dane na ekranie pochodzą sprzed 3 dni. Zarządzasz więcej niż jedną witryną? Dodaj osobny plugin dla każdej z nich.
   ai_credit_topups:
     fee_line_item: Opłata serwisowa
     create:
@@ -8179,7 +8179,7 @@ pl:
     homey:
       no_homey: Nie znaleziono urządzenia Homey na tym koncie Athom.
     hubspot:
-      replied: HubSpot zwrócił %{code}
+      replied: HubSpot zwrócił kod %{code}
       unavailable: API HubSpot jest niedostępne
     huckleberry:
       child_not_found: Nie znaleziono dziecka na tym koncie Huckleberry — wybierz je ponownie w ustawieniach
@@ -8188,7 +8188,7 @@ pl:
       unavailable: Huckleberry jest niedostępne
     image_display:
       address_required: Adres obrazu jest wymagany
-      replied: Serwer pod adresem obrazu zwrócił %{code}
+      replied: Serwer pod adresem obrazu zwrócił kod %{code}
     kickstarter:
       unavailable: Kickstarter jest niedostępny
     language_learning:
@@ -8197,7 +8197,7 @@ pl:
       credentials_missing: Nie skonfigurowano poświadczeń API Letterboxd
       unavailable: Letterboxd jest niedostępne
     linkedin_page:
-      replied: 'LinkedIn zwrócił %{code}: %{message}'
+      replied: 'LinkedIn zwrócił kod %{code}: %{message}'
       request_failed: 'Żądanie do LinkedIn nie powiodło się: %{reason}'
       select_page: Wybierz stronę LinkedIn w ustawieniach pluginu
     lunch_money:
@@ -8239,12 +8239,12 @@ pl:
       markup_unavailable: Kod szablonu pluginu jest niedostępny
     ticktick:
       reconnect: TickTick nie akceptuje już tego połączenia. Połącz TickTick ponownie w ustawieniach pluginu.
-      replied: TickTick zwrócił %{code}
+      replied: TickTick zwrócił kod %{code}
     todoist:
       project_not_found: Todoist nie rozpoznaje już wybranego projektu. Wybierz ponownie projekt Todoist w ustawieniach pluginu.
       reconnect: Todoist nie akceptuje już tego połączenia. Połącz Todoist ponownie w ustawieniach pluginu.
-      replied: Todoist zwrócił %{code}
-      replied_with_error: 'Todoist zwrócił %{code}: %{error}'
+      replied: Todoist zwrócił kod %{code}
+      replied_with_error: 'Todoist zwrócił kod %{code}: %{error}'
       unavailable: Zadania Todoist są niedostępne
     unsplash:
       unavailable: Obraz Unsplash jest niedostępny
@@ -8260,9 +8260,9 @@ pl:
     workflowy:
       api_error: 'Błąd API Workflowy: %{code} - %{message}'
     google_search_console:
-      replied: 'Google replied %{code}: %{message}'
-      request_failed: 'Search Console request failed: %{reason}'
-      select_site: Select a Search Console property in the plugin settings
+      replied: 'Google zwrócił kod %{code}: %{message}'
+      request_failed: 'Żądanie do Search Console nie powiodło się: %{reason}'
+      select_site: Wybierz usługę Search Console w ustawieniach pluginu
   assistants:
     chat_list:
       label: Czaty
