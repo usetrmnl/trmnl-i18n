@@ -246,12 +246,12 @@ pl:
       api_key_revoke_confirm: Unieważnić ten klucz? Wszystko, co go używa, przestanie działać.
       saved_playlists: Saved playlists
       saved_playlists_hint: Adds a Saved playlists button to the playlist page. Save a playlist to put it back later on any device, and switch between saved playlists at set times each week.
-      api_key_generate: Generate
+      api_key_generate: Wygeneruj
     update:
       success: Pomyślnie zaktualizowano profil
     reset_api_key:
       success: Regeneracja klucza API powiodła się
-      generated: API key was generated successfully
+      generated: Klucz API został pomyślnie wygenerowany
     ai_agent_settings:
       title: Agent AI
       tagline: Skonfiguruj swojego agenta AI. Został przygotowany z myślą o Claude Sonnet 5.5, ale inne modele też dobrze działają.
@@ -697,10 +697,10 @@ pl:
       error: Błąd przy podłączaniu urządzenia
       success: Pomyślnie podłączono urządzenie
       virtual_after_physical: Nie można dodać urządzenia wirtualnego, jeśli istnieje już urządzenie fizyczne
-      already_on_account: That device is already on your account.
-      too_many_failures: Too many tries. Wait an hour, then try again.
-      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
-      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
+      already_on_account: To urządzenie jest już przypisane do Twojego konta.
+      too_many_failures: Zbyt wiele prób. Odczekaj godzinę i spróbuj ponownie.
+      unknown_device: Nie znaleziono urządzenia o podanym Przyjaznym ID, które można dodać do konta. Jest to 6-znakowy identyfikator wyświetlany na ekranie TRMNL podczas konfiguracji.
+      unknown_device_byod: Nie znaleziono urządzenia o podanym Przyjaznym ID, które można dodać do konta. Aby podłączyć własną płytkę, wprowadź jej adres MAC w opcjach dla programistów urządzenia BYOD.
     dissociate:
       error: Błąd przy odłączaniu urządzenia
       success: Pomyślnie odłączono urządzenie
@@ -1843,29 +1843,31 @@ pl:
       success: Urządzenie będzie powtarzać ten ekran od następnego odświeżenia.
       unavailable: Tego ekranu nie można powtarzać.
     saved_playlists:
-      button: Saved playlists
-      title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other. Saving under a name you already have updates that one.
-      name_label: Name
-      name_placeholder: Weekdays
-      save: Save this playlist
-      empty: No saved playlists yet.
+      button: Zapisane playlisty
+      title: Zapisane playlisty
+      description: Zapisz tę playlistę, aby móc ją później przywrócić na tym lub dowolnym innym urządzeniu. Zapisanie playlisty pod istniejącą nazwą spowoduje jej aktualizację.
+      name_label: Nazwa
+      name_placeholder: Dni robocze
+      save: Zapisz tę playlistę
+      empty: Nie masz jeszcze żadnych zapisanych playlist.
       item_count:
-        one: 1 item
-        other: "%{count} items"
-      restore: Restore
-      restore_confirm: Replace %{device}'s playlist with %{name}? Its current items will be removed.
-      delete: Delete
-      delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
-      switches_title: Switch automatically
-      switches_description: Each switch puts a saved playlist on this device at a set time. It shows until the next switch, and changes you make in between are kept in that saved playlist.
-      on_device: This device shows %{name}.
-      switch_summary: "%{days} from %{time}"
-      switch_playlist_label: Saved playlist
-      switch_time_label: From
-      switch_days_label: Days
-      add_switch: Add switch
-      remove_switch: Remove
+        one: 1 element
+        few: "%{count} elementy"
+        many: "%{count} elementów"
+        other: "%{count} elementów"
+      restore: Przywróć
+      restore_confirm: Zastąpić playlistę urządzenia %{device} playlistą %{name}? Jej obecne elementy zostaną usunięte.
+      delete: Usuń
+      delete_confirm: Usunąć zapisaną playlistę %{name}? Playlisty na Twoich urządzeniach pozostaną bez zmian.
+      switches_title: Automatyczne przełączanie
+      switches_description: Każda reguła przełączania aktywuje zapisaną playlistę na tym urządzeniu o określonej godzinie. Playlista będzie wyświetlana aż do następnego przełączenia, a wszelkie zmiany wprowadzone w tym czasie zostaną zachowane w zapisanej playliście.
+      on_device: To urządzenie wyświetla playlistę %{name}.
+      switch_summary: "%{days} od %{time}"
+      switch_playlist_label: Zapisana playlista
+      switch_time_label: Od godziny
+      switch_days_label: Dni
+      add_switch: Dodaj regułę przełączania
+      remove_switch: Usuń
   plugins:
     index:
       title: Pluginy
@@ -8466,10 +8468,10 @@ pl:
   saved_playlists:
     create:
       success: Zapisano playlistę jako %{name}.
-      updated: Updated %{name} with this playlist.
+      updated: Zaktualizowano zapisaną playlistę %{name} zawartością bieżącej playlisty.
     restore:
       started: Przywracanie playlisty %{name} na urządzeniu %{device}. Playlista zostanie tutaj zaktualizowana po zakończeniu operacji.
     destroy:
       success: Usunięto zapisaną playlistę %{name}.
   advanced_section:
-    title: Advanced
+    title: Zaawansowane
