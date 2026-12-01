@@ -661,22 +661,22 @@ ro:
       reveal_preview_replay: Redă din nou
       reveal_preview_image_alt: Un ecran afișat recent pe acest dispozitiv
       reveal_preview_empty: Niciun ecran recent nu are rânduri, casete sau grafice care să poată apărea pe rând.
-      refresh_preference: Screen Refresh
-      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
-      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+      refresh_preference: Reîmprospătarea ecranului
+      refresh_preference_hint: Alege cât de des pâlpâie ecranul și ce calitate are imaginea la reîmprospătare.
+      choose_custom_for_item_palette: Pentru a alege o paletă de culori pentru un singur element din lista de redare, selectează „Personalizat” la „Reîmprospătarea ecranului”.
       refresh_preferences:
         best_quality:
-          name: Best Quality
-          hint: No ghosting, but always flashes on refresh
+          name: Calitate maximă
+          hint: Imaginea anterioară nu lasă urme, dar ecranul pâlpâie la fiecare reîmprospătare.
         balanced:
-          name: Balanced
-          hint: Faster refresh with less flashing, but occasional ghosting
+          name: Echilibrat
+          hint: Ecranul se reîmprospătează mai repede și pâlpâie mai puțin, dar uneori rămân urme ale imaginii anterioare.
         fastest:
-          name: Fastest
-          hint: Fastest refresh with minimal flashing, but black and white
+          name: Viteză maximă
+          hint: Cea mai rapidă reîmprospătare, cu pâlpâire minimă. Imaginea este alb-negru.
         custom:
-          name: Custom
-          hint: Fine-grained control over bit depth and individual screens
+          name: Personalizat
+          hint: Alegi adâncimea de culoare și poți regla fiecare ecran în parte.
     discover_persona:
       label: Profil de utilizare și Descoperă
       disabled_hint: Dezactivat pentru dispozitivele TRMNL oglindite. Gestionează recomandările pe dispozitivul principal.
@@ -708,11 +708,11 @@ ro:
     associate:
       error: Eroare la asocierea dispozitivului
       success: Dispozitiv asociat cu succes
-      virtual_after_physical: Can't add a virtual device if physical one already exists
-      already_on_account: That device is already on your account.
-      too_many_failures: Too many tries. Wait an hour, then try again.
-      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
-      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
+      virtual_after_physical: Nu poți adăuga un dispozitiv virtual dacă ai deja unul fizic.
+      already_on_account: Dispozitivul este deja în contul tău.
+      too_many_failures: Prea multe încercări. Încearcă din nou peste o oră.
+      unknown_device: Nu am găsit niciun dispozitiv cu acest ID de asociere. Introdu cele 6 caractere afișate pe ecranul TRMNL în timpul configurării.
+      unknown_device_byod: Nu am găsit niciun dispozitiv cu acest ID de asociere. Ca să conectezi propria placă, introdu adresa ei MAC la „Beneficii pentru dezvoltatori” pe dispozitivul BYOD.
     dissociate:
       error: Eroare la deconectarea dispozitivului
       success: Dispozitiv dezasociat cu succes
@@ -754,15 +754,15 @@ ro:
       no_changes: Nu ai setat nicio oră în program. Imaginea se schimbă doar când apeși „Skip”.
       edit_schedule: Modifică orele din program
     kindle:
-      forbidden: You don't have permission to access this device.
+      forbidden: Nu ai acces la acest dispozitiv.
       generate_zip:
-        error: Failed to generate Kindle package. Please try again.
+        error: Nu s-a putut genera pachetul pentru Kindle. Încearcă din nou.
     update_persona:
-      mirrored: Persona management is disabled for mirrored TRMNLs.
-      success: Persona saved. Recommendations were refreshed.
+      mirrored: Nu poți modifica profilul de utilizare pe un dispozitiv oglindit.
+      success: Profilul de utilizare a fost salvat, iar recomandările au fost actualizate.
     upgrade_to_og_2bit:
-      error: Error upgrading your device
-      success: Device upgraded successfully.
+      error: Nu s-a putut actualiza dispozitivul.
+      success: Dispozitivul a fost actualizat.
   discovery:
     dashboard_action:
       saved:
@@ -1710,8 +1710,8 @@ ro:
           heading: Lista de redare este goală
           description: Selectează „Adaugă un plugin” de mai sus pentru a adăuga unul dintre pluginurile tale.
           cta: Cauți ceva nou? Explorează pluginurile
-        ask_trmy: or set up with trmy
-        ask_trmy_message: Help me set up the playlist for %{device}
+        ask_trmy: sau configurează lista cu trmy
+        ask_trmy_message: Ajută-mă să configurez lista de redare pentru %{device}.
       unused_plugin_setting:
         message: "%{name} nu mai este în nicio listă de redare. Ștergi și pluginul?"
         delete: Șterge pluginul
@@ -1834,7 +1834,7 @@ ro:
       window_option: "%{count} h"
       render_marker: Ecrane generate
       asleep_window: În repaus %{from} → %{to} (%{duration})
-      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
+      then_switches: "Următoarea schimbare programată: %{day}, la %{time}, se activează lista „%{name}”."
     action_items:
       no_plugins_available: Niciun plugin disponibil
     appearance:
@@ -1859,29 +1859,30 @@ ro:
       success: Dispozitivul va repeta acest ecran de la următoarea reîmprospătare.
       unavailable: Acest ecran nu poate fi repetat.
     saved_playlists:
-      button: Saved playlists
-      title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other. Saving under a name you already have updates that one.
-      name_label: Name
-      name_placeholder: Weekdays
-      save: Save this playlist
-      empty: No saved playlists yet.
+      button: Liste de redare salvate
+      title: Liste de redare salvate
+      description: Salvează lista ca să o poți folosi din nou pe orice dispozitiv. Dacă alegi un nume existent, actualizezi lista salvată.
+      name_label: Nume
+      name_placeholder: Zile lucrătoare
+      save: Salvează lista
+      empty: Nu ai încă liste de redare salvate.
       item_count:
-        one: 1 item
-        other: "%{count} items"
-      restore: Restore
-      restore_confirm: Replace %{device}'s playlist with %{name}? Its current items will be removed.
-      delete: Delete
-      delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
-      switches_title: Switch automatically
-      switches_description: Each switch puts a saved playlist on this device at a set time. It shows until the next switch, and changes you make in between are kept in that saved playlist.
-      on_device: This device shows %{name}.
-      switch_summary: "%{days} from %{time}"
-      switch_playlist_label: Saved playlist
-      switch_time_label: From
-      switch_days_label: Days
-      add_switch: Add switch
-      remove_switch: Remove
+        one: 1 element
+        other: "%{count} de elemente"
+        few: "%{count} elemente"
+      restore: Restaurează
+      restore_confirm: Înlocuiești lista de pe %{device} cu „%{name}”? Elementele din lista actuală vor fi șterse.
+      delete: Șterge
+      delete_confirm: Ștergi lista salvată „%{name}”? Lista de pe dispozitivele tale rămâne neschimbată.
+      switches_title: Schimbă automat lista
+      switches_description: Alege când se activează fiecare listă pe acest dispozitiv. Lista rămâne activă până la următoarea schimbare și păstrează modificările pe care le faci între timp.
+      on_device: Acest dispozitiv afișează lista „%{name}”.
+      switch_summary: "%{days}, de la %{time}"
+      switch_playlist_label: Listă de redare salvată
+      switch_time_label: De la
+      switch_days_label: Zile
+      add_switch: Adaugă o schimbare
+      remove_switch: Elimină
   plugins:
     index:
       title: Pluginuri
@@ -2280,7 +2281,7 @@ ro:
       justification_placeholder: Am ales intenționat un font mai mic pe TRMNL X, ca să încapă toată săptămâna pe un ecran.
       justification_submit: Salvează explicația
       your_reason: Poți trimite acum rețeta. Echipa noastră va citi și explicația ta.
-      failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
+      failed_too_large: Rețeta depășește limita de %{size} kB de text pe care o poate verifica trmy. Scurteaz-o și cere o nouă verificare sau trimite-o echipei noastre când este gata.
     data_flow:
       title: Flux de date
       markup: Cod de afișare
@@ -2450,14 +2451,14 @@ ro:
         tidbyt_canvas: Suprafață de desen Tidbyt
         vestaboard_canvas: Suprafață de desen Vestaboard
     wall_picture:
-      share: Share on a wall
-      hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
-      confirm_button: Make public page
-      confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
-      making: Making picture…
+      share: Distribuie o fotografie cu ecranul
+      hint: Creează o pagină publică unde ecranul apare pe un TRMNL montat pe perete. Apoi poți distribui linkul.
+      confirm_button: Creează pagina publică
+      confirm: Pagina cu acest ecran va fi publică. Oricine are linkul o poate vedea, iar motoarele de căutare o pot indexa.
+      making: Se creează imaginea…
     wall_shares:
       create:
-        not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+        not_landscape: Ecranul este în format portret sau este rotit, așa că nu încape deocamdată în fotografia de pe perete.
   recipes:
     index:
       newest_to_oldest: De la cel mai nou la cel mai vechi
@@ -2528,7 +2529,7 @@ ro:
         rights_confirmed_at: Confirmare
         title: Titlu
       device:
-        refresh_preference: Screen Refresh
+        refresh_preference: Reîmprospătarea ecranului
     errors:
       models:
         account_membership:
@@ -4851,11 +4852,11 @@ ro:
       subject_google_photos: 'action needed: reselect your TRMNL photos'
       transitioned_html: your %{noun} "<strong>%{name}</strong>" just transitioned to <strong>%{state}</strong>.
     recipe_review_failed:
-      subject: trmy couldn't review %{name}
-      greeting: Hi,
-      failed: trmy, our internal review agent, couldn't review %{name}.
-      read: Open your review
-      next: You can still submit it when you're ready, and a person on our team will look at it.
+      subject: trmy nu a putut verifica rețeta %{name}
+      greeting: Salut,
+      failed: Asistentul nostru trmy nu a putut verifica rețeta %{name}.
+      read: Deschide evaluarea
+      next: Poți trimite rețeta când este gata. Cineva din echipa noastră o va verifica.
   pages:
     flash_firmware:
       linux_warning: Instalarea firmware-ului din Linux eșuează adesea deoarece Chrome nu poate deschide portul serial. Adaugă utilizatorul în grupul dialout (sudo usermod -aG dialout $USER), deconectează-te și conectează-te din nou, apoi reîncearcă. Dacă problema persistă, folosește Chrome sau Edge pe un Mac ori un PC cu Windows.
@@ -6878,7 +6879,7 @@ ro:
     plugin_settings_added_today: Un cont poate adăuga cel mult %{count} pluginuri pe zi. Încearcă din nou mâine.
     mashups_held: Un cont poate avea cel mult %{count} compoziții. Elimină una înainte de a adăuga alta.
     playlist_items_held: Un dispozitiv poate avea cel mult %{count} elemente în lista de redare. Elimină unul înainte de a adăuga altul.
-    saved_playlists_held: An account can hold at most %{count} saved playlists. Remove one before adding another.
+    saved_playlists_held: Ai atins limita de liste de redare salvate pe cont (%{count}). Șterge o listă înainte să adaugi alta.
   catalog_installations:
     choices:
       install: Instalează
@@ -7288,9 +7289,9 @@ ro:
 
       Lipește tokenul API Workflowy pentru a te conecta. Implicit vezi lista principală. Vrei un singur proiect? Adaugă ID-ul elementului, iar pluginul îl tratează ca nivel superior. Afișează până la 25 de elemente și alege dacă apar și cele finalizate (cu bifă și text tăiat).
     youtube_analytics: |-
-      Your YouTube channel stats, on a TRMNL ePaper display. Views and hours watched lead the screen, followed by average view duration, subscribers gained, view through rate, likes, comments and shares.
+      Statisticile canalului YouTube, pe un ecran TRMNL ePaper. Vizualizările și orele urmărite apar primele, apoi durata medie de vizionare, abonații câștigați, rata de vizionare, aprecierile, comentariile și distribuirile.
 
-      Connect with the Google account that owns your channel (managers of a shared channel can't connect it), then choose a lookback of 7, 28, 90 or 365 days, or Lifetime for totals since the channel started. Run more than 1 channel? Add the plugin once per channel and name each one so you can tell them apart.
+      Conectează-te cu contul Google care deține canalul (administratorii unui canal partajat nu îl pot conecta), apoi alege 7, 28, 90 sau 365 de zile. Pentru totalurile de la crearea canalului, alege „De la început”. Ai mai multe canale? Adaugă pluginul pentru fiecare și denumește-le pentru a le deosebi.
     linkedin_page: |-
       Statisticile paginii tale de companie LinkedIn, pe un ecran TRMNL ePaper. Vezi urmăritorii, urmăritorii noi, afișările, clicurile, rata de interacțiune, reacțiile, comentariile și distribuirile, cu un grafic zilnic pentru indicatorul ales.
 
@@ -8523,11 +8524,11 @@ ro:
       open_picture: Open the full-size picture
   saved_playlists:
     create:
-      success: Saved this playlist as %{name}.
-      updated: Updated %{name} with this playlist.
+      success: Ai salvat lista cu numele „%{name}”.
+      updated: Ai actualizat lista „%{name}” cu elementele din lista curentă.
     restore:
-      started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+      started: Se restaurează lista „%{name}” pe %{device}. Vei vedea aici lista actualizată când este gata.
     destroy:
-      success: Deleted the saved playlist %{name}.
+      success: Ai șters lista salvată „%{name}”.
   advanced_section:
     title: Advanced
