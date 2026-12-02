@@ -821,26 +821,26 @@ it:
         title: We're having technical difficulties
         message: Our team is investigating. Scan the QR code for details
     google_analytics:
-      chart_label: "%{stat}, last %{days} days"
-      event_option: 'Event: %{name}'
+      chart_label: '%{stat}, ultimi %{days} giorni'
+      event_option: 'Evento: %{name}'
       metrics:
-        engaged_sessions: Engaged Sessions
-        mins_on_page: Mins Per Session
-        new_users: New Users
-        pageviews: Pageviews
-        sessions: Sessions
-        visitors: Visitors
-      visitors_option: Visitors (Active Users)
+        engaged_sessions: Sessioni con coinvolgimento
+        mins_on_page: Minuti per sessione
+        new_users: Nuovi utenti
+        pageviews: Visualizzazioni di pagina
+        sessions: Sessioni
+        visitors: Visitatori
+      visitors_option: Visitatori (utenti attivi)
     plugin_stopped:
       title: "%{name} stopped updating"
       message: Last updated %{date}. Fix it at trmnl.com
       message_undated: This screen is out of date. Fix it at trmnl.com
     google_search_console:
       metrics:
-        clicks: Clicks
-        impressions: Impressions
-        ctr: CTR
-        position: Avg. Position
+        clicks: Clic
+        impressions: Impressioni
+        ctr: Percentuale di clic
+        position: Posizione media
       columns:
         query: Query
-        page: Page
+        page: Pagina
