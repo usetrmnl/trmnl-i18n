@@ -821,26 +821,26 @@ zh-HK:
         title: 我們遇到技術問題
         message: 團隊正在調查。掃描 QR code 查看詳情
     google_analytics:
-      chart_label: "%{stat}, last %{days} days"
-      event_option: 'Event: %{name}'
+      chart_label: '%{stat}（過去 %{days} 天）'
+      event_option: 事件：%{name}
       metrics:
-        engaged_sessions: Engaged Sessions
-        mins_on_page: Mins Per Session
-        new_users: New Users
-        pageviews: Pageviews
-        sessions: Sessions
-        visitors: Visitors
-      visitors_option: Visitors (Active Users)
+        engaged_sessions: 互動工作階段
+        mins_on_page: 每次工作階段（分鐘）
+        new_users: 新用戶
+        pageviews: 網頁瀏覽次數
+        sessions: 工作階段
+        visitors: 訪客
+      visitors_option: 訪客（活躍用戶）
     plugin_stopped:
       title: "%{name} stopped updating"
       message: Last updated %{date}. Fix it at trmnl.com
       message_undated: This screen is out of date. Fix it at trmnl.com
     google_search_console:
       metrics:
-        clicks: Clicks
-        impressions: Impressions
-        ctr: CTR
-        position: Avg. Position
+        clicks: 點擊次數
+        impressions: 曝光次數
+        ctr: 點閱率
+        position: 平均排名
       columns:
-        query: Query
-        page: Page
+        query: 查詢
+        page: 網頁
