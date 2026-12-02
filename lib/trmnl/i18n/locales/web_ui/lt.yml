@@ -660,6 +660,9 @@ lt:
         custom:
           name: Custom
           hint: Fine-grained control over bit depth and individual screens
+      battery_full_capacity:
+        one: "%{count} battery, %{mah} mAh in total"
+        other: "%{count} batteries, %{mah} mAh in total"
     discover_persona:
       label: Persona & Discover
       disabled_hint: Disabled for mirrored TRMNLs. Manage recommendations on the master device instead.
