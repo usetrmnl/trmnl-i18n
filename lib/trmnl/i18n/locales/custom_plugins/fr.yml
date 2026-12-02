@@ -7,55 +7,55 @@ fr:
     activity: Activité
     done: Terminé
     due: À faire
-    weather: Weather
-    temperature: Temperature
-    air_temperature: Air Temperature
-    feels_like: Feels Like
-    wet_bulb_temperature: Wet-Bulb Temperature
-    wet_bulb_temperature_short: WBT
-    wet_bulb_globe_temperature: Wet-Bulb Globe Temperature
+    weather: Météo
+    temperature: Température
+    air_temperature: Température de l'air
+    feels_like: Ressenti
+    wet_bulb_temperature: Température du thermomètre mouillé
+    wet_bulb_temperature_short: Temp. humide
+    wet_bulb_globe_temperature: Indice WBGT (thermomètre-globe mouillé)
     wet_bulb_globe_temperature_short: WBGT
-    dew_point: Dew Point
+    dew_point: Point de rosée
     delta_t: Delta T
-    humidity: Humidity
-    air_density: Air Density
-    pressure: Pressure
-    station_pressure: Station Pressure
-    sea_level_pressure: Sea-Level Pressure
-    pressure_trend: Pressure Trend
-    pressure_rising: Pressure Rising
-    pressure_steady: Pressure Steady
-    pressure_falling: Pressure Falling
-    wind: Wind
-    wind_average: Average Wind
-    wind_gust: Wind Gust
-    wind_direction: Wind Direction
-    precipitation: Precipitation
-    precipitation_probability: Precipitation Probability
-    precipitation_today: Precipitation Today
-    precipitation_yesterday: Precipitation Yesterday
-    precipitation_duration_today: Precipitation Duration Today
-    precipitation_duration_yesterday: Precipitation Duration Yesterday
-    uv: UV Index
+    humidity: Humidité
+    air_density: Densité de l'air
+    pressure: Pression
+    station_pressure: Pression à la station
+    sea_level_pressure: Pression au niveau de la mer
+    pressure_trend: Tendance de la pression
+    pressure_rising: Pression en hausse
+    pressure_steady: Pression stable
+    pressure_falling: Pression en baisse
+    wind: Vent
+    wind_average: Vent moyen
+    wind_gust: Rafale
+    wind_direction: Direction du vent
+    precipitation: Précipitations
+    precipitation_probability: Probabilité de précipitations
+    precipitation_today: Précipitations aujourd'hui
+    precipitation_yesterday: Précipitations hier
+    precipitation_duration_today: Durée des précipitations aujourd'hui
+    precipitation_duration_yesterday: Durée des précipitations hier
+    uv: Indice UV
     uv_short: UV
-    solar_radiation: Solar Radiation
-    brightness: Brightness
-    solar_radiation_and_brightness: Solar Radiation & Brightness
-    lightning: Lightning
-    lightning_activity: Lightning Activity
-    last_lightning_strike: Last Lightning Strike
-    lightning_distance: Lightning Distance
-    lightning_strikes_1h: Lightning Strikes (1 h)
-    lightning_strikes_3h: Lightning Strikes (3 h)
+    solar_radiation: Rayonnement solaire
+    brightness: Luminosité
+    solar_radiation_and_brightness: Rayonnement solaire et luminosité
+    lightning: Foudre
+    lightning_activity: Activité orageuse
+    last_lightning_strike: Dernier impact de foudre
+    lightning_distance: Distance de la foudre
+    lightning_strikes_1h: Impacts de foudre (1 h)
+    lightning_strikes_3h: Impacts de foudre (3 h)
     conditions: Conditions
-    right_now: Right Now
-    sunrise: Sunrise
-    sunset: Sunset
-    low: Low
-    high: High
+    right_now: Maintenant
+    sunrise: Lever du soleil
+    sunset: Coucher du soleil
+    low: Min
+    high: Max
     min: Min.
     max: Max.
-    refreshed: Refreshed
+    refreshed: Rafraîchi
     deutsche_bahn_departures:
       departures: Départs
       time: Heure
@@ -147,42 +147,42 @@ fr:
         - Cochon
         zodiac_animals:
         - Rat
-        - Ox
-        - Tiger
-        - Rabbit
+        - Bœuf
+        - Tigre
+        - Lapin
         - Dragon
-        - Snake
-        - Horse
-        - Goat
-        - Monkey
-        - Rooster
-        - Dog
-        - Pig
+        - Serpent
+        - Cheval
+        - Chèvre
+        - Singe
+        - Coq
+        - Chien
+        - Cochon
         solar_terms:
-        - Minor Cold
-        - Major Cold
-        - Start of Spring
-        - Rain Water
-        - Awakening of Insects
-        - Spring Equinox
-        - Pure Brightness
-        - Grain Rain
-        - Start of Summer
-        - Grain Buds
-        - Grain in Ear
-        - Summer Solstice
-        - Minor Heat
-        - Major Heat
-        - Start of Autumn
-        - End of Heat
-        - White Dew
-        - Autumn Equinox
-        - Cold Dew
-        - Frost's Descent
-        - Start of Winter
-        - Minor Snow
-        - Major Snow
-        - Winter Solstice
+        - Petit froid
+        - Grand froid
+        - Début du printemps
+        - Eau de pluie
+        - Réveil des insectes
+        - Équinoxe de printemps
+        - Clarté pure
+        - Pluie des grains
+        - Début de l'été
+        - Petite plénitude
+        - Épis barbus
+        - Solstice d'été
+        - Petite chaleur
+        - Grande chaleur
+        - Début de l'automne
+        - Fin de la chaleur
+        - Rosée blanche
+        - Équinoxe d'automne
+        - Rosée froide
+        - Descente du givre
+        - Début de l'hiver
+        - Petite neige
+        - Grande neige
+        - Solstice d'hiver
       japanese:
         rokuyo_terms:
         - 先勝
@@ -277,26 +277,26 @@ fr:
     public_recipe_stats:
       connections: ".input {$value :number} .match $value one {{{$value :number} connexion}} many {{{$value :number} connexions}} * {{{$value :number} connexions}}"
       forks: ".input {$value :number} .match $value one {{{$value :number} duplication}} many {{{$value :number} duplications}} * {{{$value :number} duplications}}"
-      installs: ".input {$value :number} .match $value zero {{No install}} one {{{$value :number} install}} * {{{$value :number} installs}}"
+      installs: .input {$value :number} .match $value 0 {{Aucune installation}} one {{{$value :number} installation}} * {{{$value :number} installations}}
       and_more: et {$value :number} de plus
-      error_keyword_title: "“{$keyword}” did not match any result."
-      error_keyword_subtitle: Try searching for something else.
-      error_new_title: No new recipe is found.
-      error_new_subtitle: This shouldn’t happen.
-      error_self_title: You did not publish any recipe.
-      error_self_subtitle: Learn how to publish your first one at https://help.trmnl.com/en/articles/9510536-private-plugins
-      error_author_id_title: 'User #{$authorId} did not publish any recipe.'
-      error_author_id_subtitle: No recipe is found associated with this ID.
-      error_recipe_ids_title: No recipe ID is found.
-      error_recipe_ids_subtitle: Add a recipe ID to get started.
+      error_keyword_title: « {$keyword} » ne correspond à aucun résultat.
+      error_keyword_subtitle: Essayez une autre recherche.
+      error_new_title: Aucune nouvelle Recette trouvée.
+      error_new_subtitle: Cela ne devrait pas arriver.
+      error_self_title: Vous n'avez publié aucune Recette.
+      error_self_subtitle: Découvrez comment publier votre première Recette sur https://help.trmnl.com/en/articles/9510536-private-plugins
+      error_author_id_title: 'L''utilisateur #{$authorId} n''a publié aucune Recette.'
+      error_author_id_subtitle: Aucune Recette n'est associée à cet ID.
+      error_recipe_ids_title: Aucun ID de Recette trouvé.
+      error_recipe_ids_subtitle: Ajoutez un ID de Recette pour commencer.
     horizontal_world_clock:
-      name: World clock
+      name: Horloge mondiale
     language_learning_sentences:
-      from_to: "{$from :langName} to {$to :langNameList}"
+      from_to: '{$from :langName} vers {$to :langNameList}'
     custom_next_holiday:
-      next_holiday: Next holiday
-      today_and_next: ".input {$nextDays :number} .match $nextDays one {{ {#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Tomorrow is {$nextName}.{/subLabel} }}* {{ {#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Next holiday is {$nextName} in {$nextDays} days.{/subLabel} }}"
-      today_only: "{#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
-      next_only: ".input {$nextDays :number} .match $nextDays one {{ {#mainLabel}Tomorrow is{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} days until{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}"
-      no_holidays: "{#subLabel}End of added holidays.{/subLabel}"
-    sun_chart: Sun Chart
+      next_holiday: Prochain jour férié
+      today_and_next: '.input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Aujourd''hui, c''est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Demain, c''est {$nextName}.{/subLabel} }}* {{ {#mainLabel}Aujourd''hui, c''est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Prochain jour férié : {$nextName}, dans {$nextDays} jours.{/subLabel} }}'
+      today_only: '{#mainLabel}Aujourd''hui, c''est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}'
+      next_only: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Demain, c'est{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} jours avant{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}
+      no_holidays: '{#subLabel}Fin des jours fériés ajoutés.{/subLabel}'
+    sun_chart: Diagramme solaire
