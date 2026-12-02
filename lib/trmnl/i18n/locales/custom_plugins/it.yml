@@ -7,58 +7,58 @@ it:
     activity: Attività
     done: Finito
     due: Scadenza
-    weather: Weather
-    temperature: Temperature
-    air_temperature: Air Temperature
-    feels_like: Feels Like
-    wet_bulb_temperature: Wet-Bulb Temperature
-    wet_bulb_temperature_short: WBT
-    wet_bulb_globe_temperature: Wet-Bulb Globe Temperature
+    weather: Meteo
+    temperature: Temperatura
+    air_temperature: Temperatura dell'aria
+    feels_like: Percepita
+    wet_bulb_temperature: Temperatura di bulbo umido
+    wet_bulb_temperature_short: Bulbo umido
+    wet_bulb_globe_temperature: Indice WBGT (bulbo umido e globotermometro)
     wet_bulb_globe_temperature_short: WBGT
-    dew_point: Dew Point
+    dew_point: Punto di rugiada
     delta_t: Delta T
-    humidity: Humidity
-    air_density: Air Density
-    pressure: Pressure
-    station_pressure: Station Pressure
-    sea_level_pressure: Sea-Level Pressure
-    pressure_trend: Pressure Trend
-    pressure_rising: Pressure Rising
-    pressure_steady: Pressure Steady
-    pressure_falling: Pressure Falling
-    wind: Wind
-    wind_average: Average Wind
-    wind_gust: Wind Gust
-    wind_direction: Wind Direction
-    precipitation: Precipitation
-    precipitation_probability: Precipitation Probability
-    precipitation_today: Precipitation Today
-    precipitation_yesterday: Precipitation Yesterday
-    precipitation_duration_today: Precipitation Duration Today
-    precipitation_duration_yesterday: Precipitation Duration Yesterday
-    uv: UV Index
+    humidity: Umidità
+    air_density: Densità dell'aria
+    pressure: Pressione
+    station_pressure: Pressione alla stazione
+    sea_level_pressure: Pressione al livello del mare
+    pressure_trend: Tendenza della pressione
+    pressure_rising: Pressione in aumento
+    pressure_steady: Pressione stabile
+    pressure_falling: Pressione in calo
+    wind: Vento
+    wind_average: Vento medio
+    wind_gust: Raffica
+    wind_direction: Direzione del vento
+    precipitation: Precipitazioni
+    precipitation_probability: Probabilità di precipitazioni
+    precipitation_today: Precipitazioni oggi
+    precipitation_yesterday: Precipitazioni ieri
+    precipitation_duration_today: Durata delle precipitazioni oggi
+    precipitation_duration_yesterday: Durata delle precipitazioni ieri
+    uv: Indice UV
     uv_short: UV
-    solar_radiation: Solar Radiation
-    brightness: Brightness
-    solar_radiation_and_brightness: Solar Radiation & Brightness
-    lightning: Lightning
-    lightning_activity: Lightning Activity
-    last_lightning_strike: Last Lightning Strike
-    lightning_distance: Lightning Distance
-    lightning_strikes_1h: Lightning Strikes (1 h)
-    lightning_strikes_3h: Lightning Strikes (3 h)
-    conditions: Conditions
-    right_now: Right Now
-    sunrise: Sunrise
-    sunset: Sunset
-    low: Low
-    high: High
+    solar_radiation: Radiazione solare
+    brightness: Luminosità
+    solar_radiation_and_brightness: Radiazione solare e luminosità
+    lightning: Fulmini
+    lightning_activity: Attività dei fulmini
+    last_lightning_strike: Ultimo fulmine
+    lightning_distance: Distanza dei fulmini
+    lightning_strikes_1h: Fulmini (1 h)
+    lightning_strikes_3h: Fulmini (3 h)
+    conditions: Condizioni
+    right_now: Adesso
+    sunrise: Alba
+    sunset: Tramonto
+    low: Minima
+    high: Massima
     min: Min.
     max: Max.
-    refreshed: Refreshed
+    refreshed: Aggiornato
     deutsche_bahn_departures:
       departures: Partenze
-      time: Time
+      time: Ora
       line: Linea
       destination: Destinazione
       platform: Piattaforma
@@ -66,14 +66,14 @@ it:
       train: Treno
       on_time: In Tempo
       cancelled: Cancellato
-      minutes: m
+      minutes: min
       refreshed: Aggiornato
     simple_calendar:
       title: Calendario
       ym_format: "%B %Y"
       chinese_korean:
-        leap_format: Leap %{month_label}
-        leap_format_short: LM%{alt_month}
+        leap_format: '%{month_label} intercalare'
+        leap_format_short: MI%{alt_month}
         ym_format: ", %{leap_month_label} %{heavenly_stem} %{earthly_branch}"
         month_labels:
         -
@@ -122,67 +122,67 @@ it:
         - '29'
         - '30'
         heavenly_stems:
-        - Wood
-        - Wood
-        - Fire
-        - Fire
-        - Earth
-        - Earth
-        - Metal
-        - Metal
-        - Water
-        - Water
+        - Legno
+        - Legno
+        - Fuoco
+        - Fuoco
+        - Terra
+        - Terra
+        - Metallo
+        - Metallo
+        - Acqua
+        - Acqua
         earthly_branches:
-        - Rat
-        - Ox
-        - Tiger
-        - Rabbit
-        - Dragon
-        - Snake
-        - Horse
-        - Goat
-        - Monkey
-        - Rooster
-        - Dog
-        - Pig
+        - Topo
+        - Bue
+        - Tigre
+        - Coniglio
+        - Drago
+        - Serpente
+        - Cavallo
+        - Capra
+        - Scimmia
+        - Gallo
+        - Cane
+        - Maiale
         zodiac_animals:
-        - Rat
-        - Ox
-        - Tiger
-        - Rabbit
-        - Dragon
-        - Snake
-        - Horse
-        - Goat
-        - Monkey
-        - Rooster
-        - Dog
-        - Pig
+        - Topo
+        - Bue
+        - Tigre
+        - Coniglio
+        - Drago
+        - Serpente
+        - Cavallo
+        - Capra
+        - Scimmia
+        - Gallo
+        - Cane
+        - Maiale
         solar_terms:
-        - Minor Cold
-        - Major Cold
-        - Start of Spring
-        - Rain Water
-        - Awakening of Insects
-        - Spring Equinox
-        - Pure Brightness
-        - Grain Rain
-        - Start of Summer
-        - Grain Buds
-        - Grain in Ear
-        - Summer Solstice
-        - Minor Heat
-        - Major Heat
-        - Start of Autumn
-        - End of Heat
-        - White Dew
-        - Autumn Equinox
-        - Cold Dew
-        - Frost's Descent
-        - Start of Winter
-        - Minor Snow
-        - Major Snow
-        - Winter Solstice
+        - Piccolo freddo
+        - Grande freddo
+        - Inizio della primavera
+        - Acqua piovana
+        - Risveglio degli insetti
+        - Equinozio di primavera
+        - Luce pura
+        - Pioggia sui cereali
+        - Inizio dell'estate
+        - Piccola pienezza
+        - Grano in spiga
+        - Solstizio d'estate
+        - Piccolo caldo
+        - Grande caldo
+        - Inizio dell'autunno
+        - Fine del caldo
+        - Rugiada bianca
+        - Equinozio d'autunno
+        - Rugiada fredda
+        - Discesa della brina
+        - Inizio dell'inverno
+        - Piccola neve
+        - Grande neve
+        - Solstizio d'inverno
       japanese:
         rokuyo_terms:
         - 先勝
@@ -278,10 +278,10 @@ it:
     public_recipe_stats:
       connections: ".input {$value :number} .match $value one {{{$value :number} connessione}} many {{{$value :number} connessioni}} * {{{$value :number} connessioni}}"
       forks: ".input {$value :number} .match $value one {{{$value :number} fork}} many {{{$value :number} forks}} * {{{$value :number} forks}}"
-      installs: ".input {$value :number} .match $value zero {{No install}} one {{{$value :number} install}} * {{{$value :number} installs}}"
+      installs: .input {$value :number} .match $value 0 {{Nessuna installazione}} one {{{$value :number} installazione}} * {{{$value :number} installazioni}}
       and_more: e {$value :number} più
-      error_keyword_title: "“{$keyword}” did not match any result."
-      error_keyword_subtitle: Try searching for something else.
+      error_keyword_title: “{$keyword}” non corrisponde a nessun risultato.
+      error_keyword_subtitle: Prova a cercare qualcos'altro.
       error_new_title: Nessuna nuova recipe è stata trovata.
       error_new_subtitle: Questo non dovrebbe accadere.
       error_self_title: Non hai pubblicato nessuna recipe.
@@ -291,13 +291,13 @@ it:
       error_recipe_ids_title: Nessun ID recipe trovato.
       error_recipe_ids_subtitle: Aggiungi l'ID di una recipe per iniziare.
     horizontal_world_clock:
-      name: World clock
+      name: Orologio mondiale
     language_learning_sentences:
-      from_to: "{$from :langName} to {$to :langNameList}"
+      from_to: Da {$from :langName} a {$to :langNameList}
     custom_next_holiday:
-      next_holiday: Next holiday
-      today_and_next: ".input {$nextDays :number} .match $nextDays one {{ {#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Tomorrow is {$nextName}.{/subLabel} }}* {{ {#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Next holiday is {$nextName} in {$nextDays} days.{/subLabel} }}"
-      today_only: "{#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
-      next_only: ".input {$nextDays :number} .match $nextDays one {{ {#mainLabel}Tomorrow is{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} days until{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}"
-      no_holidays: "{#subLabel}End of added holidays.{/subLabel}"
-    sun_chart: Sun Chart
+      next_holiday: Prossima festività
+      today_and_next: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Domani è {$nextName}.{/subLabel} }}* {{ {#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}La prossima festività è {$nextName} tra {$nextDays} giorni.{/subLabel} }}
+      today_only: '{#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}'
+      next_only: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Domani è{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} giorni a{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}
+      no_holidays: '{#subLabel}Fine delle festività aggiunte.{/subLabel}'
+    sun_chart: Diagramma solare
