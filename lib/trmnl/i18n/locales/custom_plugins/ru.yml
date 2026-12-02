@@ -7,55 +7,55 @@ ru:
     activity: Активность
     done: Готово
     due: Срок
-    weather: Weather
-    temperature: Temperature
-    air_temperature: Air Temperature
-    feels_like: Feels Like
-    wet_bulb_temperature: Wet-Bulb Temperature
-    wet_bulb_temperature_short: WBT
-    wet_bulb_globe_temperature: Wet-Bulb Globe Temperature
+    weather: Погода
+    temperature: Температура
+    air_temperature: Температура воздуха
+    feels_like: Ощущается как
+    wet_bulb_temperature: Температура смоченного термометра
+    wet_bulb_temperature_short: Т смоч.
+    wet_bulb_globe_temperature: Индекс WBGT (смоченный шаровой термометр)
     wet_bulb_globe_temperature_short: WBGT
-    dew_point: Dew Point
+    dew_point: Точка росы
     delta_t: Delta T
-    humidity: Humidity
-    air_density: Air Density
-    pressure: Pressure
-    station_pressure: Station Pressure
-    sea_level_pressure: Sea-Level Pressure
-    pressure_trend: Pressure Trend
-    pressure_rising: Pressure Rising
-    pressure_steady: Pressure Steady
-    pressure_falling: Pressure Falling
-    wind: Wind
-    wind_average: Average Wind
-    wind_gust: Wind Gust
-    wind_direction: Wind Direction
-    precipitation: Precipitation
-    precipitation_probability: Precipitation Probability
-    precipitation_today: Precipitation Today
-    precipitation_yesterday: Precipitation Yesterday
-    precipitation_duration_today: Precipitation Duration Today
-    precipitation_duration_yesterday: Precipitation Duration Yesterday
-    uv: UV Index
-    uv_short: UV
-    solar_radiation: Solar Radiation
-    brightness: Brightness
-    solar_radiation_and_brightness: Solar Radiation & Brightness
-    lightning: Lightning
-    lightning_activity: Lightning Activity
-    last_lightning_strike: Last Lightning Strike
-    lightning_distance: Lightning Distance
-    lightning_strikes_1h: Lightning Strikes (1 h)
-    lightning_strikes_3h: Lightning Strikes (3 h)
-    conditions: Conditions
-    right_now: Right Now
-    sunrise: Sunrise
-    sunset: Sunset
-    low: Low
-    high: High
-    min: Min.
-    max: Max.
-    refreshed: Refreshed
+    humidity: Влажность
+    air_density: Плотность воздуха
+    pressure: Давление
+    station_pressure: Давление на уровне станции
+    sea_level_pressure: Давление на уровне моря
+    pressure_trend: Тенденция давления
+    pressure_rising: Давление растёт
+    pressure_steady: Давление стабильно
+    pressure_falling: Давление падает
+    wind: Ветер
+    wind_average: Средний ветер
+    wind_gust: Порыв ветра
+    wind_direction: Направление ветра
+    precipitation: Осадки
+    precipitation_probability: Вероятность осадков
+    precipitation_today: Осадки сегодня
+    precipitation_yesterday: Осадки вчера
+    precipitation_duration_today: Продолжительность осадков сегодня
+    precipitation_duration_yesterday: Продолжительность осадков вчера
+    uv: УФ-индекс
+    uv_short: УФ
+    solar_radiation: Солнечная радиация
+    brightness: Освещённость
+    solar_radiation_and_brightness: Солнечная радиация и освещённость
+    lightning: Молнии
+    lightning_activity: Грозовая активность
+    last_lightning_strike: Последний удар молнии
+    lightning_distance: Расстояние до молнии
+    lightning_strikes_1h: Удары молний (1 ч)
+    lightning_strikes_3h: Удары молний (3 ч)
+    conditions: Условия
+    right_now: Сейчас
+    sunrise: Восход
+    sunset: Закат
+    low: Мин.
+    high: Макс.
+    min: Мин.
+    max: Макс.
+    refreshed: Обновлено
     deutsche_bahn_departures:
       departures: Отправления
       time: Время
@@ -146,43 +146,43 @@ ru:
         - Собака
         - Свинья
         zodiac_animals:
-        - Rat
-        - Ox
-        - Tiger
-        - Rabbit
-        - Dragon
-        - Snake
-        - Horse
-        - Goat
-        - Monkey
-        - Rooster
-        - Dog
-        - Pig
+        - Крыса
+        - Бык
+        - Тигр
+        - Кролик
+        - Дракон
+        - Змея
+        - Лошадь
+        - Коза
+        - Обезьяна
+        - Петух
+        - Собака
+        - Свинья
         solar_terms:
-        - Minor Cold
-        - Major Cold
-        - Start of Spring
-        - Rain Water
-        - Awakening of Insects
-        - Spring Equinox
-        - Pure Brightness
-        - Grain Rain
-        - Start of Summer
-        - Grain Buds
-        - Grain in Ear
-        - Summer Solstice
-        - Minor Heat
-        - Major Heat
-        - Start of Autumn
-        - End of Heat
-        - White Dew
-        - Autumn Equinox
-        - Cold Dew
-        - Frost's Descent
-        - Start of Winter
-        - Minor Snow
-        - Major Snow
-        - Winter Solstice
+        - Малые холода
+        - Большие холода
+        - Начало весны
+        - Дождевая вода
+        - Пробуждение насекомых
+        - Весеннее равноденствие
+        - Чистый свет
+        - Хлебные дожди
+        - Начало лета
+        - Налив зерна
+        - Колошение хлебов
+        - Летнее солнцестояние
+        - Малая жара
+        - Большая жара
+        - Начало осени
+        - Конец жары
+        - Белые росы
+        - Осеннее равноденствие
+        - Холодные росы
+        - Выпадение инея
+        - Начало зимы
+        - Малые снега
+        - Большие снега
+        - Зимнее солнцестояние
       japanese:
         rokuyo_terms:
         - 先勝
@@ -278,26 +278,26 @@ ru:
     public_recipe_stats:
       connections: ".input {$value :number} .match $value one {{{$value :number} подключение}} few {{{$value :number} подключения}} many {{{$value :number} подключений}} * {{{$value :number} подключения}}"
       forks: ".input {$value :number} .match $value one {{{$value :number} форк}} few {{{$value :number} форка}} many {{{$value :number} форков}} * {{{$value :number} форки}}"
-      installs: ".input {$value :number} .match $value zero {{No install}} one {{{$value :number} install}} * {{{$value :number} installs}}"
+      installs: .input {$value :number} .match $value 0 {{Нет установок}} one {{{$value :number} установка}} few {{{$value :number} установки}} many {{{$value :number} установок}} * {{{$value :number} установки}}
       and_more: и {$value :number} ещё
-      error_keyword_title: "“{$keyword}” did not match any result."
-      error_keyword_subtitle: Try searching for something else.
-      error_new_title: No new recipe is found.
-      error_new_subtitle: This shouldn’t happen.
-      error_self_title: You did not publish any recipe.
-      error_self_subtitle: Learn how to publish your first one at https://help.trmnl.com/en/articles/9510536-private-plugins
-      error_author_id_title: 'User #{$authorId} did not publish any recipe.'
-      error_author_id_subtitle: No recipe is found associated with this ID.
-      error_recipe_ids_title: No recipe ID is found.
-      error_recipe_ids_subtitle: Add a recipe ID to get started.
+      error_keyword_title: По запросу «{$keyword}» ничего не найдено.
+      error_keyword_subtitle: Попробуйте поискать что-нибудь другое.
+      error_new_title: Новых рецептов не найдено.
+      error_new_subtitle: Такого не должно было случиться.
+      error_self_title: Вы ещё не опубликовали ни одного рецепта.
+      error_self_subtitle: 'Как опубликовать первый рецепт, читайте здесь: https://help.trmnl.com/en/articles/9510536-private-plugins'
+      error_author_id_title: 'Пользователь #{$authorId} не опубликовал ни одного рецепта.'
+      error_author_id_subtitle: С этим ID не связано ни одного рецепта.
+      error_recipe_ids_title: ID рецепта не найден.
+      error_recipe_ids_subtitle: Добавьте ID рецепта, чтобы начать.
     horizontal_world_clock:
-      name: World clock
+      name: Мировое время
     language_learning_sentences:
-      from_to: "{$from :langName} to {$to :langNameList}"
+      from_to: '{$from :langName} → {$to :langNameList}'
     custom_next_holiday:
-      next_holiday: Next holiday
-      today_and_next: ".input {$nextDays :number} .match $nextDays one {{ {#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Tomorrow is {$nextName}.{/subLabel} }}* {{ {#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Next holiday is {$nextName} in {$nextDays} days.{/subLabel} }}"
-      today_only: "{#mainLabel}Today is{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
-      next_only: ".input {$nextDays :number} .match $nextDays one {{ {#mainLabel}Tomorrow is{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} days until{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}"
-      no_holidays: "{#subLabel}End of added holidays.{/subLabel}"
-    sun_chart: Sun Chart
+      next_holiday: Следующий праздник
+      today_and_next: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Завтра — {$nextName}.{/subLabel} }} one {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} день.{/subLabel} }} few {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} дня.{/subLabel} }}* {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} дней.{/subLabel} }}
+      today_only: '{#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}'
+      next_only: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Завтра{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} one {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} день до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} few {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} дня до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} дней до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}
+      no_holidays: '{#subLabel}Добавленные праздники закончились.{/subLabel}'
+    sun_chart: Солнечная диаграмма
