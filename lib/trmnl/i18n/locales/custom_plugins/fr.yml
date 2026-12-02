@@ -277,9 +277,9 @@ fr:
     public_recipe_stats:
       connections: ".input {$value :number} .match $value one {{{$value :number} connexion}} many {{{$value :number} connexions}} * {{{$value :number} connexions}}"
       forks: ".input {$value :number} .match $value one {{{$value :number} duplication}} many {{{$value :number} duplications}} * {{{$value :number} duplications}}"
-      installs: .input {$value :number} .match $value 0 {{Aucune installation}} one {{{$value :number} installation}} * {{{$value :number} installations}}
+      installs: ".input {$value :number} .match $value 0 {{Aucune installation}} one {{{$value :number} installation}} * {{{$value :number} installations}}"
       and_more: et {$value :number} de plus
-      error_keyword_title: « {$keyword} » ne correspond à aucun résultat.
+      error_keyword_title: "« {$keyword} » ne correspond à aucun résultat."
       error_keyword_subtitle: Essayez une autre recherche.
       error_new_title: Aucune nouvelle Recette trouvée.
       error_new_subtitle: Cela ne devrait pas arriver.
@@ -292,11 +292,11 @@ fr:
     horizontal_world_clock:
       name: Horloge mondiale
     language_learning_sentences:
-      from_to: '{$from :langName} vers {$to :langNameList}'
+      from_to: "{$from :langName} vers {$to :langNameList}"
     custom_next_holiday:
       next_holiday: Prochain jour férié
-      today_and_next: '.input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Aujourd''hui, c''est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Demain, c''est {$nextName}.{/subLabel} }}* {{ {#mainLabel}Aujourd''hui, c''est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Prochain jour férié : {$nextName}, dans {$nextDays} jours.{/subLabel} }}'
-      today_only: '{#mainLabel}Aujourd''hui, c''est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}'
-      next_only: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Demain, c'est{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} jours avant{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}
-      no_holidays: '{#subLabel}Fin des jours fériés ajoutés.{/subLabel}'
+      today_and_next: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Aujourd'hui, c'est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Demain, c'est {$nextName}.{/subLabel} }}* {{ {#mainLabel}Aujourd'hui, c'est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Prochain jour férié : {$nextName}, dans {$nextDays} jours.{/subLabel} }}"
+      today_only: "{#mainLabel}Aujourd'hui, c'est{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
+      next_only: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Demain, c'est{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} jours avant{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}"
+      no_holidays: "{#subLabel}Fin des jours fériés ajoutés.{/subLabel}"
     sun_chart: Diagramme solaire

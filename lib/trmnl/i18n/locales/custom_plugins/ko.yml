@@ -296,8 +296,8 @@ ko:
       from_to: "{$from :langName}에서 {$to :langNameList}(으)로"
     custom_next_holiday:
       next_holiday: 다음 휴일
-      today_and_next: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}내일은 {$nextName}{/subLabel} }} 2 {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}모레는 {$nextName}{/subLabel} }} * {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}다음 휴일 {$nextName}까지 {$nextDays}일 남았어요.{/subLabel} }}
-      today_only: '{#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}'
-      next_only: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}내일은{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} 2 {{ {#mainLabel}모레는{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} * {{ {#mainValue}{$nextName}{/mainValue}{#mainLabel}까지{/mainLabel}{#br/}{#mainValue}{$nextDays}{/mainValue}{#mainLabel}일 남음{/mainLabel} }}
-      no_holidays: '{#subLabel}추가한 휴일이 모두 지났어요.{/subLabel}'
+      today_and_next: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}내일은 {$nextName}{/subLabel} }} 2 {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}모레는 {$nextName}{/subLabel} }} * {{ {#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}다음 휴일 {$nextName}까지 {$nextDays}일 남았어요.{/subLabel} }}"
+      today_only: "{#mainLabel}오늘은{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
+      next_only: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}내일은{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} 2 {{ {#mainLabel}모레는{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} * {{ {#mainValue}{$nextName}{/mainValue}{#mainLabel}까지{/mainLabel}{#br/}{#mainValue}{$nextDays}{/mainValue}{#mainLabel}일 남음{/mainLabel} }}"
+      no_holidays: "{#subLabel}추가한 휴일이 모두 지났어요.{/subLabel}"
     sun_chart: 태양 차트

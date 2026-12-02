@@ -278,7 +278,7 @@ ru:
     public_recipe_stats:
       connections: ".input {$value :number} .match $value one {{{$value :number} подключение}} few {{{$value :number} подключения}} many {{{$value :number} подключений}} * {{{$value :number} подключения}}"
       forks: ".input {$value :number} .match $value one {{{$value :number} форк}} few {{{$value :number} форка}} many {{{$value :number} форков}} * {{{$value :number} форки}}"
-      installs: .input {$value :number} .match $value 0 {{Нет установок}} one {{{$value :number} установка}} few {{{$value :number} установки}} many {{{$value :number} установок}} * {{{$value :number} установки}}
+      installs: ".input {$value :number} .match $value 0 {{Нет установок}} one {{{$value :number} установка}} few {{{$value :number} установки}} many {{{$value :number} установок}} * {{{$value :number} установки}}"
       and_more: и {$value :number} ещё
       error_keyword_title: По запросу «{$keyword}» ничего не найдено.
       error_keyword_subtitle: Попробуйте поискать что-нибудь другое.
@@ -293,11 +293,11 @@ ru:
     horizontal_world_clock:
       name: Мировое время
     language_learning_sentences:
-      from_to: '{$from :langName} → {$to :langNameList}'
+      from_to: "{$from :langName} → {$to :langNameList}"
     custom_next_holiday:
       next_holiday: Следующий праздник
-      today_and_next: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Завтра — {$nextName}.{/subLabel} }} one {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} день.{/subLabel} }} few {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} дня.{/subLabel} }}* {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} дней.{/subLabel} }}
-      today_only: '{#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}'
-      next_only: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Завтра{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} one {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} день до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} few {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} дня до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} дней до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}
-      no_holidays: '{#subLabel}Добавленные праздники закончились.{/subLabel}'
+      today_and_next: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Завтра — {$nextName}.{/subLabel} }} one {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} день.{/subLabel} }} few {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} дня.{/subLabel} }}* {{ {#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Следующий праздник — {$nextName}, через {$nextDays} дней.{/subLabel} }}"
+      today_only: "{#mainLabel}Сегодня{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
+      next_only: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Завтра{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} one {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} день до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }} few {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} дня до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} дней до праздника{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}"
+      no_holidays: "{#subLabel}Добавленные праздники закончились.{/subLabel}"
     sun_chart: Солнечная диаграмма
