@@ -2140,6 +2140,9 @@ de:
       success: Einstellungen der Erweiterung wurden erfolgreich aktualisiert
       required_fields_missing: Fülle %{fields} aus, um die Einrichtung dieser Erweiterung abzuschließen.
       oauth_disconnected: Settings saved. OAuth was disconnected because scopes changed. Please reconnect.
+      removed_options_in_use:
+        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
+        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Added to %{device}'s playlist
     refresh_already_in_progress: Eine Aktualisierung läuft bereits — dein Bildschirm wird in Kürze aktualisiert.

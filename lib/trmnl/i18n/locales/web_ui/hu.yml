@@ -2140,6 +2140,9 @@ hu:
       success: A bővítmény konfigurációja sikeresen frissült
       required_fields_missing: Fill in %{fields} to finish setting up this plugin.
       oauth_disconnected: Settings saved. OAuth was disconnected because scopes changed. Please reconnect.
+      removed_options_in_use:
+        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
+        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Added to %{device}'s playlist
     refresh_already_in_progress: A refresh is already in progress — your screen will update shortly.

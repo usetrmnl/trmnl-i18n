@@ -2140,6 +2140,9 @@ pt-BR:
       success: Configuração do plugin atualizada com sucesso
       required_fields_missing: Preencha %{fields} para terminar de configurar este plugin.
       oauth_disconnected: Configurações salvas. O OAuth foi desconectado porque os escopos mudaram. Conecte de novo.
+      removed_options_in_use:
+        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
+        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Adicionado à playlist de %{device}
     refresh_already_in_progress: Já há uma atualização em andamento — sua tela vai ser atualizada em breve.
