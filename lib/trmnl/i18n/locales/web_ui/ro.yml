@@ -2167,6 +2167,9 @@ ro:
       success: Configurația pluginului actualizată cu succes
       required_fields_missing: Completează %{fields} pentru a finaliza configurarea pluginului.
       oauth_disconnected: Setările au fost salvate. Conexiunea OAuth a fost întreruptă deoarece permisiunile s-au schimbat. Reconectează contul.
+      removed_options_in_use:
+        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
+        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Adăugat în lista de redare a dispozitivului %{device}
     refresh_already_in_progress: Se reîmprospătează deja. Ecranul se va actualiza în curând.

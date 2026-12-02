@@ -2188,6 +2188,9 @@ uk:
       success: Конфігурацію плагіна успішно оновлено
       required_fields_missing: Заповніть %{fields}, щоб завершити налаштування плагіна.
       oauth_disconnected: Settings saved. OAuth was disconnected because scopes changed. Please reconnect.
+      removed_options_in_use:
+        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
+        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Added to %{device}'s playlist
     refresh_already_in_progress: Оновлення вже триває — екран незабаром оновиться.

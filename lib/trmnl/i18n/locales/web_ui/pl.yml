@@ -2164,6 +2164,9 @@ pl:
       success: Konfiguracja pluginu została pomyślnie zaktualizowana
       required_fields_missing: Wypełnij %{fields}, aby dokończyć konfigurację tego pluginu.
       oauth_disconnected: Zapisano ustawienia. Połączenie OAuth zostało rozłączone z powodu zmiany zakresów uprawnień. Połącz ponownie.
+      removed_options_in_use:
+        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
+        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Dodano do playlisty urządzenia %{device}
     refresh_already_in_progress: Odświeżanie już trwa — ekran zostanie wkrótce zaktualizowany.
