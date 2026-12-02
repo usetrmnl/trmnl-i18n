@@ -222,6 +222,8 @@ raw:
       stopped_emails_off_for: account.index.stopped_emails_off_for
       api_key_revoke_confirm: account.index.api_key_revoke_confirm
       api_key_generate: account.index.api_key_generate
+      offer_emails: account.index.offer_emails
+      offer_emails_hint: account.index.offer_emails_hint
     update:
       success: account.update.success
     reset_api_key:
@@ -367,6 +369,8 @@ raw:
     shop:
       title: dashboard.shop.title
       another_trmnl: dashboard.shop.another_trmnl
+      gift_card: dashboard.shop.gift_card
+      gift_heading: dashboard.shop.gift_heading
     time_saved:
       title: dashboard.time_saved.title
     discover_callout:
@@ -1857,6 +1861,24 @@ raw:
       switch_days_label: playlist_items.saved_playlists.switch_days_label
       add_switch: playlist_items.saved_playlists.add_switch
       remove_switch: playlist_items.saved_playlists.remove_switch
+      switch_yearly_summary: playlist_items.saved_playlists.switch_yearly_summary
+      on_device_badge: playlist_items.saved_playlists.on_device_badge
+      update: playlist_items.saved_playlists.update
+      update_confirm: playlist_items.saved_playlists.update_confirm
+      restore_question: playlist_items.saved_playlists.restore_question
+      keep_in_current: playlist_items.saved_playlists.keep_in_current
+      keep_as_new: playlist_items.saved_playlists.keep_as_new
+      keep_as_new_name: playlist_items.saved_playlists.keep_as_new_name
+      discard_changes: playlist_items.saved_playlists.discard_changes
+      schedule_link: playlist_items.saved_playlists.schedule_link
+      schedule_button: playlist_items.saved_playlists.schedule_button
+      schedule_empty: playlist_items.saved_playlists.schedule_empty
+      switch_repeats_label: playlist_items.saved_playlists.switch_repeats_label
+      switch_repeats_weekly: playlist_items.saved_playlists.switch_repeats_weekly
+      switch_repeats_yearly: playlist_items.saved_playlists.switch_repeats_yearly
+      switch_date_label: playlist_items.saved_playlists.switch_date_label
+      switch_until_label: playlist_items.saved_playlists.switch_until_label
+      switch_yearly_hint: playlist_items.saved_playlists.switch_yearly_hint
   plugins:
     index:
       title: plugins.index.title
@@ -2540,6 +2562,9 @@ raw:
         user:
           api_key_prefix: activerecord.errors.models.user.api_key_prefix
           invalid_characters: activerecord.errors.models.user.invalid_characters
+          attributes:
+            email:
+              no_mail_server: activerecord.errors.models.user.attributes.email.no_mail_server
         artwork:
           attributes:
             image:
@@ -4841,6 +4866,7 @@ raw:
       x_still_in_flashing_mode: pages.flash_firmware.x_still_in_flashing_mode
       x_restart_button: pages.flash_firmware.x_restart_button
       x_restart_sent: pages.flash_firmware.x_restart_sent
+      x_screen_frozen: pages.flash_firmware.x_screen_frozen
     home:
       hero:
         title: pages.home.hero.title
@@ -6332,6 +6358,7 @@ raw:
       rss_feed: pages.footer.rss_feed
       social_profile: pages.footer.social_profile
       terms: pages.footer.terms
+      digital_signage: pages.footer.digital_signage
     nav:
       case_studies: pages.nav.case_studies
       close_menu: pages.nav.close_menu
@@ -7050,6 +7077,7 @@ raw:
       low_battery_notification_enabled: email_unsubscribes.switches.low_battery_notification_enabled
       health_notification_enabled: email_unsubscribes.switches.health_notification_enabled
       digest_enabled: email_unsubscribes.switches.digest_enabled
+      offer_emails_enabled: email_unsubscribes.switches.offer_emails_enabled
     footer_link: email_unsubscribes.footer_link
     show:
       title: email_unsubscribes.show.title
@@ -7949,6 +7977,7 @@ raw:
       busy: assistants.errors.busy
       too_many_steps: assistants.errors.too_many_steps
       allowance_used: assistants.errors.allowance_used
+      stopped: assistants.errors.stopped
     event:
       run_action_html: assistants.event.run_action_html
       confirm: assistants.event.confirm
@@ -7967,6 +7996,7 @@ raw:
       private_target_html: assistants.event.private_target_html
       playlist_item_on_device: assistants.event.playlist_item_on_device
       confirm_all: assistants.event.confirm_all
+      sent: assistants.event.sent
     field_list:
       'yes': assistants.field_list.yes
       'no': assistants.field_list.no
@@ -8148,3 +8178,299 @@ raw:
       success: saved_playlists.destroy.success
   advanced_section:
     title: advanced_section.title
+  signage:
+    playlist:
+      label: signage.playlist.label
+      tabs: signage.playlist.tabs
+      pause: signage.playlist.pause
+      play: signage.playlist.play
+    pricing_calculator:
+      title: signage.pricing_calculator.title
+      fewer: signage.pricing_calculator.fewer
+      more: signage.pricing_calculator.more
+      monthly: signage.pricing_calculator.monthly
+      yearly: signage.pricing_calculator.yearly
+      per_month: signage.pricing_calculator.per_month
+      per_year: signage.pricing_calculator.per_year
+      unit_month: signage.pricing_calculator.unit_month
+      months_free:
+        one: signage.pricing_calculator.months_free.one
+        other: signage.pricing_calculator.months_free.other
+      saving: signage.pricing_calculator.saving
+    show:
+      meta_title: signage.show.meta_title
+      og_description: signage.show.og_description
+      eyebrow: signage.show.eyebrow
+      title_html: signage.show.title_html
+      subtitle: signage.show.subtitle
+      start_free: signage.show.start_free
+      add_tv: signage.show.add_tv
+      see_pricing: signage.show.see_pricing
+      price_line: signage.show.price_line
+      platforms:
+        google_tv: signage.show.platforms.google_tv
+        android_tv: signage.show.platforms.android_tv
+        sticks: signage.show.platforms.sticks
+      screens:
+        menu:
+          label: signage.show.screens.menu.label
+          alt: signage.show.screens.menu.alt
+        retail:
+          label: signage.show.screens.retail.label
+          alt: signage.show.screens.retail.alt
+        schedule:
+          label: signage.show.screens.schedule.label
+          alt: signage.show.screens.schedule.alt
+        clinic:
+          alt: signage.show.screens.clinic.alt
+        lobby:
+          label: signage.show.screens.lobby.label
+          alt: signage.show.screens.lobby.alt
+        dashboard:
+          alt: signage.show.screens.dashboard.alt
+        pairing:
+          alt: signage.show.screens.pairing.alt
+      why:
+        eyebrow: signage.show.why.eyebrow
+        title: signage.show.why.title
+        player: signage.show.why.player
+        rest: signage.show.why.rest
+        metrics:
+          price: signage.show.why.metrics.price
+          trial: signage.show.why.metrics.trial
+          plugins: signage.show.why.metrics.plugins
+          hardware: signage.show.why.metrics.hardware
+      use_cases_eyebrow: signage.show.use_cases_eyebrow
+      use_cases_title: signage.show.use_cases_title
+      use_cases_description: signage.show.use_cases_description
+      works_with: signage.show.works_with
+      plugins:
+        image_link: signage.show.plugins.image_link
+        weather: signage.show.plugins.weather
+        rss: signage.show.plugins.rss
+      use_cases:
+        restaurants:
+          tab: signage.show.use_cases.restaurants.tab
+          title: signage.show.use_cases.restaurants.title
+          body: signage.show.use_cases.restaurants.body
+          specials:
+            title: signage.show.use_cases.restaurants.specials.title
+            text: signage.show.use_cases.restaurants.specials.text
+          hours:
+            title: signage.show.use_cases.restaurants.hours.title
+            text: signage.show.use_cases.restaurants.hours.text
+          seasons:
+            title: signage.show.use_cases.restaurants.seasons.title
+            text: signage.show.use_cases.restaurants.seasons.text
+        retail:
+          tab: signage.show.use_cases.retail.tab
+          title: signage.show.use_cases.retail.title
+          body: signage.show.use_cases.retail.body
+          dates:
+            title: signage.show.use_cases.retail.dates.title
+            text: signage.show.use_cases.retail.dates.text
+          brand:
+            title: signage.show.use_cases.retail.brand.title
+            text: signage.show.use_cases.retail.brand.text
+          qr:
+            title: signage.show.use_cases.retail.qr.title
+            text: signage.show.use_cases.retail.qr.text
+        fitness:
+          tab: signage.show.use_cases.fitness.tab
+          title: signage.show.use_cases.fitness.title
+          body: signage.show.use_cases.fitness.body
+          calendars:
+            title: signage.show.use_cases.fitness.calendars.title
+            text: signage.show.use_cases.fitness.calendars.text
+          after_hours:
+            title: signage.show.use_cases.fitness.after_hours.title
+            text: signage.show.use_cases.fitness.after_hours.text
+          rooms:
+            title: signage.show.use_cases.fitness.rooms.title
+            text: signage.show.use_cases.fitness.rooms.text
+        clinics:
+          tab: signage.show.use_cases.clinics.tab
+          title: signage.show.use_cases.clinics.title
+          body: signage.show.use_cases.clinics.body
+          holidays:
+            title: signage.show.use_cases.clinics.holidays.title
+            text: signage.show.use_cases.clinics.holidays.text
+          quiet:
+            title: signage.show.use_cases.clinics.quiet.title
+            text: signage.show.use_cases.clinics.quiet.text
+          locations:
+            title: signage.show.use_cases.clinics.locations.title
+            text: signage.show.use_cases.clinics.locations.text
+        offices:
+          tab: signage.show.use_cases.offices.tab
+          title: signage.show.use_cases.offices.title
+          body: signage.show.use_cases.offices.body
+          events:
+            title: signage.show.use_cases.offices.events.title
+            text: signage.show.use_cases.offices.events.text
+          weather:
+            title: signage.show.use_cases.offices.weather.title
+            text: signage.show.use_cases.offices.weather.text
+          visitors:
+            title: signage.show.use_cases.offices.visitors.title
+            text: signage.show.use_cases.offices.visitors.text
+        dashboards:
+          tab: signage.show.use_cases.dashboards.tab
+          title: signage.show.use_cases.dashboards.title
+          body: signage.show.use_cases.dashboards.body
+          sales:
+            title: signage.show.use_cases.dashboards.sales.title
+            text: signage.show.use_cases.dashboards.sales.text
+          pipeline:
+            title: signage.show.use_cases.dashboards.pipeline.title
+            text: signage.show.use_cases.dashboards.pipeline.text
+          own_data:
+            title: signage.show.use_cases.dashboards.own_data.title
+            text: signage.show.use_cases.dashboards.own_data.text
+      how_eyebrow: signage.show.how_eyebrow
+      how_title: signage.show.how_title
+      how_description: signage.show.how_description
+      steps:
+        install:
+          title: signage.show.steps.install.title
+          description: signage.show.steps.install.description
+          link: signage.show.steps.install.link
+        scan:
+          title: signage.show.steps.scan.title
+          description: signage.show.steps.scan.description
+        choose:
+          title: signage.show.steps.choose.title
+          description: signage.show.steps.choose.description
+      trial_starts: signage.show.trial_starts
+      have_account: signage.show.have_account
+      add_tv_link: signage.show.add_tv_link
+      content_eyebrow: signage.show.content_eyebrow
+      content_title: signage.show.content_title
+      content_description: signage.show.content_description
+      content:
+        designs:
+          title: signage.show.content.designs.title
+          description: signage.show.content.designs.description
+        plugins:
+          title: signage.show.content.plugins.title
+          description: signage.show.content.plugins.description
+          link: signage.show.content.plugins.link
+        code:
+          title: signage.show.content.code.title
+          description: signage.show.content.code.description
+          link: signage.show.content.code.link
+      features_eyebrow: signage.show.features_eyebrow
+      features_title: signage.show.features_title
+      features_description: signage.show.features_description
+      features:
+        schedule:
+          title: signage.show.features.schedule.title
+          description: signage.show.features.schedule.description
+        dates:
+          title: signage.show.features.dates.title
+          description: signage.show.features.dates.description
+        offline:
+          title: signage.show.features.offline.title
+          description: signage.show.features.offline.description
+        sync:
+          title: signage.show.features.sync.title
+          description: signage.show.features.sync.description
+        color:
+          title: signage.show.features.color.title
+          description: signage.show.features.color.description
+        fleet:
+          title: signage.show.features.fleet.title
+          description: signage.show.features.fleet.description
+      pricing_eyebrow: signage.show.pricing_eyebrow
+      pricing_title: signage.show.pricing_title
+      pricing_description: signage.show.pricing_description
+      pricing_hardware: signage.show.pricing_hardware
+      included:
+        trial: signage.show.included.trial
+        everything: signage.show.included.everything
+        change: signage.show.included.change
+        cancel: signage.show.included.cancel
+      many_tvs: signage.show.many_tvs
+      talk_to_us: signage.show.talk_to_us
+      faq:
+        devices:
+          question: signage.show.faq.devices.question
+          answer: signage.show.faq.devices.answer
+        hardware:
+          question: signage.show.faq.hardware.question
+          answer: signage.show.faq.hardware.answer
+        trial:
+          question: signage.show.faq.trial.question
+          answer: signage.show.faq.trial.answer
+        content:
+          question: signage.show.faq.content.question
+          answer: signage.show.faq.content.answer
+        schedule:
+          question: signage.show.faq.schedule.question
+          answer: signage.show.faq.schedule.answer
+        updates:
+          question: signage.show.faq.updates.question
+          answer: signage.show.faq.updates.answer
+        offline:
+          question: signage.show.faq.offline.question
+          answer: signage.show.faq.offline.answer
+        many_tvs:
+          question: signage.show.faq.many_tvs.question
+          answer: signage.show.faq.many_tvs.answer
+        cancel:
+          question: signage.show.faq.cancel.question
+          answer: signage.show.faq.cancel.answer
+        plus:
+          question: signage.show.faq.plus.question
+          answer: signage.show.faq.plus.answer
+      try_title: signage.show.try_title
+      try_description: signage.show.try_description
+      booking_link: signage.show.booking_link
+  tv_pairings:
+    sample_menu_name: tv_pairings.sample_menu_name
+    show:
+      title: tv_pairings.show.title
+      description: tv_pairings.show.description
+      code: tv_pairings.show.code
+      code_hint: tv_pairings.show.code_hint
+      add_tv: tv_pairings.show.add_tv
+      adds: tv_pairings.show.adds
+      free_until: tv_pairings.show.free_until
+    create:
+      success: tv_pairings.create.success
+      invalid_code: tv_pairings.create.invalid_code
+  signage_billing:
+    active: signage_billing.active
+    incomplete: signage_billing.incomplete
+    already_subscribed: signage_billing.already_subscribed
+    bill:
+      month: signage_billing.bill.month
+      year: signage_billing.bill.year
+      total_month:
+        one: signage_billing.bill.total_month.one
+        other: signage_billing.bill.total_month.other
+      total_year:
+        one: signage_billing.bill.total_year.one
+        other: signage_billing.bill.total_year.other
+      first_charge: signage_billing.bill.first_charge
+      trial_ended: signage_billing.bill.trial_ended
+      next_charge: signage_billing.bill.next_charge
+      proration_note: signage_billing.bill.proration_note
+    banner:
+      trial:
+        one: signage_billing.banner.trial.one
+        other: signage_billing.banner.trial.other
+      locked: signage_billing.banner.locked
+      subscribe: signage_billing.banner.subscribe
+    show:
+      title: signage_billing.show.title
+      description: signage_billing.show.description
+      subscribe_monthly: signage_billing.show.subscribe_monthly
+      subscribe_annual: signage_billing.show.subscribe_annual
+      manage: signage_billing.show.manage
+  last_seen: last_seen
+  never_checked_in: never_checked_in
+  saved_playlist_switches:
+    create:
+      pick_days: saved_playlist_switches.create.pick_days
+      pick_dates: saved_playlist_switches.create.pick_dates

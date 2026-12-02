@@ -72,7 +72,7 @@ it:
       title: Calendario
       ym_format: "%B %Y"
       chinese_korean:
-        leap_format: '%{month_label} intercalare'
+        leap_format: "%{month_label} intercalare"
         leap_format_short: MI%{alt_month}
         ym_format: ", %{leap_month_label} %{heavenly_stem} %{earthly_branch}"
         month_labels:
@@ -278,9 +278,9 @@ it:
     public_recipe_stats:
       connections: ".input {$value :number} .match $value one {{{$value :number} connessione}} many {{{$value :number} connessioni}} * {{{$value :number} connessioni}}"
       forks: ".input {$value :number} .match $value one {{{$value :number} fork}} many {{{$value :number} forks}} * {{{$value :number} forks}}"
-      installs: .input {$value :number} .match $value 0 {{Nessuna installazione}} one {{{$value :number} installazione}} * {{{$value :number} installazioni}}
+      installs: ".input {$value :number} .match $value 0 {{Nessuna installazione}} one {{{$value :number} installazione}} * {{{$value :number} installazioni}}"
       and_more: e {$value :number} più
-      error_keyword_title: “{$keyword}” non corrisponde a nessun risultato.
+      error_keyword_title: "“{$keyword}” non corrisponde a nessun risultato."
       error_keyword_subtitle: Prova a cercare qualcos'altro.
       error_new_title: Nessuna nuova recipe è stata trovata.
       error_new_subtitle: Questo non dovrebbe accadere.
@@ -296,8 +296,8 @@ it:
       from_to: Da {$from :langName} a {$to :langNameList}
     custom_next_holiday:
       next_holiday: Prossima festività
-      today_and_next: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Domani è {$nextName}.{/subLabel} }}* {{ {#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}La prossima festività è {$nextName} tra {$nextDays} giorni.{/subLabel} }}
-      today_only: '{#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}'
-      next_only: .input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Domani è{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} giorni a{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}
-      no_holidays: '{#subLabel}Fine delle festività aggiunte.{/subLabel}'
+      today_and_next: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}Domani è {$nextName}.{/subLabel} }}* {{ {#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}{#br/}{#subLabel}La prossima festività è {$nextName} tra {$nextDays} giorni.{/subLabel} }}"
+      today_only: "{#mainLabel}Oggi è{/mainLabel}{#br/}{#mainValue}{$name}{/mainValue}"
+      next_only: ".input {$nextDays :number} .match $nextDays 1 {{ {#mainLabel}Domani è{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}* {{ {#mainValue}{$nextDays}{/mainValue}{#mainLabel} giorni a{/mainLabel}{#br/}{#mainValue}{$nextName}{/mainValue} }}"
+      no_holidays: "{#subLabel}Fine delle festività aggiunte.{/subLabel}"
     sun_chart: Diagramma solare

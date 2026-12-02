@@ -222,6 +222,8 @@ es-ES:
       stopped_emails_off_for: 'Activados para todos los plugins y mashups excepto:'
       api_key_revoke_confirm: "¿Revocar esta clave? Todo lo que dependa de ella dejará de funcionar."
       api_key_generate: Generate
+      offer_emails: Special offers
+      offer_emails_hint: Learn more about TRMNL hardware and services.
     update:
       success: Perfil actualizado correctamente
     reset_api_key:
@@ -367,6 +369,8 @@ es-ES:
     shop:
       title: Tienda
       another_trmnl: "¿Necesitas otro TRMNL?"
+      gift_card: TRMNL gift card
+      gift_heading: Know anyone who'd love a TRMNL?
     time_saved:
       title: Tiempo ahorrado
     discover_callout:
@@ -1836,7 +1840,7 @@ es-ES:
     saved_playlists:
       button: Saved playlists
       title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other. Saving under a name you already have updates that one.
+      description: Save this playlist to put it back later, on this device or any other.
       name_label: Name
       name_placeholder: Weekdays
       save: Save this playlist
@@ -1857,6 +1861,24 @@ es-ES:
       switch_days_label: Days
       add_switch: Add switch
       remove_switch: Remove
+      switch_yearly_summary: Each year from %{date} to %{until}, at %{time}
+      on_device_badge: On this device
+      update: Update with this playlist
+      update_confirm: Replace what %{name} holds with this playlist?
+      restore_question: What should happen to the playlist %{device} shows now?
+      keep_in_current: Save it in %{name}
+      keep_as_new: Save it as a new playlist
+      keep_as_new_name: Before %{name}
+      discard_changes: Don't save it
+      schedule_link: Switch between saved playlists at set times
+      schedule_button: Switch automatically
+      schedule_empty: Save a playlist first. Then you can switch between saved playlists at set times.
+      switch_repeats_label: Repeats
+      switch_repeats_weekly: Every week
+      switch_repeats_yearly: Every year
+      switch_date_label: Start date
+      switch_until_label: End date
+      switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
   plugins:
     index:
       title: Plugins
@@ -2540,6 +2562,9 @@ es-ES:
         user:
           api_key_prefix: debe empezar por %{prefix}. Borra el campo si tu navegador lo ha rellenado automáticamente.
           invalid_characters: contains invalid characters
+          attributes:
+            email:
+              no_mail_server: cannot receive mail. Check the spelling after the @.
         artwork:
           attributes:
             image:
@@ -4855,6 +4880,7 @@ es-ES:
       x_still_in_flashing_mode: If the screen does not change within 2 minutes, the X is still in flashing mode. Keep the cable in and click the button below.
       x_restart_button: Restart my X
       x_restart_sent: Restart sent. The screen changes within a few seconds.
+      x_screen_frozen: If the screen does not change within 2 minutes, or it was frozen before you flashed, the X may still be in flashing mode. Keep the cable in, wait 2 minutes, then click the button below.
     home:
       hero:
         title: Checking one thing on your phone never costs just one thing
@@ -6351,6 +6377,7 @@ es-ES:
       rss_feed: TRMNL RSS feed
       social_profile: TRMNL on %{network}
       terms: Terms
+      digital_signage: Digital Signage
     nav:
       case_studies: Case Studies
       close_menu: Close menu
@@ -7370,6 +7397,7 @@ es-ES:
       low_battery_notification_enabled: correos de batería baja de %{name}
       health_notification_enabled: avisos de estado de %{name}
       digest_enabled: resúmenes mensuales de TRMNL Local Art
+      offer_emails_enabled: special offers
     footer_link: Darme de baja de estos correos
     show:
       title: Darse de baja
@@ -8269,6 +8297,7 @@ es-ES:
       busy: Please wait for the current reply to finish.
       too_many_steps: trmy stopped this reply after too many steps. Ask again with a smaller request.
       allowance_used: trmy stopped this reply because today's free messages and your AI credit are used up.
+      stopped: trmy stopped before it answered. Please try again.
     event:
       run_action_html: "<strong>%{action}</strong>?"
       confirm: Confirm
@@ -8287,6 +8316,7 @@ es-ES:
       private_target_html: The server runs <strong>%{action}</strong> with these values and your secret.
       playlist_item_on_device: "%{item} on %{device}"
       confirm_all: Confirm all %{count}
+      sent: Sent. Waiting for trmy…
     field_list:
       'yes': 'Yes'
       'no': 'No'
@@ -8468,3 +8498,299 @@ es-ES:
       success: Deleted the saved playlist %{name}.
   advanced_section:
     title: Advanced
+  signage:
+    playlist:
+      label: Example screens
+      tabs: Screens in the playlist
+      pause: Pause the screens
+      play: Play the screens
+    pricing_calculator:
+      title: How many TVs?
+      fewer: One TV fewer
+      more: One TV more
+      monthly: Monthly
+      yearly: Yearly
+      per_month: per month
+      per_year: per year
+      unit_month: "%{price} per TV per month"
+      months_free:
+        one: 1 month free
+        other: "%{count} months free"
+      saving: You save %{amount} a year
+    show:
+      meta_title: Digital signage for any TV | TRMNL
+      og_description: Show menus, offers, class schedules and sales numbers on the TVs you already have. $%{price} per TV per month, free for %{days} days.
+      eyebrow: Digital signage for any TV
+      title_html: Turn any TV into a <em>digital sign</em>.
+      subtitle: Show menus, offers, class schedules and sales numbers on the TVs you already have. Change a screen from your phone, and every TV updates by itself.
+      start_free: Start free for %{days} days
+      add_tv: Add a TV
+      see_pricing: See pricing
+      price_line: "$%{price} per TV per month after the trial. No card needed to start."
+      platforms:
+        google_tv: Google TV
+        android_tv: Android TV
+        sticks: Streaming sticks
+      screens:
+        menu:
+          label: Café menu
+          alt: A café menu board with coffee and bakery prices and a special of the day
+        retail:
+          label: Store offer
+          alt: A store screen with a weekend sale, new products and a QR code to the online shop
+        schedule:
+          label: Class schedule
+          alt: A gym screen with the classes of the day
+        clinic:
+          alt: A pharmacy waiting room screen with flu shots, opening hours and services
+        lobby:
+          label: Office lobby
+          alt: An office lobby screen with a welcome message, the weather and the events of the day
+        dashboard:
+          alt: A sales dashboard with the revenue, the orders and the top products of the week
+        pairing:
+          alt: The TRMNL app on a TV, with a QR code and an 8-character code
+      why:
+        eyebrow: Why TRMNL
+        title: The TV is already on the wall.
+        player: Many digital signage tools need a media player, more cables and a contract. TRMNL needs one app on the TV and the phone in your pocket.
+        rest: You make the screens, connect your tools and choose the times. Each TV then shows the right screen at the right time.
+        metrics:
+          price: Per TV, per month
+          trial: Days free, no card
+          plugins: Plugins included
+          hardware: Hardware from TRMNL
+      use_cases_eyebrow: Use cases
+      use_cases_title: What will your TVs show?
+      use_cases_description: Each TV plays its own playlist. Here are six places to start.
+      works_with: Works with
+      plugins:
+        image_link: Image link
+        weather: Weather
+        rss: RSS feeds
+      use_cases:
+        restaurants:
+          tab: Restaurants and cafés
+          title: Menu boards that change with the time of day.
+          body: Show breakfast until 11 AM and lunch after. Change a price once, and every TV in the shop shows it.
+          specials:
+            title: Daily specials
+            text: Add the special of the day from your phone.
+          hours:
+            title: Menus by the hour
+            text: Give each menu its own days and hours.
+          seasons:
+            title: Seasonal menus
+            text: Set start and end dates, or repeat a menu every year.
+        retail:
+          tab: Retail stores
+          title: This week's offer, on every TV in the store.
+          body: Show sales, new products and a QR code to your online shop. Plan the next offer today, and it starts on the day you choose.
+          dates:
+            title: Start and end dates
+            text: The TV removes an offer on its end date.
+          brand:
+            title: Your brand
+            text: Use your own designs from Canva or Figma.
+          qr:
+            title: QR codes
+            text: Send shoppers to your online shop.
+        fitness:
+          tab: Gyms and studios
+          title: Today's classes, from your calendar.
+          body: Connect Google Calendar, Outlook or an iCal feed. When you change a class in the calendar, the TV shows the change.
+          calendars:
+            title: Your calendar
+            text: Google Calendar, Outlook, Apple Calendar and iCal.
+          after_hours:
+            title: After hours
+            text: Show your opening hours after the last class.
+          rooms:
+            title: Many rooms
+            text: Give each studio its own TV and its own calendar.
+        clinics:
+          tab: Clinics and waiting rooms
+          title: A calm screen for the waiting room.
+          body: Show your hours, your services and health notices. Add a notice from your phone, and the TV shows it a few minutes later.
+          holidays:
+            title: Holiday hours
+            text: Show a notice on one day only.
+          quiet:
+            title: No sound, no ads
+            text: The screen shows your content and nothing else.
+          locations:
+            title: Many locations
+            text: Manage the TVs of every location from one account.
+        offices:
+          tab: Offices and lobbies
+          title: Welcome guests, and share the plan for the day.
+          body: Show a welcome message, the local weather and the events of the day from your team calendar.
+          events:
+            title: Events of the day
+            text: From Google Calendar or Outlook.
+          weather:
+            title: Local weather
+            text: New data through the day.
+          visitors:
+            title: Visitor notes
+            text: Wi-Fi, parking and where to sign in.
+        dashboards:
+          tab: Team dashboards
+          title: Put the numbers your team watches on the wall.
+          body: Show sales, orders and goals from the tools you already use. The numbers change through the day, and nobody needs to touch the TV.
+          sales:
+            title: Sales and orders
+            text: From Shopify, Square and Etsy.
+          pipeline:
+            title: Pipeline
+            text: From HubSpot and Salesforce.
+          own_data:
+            title: Your own data
+            text: Send it with a webhook, or let TRMNL get it from your API.
+      how_eyebrow: How it works
+      how_title: On the screen in minutes. No passwords on the TV.
+      how_description: Pairing works like the YouTube app on a TV. You never type a password with a TV remote.
+      steps:
+        install:
+          title: Install TRMNL on your TV
+          description: Get the free app from the Google Play Store on your Google TV, Android TV or streaming stick.
+          link: Open Google Play
+        scan:
+          title: Scan the code on the screen
+          description: Scan the QR code with your phone, or type the 8-character code at %{url}.
+        choose:
+          title: Choose what it shows
+          description: Your TV starts with a sample menu. Add your own designs and plugins from your phone or laptop.
+      trial_starts: Your %{days}-day free trial starts when you add your first TV.
+      have_account: Already use TRMNL?
+      add_tv_link: Add a TV
+      content_eyebrow: Content
+      content_title: Three ways to fill a screen.
+      content_description: Use the tools you already know. TRMNL shows your content in full color, at 1080p.
+      content:
+        designs:
+          title: Your designs
+          description: Make a menu or a poster in Canva or Figma, and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link.
+        plugins:
+          title: "%{plugins}+ plugins"
+          description: Show calendars, the weather, sales numbers and more. Each plugin gets new data by itself.
+          link: See all plugins
+        code:
+          title: Your own HTML
+          description: Build a private plugin with HTML and Liquid. Send it data with a webhook, or let TRMNL get it from your API.
+          link: Read the plugin guide
+      features_eyebrow: Built for business
+      features_title: Set it up once. It keeps working.
+      features_description: A TV needs no attention after setup. You make every change from the dashboard.
+      features:
+        schedule:
+          title: Schedules
+          description: Show each screen on the days and at the hours you choose.
+        dates:
+          title: Start and end dates
+          description: Run a holiday menu in December, and repeat it every year.
+        offline:
+          title: Works offline
+          description: The TV keeps its playlist. If the Wi-Fi goes down, the screen does not go blank.
+        sync:
+          title: Updates by itself
+          description: The TV checks for changes every %{minutes} minutes. Nobody needs to touch the remote.
+        color:
+          title: Full HD, full color
+          description: TRMNL makes each screen at 1920 × 1080 pixels, in full color.
+        fleet:
+          title: Every TV in one account
+          description: Give each TV its own name and playlist, or show the same screens on many TVs.
+      pricing_eyebrow: Pricing
+      pricing_title: "$%{price} per TV, per month."
+      pricing_description: Try it free for %{days} days. Add as many TVs as you need, and pay only for the TVs you use.
+      pricing_hardware: Use the TV you already have. If it is not a smart TV, a streaming stick with Google TV is enough.
+      included:
+        trial: "%{days} days free. No card needed to start."
+        everything: Every plugin, on every TV.
+        change: Add or remove a TV at any time. We adjust the next bill.
+        cancel: Cancel at any time from your account.
+      many_tvs: More than %{tvs} TVs?
+      talk_to_us: Talk to us
+      faq:
+        devices:
+          question: Which TVs does TRMNL work with?
+          answer: TRMNL works with Google TV and Android TV, on smart TVs and on streaming sticks. If your TV has the Google Play Store, it works.
+        hardware:
+          question: Do I need to buy hardware from TRMNL?
+          answer: No. Use the TV you already have. If it is not a smart TV, connect a streaming stick with Google TV to an HDMI port.
+        trial:
+          question: How does the free trial work?
+          answer: Your %{trial_days}-day trial starts when you add your first TV, and you do not need a card. When the trial ends, subscribe to keep your content on the screen.
+        content:
+          question: How do I make the screens?
+          answer: Design a screen in Canva or Figma and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link. You can also use one of our %{plugins}+ plugins, or write your own in HTML.
+        schedule:
+          question: Can a TV show different content at different times?
+          answer: Yes. Each playlist item can have its own days, hours and dates. For example, show a breakfast menu until 11 AM and a lunch menu after.
+        updates:
+          question: How fast does a change get to the TV?
+          answer: The TV checks for changes every %{minutes} minutes. A new TV shows its first screen a few seconds after you add it.
+        offline:
+          question: What happens when the Wi-Fi goes down?
+          answer: The TV keeps the last playlist it downloaded and continues to show it. When the Wi-Fi comes back, the TV gets your latest changes.
+        many_tvs:
+          question: Can many TVs show the same content?
+          answer: Yes. Add the same plugin to the playlist of each TV. When you change it, every TV shows the change.
+        cancel:
+          question: What happens if I cancel?
+          answer: Your TVs keep working until the end of the period you paid for. After that, they show a notice until you subscribe again. Your playlists stay in your account.
+        plus:
+          question: Do I need TRMNL+?
+          answer: No. The TV subscription includes everything a TV needs. It costs $%{price} per TV per month, or $%{annual_price} per TV per year, after a %{trial_days}-day free trial.
+      try_title: Your first screen is a few minutes away.
+      try_description: Start free for %{days} days. You only need a TV and a phone.
+      booking_link: Need screens next to meeting rooms? See TRMNL Booking.
+  tv_pairings:
+    sample_menu_name: Sample menu
+    show:
+      title: Add a TV
+      description: 'Type the code shown on your TV. Works with smart TVs and streaming sticks: Google TV, Android TV and Fire TV.'
+      code: Code on your TV
+      code_hint: The 8 characters shown on your TV.
+      add_tv: Add TV
+      adds: 'Adds $%{unit} per %{interval}. Your new total: $%{total} per %{interval}.'
+      free_until: Free until %{date}.
+    create:
+      success: Your TV is added. It shows your playlist in a few seconds.
+      invalid_code: This code is not valid. Codes change every 10 minutes, so check the code on your TV and type it again.
+  signage_billing:
+    active: Your TV subscription is active.
+    incomplete: The payment is not complete. Your TVs keep working until the trial ends.
+    already_subscribed: This account already has a TV subscription.
+    bill:
+      month: month
+      year: year
+      total_month:
+        one: 1 TV × $%{unit} = $%{total} per month
+        other: "%{count} TVs × $%{unit} = $%{total} per month"
+      total_year:
+        one: 1 TV × $%{unit} = $%{total} per year
+        other: "%{count} TVs × $%{unit} = $%{total} per year"
+      first_charge: Free until %{date}. Your first charge is on that day.
+      trial_ended: Your free trial ended on %{date}. Your TVs show a subscription notice until you subscribe.
+      next_charge: Next charge on %{date}.
+      proration_note: When you add a TV partway through a billing period, the next bill also includes a partial charge for that TV.
+    banner:
+      trial:
+        one: 1 TV · $%{total} per month, starting %{date} when your free trial ends.
+        other: "%{count} TVs · $%{total} per month, starting %{date} when your free trial ends."
+      locked: Your TVs show a subscription notice. Subscribe to show your content again.
+      subscribe: Subscribe
+    show:
+      title: TV subscription
+      description: Each TV costs $%{monthly} per month, or $%{annual} per year. Add or remove a TV at any time, and we adjust the bill.
+      subscribe_monthly: Pay monthly · $%{total}
+      subscribe_annual: Pay yearly · $%{total} (save $%{saving})
+      manage: Manage billing
+  last_seen: Last seen %{ago}
+  never_checked_in: Never checked in
+  saved_playlist_switches:
+    create:
+      pick_days: Pick at least one day.
+      pick_dates: Pick a start and an end date.
