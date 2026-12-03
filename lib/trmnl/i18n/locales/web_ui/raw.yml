@@ -4676,9 +4676,6 @@ raw:
         one: user_mailer.author_digest.reasons.one
         other: user_mailer.author_digest.reasons.other
       creator_fund: user_mailer.author_digest.creator_fund
-      qualified: user_mailer.author_digest.qualified
-      near_miss_intro: user_mailer.author_digest.near_miss_intro
-      near_miss_counts: user_mailer.author_digest.near_miss_counts
       share_text: user_mailer.author_digest.share_text
       post_on_x: user_mailer.author_digest.post_on_x
       post_on_bluesky: user_mailer.author_digest.post_on_bluesky
@@ -4694,9 +4691,6 @@ raw:
       footer: user_mailer.author_digest.footer
       headlines:
         qualified: user_mailer.author_digest.headlines.qualified
-        nearest_goal:
-          one: user_mailer.author_digest.headlines.nearest_goal.one
-          other: user_mailer.author_digest.headlines.nearest_goal.other
         failing:
           one: user_mailer.author_digest.headlines.failing.one
           other: user_mailer.author_digest.headlines.failing.other
@@ -7232,7 +7226,6 @@ raw:
       author_share: analytics.creator_fund.author_share
       eligibility: analytics.creator_fund.eligibility
       impressions: analytics.creator_fund.impressions
-      minimum_usage: analytics.creator_fund.minimum_usage
       payout_factors: analytics.creator_fund.payout_factors
       presence: analytics.creator_fund.presence
       qualifying_plugins:
@@ -7286,9 +7279,7 @@ raw:
       during_period: analytics.payout_by_plugin.during_period
       eligible: analytics.payout_by_plugin.eligible
       ineligible: analytics.payout_by_plugin.ineligible
-      ineligible_hint: analytics.payout_by_plugin.ineligible_hint
       live_days: analytics.payout_by_plugin.live_days
-      needs_more: analytics.payout_by_plugin.needs_more
       of_community: analytics.payout_by_plugin.of_community
       payout: analytics.payout_by_plugin.payout
       pending: analytics.payout_by_plugin.pending
