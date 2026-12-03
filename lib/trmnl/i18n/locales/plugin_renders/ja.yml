@@ -519,22 +519,22 @@ ja:
       recipients: Recipients
       senders: Senders
     enphase:
-      instance_updated: "%{instance} (updated %{time})"
-      no_production_today: No production data yet today
+      instance_updated: '%{instance}（%{time} 更新）'
+      no_production_today: 本日の発電データはまだありません
       labels:
-        battery: Battery
-        battery_charge: Battery · %{percent}%
-        consumed: Consumed
-        current_power: Producing now
-        exported: Exported
-        grid_dependence: Grid dependence
-        imported: Imported
-        lifetime: Lifetime
-        net_export: Net export
-        net_import: Net import
-        peak_power: Peak today
-        produced: Produced
-        solar_offset: Solar offset
+        battery: バッテリー
+        battery_charge: バッテリー · %{percent}%
+        consumed: 消費量
+        current_power: 現在の発電電力
+        exported: 売電量
+        grid_dependence: 系統依存率
+        imported: 買電量
+        lifetime: 累計
+        net_export: 正味売電量
+        net_import: 正味買電量
+        peak_power: 本日のピーク
+        produced: 発電量
+        solar_offset: 太陽光自給率
     ethereum_wallet_balance:
       change_7_days: 7 day change
       change_90_days: 90 day change
@@ -821,26 +821,26 @@ ja:
         title: 技術的な問題が発生しています
         message: 現在調査中です。詳しくは QR コードを読み取ってください
     google_analytics:
-      chart_label: "%{stat}, last %{days} days"
-      event_option: 'Event: %{name}'
+      chart_label: '%{stat}（過去 %{days} 日間）'
+      event_option: 'イベント: %{name}'
       metrics:
-        engaged_sessions: Engaged Sessions
-        mins_on_page: Mins Per Session
-        new_users: New Users
-        pageviews: Pageviews
-        sessions: Sessions
-        visitors: Visitors
-      visitors_option: Visitors (Active Users)
+        engaged_sessions: エンゲージのあったセッション
+        mins_on_page: セッションあたりの時間（分）
+        new_users: 新規ユーザー
+        pageviews: ページビュー
+        sessions: セッション
+        visitors: 訪問者
+      visitors_option: 訪問者（アクティブユーザー）
     plugin_stopped:
       title: "%{name} stopped updating"
       message: Last updated %{date}. Fix it at trmnl.com
       message_undated: This screen is out of date. Fix it at trmnl.com
     google_search_console:
       metrics:
-        clicks: Clicks
-        impressions: Impressions
+        clicks: クリック数
+        impressions: 表示回数
         ctr: CTR
-        position: Avg. Position
+        position: 平均掲載順位
       columns:
-        query: Query
-        page: Page
+        query: クエリ
+        page: ページ
