@@ -501,17 +501,17 @@ de:
     dropbox_photo_album:
       add_images: Please add images to your Dropbox account under /Apps/usetrmnl.com
     eight_sleep:
-      deep_sleep: Deep Sleep
-      quality: Quality
+      deep_sleep: Tiefschlaf
+      quality: Qualität
       ratings:
-        fair: Fair
-        good: Good
-        low: Low
-        pay_attention: Pay Attention
-      rem_sleep: REM Sleep
-      sleep_duration: Sleep Duration
-      snoring: Snoring
-      time_to_sleep: Time to Sleep
+        fair: Mittel
+        good: Gut
+        low: Niedrig
+        pay_attention: Achtung
+      rem_sleep: REM-Schlaf
+      sleep_duration: Schlafdauer
+      snoring: Schnarchen
+      time_to_sleep: Einschlafzeit
     email_meter:
       average_response_time: Avg Response Time
       messages_received: Messages Received
@@ -519,22 +519,22 @@ de:
       recipients: Recipients
       senders: Senders
     enphase:
-      instance_updated: "%{instance} (updated %{time})"
-      no_production_today: No production data yet today
+      instance_updated: '%{instance} (aktualisiert %{time})'
+      no_production_today: Heute noch keine Erzeugungsdaten
       labels:
-        battery: Battery
-        battery_charge: Battery · %{percent}%
-        consumed: Consumed
-        current_power: Producing now
-        exported: Exported
-        grid_dependence: Grid dependence
-        imported: Imported
-        lifetime: Lifetime
-        net_export: Net export
-        net_import: Net import
-        peak_power: Peak today
-        produced: Produced
-        solar_offset: Solar offset
+        battery: Batterie
+        battery_charge: Batterie · %{percent}%
+        consumed: Verbraucht
+        current_power: Aktuelle Erzeugung
+        exported: Eingespeist
+        grid_dependence: Netzabhängigkeit
+        imported: Netzbezug
+        lifetime: Gesamt
+        net_export: Netto-Einspeisung
+        net_import: Netto-Netzbezug
+        peak_power: Spitze heute
+        produced: Erzeugt
+        solar_offset: Solardeckung
     ethereum_wallet_balance:
       change_7_days: 7 day change
       change_90_days: 90 day change
@@ -750,21 +750,21 @@ de:
     wiki_random_article:
       article_of_the_day: Article of the day
     withings:
-      average_suffix: " (%{value} avg)"
-      body_fat: Body-fat %
-      current_weight: Current Weight
-      daily_sleep_goal: Daily Sleep Goal
-      daily_step_goal: Daily Step Goal
-      hours: "%{hours} hrs"
-      hours_slept: Hours Slept
-      last_measurement: Last Measurement
-      muscle: Muscle %
-      sleep_efficiency: Sleep Efficiency
-      sleep_goal: Sleep Goal
-      sleep_score: Sleep Score
-      step_goal: Step Goal
-      steps_today: Steps Today
-      this_period: This Period
+      average_suffix: ' (Ø %{value})'
+      body_fat: Körperfett %
+      current_weight: Aktuelles Gewicht
+      daily_sleep_goal: Tägliches Schlafziel
+      daily_step_goal: Tägliches Schrittziel
+      hours: '%{hours} Std.'
+      hours_slept: Geschlafene Stunden
+      last_measurement: Letzte Messung
+      muscle: Muskelanteil %
+      sleep_efficiency: Schlafeffizienz
+      sleep_goal: Schlafziel
+      sleep_score: Schlafwert
+      step_goal: Schrittziel
+      steps_today: Schritte heute
+      this_period: Dieser Zeitraum
     workflowy:
       no_items: No items to display
     youtube_analytics:
@@ -821,26 +821,26 @@ de:
         title: We're having technical difficulties
         message: Our team is investigating. Scan the QR code for details
     google_analytics:
-      chart_label: "%{stat}, last %{days} days"
-      event_option: 'Event: %{name}'
+      chart_label: '%{stat}, letzte %{days} Tage'
+      event_option: 'Ereignis: %{name}'
       metrics:
-        engaged_sessions: Engaged Sessions
-        mins_on_page: Mins Per Session
-        new_users: New Users
-        pageviews: Pageviews
-        sessions: Sessions
-        visitors: Visitors
-      visitors_option: Visitors (Active Users)
+        engaged_sessions: Sitzungen mit Interaktionen
+        mins_on_page: Minuten pro Sitzung
+        new_users: Neue Nutzer
+        pageviews: Seitenaufrufe
+        sessions: Sitzungen
+        visitors: Besucher
+      visitors_option: Besucher (aktive Nutzer)
     plugin_stopped:
       title: "%{name} stopped updating"
       message: Last updated %{date}. Fix it at trmnl.com
       message_undated: This screen is out of date. Fix it at trmnl.com
     google_search_console:
       metrics:
-        clicks: Clicks
-        impressions: Impressions
+        clicks: Klicks
+        impressions: Impressionen
         ctr: CTR
-        position: Avg. Position
+        position: Durchschn. Position
       columns:
-        query: Query
-        page: Page
+        query: Suchanfrage
+        page: Seite
