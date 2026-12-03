@@ -379,6 +379,10 @@ pl:
       cta: Edytuj Playlistę
       pieces_of_content_displayed: Wyświetlane treści
       needs_configuration: Wymaga konfiguracji
+      waiting_on_you:
+        one: 1 waiting on you
+        other: "%{count} waiting on you"
+      more_waiting: "+%{count} more"
     plugins:
       title: Pluginy
       cta: Przejdź do pluginów
@@ -7579,6 +7583,7 @@ pl:
         provider: Nie skonfigurowano klucza API. Ustaw klucz %{provider} w ustawieniach konta.
       out_of_credits: Wykorzystano wszystkie kredyty. Aby kontynuować, doładuj je lub ustaw klucz OpenRouter albo Anthropic w ustawieniach konta.
       server_busy: Serwer jest zajęty. Spróbuj ponownie za chwilę.
+      secret: This looks like %{kind}. Never paste secrets here; type it into the plugin's settings form instead, in polling headers or a password field, which the AI cannot read.
     screenshot_prefs:
       too_many_combinations: Zbyt wiele kombinacji (%{count}). Maksymalnie %{max} — wybierz mniej widoków lub urządzeń.
   analytics:
@@ -8347,6 +8352,9 @@ pl:
       playlist_item_on_device: "%{item} na %{device}"
       confirm_all: Potwierdź wszystkie %{count}
       sent: Sent. Waiting for trmy…
+      clear_playlist_warning:
+        one: Removes the only item from %{device}'s playlist.
+        other: Removes all %{count} items from %{device}'s playlist.
     field_list:
       'yes': Tak
       'no': Nie
@@ -8489,6 +8497,7 @@ pl:
     mode_switch:
       label: Widok strony głównej
       trmy: trmy
+      new: New
     thinking_panel:
       label: trmy myśli
     ask_for_plugin:

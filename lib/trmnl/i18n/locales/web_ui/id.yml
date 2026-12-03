@@ -359,6 +359,10 @@ id:
       cta: Ubah Daftar Putar
       pieces_of_content_displayed: Potongan konten yang ditampilkan
       needs_configuration: Needs configuration
+      waiting_on_you:
+        one: 1 waiting on you
+        other: "%{count} waiting on you"
+      more_waiting: "+%{count} more"
     plugins:
       title: Plugin
       cta: Pergi ke Plugin
@@ -7557,6 +7561,7 @@ id:
         provider: API key not configured. Set an %{provider} key in Account Settings.
       out_of_credits: You used all of your usage credits. Top up, or set an OpenRouter or Anthropic key, in Account Settings to continue.
       server_busy: Server busy. Please try again in a moment.
+      secret: This looks like %{kind}. Never paste secrets here; type it into the plugin's settings form instead, in polling headers or a password field, which the AI cannot read.
     screenshot_prefs:
       too_many_combinations: Too many combinations (%{count}). Max %{max} — pick fewer views or devices.
   analytics:
@@ -8325,6 +8330,9 @@ id:
       playlist_item_on_device: "%{item} on %{device}"
       confirm_all: Confirm all %{count}
       sent: Sent. Waiting for trmy…
+      clear_playlist_warning:
+        one: Removes the only item from %{device}'s playlist.
+        other: Removes all %{count} items from %{device}'s playlist.
     field_list:
       'yes': 'Yes'
       'no': 'No'
@@ -8467,6 +8475,7 @@ id:
     mode_switch:
       label: Home view
       trmy: trmy
+      new: New
     thinking_panel:
       label: trmy is thinking
     ask_for_plugin:
