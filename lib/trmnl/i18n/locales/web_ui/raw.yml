@@ -357,6 +357,10 @@ raw:
       cta: dashboard.playlists.cta
       pieces_of_content_displayed: dashboard.playlists.pieces_of_content_displayed
       needs_configuration: dashboard.playlist_items.needs_configuration
+      waiting_on_you:
+        one: dashboard.playlist_items.waiting_on_you.one
+        other: dashboard.playlist_items.waiting_on_you.other
+      more_waiting: dashboard.playlist_items.more_waiting
     plugins:
       title: dashboard.plugins.title
       cta: dashboard.plugins.cta
@@ -7233,6 +7237,7 @@ raw:
         provider: ai_chats.create.missing_key.provider
       out_of_credits: ai_chats.create.out_of_credits
       server_busy: ai_chats.create.server_busy
+      secret: ai_chats.create.secret
     screenshot_prefs:
       too_many_combinations: ai_chats.screenshot_prefs.too_many_combinations
   analytics:
@@ -8001,6 +8006,9 @@ raw:
       playlist_item_on_device: assistants.event.playlist_item_on_device
       confirm_all: assistants.event.confirm_all
       sent: assistants.event.sent
+      clear_playlist_warning:
+        one: assistants.event.clear_playlist_warning.one
+        other: assistants.event.clear_playlist_warning.other
     field_list:
       'yes': assistants.field_list.yes
       'no': assistants.field_list.no
@@ -8143,6 +8151,7 @@ raw:
     mode_switch:
       label: assistants.mode_switch.label
       trmy: assistants.mode_switch.trmy
+      new: assistants.mode_switch.new
     thinking_panel:
       label: assistants.thinking_panel.label
     ask_for_plugin:
