@@ -519,22 +519,22 @@ ko:
       recipients: Recipients
       senders: Senders
     enphase:
-      instance_updated: "%{instance} (updated %{time})"
-      no_production_today: No production data yet today
+      instance_updated: '%{instance} (%{time} 업데이트)'
+      no_production_today: 오늘은 아직 발전 데이터가 없습니다
       labels:
-        battery: Battery
-        battery_charge: Battery · %{percent}%
-        consumed: Consumed
-        current_power: Producing now
-        exported: Exported
-        grid_dependence: Grid dependence
-        imported: Imported
-        lifetime: Lifetime
-        net_export: Net export
-        net_import: Net import
-        peak_power: Peak today
-        produced: Produced
-        solar_offset: Solar offset
+        battery: 배터리
+        battery_charge: 배터리 · %{percent}%
+        consumed: 소비량
+        current_power: 현재 발전량
+        exported: 송전량
+        grid_dependence: 계통 의존도
+        imported: 수전량
+        lifetime: 누적
+        net_export: 순 송전량
+        net_import: 순 수전량
+        peak_power: 오늘 최대 출력
+        produced: 발전량
+        solar_offset: 태양광 자급률
     ethereum_wallet_balance:
       change_7_days: 7 day change
       change_90_days: 90 day change
@@ -821,26 +821,26 @@ ko:
         title: We're having technical difficulties
         message: Our team is investigating. Scan the QR code for details
     google_analytics:
-      chart_label: "%{stat}, last %{days} days"
-      event_option: 'Event: %{name}'
+      chart_label: '%{stat}, 최근 %{days}일'
+      event_option: '이벤트: %{name}'
       metrics:
-        engaged_sessions: Engaged Sessions
-        mins_on_page: Mins Per Session
-        new_users: New Users
-        pageviews: Pageviews
-        sessions: Sessions
-        visitors: Visitors
-      visitors_option: Visitors (Active Users)
+        engaged_sessions: 참여 세션수
+        mins_on_page: 세션당 시간(분)
+        new_users: 신규 사용자
+        pageviews: 페이지뷰
+        sessions: 세션
+        visitors: 방문자
+      visitors_option: 방문자(활성 사용자)
     plugin_stopped:
       title: "%{name} stopped updating"
       message: Last updated %{date}. Fix it at trmnl.com
       message_undated: This screen is out of date. Fix it at trmnl.com
     google_search_console:
       metrics:
-        clicks: Clicks
-        impressions: Impressions
+        clicks: 클릭수
+        impressions: 노출수
         ctr: CTR
-        position: Avg. Position
+        position: 평균 게재순위
       columns:
-        query: Query
-        page: Page
+        query: 검색어
+        page: 페이지
