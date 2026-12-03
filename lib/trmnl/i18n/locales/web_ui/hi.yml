@@ -4121,6 +4121,19 @@ hi:
         busy: Too many cost estimates right now. Try again in a few minutes.
       subscription_calculator:
         annual_breakdown: "%{quantity} × %{price} a year"
+      setup_reminder_email:
+        subject: Finish setting up Booking
+        intro: You installed Booking a few days ago, but no room shows on a TRMNL yet.
+        instructions: Connect a calendar, pick the rooms you want to show, and add each room to a device. It takes a few minutes.
+        finish_setup: Finish setup
+        help: Questions? Reply to this email and our team will help.
+      sync_failure_digest_email:
+        subject:
+          one: Booking calendar "%{name}" could not sync
+          other: "%{count} Booking calendars could not sync"
+        intro:
+          one: 'Booking has not synced this calendar for more than %{days} days:'
+          other: 'Booking has not synced these %{count} calendars for more than %{days} days:'
     fleet:
       tagline: Mirror one device's screen and settings across many displays.
       check_ins:
