@@ -4716,9 +4716,6 @@ pl:
         one: 'W tym tygodniu odinstalowano 1 raz. Powody: %{reasons}.'
         other: 'W tym tygodniu odinstalowano %{count} razy. Powody: %{reasons}.'
       creator_fund: Blisko kwalifikacji do Funduszu Twórców
-      qualified: Plugin %{name} przekroczył w tym tygodniu próg %{minimum} połączeń i zostanie uwzględniony w kolejnej wypłacie z Funduszu Twórców.
-      near_miss_intro: 'Pluginy zaczynają zarabiać od %{threshold} połączeń. Wystarczy, że jeszcze kilka osób udostępni te pluginy, aby osiągnęły próg:'
-      near_miss_counts: 'Połączenia: %{connections} · brakuje %{needed}'
       share_text: Sprawdź %{name} dla TRMNL
       post_on_x: Opublikuj na X
       post_on_bluesky: Bluesky
@@ -4734,9 +4731,6 @@ pl:
       footer: Otrzymujesz tę wiadomość raz w tygodniu, ponieważ publikujesz pluginy na TRMNL. Jeśli nie ma żadnych nowości, wiadomość nie jest wysyłana.
       headlines:
         qualified: Plugin %{name} kwalifikuje się teraz do Funduszu Twórców
-        nearest_goal:
-          one: Pluginowi %{name} brakuje 1 instalacji do rozpoczęcia zarabiania
-          other: Pluginowi %{name} brakuje %{count} instalacji do rozpoczęcia zarabiania
         failing:
           one: Plugin %{name} nie działa na 1 ekranie
           other: Plugin %{name} nie działa na %{count} ekranach
@@ -7578,7 +7572,6 @@ pl:
       author_share: Udział twórcy
       eligibility: Kryteria kwalifikacji
       impressions: Wyświetlenia
-      minimum_usage: 'Łączna liczba połączeń: %{count}'
       payout_factors: Czynniki wpływające na wypłatę
       presence: Obecność
       qualifying_plugins:
@@ -7632,9 +7625,7 @@ pl:
       during_period: w tym okresie
       eligible: kwalifikuje się
       ineligible: nie kwalifikuje się
-      ineligible_hint: wymaga jeszcze %{count} połączeń
       live_days: 'Liczba dni aktywności: %{count}'
-      needs_more: potrzeba jeszcze %{count}
       of_community: "%{percent}% społeczności"
       payout: Wypłata
       pending: oczekuje
