@@ -4105,6 +4105,19 @@ raw:
         busy: apps.room_booking.pricing_estimates.busy
       subscription_calculator:
         annual_breakdown: apps.room_booking.subscription_calculator.annual_breakdown
+      setup_reminder_email:
+        subject: apps.room_booking.setup_reminder_email.subject
+        intro: apps.room_booking.setup_reminder_email.intro
+        instructions: apps.room_booking.setup_reminder_email.instructions
+        finish_setup: apps.room_booking.setup_reminder_email.finish_setup
+        help: apps.room_booking.setup_reminder_email.help
+      sync_failure_digest_email:
+        subject:
+          one: apps.room_booking.sync_failure_digest_email.subject.one
+          other: apps.room_booking.sync_failure_digest_email.subject.other
+        intro:
+          one: apps.room_booking.sync_failure_digest_email.intro.one
+          other: apps.room_booking.sync_failure_digest_email.intro.other
     fleet:
       tagline: apps.fleet.tagline
       check_ins:
