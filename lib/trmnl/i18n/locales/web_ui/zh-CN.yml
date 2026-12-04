@@ -526,12 +526,12 @@ zh-CN:
       tidbyt_api_key: Tidbyt API 密钥
       tidbyt_device_id: 设备 ID
       unlink: 解绑
-      unlink_confirm: 您确定吗？解绑仅适用于在将此设备交给他人或切换到自带设备（BYOD）的情况。解绑会删除所有插件设置和播放列表项。如果遇到问题，请访问 help.trmnl.com。
+      unlink_confirm: 您确定吗？仅在将此设备转交他人或切换到自托管服务器（BYOS）时继续。解绑会删除所有插件设置和播放列表项。如果遇到问题，请访问 help.trmnl.com。
       unlink_device: 解绑设备
       unlink_device_hint: 解绑 TRMNL 设备以转移用户
       unlink_device_learn_more: __点击此处__阅读完整说明。
       visibility: 可见性
-      visibility_hint: 让 TRMNL 设备显示镜像播放列表
+      visibility_hint: 更改下方设置，允许其他设备镜像此 TRMNL 的播放列表。
       visibility_options:
         standalone: 独立使用
         sharable: 可共享
@@ -543,9 +543,9 @@ zh-CN:
         cta: 升级至 TRMNL OG（2 位）
       persona:
         persona: 设备画像
-        persona_hint: 设备画像决定「发现」页给您推荐什么
+        persona_hint: 设备画像会影响「发现」页的推荐
         provisioned_by_html: 此设备的设置来自 <strong>%{name}</strong> 画像。
-        mirror_disabled_hint: 镜像中的 TRMNL 不能管理画像，请到主设备上管理推荐。
+        mirror_disabled_hint: 正在镜像其他设备的 TRMNL 不能管理画像，请到主设备上管理推荐。
         save_persona: 保存画像
         reset_persona: 重置画像
         reset_persona_hint: 重置画像不会影响此设备的设置和播放列表
@@ -578,7 +578,7 @@ zh-CN:
         nothing_to_change: 这里没什么可改的。它的唤醒次数已经不比插件更新更频繁。
         suggestions:
           enable_wait: 重新打开「等待下次更新」，让它在内容不可能变化的时候继续睡眠。
-          match_plugin_interval: 把刷新频率设为 %{minutes} 分钟，即它的插件里更新最快的那个。
+          match_plugin_interval: 将刷新间隔设为 %{minutes} 分钟，与更新最快的插件一致。
           enable_sleep_mode: 在没人看的时段打开睡眠模式。
         wakes_per_day_measured:
           one: 过去 7 天，此设备每天大约唤醒 1 次。
@@ -633,7 +633,7 @@ zh-CN:
         weeks:
           one: 大约 1 周后需要充电。
           other: 大约 %{count} 周后需要充电。
-        month: 大约 %{month} 需要充电。
+        month: 预计 %{month} 前后需要充电。
       auto_orientation: 跟随设备方向
       auto_orientation_hint: 转动设备时自动切换横屏或竖屏。
       change_firmware_settings: 修改固件设置
@@ -728,8 +728,8 @@ zh-CN:
       add_device: 添加新设备
       friendly_id_hint: 设置 TRMNL 时屏幕上显示的 6 位字符。
     associate:
-      error: 设备连接错误
-      success: 设备连接成功
+      error: 设备绑定错误
+      success: 设备绑定成功
       virtual_after_physical: 已有实体设备时不能再添加虚拟设备
       already_on_account: 这台设备已经在您的账号里了。
       too_many_failures: 尝试次数太多，请一小时后再试。
@@ -753,7 +753,7 @@ zh-CN:
       title: 切换设备
     update:
       error: 设备更新错误
-      success: "“%{device} 更新成功”"
+      success: '%{device} 的设备设置已更新。'
       choose_palette: '%{device} 的设备型号已更新，请选择您的屏幕能显示的调色板。'
     add_device_first: 请先添加设备
     image_too_big:
@@ -780,7 +780,7 @@ zh-CN:
       generate_zip:
         error: 生成 Kindle 安装包失败，请重试。
     update_persona:
-      mirrored: 镜像中的 TRMNL 不能管理画像。
+      mirrored: 正在镜像其他设备的 TRMNL 不能管理画像。
       success: 画像已保存，推荐已更新。
     upgrade_to_og_2bit:
       error: 设备升级出错
