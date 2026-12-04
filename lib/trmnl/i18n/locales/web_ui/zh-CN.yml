@@ -119,7 +119,7 @@ zh-CN:
       api_key_hint: 查看__文档__，了解如何配置您的本地环境。
       api_key_not_generated: "（无）"
       api_key_reset: 重新生成
-      api_key: Legacy account API key
+      api_key: 旧版账户 API 密钥
       beta_features: 测试功能
       beta_features_hint: 试用新功能。选项可能随时消失。
       discord_community: Discord 社区
@@ -150,237 +150,237 @@ zh-CN:
       time_zone_hint: 用于自动调整刷新率与设备休眠
       locale: 语言
       locale_hint: 您喜欢哪种语言和区域设置？__前往此处__。
-      low_battery_notification_email: Low Battery Notification Email
-      low_battery_notification_email_hint: Send every device's low battery email here instead of to your account address. Leave blank to use your account address.
-      explore_apps: Explore Apps
-      explore_apps_hint: TRMNL Booking (book rooms on the spot), fleet management, and more.
-      manage_themes: Manage themes
-      plus_subscription_lifetime: You have lifetime TRMNL+. Thanks for your support!
-      delete_account: Delete account
-      delete_account_button: Delete my account & data
-      delete_account_confirm: This permanently deletes everything and refunds your $1. Continue?
-      delete_account_hint: Permanently delete your account, trial device, and all data. Your $1 trial fee is refunded.
-      delete_trial_device: Delete trial device
-      delete_trial_device_confirm: This deletes your trial device and refunds your $1. Your account and other devices are untouched. Continue?
-      delete_trial_device_hint: Deletes your trial device and its data; your $1 is refunded. Your account and other devices are untouched.
-      discord_after_license: Available after you purchase a license
-      discord_join: Join our developer-only server
-      github_username: GitHub Username
-      plus_claim: Claim for $0
-      plus_extend: Extend for $0
-      plus_offer_html: "%{offer} or %{subscribe}"
-      plus_subscribe: Subscribe
-      theme_preference: Theme preference
+      low_battery_notification_email: 低电量通知邮箱
+      low_battery_notification_email_hint: 所有设备的低电量邮件都发到这个地址，而不是账户邮箱。留空则发到账户邮箱。
+      explore_apps: 浏览应用
+      explore_apps_hint: TRMNL Booking（现场预订会议室）、设备集中管理等。
+      manage_themes: 管理主题
+      plus_subscription_lifetime: 您已拥有终身 TRMNL+，感谢支持！
+      delete_account: 删除账户
+      delete_account_button: 删除我的账户和数据
+      delete_account_confirm: 这会永久删除所有内容，并退还您的 $1。确定继续？
+      delete_account_hint: 永久删除您的账户、试用设备和全部数据，并退还 $1 试用费。
+      delete_trial_device: 删除试用设备
+      delete_trial_device_confirm: 这会删除您的试用设备并退还 $1，账户和其他设备不受影响。确定继续？
+      delete_trial_device_hint: 删除试用设备及其数据，并退还 $1。账户和其他设备不受影响。
+      discord_after_license: 购买许可证后可用
+      discord_join: 加入我们的开发者专属服务器
+      github_username: GitHub 用户名
+      plus_claim: 免费领取
+      plus_extend: 免费续期
+      plus_offer_html: '%{offer}或%{subscribe}'
+      plus_subscribe: 订阅
+      theme_preference: 主题偏好
       sections:
         preferences:
-          title: Preferences
-          hint: Time zone, language, theme and beta features
+          title: 偏好设置
+          hint: 时区、语言、主题和测试功能
         developer:
-          title: Developer
-          hint: API keys, developer apps, themes and agents
+          title: 开发者
+          hint: API 密钥、开发者应用、主题和智能体
           api_keys:
-            one: 1 API key
-            other: "%{count} API keys"
+            one: 1 个 API 密钥
+            other: '%{count} 个 API 密钥'
           connected_agents:
-            one: 1 connected agent
-            other: "%{count} connected agents"
+            one: 1 个已连接的智能体
+            other: '%{count} 个已连接的智能体'
         sharing:
-          title: Sharing
-          hint: Invite people to manage your devices
+          title: 共享
+          hint: 邀请他人管理您的设备
           shared_with:
-            one: Shared with 1 person
-            other: Shared with %{count} people
+            one: 已与 1 人共享
+            other: 已与 %{count} 人共享
         profile:
-          title: Profile
-          hint: Name, email, GitHub and Discord
+          title: 个人资料
+          hint: 姓名、邮箱、GitHub 和 Discord
         security:
-          title: Security
-          two_factor_off: 2FA is off
-          two_factor_on: Two-factor authentication is on
-          hint: Password and two-factor authentication
+          title: 安全
+          two_factor_off: 双重身份验证（2FA）未开启
+          two_factor_on: 双重身份验证已开启
+          hint: 密码和双重身份验证
         agent:
-          title: AI Agent
-          hint: Usage credits, model selection and bring your own keys
+          title: AI 智能体
+          hint: 用量额度、模型选择和自带密钥
         emails:
-          title: Emails
-          hint: Choose which optional emails TRMNL sends you
+          title: 邮件
+          hint: 选择 TRMNL 给您发送哪些可选邮件
         payouts:
-          title: Payouts
-          hint: How we pay your Creator Fund and referral earnings
-          not_set: Not set
-          needs_update: Needs update
-      author_digest: Author digest
-      author_digest_hint: A weekly email about your published plugins, sent only when there is something new.
-      community_emails: Community emails
-      community_emails_hint: Review requests and referral rewards.
-      emails_on_for: 'On for:'
-      low_battery_emails: Low battery emails
-      low_battery_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
-      health_alerts: Plugin health alerts
-      health_alerts_off: Off for every plugin. Turn them on in a plugin's settings under __Plugins__.
-      stopped_emails: Stopped plugin emails
-      stopped_emails_on: On for every plugin and mashup. Each email has a link to turn it off for that one.
-      stopped_emails_off_for: 'On for every plugin and mashup except:'
-      api_key_revoke_confirm: Revoke this key? Anything that uses it stops working.
-      api_key_generate: Generate
-      offer_emails: Special offers
-      offer_emails_hint: Learn more about TRMNL hardware and services.
+          title: 收款
+          hint: 我们如何向您支付创作者基金和推荐奖励
+          not_set: 未设置
+          needs_update: 需要更新
+      author_digest: 作者周报
+      author_digest_hint: 关于您已发布插件的每周邮件，只在有新动态时发送。
+      community_emails: 社区邮件
+      community_emails_hint: 评价邀请和推荐奖励。
+      emails_on_for: 已开启：
+      low_battery_emails: 低电量邮件
+      low_battery_emails_off: 所有设备均未开启。可在__设备__中某台设备的电池设置里开启。
+      health_alerts: 插件健康提醒
+      health_alerts_off: 所有插件均未开启。可在__插件__中某个插件的设置里开启。
+      stopped_emails: 插件停止运行邮件
+      stopped_emails_on: 所有插件和混搭均已开启。每封邮件里都有链接，可单独关闭对应插件的提醒。
+      stopped_emails_off_for: 所有插件和混搭均已开启，以下除外：
+      api_key_revoke_confirm: 确定撤销这个密钥？所有用到它的地方都会失效。
+      api_key_generate: 生成
+      offer_emails: 优惠活动
+      offer_emails_hint: 了解 TRMNL 硬件和服务的更多信息。
     update:
       success: 账户修改成功
     reset_api_key:
       success: API 密钥重新生成成功。
-      generated: API key was generated successfully
+      generated: API 密钥生成成功
     ai_agent_settings:
-      title: AI Agent
-      tagline: Configure your AI agent. Built for Claude Sonnet 5.5, but other models work well too.
-      model: Model
-      model_group_claude: Claude (Anthropic or OpenRouter key)
-      model_group_other: Other models (OpenRouter key required)
-      model_custom: Custom model...
-      model_custom_placeholder: e.g. meta-llama/llama-4-scout
-      model_hint: Pick a preset or enter any __OpenRouter model ID__.
-      openrouter_key: OpenRouter API Key
-      openrouter_recommended: "(recommended)"
-      openrouter_hint: Works with all models. No rate limit issues. If both keys are set, OpenRouter is used.
-      anthropic_key: Anthropic API Key
-      anthropic_direct: "(direct)"
-      anthropic_hint: Requires Tier 2+ usage on your Anthropic account. New accounts will hit rate limits.
-      tavily_key: Tavily API Key
-      tavily_optional: "(optional)"
-      tavily_hint: Enables web search in the Agent.
-      remove_key: Remove
-      key_set: "(key is set)"
-      key_removed_on_save: Key will be removed on save.
-      usage: Usage
-      total_cost: Total Cost
-      api_calls: API Calls
-      input_tokens: Input Tokens
-      output_tokens: Output Tokens
-      avg_cost_per_plugin: Avg Cost / Plugin
-      cache: 'Cache: %{read} read / %{created} created'
-      cost_by_model: Cost by Model
-      model_locked: 'Your AI model is set by TRMNL: %{model}.'
-      router_locked: Works with all models. TRMNL sends Claude models through %{router} for your account.
-      credit_title: Usage credits
-      credit_plus_hint: __Subscribe to TRMNL+__ for free usage credits every month.
-      byok_title: Bring your own key
-      byok_hint: Add a key of your own to pick any model. The Agent then uses your key, not usage credits.
-      model_hosted: Add an OpenRouter or Anthropic key above to choose another model.
-      earn_credits_title: Earn up to %{credits} credits, free
-      earn_credits_hint: Share a photo, a review or a video of your TRMNL. We check it and add the credits.
-      earn_credits_link: Ways to earn
-      show_ai_features: Show AI features
-      show_ai_features_hint: Turn this off to hide trmy and the code agent everywhere in TRMNL.
+      title: AI 智能体
+      tagline: 配置您的 AI 智能体。它为 Claude Sonnet 5.5 打造，其他模型也能用得不错。
+      model: 模型
+      model_group_claude: Claude（需 Anthropic 或 OpenRouter 密钥）
+      model_group_other: 其他模型（需 OpenRouter 密钥）
+      model_custom: 自定义模型…
+      model_custom_placeholder: 例如 meta-llama/llama-4-scout
+      model_hint: 选一个预设，或填写任意 __OpenRouter 模型 ID__。
+      openrouter_key: OpenRouter API 密钥
+      openrouter_recommended: （推荐）
+      openrouter_hint: 支持所有模型，不会遇到速率限制问题。两个密钥都填写时，使用 OpenRouter。
+      anthropic_key: Anthropic API 密钥
+      anthropic_direct: （直连）
+      anthropic_hint: 需要您的 Anthropic 账户达到 Tier 2 及以上用量等级。新账户会遇到速率限制。
+      tavily_key: Tavily API 密钥
+      tavily_optional: （可选）
+      tavily_hint: 让智能体可以联网搜索。
+      remove_key: 移除
+      key_set: （已设置密钥）
+      key_removed_on_save: 保存后将移除该密钥。
+      usage: 用量
+      total_cost: 总费用
+      api_calls: API 调用次数
+      input_tokens: 输入 Token
+      output_tokens: 输出 Token
+      avg_cost_per_plugin: 每个插件平均费用
+      cache: 缓存：读取 %{read} / 写入 %{created}
+      cost_by_model: 按模型统计费用
+      model_locked: 您的 AI 模型由 TRMNL 指定：%{model}。
+      router_locked: 支持所有模型。您账户下的 Claude 模型由 TRMNL 通过 %{router} 调用。
+      credit_title: 用量额度
+      credit_plus_hint: __订阅 TRMNL+__，每月可获得免费用量额度。
+      byok_title: 自带密钥
+      byok_hint: 添加您自己的密钥即可选用任意模型。之后智能体使用您的密钥，不再消耗用量额度。
+      model_hosted: 在上方添加 OpenRouter 或 Anthropic 密钥后，即可选择其他模型。
+      earn_credits_title: 免费赚取最多 %{credits} 额度
+      earn_credits_hint: 分享一张照片、一条评价或一段关于您 TRMNL 的视频，我们核实后为您加上额度。
+      earn_credits_link: 赚取方式
+      show_ai_features: 显示 AI 功能
+      show_ai_features_hint: 关闭后，TRMNL 各处都会隐藏 trmy 和代码智能体。
     shared_accounts:
-      title: Accounts shared with you
-      hint: Pick an account to manage its devices, playlists and plugins, or leave it.
-      switch: Manage
-      leave: Leave
+      title: 共享给您的账户
+      hint: 选择一个账户来管理它的设备、播放列表和插件，或退出该账户。
+      switch: 管理
+      leave: 退出
     sharing:
-      name: Account name
-      name_hint: What the people you share with see, such as Home or Acme HQ. Leave blank to use your name.
-      save_name: Rename
-      title: Sharing
-      hint: Invite someone to manage your devices, playlists and plugins. They use their own TRMNL login.
+      name: 账户名称
+      name_hint: 被共享的人看到的名称，例如「家里」或「Acme 总部」。留空则使用您的名字。
+      save_name: 重命名
+      title: 共享
+      hint: 邀请他人管理您的设备、播放列表和插件。对方使用自己的 TRMNL 账号登录。
       email_placeholder: name@example.com
-      invite: Invite
-      pending: Pending
-      expired: Expired
-      remove: Remove
+      invite: 邀请
+      pending: 待接受
+      expired: 已过期
+      remove: 移除
     connected_agents:
-      whole_account: Reaches your whole account
+      whole_account: 可访问整个账户
       devices:
-        one: 1 device
-        other: "%{count} devices"
+        one: 1 台设备
+        other: '%{count} 台设备'
       plugin_settings:
-        one: 1 plugin setting
-        other: "%{count} plugin settings"
-      edit_access: Edit access
-      capabilities_fixed: To change what it can do, revoke it and connect it again.
-      access_saved: The agent's access is saved.
-      title: Connected agents
-      hint: Apps signed in to your account. Revoke one to sign it out.
-      last_active: Last active %{time} ago
-      revoke: Revoke
-      revoke_confirm: "%{name} loses access to your account now. Continue?"
-      revoked: The agent no longer has access to your account.
-      reaches_nothing: Reaches nothing; the devices and plugin settings it was given are gone
+        one: 1 个插件配置
+        other: '%{count} 个插件配置'
+      edit_access: 编辑权限
+      capabilities_fixed: 要更改它能做的事，请先撤销，再重新连接。
+      access_saved: 智能体的权限已保存。
+      title: 已连接的智能体
+      hint: 已登录您账户的应用。撤销即可让它退出登录。
+      last_active: 最近活跃：%{time}前
+      revoke: 撤销
+      revoke_confirm: '%{name} 将立即失去对您账户的访问权限。确定继续？'
+      revoked: 该智能体已无法访问您的账户。
+      reaches_nothing: 无可访问内容：授予它的设备和插件配置都已不存在
     capability_names:
-      read: Read
-      write: Write
-      content: Content
-      devices: Devices
-      delete: Delete
-      profile: Profile
-      apps: Apps
-      openid: Sign in
-      email: Email
+      read: 读取
+      write: 写入
+      content: 内容
+      devices: 设备
+      delete: 删除
+      profile: 个人资料
+      apps: 应用
+      openid: 登录
+      email: 邮箱
     api_keys:
-      title: Account API keys
-      hint: One key per script, so you can revoke it alone.
-      new: New account API key
-      copy_now: Copy this key now. You cannot see it again.
-      created: Account API key created.
-      revoked: Account API key revoked.
-      last_used: last used %{time} ago
-      never_used: not used yet
-      access_saved: The key's access is saved.
-      revoke: Revoke
-      revoke_confirm: Revoke %{name}? Anything that uses this key stops working.
-      name: Name
-      create: Create account API key
-      legacy_hint: Legacy key. It reaches only its original endpoints. For anything newer, create an account API key above.
-      older_key: Older key, used by the Home Assistant integration
-      device_key_hint: 'BYOD devices and mirror apps use the device API key, not an account key. Each device shows its own under Developer Perks:'
-      developer_edition_needed: API keys, also the one the Home Assistant integration needs, come with __Developer Edition__.
-      upgrade: Upgrade
-      home_assistant_hint: A Home Assistant dashboard needs no key. Use the Webhook URL from the __Home Assistant Screenshot__ plugin.
+      title: 账户 API 密钥
+      hint: 每个脚本用一个密钥，需要时可以单独撤销。
+      new: 新建账户 API 密钥
+      copy_now: 请现在复制这个密钥，之后将无法再次查看。
+      created: 账户 API 密钥已创建。
+      revoked: 账户 API 密钥已撤销。
+      last_used: 上次使用：%{time}前
+      never_used: 尚未使用
+      access_saved: 密钥的权限已保存。
+      revoke: 撤销
+      revoke_confirm: 确定撤销 %{name}？所有用到这个密钥的地方都会失效。
+      name: 名称
+      create: 创建账户 API 密钥
+      legacy_hint: 旧版密钥，只能访问它原有的接口。如需使用更新的接口，请在上方创建账户 API 密钥。
+      older_key: 旧版密钥，供 Home Assistant 集成使用
+      device_key_hint: 自带设备（BYOD）和镜像应用使用的是设备 API 密钥，不是账户密钥。每台设备的密钥显示在其「开发者选项」中：
+      developer_edition_needed: API 密钥（包括 Home Assistant 集成所需的密钥）随__开发者版__提供。
+      upgrade: 升级
+      home_assistant_hint: Home Assistant 仪表盘不需要密钥，使用 __Home Assistant Screenshot__ 插件里的 Webhook URL 即可。
     destroy:
-      account_deleted: Your account and all data were deleted.
-      account_deleted_refunded: Your account and all data were deleted. Your $1 was refunded.
-      not_eligible: Self-serve deletion is only available during a BYOD trial. Contact support@trmnl.com.
-      trial_device_deleted: Trial device deleted.
-      trial_device_deleted_refunded: Trial device deleted. Your $1 was refunded.
-    cli_hint: Work from a terminal with the __TRMNL CLI__.
+      account_deleted: 您的账户和全部数据已删除。
+      account_deleted_refunded: 您的账户和全部数据已删除，$1 已退还。
+      not_eligible: 只有在自带设备（BYOD）试用期内才能自行删除账户。请联系 support@trmnl.com。
+      trial_device_deleted: 试用设备已删除。
+      trial_device_deleted_refunded: 试用设备已删除，$1 已退还。
+    cli_hint: 在终端里用 __TRMNL CLI__ 操作。
     revoke_api_key:
-      success: API key was revoked
+      success: API 密钥已撤销
     stripe_callback:
-      success: Subscription updated successfully
+      success: 订阅已更新
     payouts:
-      intro: How we pay your Creator Fund and Refer and Earn earnings. We pay early each month for the month before, with what is saved here.
-      method_label: Payout method
+      intro: 我们在这里设置如何支付您的创作者基金和推荐奖励收益。每月月初按这里保存的设置支付上个月的收益。
+      method_label: 收款方式
       methods:
         paypal: PayPal
         venmo: Venmo
-        store_credit: Store credit
+        store_credit: 商店余额
         plus: TRMNL+
-        decline: Decline earnings
-      wire_title: 'Current method: Wire transfer'
-      wire_set_by: Set up by TRMNL
-      wire_body: We keep paying you by wire. To switch, pick a method below and save. Only TRMNL can set up a wire.
-      paypal_email: PayPal email
-      paypal_email_help: The email you sign in to PayPal with. It can differ from your TRMNL email.
-      paypal_username_notice: PayPal payouts now need the email address of your PayPal account. Until you change this, we keep paying your @username by hand.
-      venmo_username: Venmo username
-      venmo_help: Venmo works with US accounts only.
-      store_credit_body: We add %{multiplier}× your earnings as credit in the TRMNL shop. Spend it on anything there. It never expires.
-      shop_account: 'Shop account: %{email}'
-      shop_account_connected: 'Shop account: connected.'
-      wrong_account: Wrong account?
-      contact_support: Contact support
-      shop_account_not_found_html: We can't find a TRMNL shop account for %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Contact support</a> and we'll connect it.
-      plus_body: Each %{amount} you earn adds 1 month of TRMNL+ to this account, so %{example_amount} adds %{example_months} months. If TRMNL+ is already on, we extend it.
-      plus_timing: We add the months when we send each payout.
-      plus_unavailable_lifetime: 'Not available: you have lifetime TRMNL+.'
-      plus_unavailable_paid: 'Not available: you already pay for TRMNL+.'
-      notes_label: Notes for TRMNL
-      optional: "(optional)"
-      notes_hint: Anything we should know when we pay you, like “hold until I reach $200”.
-      notes_warning: Never paste bank account numbers here.
-      email_footer: We email %{email} each time this changes.
-      saved: Payouts saved.
-      saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
-      decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
+        decline: 放弃收益
+      wire_title: '当前方式：电汇'
+      wire_set_by: 由 TRMNL 设置
+      wire_body: 我们会继续通过电汇向您付款。如需更换，请在下方选择一种方式并保存。电汇只能由 TRMNL 设置。
+      paypal_email: PayPal 邮箱
+      paypal_email_help: 您登录 PayPal 用的邮箱，可以和 TRMNL 邮箱不同。
+      paypal_username_notice: PayPal 付款现在需要您 PayPal 账户的邮箱地址。在您修改之前，我们会继续手动向您的 @用户名 付款。
+      venmo_username: Venmo 用户名
+      venmo_help: Venmo 仅支持美国账户。
+      store_credit_body: 我们会把收益的 %{multiplier} 倍存为 TRMNL 商店余额，可以买商店里的任何商品，永不过期。
+      shop_account: '商店账户：%{email}'
+      shop_account_connected: '商店账户：已关联。'
+      wrong_account: 账户不对？
+      contact_support: 联系客服
+      shop_account_not_found_html: 找不到 %{email} 对应的 TRMNL 商店账户。请<a href="%{support_url}" target="_blank" rel="noopener" class="underline">联系客服</a>，我们会帮您关联。
+      plus_body: 您每赚 %{amount}，此账户就增加 1 个月 TRMNL+，比如 %{example_amount} 可换 %{example_months} 个月。已开通 TRMNL+ 的会顺延。
+      plus_timing: 每次付款时我们会加上对应的月数。
+      plus_unavailable_lifetime: '不可用：您已拥有终身 TRMNL+。'
+      plus_unavailable_paid: '不可用：您已在付费订阅 TRMNL+。'
+      notes_label: 给 TRMNL 的备注
+      optional: "（可选）"
+      notes_hint: 付款时需要我们知道的事，比如「攒到 $200 再付」。
+      notes_warning: 切勿在此粘贴银行账号。
+      email_footer: 每次修改，我们都会发邮件到 %{email}。
+      saved: 收款设置已保存。
+      saved_and_emailed: 收款设置已保存，确认邮件已发送至 %{email}。
+      decline_body: 开启后我们不会向您付款，也不会为您保留这部分收益。您的创作者基金分成会分给其他作者。
   dashboard:
     index:
       title: 仪表盘
