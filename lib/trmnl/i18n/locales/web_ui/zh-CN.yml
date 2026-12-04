@@ -158,7 +158,7 @@ zh-CN:
       plus_subscription_lifetime: 您已拥有终身 TRMNL+，感谢支持！
       delete_account: 删除账户
       delete_account_button: 删除我的账户和数据
-      delete_account_confirm: 这会永久删除所有内容，并退还您的 $1。确定继续？
+      delete_account_confirm: 这会永久删除所有内容，并退还 1 美元试用费。确定继续？
       delete_account_hint: 永久删除您的账户、试用设备和全部数据，并退还 $1 试用费。
       delete_trial_device: 删除试用设备
       delete_trial_device_confirm: 这会删除您的试用设备并退还 $1，账户和其他设备不受影响。确定继续？
@@ -167,8 +167,8 @@ zh-CN:
       discord_join: 加入我们的开发者专属服务器
       github_username: GitHub 用户名
       plus_claim: 免费领取
-      plus_extend: 免费续期
-      plus_offer_html: '%{offer}或%{subscribe}'
+      plus_extend: 免费延长
+      plus_offer_html: '%{offer} 或 %{subscribe}'
       plus_subscribe: 订阅
       theme_preference: 主题偏好
       sections:
@@ -218,8 +218,8 @@ zh-CN:
       low_battery_emails_off: 所有设备均未开启。可在__设备__中某台设备的电池设置里开启。
       health_alerts: 插件健康提醒
       health_alerts_off: 所有插件均未开启。可在__插件__中某个插件的设置里开启。
-      stopped_emails: 插件停止运行邮件
-      stopped_emails_on: 所有插件和混搭均已开启。每封邮件里都有链接，可单独关闭对应插件的提醒。
+      stopped_emails: 停止刷新通知
+      stopped_emails_on: 所有插件和混搭均已开启。每封邮件都附有链接，可关闭对应项目的提醒。
       stopped_emails_off_for: 所有插件和混搭均已开启，以下除外：
       api_key_revoke_confirm: 确定撤销这个密钥？所有用到它的地方都会失效。
       api_key_generate: 生成
@@ -260,11 +260,11 @@ zh-CN:
       cache: 缓存：读取 %{read} / 写入 %{created}
       cost_by_model: 按模型统计费用
       model_locked: 您的 AI 模型由 TRMNL 指定：%{model}。
-      router_locked: 支持所有模型。您账户下的 Claude 模型由 TRMNL 通过 %{router} 调用。
+      router_locked: 支持所有模型。TRMNL 会通过 %{router} 处理您账户的 Claude 模型请求。
       credit_title: 用量额度
       credit_plus_hint: __订阅 TRMNL+__，每月可获得免费用量额度。
       byok_title: 自带密钥
-      byok_hint: 添加您自己的密钥即可选用任意模型。之后智能体使用您的密钥，不再消耗用量额度。
+      byok_hint: 添加您自己的 API 密钥，即可选择该服务支持的模型。智能体将使用您的密钥，不再消耗用量额度。
       model_hosted: 在上方添加 OpenRouter 或 Anthropic 密钥后，即可选择其他模型。
       earn_credits_title: 免费赚取最多 %{credits} 额度
       earn_credits_hint: 分享一张照片、一条评价或一段关于您 TRMNL 的视频，我们核实后为您加上额度。
@@ -278,7 +278,7 @@ zh-CN:
       leave: 退出
     sharing:
       name: 账户名称
-      name_hint: 被共享的人看到的名称，例如「家里」或「Acme 总部」。留空则使用您的名字。
+      name_hint: 您邀请的人看到的名称，例如「家里」或「Acme 总部」。留空则使用您的名字。
       save_name: 重命名
       title: 共享
       hint: 邀请他人管理您的设备、播放列表和插件。对方使用自己的 TRMNL 账号登录。
@@ -304,7 +304,7 @@ zh-CN:
       revoke: 撤销
       revoke_confirm: '%{name} 将立即失去对您账户的访问权限。确定继续？'
       revoked: 该智能体已无法访问您的账户。
-      reaches_nothing: 无可访问内容：授予它的设备和插件配置都已不存在
+      reaches_nothing: 已无可访问的资源：此前获准访问的设备和插件配置均已不存在
     capability_names:
       read: 读取
       write: 写入
@@ -338,7 +338,7 @@ zh-CN:
     destroy:
       account_deleted: 您的账户和全部数据已删除。
       account_deleted_refunded: 您的账户和全部数据已删除，$1 已退还。
-      not_eligible: 只有在自带设备（BYOD）试用期内才能自行删除账户。请联系 support@trmnl.com。
+      not_eligible: 只有账户下还有自带设备（BYOD）试用设备时，才能自行删除。请联系 support@trmnl.com。
       trial_device_deleted: 试用设备已删除。
       trial_device_deleted_refunded: 试用设备已删除，$1 已退还。
     cli_hint: 在终端里用 __TRMNL CLI__ 操作。
