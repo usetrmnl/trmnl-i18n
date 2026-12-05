@@ -1884,7 +1884,6 @@ hi:
       categories: Categories
       discover: Discover
       you_may_also_like: You may also like
-      browse_all_recipes: Browse all recipes
       build_for_other_users: Build for other users
       discover_picks: Not sure what to add? Get picks for %{device}
     search:
@@ -2191,7 +2190,6 @@ hi:
       default_name: Another Google account
     preview_updated_just_now: Updated just now.
     icon_generation:
-      summary: Draw an icon with AI
       hint: Describe the icon, or keep the description we wrote from your plugin. Free, and it replaces your current icon.
       submit: Draw icon
       generating: Drawing your icon
@@ -4650,187 +4648,6 @@ hi:
       switched: You're now managing %{name}'s account
     revoked: Your access to that account was removed
     own_account_only: Switch back to your own account first
-  user_mailer:
-    account_invitation:
-      subject: "%{name} invited you to manage their TRMNL"
-      greeting: Hey there,
-      body: "%{inviter} invited you to manage their TRMNL: its devices, playlists and plugins."
-      accept: Accept the invitation
-      expiry: This link will work for %{days} days.
-    plus_trial_ending:
-      earn_body: post a photo, write a review, or film a quick video and we'll add free months.
-      earn_link: Earn free months
-      earn_title: Earn it free
-      greeting: Hey %{name},
-      greeting_without_name: Hey,
-      subject: Your TRMNL+ trial ends in a week
-      subscribe_link: Subscribe
-      subscribe_price: "$%{monthly}/device/month, or $%{annual}/device/year (2 months free)."
-      subscribe_title: Subscribe
-      trial_ends_html: 'Heads up — your TRMNL+ trial ends on <strong>%{date}</strong>. To keep your Plus perks running, you''ve got two options:'
-    recipe_review_answered:
-      subject: trmy has reviewed %{name}
-      greeting: Hi,
-      ready: trmy, our internal review agent, finished checking %{name}.
-      read: Read its notes
-      next: When you're happy, submit it, and a person on our team will review it.
-    author_digest:
-      subject_prefix: TRMNL author digest
-      greeting: Hi %{name} –
-      greeting_without_name: Hi there –
-      intro: Here's your week on TRMNL, %{from} – %{to}.
-      needs_a_fix: Needs a fix
-      failing:
-        one: "%{name} is failing on 1 screen, last on %{date}."
-        other: "%{name} is failing on %{count} screens, last on %{date}."
-      open_plugin: Open %{name}
-      others_failing:
-        one: 1 more screen shows errors from an upstream service or an installer who hasn't finished setup. You don't need to do anything about it.
-        other: "%{count} more screens show errors from an upstream service or an installer who hasn't finished setup. You don't need to do anything about those."
-      uninstalls: What people said when they uninstalled
-      reasons:
-        one: '1 uninstall this week: %{reasons}.'
-        other: "%{count} uninstalls this week: %{reasons}."
-      creator_fund: Close to the Creator Fund
-      qualified: "%{name} passed %{minimum} connections this week and joins the next Creator Fund payout."
-      near_miss_intro: 'Plugins earn from %{threshold} connections. A few people sharing these would get them there:'
-      near_miss_counts: "%{connections} connections · %{needed} to go"
-      share_text: Check out %{name} for TRMNL
-      post_on_x: Post on X
-      post_on_bluesky: Bluesky
-      post_on_reddit: Reddit
-      numbers: Your week in numbers
-      installs_line:
-        one: "+1 install · %{total} connections in total"
-        other: "+%{count} installs · %{total} connections in total"
-      top_growers: 'Grew most: %{list}'
-      top_layouts: Screens show your plugins mostly %{list}.
-      see_analytics: See full analytics
-      sign_off: Stay focused,
-      footer: You get this email once a week because you publish plugins on TRMNL. It skips any week with nothing new.
-      headlines:
-        qualified: "%{name} now qualifies for the Creator Fund"
-        nearest_goal:
-          one: "%{name} is 1 install from earning"
-          other: "%{name} is %{count} installs from earning"
-        failing:
-          one: "%{name} is failing on 1 screen"
-          other: "%{name} is failing on %{count} screens"
-        new_installs:
-          one: 1 new install
-          other: "%{count} new installs"
-        plugins_to_fix:
-          one: 1 plugin to fix
-          other: "%{count} plugins to fix"
-        uninstall_reasons:
-          one: 1 person said why they uninstalled
-          other: "%{count} people said why they uninstalled"
-    bank_payment_failed:
-      subject: Your bank payment to TRMNL did not go through
-      greeting: Hi %{name},
-      greeting_without_name: Hi,
-      byod_license: The bank payment for your BYOD license did not go through, so your device is back on its trial.
-      byod_trial: The $1 bank payment for your BYOD trial did not go through, so we ended the trial.
-      developer_edition: The bank payment for Developer Edition did not go through, so we turned it off on your device.
-      plus: The bank payment for TRMNL+ did not go through, so we turned it off.
-      pay_again: You can pay again with a card or another account here.
-      sign_off: cheers,
-      team: the TRMNL team
-    greeting_hey: hey %{name},
-    greeting_hey_without_name: hey,
-    greeting_name_dash: "%{name} –"
-    sign_off_staying_focused: to staying focused,
-    team_ryan: Ryan and the TRMNL team
-    booking_billing_starting:
-      body: Booking becomes a paid app on %{date} — %{days} from now. You have %{resources} on displays, which will be $%{total} per month (or 2 months free on annual).
-      days:
-        one: "%{count} day"
-        other: "%{count} days"
-      resources:
-        one: "%{count} resource"
-        other: "%{count} resources"
-      set_up_billing: Set up billing
-      subject:
-        one: Booking becomes a paid app in %{count} day
-        other: Booking becomes a paid app in %{count} days
-    byod_review_request:
-      ask: if you're up and running, would you mind sharing your experience with us?
-      subject: the TRMNL team would really appreciate your feedback
-      thanks: thanks for picking up a BYOD license. we hope your DIY device is coming along nicely.
-    byod_trial_expired:
-      body: Your TRMNL BYOD free trial has ended and your device is paused. Upgrade to a lifetime license to reactivate it, or delete your account and data (your $1 is refunded on deletion).
-      subject: Your TRMNL BYOD trial has ended
-      upgrade_or_delete: Upgrade or delete
-    byod_trial_reminder:
-      body: Your TRMNL BYOD free trial ends in about a day. Upgrade to a lifetime license to keep your device running — your $1 trial fee is credited toward the $%{price} license.
-      subject: Your TRMNL BYOD trial ends tomorrow
-      upgrade_now: Upgrade now
-    invite_to_creator_fund:
-      body_html: good news — your published %{noun} "%{name}" just passed the install threshold that qualifies it for a revenue share from the TRMNL %{link}.
-      creator_fund: Creator Fund
-      participate: if you'd like to participate, just reply to this email.
-      plugin: plugin
-      recipe: recipe
-      sign_off: thanks for building on TRMNL,
-      subject: congrats - you qualify for the TRMNL Creator Fund
-    invite_to_discord:
-      api_docs: 'Get started with all of the above in our API docs:'
-      discord: Also, click the link below to join our developer-only Discord server where you can swap code and ideas with other users.
-      subject: 'Invitation: Developer-only Discord server'
-      upgraded: Thanks for upgrading your TRMNL device to Developer edition. You just unlocked access to private plugins, third party plugins (install or create), your device's access token, and more.
-    low_battery_notification:
-      battery_settings: device battery settings
-      body: we just detected that your "%{name}" device has a low battery (%{voltage}V – %{percent}%), and should be charged soon.
-      subject: Your TRMNL (%{name}) needs to be charged
-      unsubscribe_html: to stop these emails, turn off "Low battery email notification" in your %{link}.
-    plus_earning_approved:
-      landed: Your submission checked out — %{reward} just landed on your account.
-      runs_until_html: TRMNL+ runs until <strong>%{date}</strong>.
-      stack_more_html: Stack more at %{link}.
-      subject: You earned %{reward}
-    plus_earning_rejected:
-      not_approved: We looked at your "%{title}" submission but couldn't approve it.
-      not_approved_with_reason: 'We looked at your "%{title}" submission but couldn''t approve it: %{reason}'
-      resubmit: resubmit
-      resubmit_html: 'The good news: the slot is open again, so you can %{link} with a different link any time.'
-      subject: About your TRMNL+ submission
-    referral_code_used:
-      counted: this redemption will be counted on trmnl.com/account once the order is fulfilled.
-      ordered: congrats. someone just ordered a TRMNL with your referral code, %{code}.
-      subject: cha-ching! your TRMNL referral code was used
-    send_content:
-      subject: "%{company_name} content you just requested (%{name})"
-    send_friendly_id:
-      device_id_html: here's your %{license_type} Device ID:<br>%{friendly_id}
-      get_started_html: get started at %{link}
-      greeting: hey there,
-      license_types:
-        byod: byod
-        native: native
-        virtual: virtual
-      subject: Your TRMNL device ID
-    health_alert:
-      error_message_label: 'error message:'
-      google_photos_body: your TRMNL lost access to your Google Photos selection — this usually means the photo selection expired. your account is still connected; you just need to pick your photos again.
-      greeting: hey %{name},
-      manage_alerts: manage these alerts in your %{noun} settings.
-      mashup: mashup
-      open_settings: open %{noun} settings
-      plugin: plugin
-      reselect_photos: reselect your photos
-      sign_off: "—Ryan and the TRMNL team"
-      states:
-        degraded: degraded
-        erroring: erroring
-      subject: your TRMNL %{noun} "%{name}" is %{state}
-      subject_google_photos: 'action needed: reselect your TRMNL photos'
-      transitioned_html: your %{noun} "<strong>%{name}</strong>" just transitioned to <strong>%{state}</strong>.
-    recipe_review_failed:
-      subject: trmy couldn't review %{name}
-      greeting: Hi,
-      failed: trmy, our internal review agent, couldn't review %{name}.
-      read: Open your review
-      next: You can still submit it when you're ready, and a person on our team will look at it.
   pages:
     flash_firmware:
       linux_warning: Flashing from Linux often fails because Chrome can't open the serial port. Add your user to the dialout group (sudo usermod -aG dialout $USER), log out and back in, then retry. If that doesn't help, use Chrome or Edge on a Mac or Windows PC.
@@ -7393,7 +7210,6 @@ hi:
       health_notification_enabled: health alerts for %{name}
       digest_enabled: Local Art monthly digests
       offer_emails_enabled: special offers
-    footer_link: Unsubscribe from these emails
     show:
       title: Unsubscribe
       confirm: Stop sending %{emails}?
@@ -7491,35 +7307,6 @@ hi:
       heading: Thank you!
       body: We review every piece by hand and will email you when we have looked at yours.
       another: Submit another piece
-  artist_mailer:
-    greeting: Hi %{name},
-    approved:
-      subject: "%{title} is now in TRMNL Local Art"
-      body: Your work "%{title}" is approved. It now rotates on TRMNL screens set to %{region}, with your name beside it.
-      digest_note: On the first of each month we will email you how often it was shown.
-    rejected:
-      subject: About your Local Art submission "%{title}"
-      body: 'Thank you for sending "%{title}". We cannot add it to the gallery. The reason:'
-      resubmit: You are welcome to submit again.
-    monthly_digest:
-      subject: Your TRMNL Local Art numbers for %{month}
-      intro: Here is how your art did on TRMNL screens in %{month}.
-      headline: Your art was shown %{shows} on %{devices} in %{countries}.
-      show_count:
-        one: "%{number} time"
-        other: "%{number} times"
-      device_count:
-        one: "%{number} device"
-        other: "%{number} devices"
-      country_count:
-        one: "%{number} country"
-        other: "%{number} countries"
-      piece: Piece
-      shows: Shows
-      devices: Devices
-      countries: Countries
-      scans: QR scans
-      submit_more: Have new work? Submit it here.
   blog_posts:
     youtube_embed:
       title: YouTube video
@@ -7905,13 +7692,6 @@ hi:
       write_settings:
         active: Updating settings
         past: Updated settings
-  devise:
-    mailer:
-      reset_password_instructions:
-        greeting: Hello %{name}!
-        ignore: If you didn't request this, just ignore this email.
-        requested: Someone requested a link to change your password. You can do this through the link below.
-        unchanged: Your password won't change until you access the link above and create a new one.
   case_studies:
     read_case_study: Read Case Study
     back_to_all: Back to all case studies
@@ -8040,7 +7820,6 @@ hi:
   order_trackers:
     result:
       not_found: This is not an X order, or something went wrong. Please try again.
-      queue_position_html: 'You are #%{position} in a queue of %{total} orders. See the latest updates in real time %{link}.'
       shipped: Your order has been shipped! Check your email for tracking details.
       updates_link: here
     status:
@@ -8498,254 +8277,6 @@ hi:
       success: Deleted the saved playlist %{name}.
   advanced_section:
     title: Advanced
-  signage:
-    playlist:
-      label: Example screens
-      tabs: Screens in the playlist
-      pause: Pause the screens
-      play: Play the screens
-    pricing_calculator:
-      title: How many TVs?
-      fewer: One TV fewer
-      more: One TV more
-      monthly: Monthly
-      yearly: Yearly
-      per_month: per month
-      per_year: per year
-      unit_month: "%{price} per TV per month"
-      months_free:
-        one: 1 month free
-        other: "%{count} months free"
-      saving: You save %{amount} a year
-    show:
-      meta_title: Digital signage for any TV | TRMNL
-      og_description: Show menus, offers, class schedules and sales numbers on the TVs you already have. $%{price} per TV per month, free for %{days} days.
-      eyebrow: Digital signage for any TV
-      title_html: Turn any TV into a <em>digital sign</em>.
-      subtitle: Show menus, offers, class schedules and sales numbers on the TVs you already have. Change a screen from your phone, and every TV updates by itself.
-      start_free: Start free for %{days} days
-      add_tv: Add a TV
-      see_pricing: See pricing
-      price_line: "$%{price} per TV per month after the trial. No card needed to start."
-      platforms:
-        google_tv: Google TV
-        android_tv: Android TV
-        sticks: Streaming sticks
-      screens:
-        menu:
-          label: Café menu
-          alt: A café menu board with coffee and bakery prices and a special of the day
-        retail:
-          label: Store offer
-          alt: A store screen with a weekend sale, new products and a QR code to the online shop
-        schedule:
-          label: Class schedule
-          alt: A gym screen with the classes of the day
-        clinic:
-          alt: A pharmacy waiting room screen with flu shots, opening hours and services
-        lobby:
-          label: Office lobby
-          alt: An office lobby screen with a welcome message, the weather and the events of the day
-        dashboard:
-          alt: A sales dashboard with the revenue, the orders and the top products of the week
-        pairing:
-          alt: The TRMNL app on a TV, with a QR code and an 8-character code
-      why:
-        eyebrow: Why TRMNL
-        title: The TV is already on the wall.
-        player: Many digital signage tools need a media player, more cables and a contract. TRMNL needs one app on the TV and the phone in your pocket.
-        rest: You make the screens, connect your tools and choose the times. Each TV then shows the right screen at the right time.
-        metrics:
-          price: Per TV, per month
-          trial: Days free, no card
-          plugins: Plugins included
-          hardware: Hardware from TRMNL
-      use_cases_eyebrow: Use cases
-      use_cases_title: What will your TVs show?
-      use_cases_description: Each TV plays its own playlist. Here are six places to start.
-      works_with: Works with
-      plugins:
-        image_link: Image link
-        weather: Weather
-        rss: RSS feeds
-      use_cases:
-        restaurants:
-          tab: Restaurants and cafés
-          title: Menu boards that change with the time of day.
-          body: Show breakfast until 11 AM and lunch after. Change a price once, and every TV in the shop shows it.
-          specials:
-            title: Daily specials
-            text: Add the special of the day from your phone.
-          hours:
-            title: Menus by the hour
-            text: Give each menu its own days and hours.
-          seasons:
-            title: Seasonal menus
-            text: Set start and end dates, or repeat a menu every year.
-        retail:
-          tab: Retail stores
-          title: This week's offer, on every TV in the store.
-          body: Show sales, new products and a QR code to your online shop. Plan the next offer today, and it starts on the day you choose.
-          dates:
-            title: Start and end dates
-            text: The TV removes an offer on its end date.
-          brand:
-            title: Your brand
-            text: Use your own designs from Canva or Figma.
-          qr:
-            title: QR codes
-            text: Send shoppers to your online shop.
-        fitness:
-          tab: Gyms and studios
-          title: Today's classes, from your calendar.
-          body: Connect Google Calendar, Outlook or an iCal feed. When you change a class in the calendar, the TV shows the change.
-          calendars:
-            title: Your calendar
-            text: Google Calendar, Outlook, Apple Calendar and iCal.
-          after_hours:
-            title: After hours
-            text: Show your opening hours after the last class.
-          rooms:
-            title: Many rooms
-            text: Give each studio its own TV and its own calendar.
-        clinics:
-          tab: Clinics and waiting rooms
-          title: A calm screen for the waiting room.
-          body: Show your hours, your services and health notices. Add a notice from your phone, and the TV shows it a few minutes later.
-          holidays:
-            title: Holiday hours
-            text: Show a notice on one day only.
-          quiet:
-            title: No sound, no ads
-            text: The screen shows your content and nothing else.
-          locations:
-            title: Many locations
-            text: Manage the TVs of every location from one account.
-        offices:
-          tab: Offices and lobbies
-          title: Welcome guests, and share the plan for the day.
-          body: Show a welcome message, the local weather and the events of the day from your team calendar.
-          events:
-            title: Events of the day
-            text: From Google Calendar or Outlook.
-          weather:
-            title: Local weather
-            text: New data through the day.
-          visitors:
-            title: Visitor notes
-            text: Wi-Fi, parking and where to sign in.
-        dashboards:
-          tab: Team dashboards
-          title: Put the numbers your team watches on the wall.
-          body: Show sales, orders and goals from the tools you already use. The numbers change through the day, and nobody needs to touch the TV.
-          sales:
-            title: Sales and orders
-            text: From Shopify, Square and Etsy.
-          pipeline:
-            title: Pipeline
-            text: From HubSpot and Salesforce.
-          own_data:
-            title: Your own data
-            text: Send it with a webhook, or let TRMNL get it from your API.
-      how_eyebrow: How it works
-      how_title: On the screen in minutes. No passwords on the TV.
-      how_description: Pairing works like the YouTube app on a TV. You never type a password with a TV remote.
-      steps:
-        install:
-          title: Install TRMNL on your TV
-          description: Get the free app from the Google Play Store on your Google TV, Android TV or streaming stick.
-          link: Open Google Play
-        scan:
-          title: Scan the code on the screen
-          description: Scan the QR code with your phone, or type the 8-character code at %{url}.
-        choose:
-          title: Choose what it shows
-          description: Your TV starts with a sample menu. Add your own designs and plugins from your phone or laptop.
-      trial_starts: Your %{days}-day free trial starts when you add your first TV.
-      have_account: Already use TRMNL?
-      add_tv_link: Add a TV
-      content_eyebrow: Content
-      content_title: Three ways to fill a screen.
-      content_description: Use the tools you already know. TRMNL shows your content in full color, at 1080p.
-      content:
-        designs:
-          title: Your designs
-          description: Make a menu or a poster in Canva or Figma, and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link.
-        plugins:
-          title: "%{plugins}+ plugins"
-          description: Show calendars, the weather, sales numbers and more. Each plugin gets new data by itself.
-          link: See all plugins
-        code:
-          title: Your own HTML
-          description: Build a private plugin with HTML and Liquid. Send it data with a webhook, or let TRMNL get it from your API.
-          link: Read the plugin guide
-      features_eyebrow: Built for business
-      features_title: Set it up once. It keeps working.
-      features_description: A TV needs no attention after setup. You make every change from the dashboard.
-      features:
-        schedule:
-          title: Schedules
-          description: Show each screen on the days and at the hours you choose.
-        dates:
-          title: Start and end dates
-          description: Run a holiday menu in December, and repeat it every year.
-        offline:
-          title: Works offline
-          description: The TV keeps its playlist. If the Wi-Fi goes down, the screen does not go blank.
-        sync:
-          title: Updates by itself
-          description: The TV checks for changes every %{minutes} minutes. Nobody needs to touch the remote.
-        color:
-          title: Full HD, full color
-          description: TRMNL makes each screen at 1920 × 1080 pixels, in full color.
-        fleet:
-          title: Every TV in one account
-          description: Give each TV its own name and playlist, or show the same screens on many TVs.
-      pricing_eyebrow: Pricing
-      pricing_title: "$%{price} per TV, per month."
-      pricing_description: Try it free for %{days} days. Add as many TVs as you need, and pay only for the TVs you use.
-      pricing_hardware: Use the TV you already have. If it is not a smart TV, a streaming stick with Google TV is enough.
-      included:
-        trial: "%{days} days free. No card needed to start."
-        everything: Every plugin, on every TV.
-        change: Add or remove a TV at any time. We adjust the next bill.
-        cancel: Cancel at any time from your account.
-      many_tvs: More than %{tvs} TVs?
-      talk_to_us: Talk to us
-      faq:
-        devices:
-          question: Which TVs does TRMNL work with?
-          answer: TRMNL works with Google TV and Android TV, on smart TVs and on streaming sticks. If your TV has the Google Play Store, it works.
-        hardware:
-          question: Do I need to buy hardware from TRMNL?
-          answer: No. Use the TV you already have. If it is not a smart TV, connect a streaming stick with Google TV to an HDMI port.
-        trial:
-          question: How does the free trial work?
-          answer: Your %{trial_days}-day trial starts when you add your first TV, and you do not need a card. When the trial ends, subscribe to keep your content on the screen.
-        content:
-          question: How do I make the screens?
-          answer: Design a screen in Canva or Figma and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link. You can also use one of our %{plugins}+ plugins, or write your own in HTML.
-        schedule:
-          question: Can a TV show different content at different times?
-          answer: Yes. Each playlist item can have its own days, hours and dates. For example, show a breakfast menu until 11 AM and a lunch menu after.
-        updates:
-          question: How fast does a change get to the TV?
-          answer: The TV checks for changes every %{minutes} minutes. A new TV shows its first screen a few seconds after you add it.
-        offline:
-          question: What happens when the Wi-Fi goes down?
-          answer: The TV keeps the last playlist it downloaded and continues to show it. When the Wi-Fi comes back, the TV gets your latest changes.
-        many_tvs:
-          question: Can many TVs show the same content?
-          answer: Yes. Add the same plugin to the playlist of each TV. When you change it, every TV shows the change.
-        cancel:
-          question: What happens if I cancel?
-          answer: Your TVs keep working until the end of the period you paid for. After that, they show a notice until you subscribe again. Your playlists stay in your account.
-        plus:
-          question: Do I need TRMNL+?
-          answer: No. The TV subscription includes everything a TV needs. It costs $%{price} per TV per month, or $%{annual_price} per TV per year, after a %{trial_days}-day free trial.
-      try_title: Your first screen is a few minutes away.
-      try_description: Start free for %{days} days. You only need a TV and a phone.
-      booking_link: Need screens next to meeting rooms? See TRMNL Booking.
   tv_pairings:
     sample_menu_name: Sample menu
     show:
