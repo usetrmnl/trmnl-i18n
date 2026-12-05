@@ -204,6 +204,11 @@ raw:
         emails:
           title: account.index.sections.emails.title
           hint: account.index.sections.emails.hint
+        payouts:
+          title: account.index.sections.payouts.title
+          hint: account.index.sections.payouts.hint
+          not_set: account.index.sections.payouts.not_set
+          needs_update: account.index.sections.payouts.needs_update
       author_digest: account.index.author_digest
       author_digest_hint: account.index.author_digest_hint
       community_emails: account.index.community_emails
@@ -339,6 +344,39 @@ raw:
       success: account.revoke_api_key.success
     stripe_callback:
       success: account.stripe_callback.success
+    payouts:
+      intro: account.payouts.intro
+      method_label: account.payouts.method_label
+      methods:
+        paypal: account.payouts.methods.paypal
+        venmo: account.payouts.methods.venmo
+        store_credit: account.payouts.methods.store_credit
+        plus: account.payouts.methods.plus
+      wire_title: account.payouts.wire_title
+      wire_set_by: account.payouts.wire_set_by
+      wire_body: account.payouts.wire_body
+      paypal_email: account.payouts.paypal_email
+      paypal_email_help: account.payouts.paypal_email_help
+      paypal_username_notice: account.payouts.paypal_username_notice
+      venmo_username: account.payouts.venmo_username
+      venmo_help: account.payouts.venmo_help
+      store_credit_body: account.payouts.store_credit_body
+      shop_account: account.payouts.shop_account
+      shop_account_connected: account.payouts.shop_account_connected
+      wrong_account: account.payouts.wrong_account
+      contact_support: account.payouts.contact_support
+      shop_account_not_found_html: account.payouts.shop_account_not_found_html
+      plus_body: account.payouts.plus_body
+      plus_timing: account.payouts.plus_timing
+      plus_unavailable_lifetime: account.payouts.plus_unavailable_lifetime
+      plus_unavailable_paid: account.payouts.plus_unavailable_paid
+      notes_label: account.payouts.notes_label
+      optional: account.payouts.optional
+      notes_hint: account.payouts.notes_hint
+      notes_warning: account.payouts.notes_warning
+      email_footer: account.payouts.email_footer
+      saved: account.payouts.saved
+      saved_and_emailed: account.payouts.saved_and_emailed
   dashboard:
     index:
       title: dashboard.index.title
@@ -1528,6 +1566,7 @@ raw:
       history: markups.visual_editor.history
       history_and_logs: markups.visual_editor.history_and_logs
       resize_code_and_history: markups.visual_editor.resize_code_and_history
+      never_run: markups.visual_editor.never_run
     ai_assistant_inline:
       model_locked: markups.ai_assistant_inline.model_locked
       composition_prefill: markups.ai_assistant_inline.composition_prefill
@@ -1869,6 +1908,9 @@ raw:
       switch_date_label: playlist_items.saved_playlists.switch_date_label
       switch_until_label: playlist_items.saved_playlists.switch_until_label
       switch_yearly_hint: playlist_items.saved_playlists.switch_yearly_hint
+    restore:
+      expired: playlist_items.restore.expired
+      success: playlist_items.restore.success
   plugins:
     index:
       title: plugins.index.title
@@ -2196,6 +2238,7 @@ raw:
       submit: plugin_settings.icon_generation.submit
       generating: plugin_settings.icon_generation.generating
       failed: plugin_settings.icon_generation.failed
+      open: plugin_settings.icon_generation.open
     remixes:
       name: plugin_settings.remixes.name
       create:
@@ -2445,6 +2488,9 @@ raw:
     wall_shares:
       create:
         not_landscape: plugin_settings.wall_shares.create.not_landscape
+    icon_upload:
+      open: plugin_settings.icon_upload.open
+      empty: plugin_settings.icon_upload.empty
   recipes:
     index:
       newest_to_oldest: recipes.index.newest_to_oldest
@@ -6759,6 +6805,7 @@ raw:
         data_not_refetched: timelines.activity.render_reasons.data_not_refetched
         mirrors_master: timelines.activity.render_reasons.mirrors_master
         fetch_timeout: timelines.activity.render_reasons.fetch_timeout
+        markup_reads_clock: timelines.activity.render_reasons.markup_reads_clock
       serve_statuses:
         served: timelines.activity.serve_statuses.served
         alias: timelines.activity.serve_statuses.alias
@@ -7269,6 +7316,7 @@ raw:
       show_again: analytics.health.show_again
       show_more: analytics.health.show_more
       title: analytics.health.title
+      no_instances: analytics.health.no_instances
     hidden_errors:
       create:
         success: analytics.hidden_errors.create.success
@@ -7308,6 +7356,8 @@ raw:
       reset_errors: analytics.plugin_entry.reset_errors
       sizes_hint: analytics.plugin_entry.sizes_hint
       sizes_html: analytics.plugin_entry.sizes_html
+      never_run: analytics.plugin_entry.never_run
+      no_new_data: analytics.plugin_entry.no_new_data
     plugin_installs:
       all_plugins: analytics.plugin_installs.all_plugins
       title: analytics.plugin_installs.title
@@ -7721,6 +7771,7 @@ raw:
       queue_position_html: order_trackers.result.queue_position_html
       shipped: order_trackers.result.shipped
       updates_link: order_trackers.result.updates_link
+      same_device_queue_position_html: order_trackers.result.same_device_queue_position_html
     status:
       checking: order_trackers.status.checking
   quotes:
@@ -8172,6 +8223,8 @@ raw:
       updated: saved_playlists.create.updated
     restore:
       started: saved_playlists.restore.started
+      success: saved_playlists.restore.success
+      running: saved_playlists.restore.running
     destroy:
       success: saved_playlists.destroy.success
   advanced_section:
@@ -8472,3 +8525,20 @@ raw:
     create:
       pick_days: saved_playlist_switches.create.pick_days
       pick_dates: saved_playlist_switches.create.pick_dates
+  activemodel:
+    errors:
+      models:
+        payout_method_form:
+          shop_account_not_found: activemodel.errors.models.payout_method_form.shop_account_not_found
+          shop_unreachable: activemodel.errors.models.payout_method_form.shop_unreachable
+          attributes:
+            payout_choice:
+              blank: activemodel.errors.models.payout_method_form.attributes.payout_choice.blank
+              plus_unavailable: activemodel.errors.models.payout_method_form.attributes.payout_choice.plus_unavailable
+            paypal_email:
+              invalid: activemodel.errors.models.payout_method_form.attributes.paypal_email.invalid
+            venmo_username:
+              invalid: activemodel.errors.models.payout_method_form.attributes.venmo_username.invalid
+            payout_notes:
+              too_long: activemodel.errors.models.payout_method_form.attributes.payout_notes.too_long
+  undo: undo
