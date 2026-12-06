@@ -433,14 +433,14 @@ zh-HK:
       no_content: 沒有內容
       parse_error_message: 訊息：%{message}
       parse_error_title: 解析 RSS 內容時出錯
-      response_code: 回應代碼：%{code}
-      title: RSS 訂閱源
+      response_code: HTTP 狀態碼：%{code}
+      title: RSS 頻道
     statuspage:
       invalid_url: 網址無效
       unreachable: 無法連線
-      last_incident: 最近事故：%{time}
+      last_incident: 最近一次服務異常：%{time}
       scheduled: 預定維護：%{date}
-      title: 狀態頁面
+      title: 服務狀態頁
     todoist:
       groups:
         no_date: No date
@@ -542,10 +542,10 @@ zh-HK:
     etsy:
       average_order_value_short: 平均訂單金額
       data_unavailable: 未能取得 Etsy 數據
-      fulfilled_orders: 已發貨訂單
+      fulfilled_orders: 已完成訂單
       pending_orders: 待處理訂單
       periods:
-        comparison: 對比期
+        comparison: 比較期
         current: 本期
       total_sales: 總銷售額
     fera:
@@ -560,8 +560,8 @@ zh-HK:
       average_per_day: 每日平均
       contributions: 貢獻
       contributions_last_year: 過去一年的貢獻
-      current_streak: 目前連續日數
-      longest_streak: 最長連續日數
+      current_streak: 目前連續貢獻日數
+      longest_streak: 最長連續貢獻日數
       most_in_a_day: 單日最多
       board:
         per_day: / 日
@@ -569,10 +569,10 @@ zh-HK:
     github_commits:
       title: 最近提交
     github_contributor_summary:
-      commits_last_week: 上週提交
+      commits_last_week: 上週提交次數
       last_week: 上週
       lifetime: 累計
-      lifetime_commits: 累計提交
+      lifetime_commits: 累計提交次數
       title: 貢獻者概覽
       user: 用戶
     google_photos:
@@ -589,10 +589,10 @@ zh-HK:
       sales_count: Sales Count
       sales_value: Sales Value
     hacker_news:
-      by: 作者：%{author}
+      by: 發佈者：%{author}
       votes:
-        one: '%{score} 票'
-        other: '%{score} 票'
+        one: '%{score} 分'
+        other: '%{score} 分'
     home_assistant_screenshot:
       no_image: 沒有圖片
       upload_screenshot: 請從 Home Assistant 上載一張截圖。
@@ -690,7 +690,7 @@ zh-HK:
       only_posts_available:
         one: 此時段內只有 %{count} 篇貼文
         other: 此時段內只有 %{count} 篇貼文
-      sorted_posts: '%{sort} 貼文'
+      sorted_posts: 貼文（%{sort}）
       via_author: 來自 u/%{author}
       votes:
         one: '%{votes} 票'
@@ -699,12 +699,12 @@ zh-HK:
       via_user: via %{user}
     shopify:
       aov: 平均訂單金額
-      comparison: 對比期
+      comparison: 比較期
       current: 本期
-      fulfilled_orders: 已發貨訂單
+      fulfilled_orders: 已履行訂單
       pending_orders: 待處理訂單
       total_sales: 總銷售額
-      versus: （對比 %{amount}）
+      versus: （上期 %{amount}）
     shopping_list:
       title: Shopping List
     square_pos:
