@@ -430,17 +430,17 @@ zh-HK:
       image: 圖片
       image_placeholder: 圖片預留位置
     rss_feed:
-      no_content: No Content
-      parse_error_message: 'Message: %{message}'
-      parse_error_title: Error while parsing RSS content
-      response_code: 'Response Code: %{code}'
-      title: RSS Feed
+      no_content: 沒有內容
+      parse_error_message: 訊息：%{message}
+      parse_error_title: 解析 RSS 內容時出錯
+      response_code: 回應代碼：%{code}
+      title: RSS 訂閱源
     statuspage:
-      invalid_url: Invalid URL
-      unreachable: Could not be reached
-      last_incident: 'Last Incident: %{time}'
-      scheduled: 'Scheduled: %{date}'
-      title: Status Pages
+      invalid_url: 網址無效
+      unreachable: 無法連線
+      last_incident: 最近事故：%{time}
+      scheduled: 預定維護：%{date}
+      title: 狀態頁面
     todoist:
       groups:
         no_date: No date
@@ -540,14 +540,14 @@ zh-HK:
       change_90_days: 90 day change
       title: Ethereum Wallet
     etsy:
-      average_order_value_short: AOV
-      data_unavailable: Etsy data unavailable
-      fulfilled_orders: Fulfilled Orders
-      pending_orders: Pending Orders
+      average_order_value_short: 平均訂單金額
+      data_unavailable: 未能取得 Etsy 數據
+      fulfilled_orders: 已發貨訂單
+      pending_orders: 待處理訂單
       periods:
-        comparison: Comparison
-        current: Current
-      total_sales: Total Sales
+        comparison: 對比期
+        current: 本期
+      total_sales: 總銷售額
     fera:
       average_rating: Avg. Rating
       products: Products
@@ -557,24 +557,24 @@ zh-HK:
       no_articles: No articles yet
       waiting_for_feed: Waiting for Gaffa to process your news feed...
     github_commit_graph:
-      average_per_day: Average per day
-      contributions: Contributions
-      contributions_last_year: Contributions in last year
-      current_streak: Current streak
-      longest_streak: Longest streak
-      most_in_a_day: Most in a day
+      average_per_day: 每日平均
+      contributions: 貢獻
+      contributions_last_year: 過去一年的貢獻
+      current_streak: 目前連續日數
+      longest_streak: 最長連續日數
+      most_in_a_day: 單日最多
       board:
-        per_day: "/ day"
-        per_year: "/ year"
+        per_day: / 日
+        per_year: / 年
     github_commits:
-      title: Recent Commits
+      title: 最近提交
     github_contributor_summary:
-      commits_last_week: Commits Last Week
-      last_week: Last Week
-      lifetime: Lifetime
-      lifetime_commits: Lifetime Commits
-      title: Contributors Summary
-      user: User
+      commits_last_week: 上週提交
+      last_week: 上週
+      lifetime: 累計
+      lifetime_commits: 累計提交
+      title: 貢獻者概覽
+      user: 用戶
     google_photos:
       expired:
         message: Google access expired. Reselect your photos in plugin settings.
@@ -589,10 +589,10 @@ zh-HK:
       sales_count: Sales Count
       sales_value: Sales Value
     hacker_news:
-      by: by %{author}
+      by: 作者：%{author}
       votes:
-        one: "%{score} vote"
-        other: "%{score} votes"
+        one: '%{score} 票'
+        other: '%{score} 票'
     home_assistant_screenshot:
       no_image: 沒有圖片
       upload_screenshot: 請從 Home Assistant 上載一張截圖。
@@ -688,23 +688,23 @@ zh-HK:
       by_author: by %{author}
     reddit:
       only_posts_available:
-        one: Only %{count} post available for this time period
-        other: Only %{count} posts available for this time period
-      sorted_posts: "%{sort} posts"
-      via_author: via u/%{author}
+        one: 此時段內只有 %{count} 篇貼文
+        other: 此時段內只有 %{count} 篇貼文
+      sorted_posts: '%{sort} 貼文'
+      via_author: 來自 u/%{author}
       votes:
-        one: "%{votes} vote"
-        other: "%{votes} votes"
+        one: '%{votes} 票'
+        other: '%{votes} 票'
     salesforce:
       via_user: via %{user}
     shopify:
-      aov: AOV
-      comparison: Comparison
-      current: Current
-      fulfilled_orders: Fulfilled Orders
-      pending_orders: Pending Orders
-      total_sales: Total Sales
-      versus: "(vs %{amount})"
+      aov: 平均訂單金額
+      comparison: 對比期
+      current: 本期
+      fulfilled_orders: 已發貨訂單
+      pending_orders: 待處理訂單
+      total_sales: 總銷售額
+      versus: （對比 %{amount}）
     shopping_list:
       title: Shopping List
     square_pos:
