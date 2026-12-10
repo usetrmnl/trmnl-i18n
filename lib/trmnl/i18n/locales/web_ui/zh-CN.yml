@@ -158,7 +158,7 @@ zh-CN:
       plus_subscription_lifetime: 您已拥有终身 TRMNL+，感谢支持！
       delete_account: 删除账户
       delete_account_button: 删除我的账户和数据
-      delete_account_confirm: 这会永久删除所有内容，并退还 1 美元试用费。确定继续？
+      delete_account_confirm: 这会永久删除所有内容，并退还 $1 试用费。确定继续？
       delete_account_hint: 永久删除您的账户、试用设备和全部数据，并退还 $1 试用费。
       delete_trial_device: 删除试用设备
       delete_trial_device_confirm: 这会删除您的试用设备并退还 $1，账户和其他设备不受影响。确定继续？
@@ -218,7 +218,7 @@ zh-CN:
       low_battery_emails_off: 所有设备均未开启。可在__设备__中某台设备的电池设置里开启。
       health_alerts: 插件健康提醒
       health_alerts_off: 所有插件均未开启。可在__插件__中某个插件的设置里开启。
-      stopped_emails: 停止刷新通知
+      stopped_emails: 插件停止刷新邮件
       stopped_emails_on: 所有插件和混搭均已开启。每封邮件都附有链接，可关闭对应项目的提醒。
       stopped_emails_off_for: 所有插件和混搭均已开启，以下除外：
       api_key_revoke_confirm: 确定撤销这个密钥？所有用到它的地方都会失效。
@@ -232,7 +232,7 @@ zh-CN:
       generated: API 密钥生成成功
     ai_agent_settings:
       title: AI 智能体
-      tagline: 配置您的 AI 智能体。它为 Claude Sonnet 5.5 打造，其他模型也能用得不错。
+      tagline: 配置您的 AI 智能体。它为 Claude Sonnet 5.5 打造，其他模型同样好用。
       model: 模型
       model_group_claude: Claude（需 Anthropic 或 OpenRouter 密钥）
       model_group_other: 其他模型（需 OpenRouter 密钥）
@@ -264,7 +264,7 @@ zh-CN:
       credit_title: 用量额度
       credit_plus_hint: __订阅 TRMNL+__，每月可获得免费用量额度。
       byok_title: 自带密钥
-      byok_hint: 添加您自己的 API 密钥，即可选择该服务支持的模型。智能体将使用您的密钥，不再消耗用量额度。
+      byok_hint: 添加您自己的密钥后即可任选模型。智能体将使用您的密钥，不再消耗用量额度。
       model_hosted: 在上方添加 OpenRouter 或 Anthropic 密钥后，即可选择其他模型。
       earn_credits_title: 免费赚取最多 %{credits} 额度
       earn_credits_hint: 分享一张照片、一条评价或一段关于您 TRMNL 的视频，我们核实后为您加上额度。
@@ -338,7 +338,7 @@ zh-CN:
     destroy:
       account_deleted: 您的账户和全部数据已删除。
       account_deleted_refunded: 您的账户和全部数据已删除，$1 已退还。
-      not_eligible: 只有账户下还有自带设备（BYOD）试用设备时，才能自行删除。请联系 support@trmnl.com。
+      not_eligible: 只有在自带设备（BYOD）试用期间才能自行删除账户。请联系 support@trmnl.com。
       trial_device_deleted: 试用设备已删除。
       trial_device_deleted_refunded: 试用设备已删除，$1 已退还。
     cli_hint: 在终端里用 __TRMNL CLI__ 操作。
