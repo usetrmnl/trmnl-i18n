@@ -740,6 +740,9 @@ raw:
       due: renders.todolist.due
       no_tasks: renders.todolist.no_tasks
       tasks: renders.todolist.tasks
+      days_overdue:
+        one: renders.todolist.days_overdue.one
+        other: renders.todolist.days_overdue.other
     upcoming_movies:
       release_date: renders.upcoming_movies.release_date
       title: renders.upcoming_movies.title
@@ -841,6 +844,8 @@ raw:
         impressions: renders.google_search_console.metrics.impressions
         ctr: renders.google_search_console.metrics.ctr
         position: renders.google_search_console.metrics.position
+        change: renders.google_search_console.metrics.change
       columns:
         query: renders.google_search_console.columns.query
         page: renders.google_search_console.columns.page
+      no_rows: renders.google_search_console.no_rows

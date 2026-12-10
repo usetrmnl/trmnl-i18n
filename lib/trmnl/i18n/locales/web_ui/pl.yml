@@ -226,6 +226,11 @@ pl:
         emails:
           title: Wiadomości e-mail
           hint: Wybierz, które opcjonalne wiadomości e-mail chcesz otrzymywać od TRMNL
+        payouts:
+          title: Payouts
+          hint: How we pay your Creator Fund and referral earnings
+          not_set: Not set
+          needs_update: Needs update
       author_digest: Tygodniowe podsumowanie dla twórców
       author_digest_hint: Cotygodniowa wiadomość o opublikowanych przez Ciebie pluginach, wysyłana tylko wtedy, gdy pojawi się coś nowego.
       community_emails: Wiadomości od społeczności
@@ -286,6 +291,8 @@ pl:
       earn_credits_title: Zdobądź bezpłatnie nawet %{credits} kredytów
       earn_credits_hint: Udostępnij zdjęcie, recenzję lub film przedstawiający Twój TRMNL. Sprawdzimy materiał i przyznamy kredyty.
       earn_credits_link: Sposoby zdobywania kredytów
+      show_ai_features: Show AI features
+      show_ai_features_hint: Turn this off to hide trmy and the code agent everywhere in TRMNL.
     shared_accounts:
       title: Konta udostępnione Tobie
       hint: Wybierz konto, aby zarządzać jego urządzeniami, playlistami i pluginami, albo je opuść.
@@ -361,6 +368,41 @@ pl:
       success: Klucz API został unieważniony
     stripe_callback:
       success: Pomyślnie zaktualizowano subskrypcję
+    payouts:
+      intro: How we pay your Creator Fund and Refer and Earn earnings. We pay early each month for the month before, with what is saved here.
+      method_label: Payout method
+      methods:
+        paypal: PayPal
+        venmo: Venmo
+        store_credit: Store credit
+        plus: TRMNL+
+        decline: Decline earnings
+      wire_title: 'Current method: Wire transfer'
+      wire_set_by: Set up by TRMNL
+      wire_body: We keep paying you by wire. To switch, pick a method below and save. Only TRMNL can set up a wire.
+      paypal_email: PayPal email
+      paypal_email_help: The email you sign in to PayPal with. It can differ from your TRMNL email.
+      paypal_username_notice: PayPal payouts now need the email address of your PayPal account. Until you change this, we keep paying your @username by hand.
+      venmo_username: Venmo username
+      venmo_help: Venmo works with US accounts only.
+      store_credit_body: We add %{multiplier}× your earnings as credit in the TRMNL shop. Spend it on anything there. It never expires.
+      shop_account: 'Shop account: %{email}'
+      shop_account_connected: 'Shop account: connected.'
+      wrong_account: Wrong account?
+      contact_support: Contact support
+      shop_account_not_found_html: We can't find a TRMNL shop account for %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Contact support</a> and we'll connect it.
+      plus_body: Each %{amount} you earn adds 1 month of TRMNL+ to this account, so %{example_amount} adds %{example_months} months. If TRMNL+ is already on, we extend it.
+      plus_timing: We add the months when we send each payout.
+      plus_unavailable_lifetime: 'Not available: you have lifetime TRMNL+.'
+      plus_unavailable_paid: 'Not available: you already pay for TRMNL+.'
+      notes_label: Notes for TRMNL
+      optional: "(optional)"
+      notes_hint: Anything we should know when we pay you, like “hold until I reach $200”.
+      notes_warning: Never paste bank account numbers here.
+      email_footer: We email %{email} each time this changes.
+      saved: Payouts saved.
+      saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
+      decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
   dashboard:
     index:
       title: Pulpit
@@ -673,6 +715,9 @@ pl:
       battery_full_capacity:
         one: "%{count} battery, %{mah} mAh in total"
         other: "%{count} batteries, %{mah} mAh in total"
+      guest_mode_missing_from_saved_playlists:
+        one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
+        other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
     discover_persona:
       label: Persona i Odkrywaj
       disabled_hint: Wyłączone dla urządzeń TRMNL będących kopiami lustrzanymi. Zamiast tego zarządzaj rekomendacjami na urządzeniu nadrzędnym.
@@ -691,6 +736,9 @@ pl:
       copy_playlist_from_device: Źródło
       copy_playlist_to_device_label: Cel
       copy_playlist_non_destructive: Żadne istniejące elementy playlisty nie zostaną usunięte.
+      byod: BYOD
+      byod_trial: BYOD trial
+      developer_edition: Developer Edition
     clear_playlist:
       success: Playlista urządzenia %{device} została wyczyszczona.
     copy_playlist:
@@ -1550,6 +1598,7 @@ pl:
       history: Historia
       history_and_logs: Historia i logi JS
       resize_code_and_history: Zmień rozmiar kodu, historii i logów JS
+      never_run: Never run yet
     ai_assistant_inline:
       model_locked: Twój model AI jest ustawiany przez TRMNL
       composition_prefill: Dostosuj ten plugin do Vestaboard
@@ -1590,6 +1639,7 @@ pl:
       placeholder: Tutaj pojawi się podgląd na żywo.
       the_design_system: system projektowania
       variables_below: Zmienne szablonu znajdziesz poniżej.
+      current_time_in_utc: 'The time from "now" shows in UTC, not your time zone. To show local time, add your offset: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
     visual_editor_shortcuts:
       keyboard_and_pointer_shortcuts: Skróty klawiaturowe i akcje myszy
       shortcuts: Skróty
@@ -1893,6 +1943,16 @@ pl:
       switch_date_label: Start date
       switch_until_label: End date
       switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+    restore:
+      expired: This item can no longer be restored.
+      success: Plugin restored to playlist
+    upsell_trmnl_x_grid:
+      badge: TRMNL X
+      locked_layout: "%{layout}, needs TRMNL X"
+      title: The 3x3 grid needs a TRMNL X
+      description: Its larger screen fits up to nine plugins on one screen. TRMNL OG screens are too small for the grid.
+      see_trmnl_x: See TRMNL X
+      close: Close
   plugins:
     index:
       title: Pluginy
@@ -2137,6 +2197,7 @@ pl:
       stopped_notifications_checkbox: Powiadom mnie e-mailem, gdy plugin przestanie się odświeżać
       reconnect_account: Połącz ponownie
       account_disconnected: Nie jest już połączone
+      lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
     import:
       archive_too_large: Archiwum ZIP jest zbyt duże (maksimum %{max_mb} MB)
       missing_entry: Archiwum ZIP nie zawiera %{filename}
@@ -2220,6 +2281,7 @@ pl:
       submit: Wygeneruj ikonę
       generating: Generowanie ikony
       failed: Nie udało się wygenerować ikony. Spróbuj ponownie lub zmień opis.
+      open: Draw with AI
     remixes:
       name: 'Remiks: %{name}'
       create:
@@ -2292,6 +2354,7 @@ pl:
       justification_submit: Zapisz moje uzasadnienie
       your_reason: Twoje uzasadnienie. Możesz teraz przesłać recepturę, a nasz zespół zapozna się z nim podczas weryfikacji.
       failed_too_large: trmy nie dała rady tego sprawdzić, bo receptura zawiera ponad %{size} kB tekstu. Zmniejsz jej objętość i spróbuj ponownie lub wyślij do zatwierdzenia, gdy będzie gotowa, aby ktoś z naszego zespołu ją przejrzał.
+      daily_limit_reached: You can ask trmy %{count} times in 24 hours. You can ask again after %{time}.
     data_flow:
       title: Przepływ danych
       markup: Kod szablonu
@@ -2361,6 +2424,7 @@ pl:
       show_password: Pokaż hasło
       stored: 'Zapisano: %{value}'
       xhr_endpoint_oauth_gap_html: Ta lista rozwijana korzysta z <code>endpoint</code>, który działa w przeglądarce i nie może wysłać Twojego tokenu OAuth. Aby wywołać uwierzytelnione API, użyj zamiast tego bloku <code>remote:</code>.
+      optional: "(optional)"
     google_photos:
       import_session:
         no_picked_media: Nie znaleziono wybranych multimediów dla tej sesji
@@ -2460,7 +2524,7 @@ pl:
         tidbyt_canvas: Obszar roboczy Tidbyt
         vestaboard_canvas: Obszar roboczy Vestaboard
     wall_picture:
-      share: Udostępnij zdjęcie na ścianie
+      share: Share
       hint: Utwórz publiczną stronę przedstawiającą ten ekran na urządzeniu TRMNL zawieszonym na ścianie, aby móc udostępnić go w dowolnym miejscu.
       confirm_button: Utwórz publiczną stronę
       confirm: Spowoduje to utworzenie publicznej strony z tym ekranem. Każdy, kto posiada link, będzie mógł ją wyświetlić, a wyszukiwarki mogą ją indeksować.
@@ -2468,6 +2532,13 @@ pl:
     wall_shares:
       create:
         not_landscape: Ten ekran ma orientację pionową lub jest obrócony, dlatego obecnie nie można umieścić go na zdjęciu ściany.
+    icon_upload:
+      open: Upload
+      empty: Upload an icon
+    upsell_color_device_nudge:
+      message: Your photos look best on a color screen.
+      frame: See TRMNL Frame
+      bwry: See TRMNL BWRY
   recipes:
     index:
       newest_to_oldest: Od najnowszych do najstarszych
@@ -3104,6 +3175,7 @@ pl:
         annual_html: Rocznie &mdash; $%{price}/zasób<br>(2 miesiące gratis)
         interval: Okres rozliczeniowy
         monthly_html: Miesięcznie &mdash; $%{price}/zasób
+        trade_in_trial_total: 'Estimated first annual charge after the trial with your trade-in credit: %{total} before taxes or other discounts.'
       tagline: Harmonogramy sal na wyświetlaczach z rezerwacją na miejscu przez kod QR.
       sync_failure_email:
         subject: Nie udało się zsynchronizować kalendarza Rezerwacji "%{name}"
@@ -6527,6 +6599,7 @@ pl:
         chips: Czipy
         color_remap: Mapowanie kolorów
         advanced: Zaawansowane
+        mashups: Mashups
       labels:
         advanced: Nadpisania jako YAML
         font: Czcionka
@@ -6580,6 +6653,7 @@ pl:
         violet: Fioletowy
         purple: Purpurowy
         pink: Różowy
+        mashup: Mashup style
       picker:
         dark_side: Ciemna strona
         bright_side: Jasna strona
@@ -6803,6 +6877,8 @@ pl:
         data_not_refetched: ponownie użyto danych z pamięci podręcznej, ponowne pobranie nie było jeszcze wymagane
         mirrors_master: odzwierciedla ekrany urządzenia nadrzędnego
         fetch_timeout: źródło nie odpowiedziało w wymaganym czasie
+        markup_reads_clock: markup reads the current time
+        markup_picks_at_random: markup picks something at random
       serve_statuses:
         served: Ekran wysłany do urządzenia
         alias: Obraz aliasu wysłany do urządzenia
@@ -7408,6 +7484,8 @@ pl:
       hackathon_already_created: Dla tego zgłoszenia do hackathonu utworzono już urządzenie.
       hackathon_created: Utworzono urządzenie na potrzeby hackathonu! Sprawdź pocztę e-mail.
       virtual_created: Utworzono urządzenie wirtualne!
+      hardware_order: 'This order is for a TRMNL device, so there is nothing to claim here. Connect your TRMNL to Wi-Fi: it then shows its Friendly ID on screen, and you sign up with that ID.'
+      find_your_friendly_id: Find your Friendly ID
   email_unsubscribes:
     switches:
       author_digest_enabled: cotygodniowe podsumowanie dla twórców
@@ -7577,7 +7655,7 @@ pl:
       author_share: Udział twórcy
       eligibility: Kryteria kwalifikacji
       impressions: Wyświetlenia
-      minimum_usage: 'Łączna liczba połączeń: %{count}'
+      minimum_usage: "%{count} connections on paid devices that checked in the last 30 days"
       payout_factors: Czynniki wpływające na wypłatę
       presence: Obecność
       qualifying_plugins:
@@ -7614,6 +7692,7 @@ pl:
       show_again: Pokaż ponownie
       show_more: Pokaż więcej
       title: Aktywne instancje
+      no_instances: No live instances yet. Health and errors show here once someone puts your plugin on a playlist.
     hidden_errors:
       create:
         success: Ukryto. Komunikat nie będzie tutaj wyświetlany ani wysyłany pocztą e-mail.
@@ -7653,6 +7732,8 @@ pl:
       reset_errors: Resetuj błędy
       sizes_hint: Ekrany wykorzystujące plugin w każdym rozmiarze. Ekran wyświetlający go na kilka sposobów jest uwzględniany w każdym z nich, więc są one liczone niezależnie od instalacji i forków.
       sizes_html: Rozmiary &mdash; %{sizes}
+      never_run: Never run yet
+      no_new_data: No new data for %{time}
     plugin_installs:
       all_plugins: Wszystkie pluginy
       title: Instalacje w czasie
@@ -8066,6 +8147,7 @@ pl:
       queue_position_html: Twoje miejsce w kolejce to %{position} z %{total} zamówień. Najnowsze informacje w czasie rzeczywistym znajdziesz %{link}.
       shipped: Twoje zamówienie zostało wysłane! Sprawdź pocztę e-mail, aby uzyskać informacje o śledzeniu przesyłki.
       updates_link: tutaj
+      same_device_queue_position_html: 'You are #%{position} in line for the same device from the same warehouse, out of %{total} open orders. See the latest updates in real time %{link}.'
     status:
       checking: Sprawdzanie zamówienia…
   quotes:
@@ -8517,6 +8599,8 @@ pl:
       updated: Zaktualizowano zapisaną playlistę %{name} zawartością bieżącej playlisty.
     restore:
       started: Przywracanie playlisty %{name} na urządzeniu %{device}. Playlista zostanie tutaj zaktualizowana po zakończeniu operacji.
+      success: Restored %{name} to %{device}.
+      running: A restore is still running on this device. Try again when it finishes.
     destroy:
       success: Usunięto zapisaną playlistę %{name}.
   advanced_section:
@@ -8817,3 +8901,47 @@ pl:
     create:
       pick_days: Pick at least one day.
       pick_dates: Pick a start and an end date.
+  activemodel:
+    errors:
+      models:
+        payout_method_form:
+          shop_account_not_found: We can't find a TRMNL shop account for your email. Contact support and we'll connect it.
+          shop_unreachable: We couldn't reach the TRMNL shop. Try again in a few minutes.
+          attributes:
+            payout_choice:
+              blank: Pick how you want to be paid.
+              plus_unavailable: TRMNL+ months can't be added to this account.
+            paypal_email:
+              invalid: Enter the email address of your PayPal account. PayPal.me links and @usernames can't receive payouts.
+            venmo_username:
+              invalid: 'Venmo usernames are 5 to 30 characters: letters, numbers, - and _.'
+            payout_notes:
+              too_long: Notes can be up to %{count} characters.
+  undo: Undo
+  battery_level_unknown: Battery level unknown
+  passkeys:
+    default_name: Passkey
+    browser_failed: The passkey did not work. Try again, or use your password.
+    sign_in:
+      button: Sign in with a passkey
+      failed: We did not recognize that passkey. Try again, or sign in with your password.
+    options:
+      invalid_password: That password is not right. Enter your current password to add a passkey.
+    create:
+      success: Passkey added.
+      failed: We could not add that passkey. Try again.
+    update:
+      success: Passkey renamed.
+    destroy:
+      success: Passkey removed.
+    section:
+      title: Passkeys
+      hint: Sign in with Touch ID, Face ID, Windows Hello or a security key instead of your password. Your password still works.
+      add: Add a passkey
+      current_password: Current password
+      name: Name
+      rename: Rename
+      remove: Remove
+      remove_confirm: Remove %{name}? You can still sign in with your password.
+      last_used: Last used %{time} ago
+      never_used: Not used yet
