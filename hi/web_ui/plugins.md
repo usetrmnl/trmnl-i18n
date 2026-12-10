@@ -1,0 +1,77 @@
+# `hi` · web_ui · `plugins`
+
+[`hi`](../README.md) · [All locales](../../README.md) · 71 of 71 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `plugins.index.title` | Plugins | English | [line 1934](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1934) |
+| `plugins.index.tagline` | What will you put on your TRMNL? | English | [line 1935](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1935) |
+| `plugins.index.connected` | Connected | English | [line 1936](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1936) |
+| `plugins.index.supported_by_this_device` | Supported by this device | English | [line 1937](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1937) |
+| `plugins.index.view.label` | Plugin view | English | [line 1939](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1939) |
+| `plugins.index.view.cards` | View as Cards | English | [line 1940](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1940) |
+| `plugins.index.view.list` | View as List | English | [line 1941](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1941) |
+| `plugins.index.third_party_plugin` | Third Party Plugin | English | [line 1942](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1942) |
+| `plugins.index.collapse` | Collapse | English | [line 1943](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1943) |
+| `plugins.index.categories` | Categories | English | [line 1944](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1944) |
+| `plugins.index.discover` | Discover | English | [line 1945](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1945) |
+| `plugins.index.you_may_also_like` | You may also like | English | [line 1946](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1946) |
+| `plugins.index.browse_all_recipes` | Browse all recipes | English | [line 1947](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1947) |
+| `plugins.index.build_for_other_users` | Build for other users | English | [line 1948](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1948) |
+| `plugins.index.discover_picks` | Not sure what to add? Get picks for %{device} | English | [line 1949](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1949) |
+| `plugins.search.placeholder` | Search Plugins | English | [line 1951](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1951) |
+| `plugins.my.index.title` | My Plugins | English | [line 1954](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1954) |
+| `plugins.my.index.tagline` | Develop Plugins for the public marketplace | English | [line 1955](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1955) |
+| `plugins.my.card.install` | Install | English | [line 1957](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1957) |
+| `plugins.my.card.review_are_you_sure` | Are you sure? The TRMNL team will test it and email you any questions. | English | [line 1958](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1958) |
+| `plugins.my.card.submit_for_review` | Submit for Review | English | [line 1959](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1959) |
+| `plugins.my.card.client_secret` | Client Secret | English | [line 1960](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1960) |
+| `plugins.my.form.featured_image` | Featured Image | English | [line 1962](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1962) |
+| `plugins.my.form.featured_image_hint` | Install this plugin, then set your current screen as the featured image from the plugin s… | English | [line 1963](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1963) |
+| `plugins.my.form.name_placeholder` | Metro Schedule | English | [line 1964](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1964) |
+| `plugins.new.title` | Create New Plugin | English | [line 1966](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1966) |
+| `plugins.new.tagline` | Other users will be able to install your plugin. | English | [line 1967](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1967) |
+| `plugins.new.name` | Name | English | [line 1968](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1968) |
+| `plugins.new.category` | Category | English | [line 1969](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1969) |
+| `plugins.new.category_hint` | Hold cmd or ctrl to choose up to 3 | English | [line 1970](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1970) |
+| `plugins.new.refresh_every` | Supported Refresh Interval | English | [line 1971](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1971) |
+| `plugins.new.refresh_every_hint` | The fastest refresh interval your plugin can support. | English | [line 1972](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1972) |
+| `plugins.new.description` | Description | English | [line 1973](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1973) |
+| `plugins.new.description_hint` | Maximum 50 characters | English | [line 1974](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1974) |
+| `plugins.new.icon` | Icon | English | [line 1975](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1975) |
+| `plugins.new.icon_hint` | 512x512px recommended | English | [line 1976](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1976) |
+| `plugins.new.installation_url` | Installation URL | English | [line 1977](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1977) |
+| `plugins.new.installation_url_hint` | Learn more about the installation flow __here__. | English | [line 1978](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1978) |
+| `plugins.new.installation_success_webhook_url` | Installation Success Webhook URL | English | [line 1979](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1979) |
+| `plugins.new.knowledge_base_url` | Knowledge Base URL | English | [line 1980](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1980) |
+| `plugins.new.management_url` | Plugin Management URL | English | [line 1981](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1981) |
+| `plugins.new.management_url_hint` | Learn more about the management flow __here__. | English | [line 1982](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1982) |
+| `plugins.new.markup_url` | Plugin Markup URL | English | [line 1983](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1983) |
+| `plugins.new.markup_url_hint` | Learn more about screen generation __here__. | English | [line 1984](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1984) |
+| `plugins.new.no_screen_padding` | No Screen Padding | English | [line 1985](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1985) |
+| `plugins.new.no_screen_padding_hint` | Removes the outermost padding in fullscreen mode. | English | [line 1986](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1986) |
+| `plugins.new.uninstallation_webhook_url` | Uninstallation Webhook URL | English | [line 1987](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1987) |
+| `plugins.edit.title` | Edit Plugin | English | [line 1989](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1989) |
+| `plugins.edit.tagline` | Update your plugin details. | English | [line 1990](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1990) |
+| `plugins.settings_preview.show_all` | Show all %{count} options | English | [line 1992](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1992) |
+| `plugins.local_art.empty` | No art matches these settings yet. Try more cities or mediums. | English | [line 1994](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1994) |
+| `plugins.plugin.preview` | preview | English | [line 1996](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1996) |
+| `plugins.recipes.chef_suggestions.title` | Chef says... | English | [line 1999](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L1999) |
+| `plugins.recipes.install_oauth_choice.back_to_recipe` | Back to Recipe | English | [line 2001](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2001) |
+| `plugins.recipes.install_oauth_choice.description` | This recipe uses OAuth authentication. Choose how you'd like to set it up. | English | [line 2002](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2002) |
+| `plugins.recipes.install_oauth_choice.inherit_oauth` | Use recipe's OAuth app | English | [line 2003](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2003) |
+| `plugins.recipes.install_oauth_choice.inherit_oauth_hint` | Easiest option. The recipe author has configured an OAuth app for you. You'll just need t… | English | [line 2004](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2004) |
+| `plugins.recipes.install_oauth_choice.install` | Install Recipe | English | [line 2005](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2005) |
+| `plugins.recipes.install_oauth_choice.meta_title` | Install %{name} - OAuth Configuration | English | [line 2006](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2006) |
+| `plugins.recipes.install_oauth_choice.own_oauth` | Use my own OAuth app | English | [line 2007](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2007) |
+| `plugins.recipes.install_oauth_choice.own_oauth_hint` | More control. You'll need to create your own OAuth app and enter the client credentials y… | English | [line 2008](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2008) |
+| `plugins.recipes.install_oauth_choice.title` | OAuth Configuration | English | [line 2009](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2009) |
+| `plugins.recipes.lint_warnings.continue` | Continue | English | [line 2011](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2011) |
+| `plugins.recipes.lint_warnings.description` | ⚠️ Automated hints — they may be wrong, and a human will still thoughtfully review everyt… | English | [line 2012](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2012) |
+| `plugins.recipes.lint_warnings.title` | Heads up — review before publishing | English | [line 2013](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2013) |
+| `plugins.recipes.recipe_lander.available_settings` | Available settings | English | [line 2015](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2015) |
+| `plugins.recipes.recipe_lander.fork_warning` | Forking makes a copy of this recipe that you can edit. The author's updates no longer rea… | English | [line 2016](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2016) |
+| `plugins.show.full_view_not_available` | Full view not available | English | [line 2018](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2018) |
+| `plugins.show.half_horizontal_view_not_available` | Half horizontal view not available | English | [line 2019](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2019) |
+| `plugins.show.half_vertical_view_not_available` | Half vertical view not available | English | [line 2020](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2020) |
+| `plugins.show.quadrant_view_not_available` | Quadrant view not available | English | [line 2021](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/hi.yml#L2021) |

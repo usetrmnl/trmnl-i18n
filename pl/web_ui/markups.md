@@ -1,0 +1,8 @@
+# `pl` · web_ui · `markups`
+
+[`pl`](../README.md) · [All locales](../../README.md) · 2 of 561 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `markups.visual_editor.never_run` | Never run yet | English | [line 1601](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pl.yml#L1601) |
+| `markups.preview.current_time_in_utc` | The time from "now" shows in UTC, not your time zone. To show local time, add your offset… | English | [line 1642](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pl.yml#L1642) |

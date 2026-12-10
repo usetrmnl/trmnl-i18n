@@ -1,0 +1,24 @@
+# `pt-BR` · web_ui · `plugin_settings`
+
+[`pt-BR`](../README.md) · [All locales](../../README.md) · 18 of 409 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `plugin_settings.form.lat_lon_unavailable` | Location search is not working right now. Paste coordinates like 33.74,-84.38 instead. | English | [line 2176](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2176) |
+| `plugin_settings.update.removed_options_in_use.one` | Saved. 1 install still uses %{values}, which you removed. Its screen may break unless you… | English | [line 2194](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2194) |
+| `plugin_settings.update.removed_options_in_use.other` | Saved. %{count} installs still use %{values}, which you removed. Their screens may break … | English | [line 2195](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2195) |
+| `plugin_settings.icon_generation.open` | Draw with AI | English | [line 2260](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2260) |
+| `plugin_settings.recipe_review.failed_too_large` | trmy couldn't review this one because the recipe holds more than %{size} kB of text, whic… | English | [line 2332](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2332) |
+| `plugin_settings.recipe_review.daily_limit_reached` | You can ask trmy %{count} times in 24 hours. You can ask again after %{time}. | English | [line 2333](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2333) |
+| `plugin_settings.field.optional` | (optional) | English | [line 2403](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2403) |
+| `plugin_settings.wall_picture.share` | Share | English | [line 2503](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2503) |
+| `plugin_settings.wall_picture.hint` | Make a public page with this screen on a TRMNL on a wall, to post where you like. | English | [line 2504](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2504) |
+| `plugin_settings.wall_picture.confirm_button` | Make public page | English | [line 2505](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2505) |
+| `plugin_settings.wall_picture.confirm` | This makes a public page with this screen on it. Anyone with the link can see it, and sea… | English | [line 2506](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2506) |
+| `plugin_settings.wall_picture.making` | Making picture… | English | [line 2507](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2507) |
+| `plugin_settings.wall_shares.create.not_landscape` | This screen is portrait or turned on its side, so it does not fit the wall photo yet. | English | [line 2510](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2510) |
+| `plugin_settings.icon_upload.open` | Upload | English | [line 2512](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2512) |
+| `plugin_settings.icon_upload.empty` | Upload an icon | English | [line 2513](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2513) |
+| `plugin_settings.upsell_color_device_nudge.message` | Your photos look best on a color screen. | English | [line 2515](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2515) |
+| `plugin_settings.upsell_color_device_nudge.frame` | See TRMNL Frame | English | [line 2516](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2516) |
+| `plugin_settings.upsell_color_device_nudge.bwry` | See TRMNL BWRY | English | [line 2517](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/pt-BR.yml#L2517) |

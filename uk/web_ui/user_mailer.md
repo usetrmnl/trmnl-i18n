@@ -1,0 +1,129 @@
+# `uk` · web_ui · `user_mailer`
+
+[`uk`](../README.md) · [All locales](../../README.md) · 123 of 146 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `user_mailer.recipe_review_answered.subject` | trmy has reviewed %{name} | English | [line 4829](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4829) |
+| `user_mailer.recipe_review_answered.ready` | trmy, our internal review agent, finished checking %{name}. | English | [line 4831](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4831) |
+| `user_mailer.recipe_review_answered.read` | Read its notes | English | [line 4832](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4832) |
+| `user_mailer.recipe_review_answered.next` | When you're happy, submit it, and a person on our team will review it. | English | [line 4833](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4833) |
+| `user_mailer.author_digest.subject_prefix` | TRMNL author digest | English | [line 4835](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4835) |
+| `user_mailer.author_digest.greeting_without_name` | Hi there – | English | [line 4837](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4837) |
+| `user_mailer.author_digest.intro` | Here's your week on TRMNL, %{from} – %{to}. | English | [line 4838](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4838) |
+| `user_mailer.author_digest.needs_a_fix` | Needs a fix | English | [line 4839](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4839) |
+| `user_mailer.author_digest.failing.one` | %{name} is failing on 1 screen, last on %{date}. | English | [line 4841](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4841) |
+| `user_mailer.author_digest.failing.other` | %{name} is failing on %{count} screens, last on %{date}. | English | [line 4842](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4842) |
+| `user_mailer.author_digest.open_plugin` | Open %{name} | English | [line 4843](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4843) |
+| `user_mailer.author_digest.others_failing.one` | 1 more screen shows errors from an upstream service or an installer who hasn't finished s… | English | [line 4845](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4845) |
+| `user_mailer.author_digest.others_failing.other` | %{count} more screens show errors from an upstream service or an installer who hasn't fin… | English | [line 4846](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4846) |
+| `user_mailer.author_digest.uninstalls` | What people said when they uninstalled | English | [line 4847](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4847) |
+| `user_mailer.author_digest.reasons.one` | 1 uninstall this week: %{reasons}. | English | [line 4849](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4849) |
+| `user_mailer.author_digest.reasons.other` | %{count} uninstalls this week: %{reasons}. | English | [line 4850](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4850) |
+| `user_mailer.author_digest.creator_fund` | Close to the Creator Fund | English | [line 4851](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4851) |
+| `user_mailer.author_digest.qualified` | %{name} passed %{minimum} connections this week and joins the next Creator Fund payout. | English | [line 4852](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4852) |
+| `user_mailer.author_digest.near_miss_intro` | Plugins earn from %{threshold} connections. A few people sharing these would get them the… | English | [line 4853](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4853) |
+| `user_mailer.author_digest.near_miss_counts` | %{connections} connections · %{needed} to go | English | [line 4854](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4854) |
+| `user_mailer.author_digest.share_text` | Check out %{name} for TRMNL | English | [line 4855](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4855) |
+| `user_mailer.author_digest.post_on_x` | Post on X | English | [line 4856](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4856) |
+| `user_mailer.author_digest.numbers` | Your week in numbers | English | [line 4859](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4859) |
+| `user_mailer.author_digest.installs_line.one` | +1 install · %{total} connections in total | English | [line 4861](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4861) |
+| `user_mailer.author_digest.installs_line.other` | +%{count} installs · %{total} connections in total | English | [line 4862](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4862) |
+| `user_mailer.author_digest.top_growers` | Grew most: %{list} | English | [line 4863](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4863) |
+| `user_mailer.author_digest.top_layouts` | Screens show your plugins mostly %{list}. | English | [line 4864](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4864) |
+| `user_mailer.author_digest.see_analytics` | See full analytics | English | [line 4865](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4865) |
+| `user_mailer.author_digest.sign_off` | Stay focused, | English | [line 4866](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4866) |
+| `user_mailer.author_digest.footer` | You get this email once a week because you publish plugins on TRMNL. It skips any week wi… | English | [line 4867](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4867) |
+| `user_mailer.author_digest.headlines.qualified` | %{name} now qualifies for the Creator Fund | English | [line 4869](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4869) |
+| `user_mailer.author_digest.headlines.nearest_goal.one` | %{name} is 1 install from earning | English | [line 4871](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4871) |
+| `user_mailer.author_digest.headlines.nearest_goal.other` | %{name} is %{count} installs from earning | English | [line 4872](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4872) |
+| `user_mailer.author_digest.headlines.failing.one` | %{name} is failing on 1 screen | English | [line 4874](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4874) |
+| `user_mailer.author_digest.headlines.failing.other` | %{name} is failing on %{count} screens | English | [line 4875](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4875) |
+| `user_mailer.author_digest.headlines.new_installs.one` | 1 new install | English | [line 4877](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4877) |
+| `user_mailer.author_digest.headlines.new_installs.other` | %{count} new installs | English | [line 4878](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4878) |
+| `user_mailer.author_digest.headlines.plugins_to_fix.one` | 1 plugin to fix | English | [line 4880](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4880) |
+| `user_mailer.author_digest.headlines.plugins_to_fix.other` | %{count} plugins to fix | English | [line 4881](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4881) |
+| `user_mailer.author_digest.headlines.uninstall_reasons.one` | 1 person said why they uninstalled | English | [line 4883](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4883) |
+| `user_mailer.author_digest.headlines.uninstall_reasons.other` | %{count} people said why they uninstalled | English | [line 4884](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4884) |
+| `user_mailer.bank_payment_failed.subject` | Your bank payment to TRMNL did not go through | English | [line 4886](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4886) |
+| `user_mailer.bank_payment_failed.byod_license` | The bank payment for your BYOD license did not go through, so your device is back on its … | English | [line 4889](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4889) |
+| `user_mailer.bank_payment_failed.byod_trial` | The $1 bank payment for your BYOD trial did not go through, so we ended the trial. | English | [line 4890](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4890) |
+| `user_mailer.bank_payment_failed.developer_edition` | The bank payment for Developer Edition did not go through, so we turned it off on your de… | English | [line 4891](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4891) |
+| `user_mailer.bank_payment_failed.plus` | The bank payment for TRMNL+ did not go through, so we turned it off. | English | [line 4892](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4892) |
+| `user_mailer.bank_payment_failed.pay_again` | You can pay again with a card or another account here. | English | [line 4893](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4893) |
+| `user_mailer.bank_payment_failed.sign_off` | cheers, | English | [line 4894](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4894) |
+| `user_mailer.bank_payment_failed.team` | the TRMNL team | English | [line 4895](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4895) |
+| `user_mailer.greeting_hey` | hey %{name}, | English | [line 4896](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4896) |
+| `user_mailer.greeting_hey_without_name` | hey, | English | [line 4897](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4897) |
+| `user_mailer.sign_off_staying_focused` | to staying focused, | English | [line 4899](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4899) |
+| `user_mailer.team_ryan` | Ryan and the TRMNL team | English | [line 4900](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4900) |
+| `user_mailer.booking_billing_starting.body` | Booking becomes a paid app on %{date} — %{days} from now. You have %{resources} on displa… | English | [line 4902](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4902) |
+| `user_mailer.booking_billing_starting.days.one` | %{count} day | English | [line 4904](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4904) |
+| `user_mailer.booking_billing_starting.days.other` | %{count} days | English | [line 4905](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4905) |
+| `user_mailer.booking_billing_starting.resources.one` | %{count} resource | English | [line 4907](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4907) |
+| `user_mailer.booking_billing_starting.resources.other` | %{count} resources | English | [line 4908](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4908) |
+| `user_mailer.booking_billing_starting.set_up_billing` | Set up billing | English | [line 4909](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4909) |
+| `user_mailer.booking_billing_starting.subject.one` | Booking becomes a paid app in %{count} day | English | [line 4911](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4911) |
+| `user_mailer.booking_billing_starting.subject.other` | Booking becomes a paid app in %{count} days | English | [line 4912](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4912) |
+| `user_mailer.byod_review_request.ask` | if you're up and running, would you mind sharing your experience with us? | English | [line 4914](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4914) |
+| `user_mailer.byod_review_request.subject` | the TRMNL team would really appreciate your feedback | English | [line 4915](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4915) |
+| `user_mailer.byod_review_request.thanks` | thanks for picking up a BYOD license. we hope your DIY device is coming along nicely. | English | [line 4916](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4916) |
+| `user_mailer.byod_trial_expired.body` | Your TRMNL BYOD free trial has ended and your device is paused. Upgrade to a lifetime lic… | English | [line 4918](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4918) |
+| `user_mailer.byod_trial_expired.subject` | Your TRMNL BYOD trial has ended | English | [line 4919](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4919) |
+| `user_mailer.byod_trial_expired.upgrade_or_delete` | Upgrade or delete | English | [line 4920](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4920) |
+| `user_mailer.byod_trial_reminder.body` | Your TRMNL BYOD free trial ends in about a day. Upgrade to a lifetime license to keep you… | English | [line 4922](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4922) |
+| `user_mailer.byod_trial_reminder.subject` | Your TRMNL BYOD trial ends tomorrow | English | [line 4923](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4923) |
+| `user_mailer.byod_trial_reminder.upgrade_now` | Upgrade now | English | [line 4924](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4924) |
+| `user_mailer.invite_to_creator_fund.body_html` | good news — your published %{noun} "%{name}" just passed the install threshold that quali… | English | [line 4926](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4926) |
+| `user_mailer.invite_to_creator_fund.creator_fund` | Creator Fund | English | [line 4927](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4927) |
+| `user_mailer.invite_to_creator_fund.participate` | if you'd like to participate, just reply to this email. | English | [line 4928](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4928) |
+| `user_mailer.invite_to_creator_fund.plugin` | plugin | English | [line 4929](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4929) |
+| `user_mailer.invite_to_creator_fund.recipe` | recipe | English | [line 4930](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4930) |
+| `user_mailer.invite_to_creator_fund.sign_off` | thanks for building on TRMNL, | English | [line 4931](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4931) |
+| `user_mailer.invite_to_creator_fund.subject` | congrats - you qualify for the TRMNL Creator Fund | English | [line 4932](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4932) |
+| `user_mailer.invite_to_discord.api_docs` | Get started with all of the above in our API docs: | English | [line 4934](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4934) |
+| `user_mailer.invite_to_discord.discord` | Also, click the link below to join our developer-only Discord server where you can swap c… | English | [line 4935](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4935) |
+| `user_mailer.invite_to_discord.subject` | Invitation: Developer-only Discord server | English | [line 4936](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4936) |
+| `user_mailer.invite_to_discord.upgraded` | Thanks for upgrading your TRMNL device to Developer edition. You just unlocked access to … | English | [line 4937](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4937) |
+| `user_mailer.low_battery_notification.battery_settings` | device battery settings | English | [line 4939](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4939) |
+| `user_mailer.low_battery_notification.body` | we just detected that your "%{name}" device has a low battery (%{voltage}V – %{percent}%)… | English | [line 4940](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4940) |
+| `user_mailer.low_battery_notification.subject` | Your TRMNL (%{name}) needs to be charged | English | [line 4941](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4941) |
+| `user_mailer.low_battery_notification.unsubscribe_html` | to stop these emails, turn off "Low battery email notification" in your %{link}. | English | [line 4942](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4942) |
+| `user_mailer.plus_earning_approved.landed` | Your submission checked out — %{reward} just landed on your account. | English | [line 4944](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4944) |
+| `user_mailer.plus_earning_approved.runs_until_html` | TRMNL+ runs until <strong>%{date}</strong>. | English | [line 4945](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4945) |
+| `user_mailer.plus_earning_approved.stack_more_html` | Stack more at %{link}. | English | [line 4946](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4946) |
+| `user_mailer.plus_earning_approved.subject` | You earned %{reward} | English | [line 4947](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4947) |
+| `user_mailer.plus_earning_rejected.not_approved` | We looked at your "%{title}" submission but couldn't approve it. | English | [line 4949](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4949) |
+| `user_mailer.plus_earning_rejected.not_approved_with_reason` | We looked at your "%{title}" submission but couldn't approve it: %{reason} | English | [line 4950](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4950) |
+| `user_mailer.plus_earning_rejected.resubmit` | resubmit | English | [line 4951](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4951) |
+| `user_mailer.plus_earning_rejected.resubmit_html` | The good news: the slot is open again, so you can %{link} with a different link any time. | English | [line 4952](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4952) |
+| `user_mailer.plus_earning_rejected.subject` | About your TRMNL+ submission | English | [line 4953](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4953) |
+| `user_mailer.referral_code_used.counted` | this redemption will be counted on trmnl.com/account once the order is fulfilled. | English | [line 4955](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4955) |
+| `user_mailer.referral_code_used.ordered` | congrats. someone just ordered a TRMNL with your referral code, %{code}. | English | [line 4956](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4956) |
+| `user_mailer.referral_code_used.subject` | cha-ching! your TRMNL referral code was used | English | [line 4957](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4957) |
+| `user_mailer.send_content.subject` | %{company_name} content you just requested (%{name}) | English | [line 4959](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4959) |
+| `user_mailer.send_friendly_id.device_id_html` | here's your %{license_type} Device ID:<br>%{friendly_id} | English | [line 4961](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4961) |
+| `user_mailer.send_friendly_id.get_started_html` | get started at %{link} | English | [line 4962](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4962) |
+| `user_mailer.send_friendly_id.greeting` | hey there, | English | [line 4963](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4963) |
+| `user_mailer.send_friendly_id.license_types.byod` | byod | English | [line 4965](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4965) |
+| `user_mailer.send_friendly_id.license_types.native` | native | English | [line 4966](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4966) |
+| `user_mailer.send_friendly_id.license_types.virtual` | virtual | English | [line 4967](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4967) |
+| `user_mailer.send_friendly_id.subject` | Your TRMNL device ID | English | [line 4968](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4968) |
+| `user_mailer.health_alert.error_message_label` | error message: | English | [line 4970](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4970) |
+| `user_mailer.health_alert.google_photos_body` | your TRMNL lost access to your Google Photos selection — this usually means the photo sel… | English | [line 4971](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4971) |
+| `user_mailer.health_alert.greeting` | hey %{name}, | English | [line 4972](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4972) |
+| `user_mailer.health_alert.manage_alerts` | manage these alerts in your %{noun} settings. | English | [line 4973](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4973) |
+| `user_mailer.health_alert.mashup` | mashup | English | [line 4974](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4974) |
+| `user_mailer.health_alert.open_settings` | open %{noun} settings | English | [line 4975](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4975) |
+| `user_mailer.health_alert.plugin` | plugin | English | [line 4976](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4976) |
+| `user_mailer.health_alert.reselect_photos` | reselect your photos | English | [line 4977](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4977) |
+| `user_mailer.health_alert.sign_off` | —Ryan and the TRMNL team | English | [line 4978](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4978) |
+| `user_mailer.health_alert.states.degraded` | degraded | English | [line 4980](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4980) |
+| `user_mailer.health_alert.states.erroring` | erroring | English | [line 4981](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4981) |
+| `user_mailer.health_alert.subject` | your TRMNL %{noun} "%{name}" is %{state} | English | [line 4982](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4982) |
+| `user_mailer.health_alert.subject_google_photos` | action needed: reselect your TRMNL photos | English | [line 4983](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4983) |
+| `user_mailer.health_alert.transitioned_html` | your %{noun} "<strong>%{name}</strong>" just transitioned to <strong>%{state}</strong>. | English | [line 4984](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4984) |
+| `user_mailer.recipe_review_failed.subject` | trmy couldn't review %{name} | English | [line 4986](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4986) |
+| `user_mailer.recipe_review_failed.failed` | trmy, our internal review agent, couldn't review %{name}. | English | [line 4988](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4988) |
+| `user_mailer.recipe_review_failed.read` | Open your review | English | [line 4989](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4989) |
+| `user_mailer.recipe_review_failed.next` | You can still submit it when you're ready, and a person on our team will look at it. | English | [line 4990](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/uk.yml#L4990) |
