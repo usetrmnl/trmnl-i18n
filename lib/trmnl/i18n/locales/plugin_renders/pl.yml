@@ -740,6 +740,9 @@ pl:
       due: do %{date}
       no_tasks: Brak zadań do wyświetlenia
       tasks: Zadania
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Data premiery: %{date}'
       title: Filmy
@@ -841,6 +844,8 @@ pl:
         impressions: Impresje
         ctr: CTR
         position: Średnia pozycja
+        change: Change
       columns:
         query: Zapytanie
         page: Strona
+      no_rows: Nothing to show for this period

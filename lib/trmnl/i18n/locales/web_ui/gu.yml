@@ -204,6 +204,11 @@ gu:
         emails:
           title: Emails
           hint: Choose which optional emails TRMNL sends you
+        payouts:
+          title: Payouts
+          hint: How we pay your Creator Fund and referral earnings
+          not_set: Not set
+          needs_update: Needs update
       author_digest: Author digest
       author_digest_hint: A weekly email about your published plugins, sent only when there is something new.
       community_emails: Community emails
@@ -264,6 +269,8 @@ gu:
       earn_credits_title: Earn up to %{credits} credits, free
       earn_credits_hint: Share a photo, a review or a video of your TRMNL. We check it and add the credits.
       earn_credits_link: Ways to earn
+      show_ai_features: Show AI features
+      show_ai_features_hint: Turn this off to hide trmy and the code agent everywhere in TRMNL.
     shared_accounts:
       title: Accounts shared with you
       hint: Pick an account to manage its devices, playlists and plugins, or leave it.
@@ -339,6 +346,41 @@ gu:
       success: API key was revoked
     stripe_callback:
       success: Subscription updated successfully
+    payouts:
+      intro: How we pay your Creator Fund and Refer and Earn earnings. We pay early each month for the month before, with what is saved here.
+      method_label: Payout method
+      methods:
+        paypal: PayPal
+        venmo: Venmo
+        store_credit: Store credit
+        plus: TRMNL+
+        decline: Decline earnings
+      wire_title: 'Current method: Wire transfer'
+      wire_set_by: Set up by TRMNL
+      wire_body: We keep paying you by wire. To switch, pick a method below and save. Only TRMNL can set up a wire.
+      paypal_email: PayPal email
+      paypal_email_help: The email you sign in to PayPal with. It can differ from your TRMNL email.
+      paypal_username_notice: PayPal payouts now need the email address of your PayPal account. Until you change this, we keep paying your @username by hand.
+      venmo_username: Venmo username
+      venmo_help: Venmo works with US accounts only.
+      store_credit_body: We add %{multiplier}× your earnings as credit in the TRMNL shop. Spend it on anything there. It never expires.
+      shop_account: 'Shop account: %{email}'
+      shop_account_connected: 'Shop account: connected.'
+      wrong_account: Wrong account?
+      contact_support: Contact support
+      shop_account_not_found_html: We can't find a TRMNL shop account for %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Contact support</a> and we'll connect it.
+      plus_body: Each %{amount} you earn adds 1 month of TRMNL+ to this account, so %{example_amount} adds %{example_months} months. If TRMNL+ is already on, we extend it.
+      plus_timing: We add the months when we send each payout.
+      plus_unavailable_lifetime: 'Not available: you have lifetime TRMNL+.'
+      plus_unavailable_paid: 'Not available: you already pay for TRMNL+.'
+      notes_label: Notes for TRMNL
+      optional: "(optional)"
+      notes_hint: Anything we should know when we pay you, like “hold until I reach $200”.
+      notes_warning: Never paste bank account numbers here.
+      email_footer: We email %{email} each time this changes.
+      saved: Payouts saved.
+      saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
+      decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
   dashboard:
     index:
       title: Dashboard
@@ -651,6 +693,9 @@ gu:
       battery_full_capacity:
         one: "%{count} battery, %{mah} mAh in total"
         other: "%{count} batteries, %{mah} mAh in total"
+      guest_mode_missing_from_saved_playlists:
+        one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
+        other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
     discover_persona:
       label: Persona & Discover
       disabled_hint: Disabled for mirrored TRMNLs. Manage recommendations on the master device instead.
@@ -669,6 +714,9 @@ gu:
       copy_playlist_from_device: From
       copy_playlist_to_device_label: To
       copy_playlist_non_destructive: No existing playlist items will be cleared.
+      byod: BYOD
+      byod_trial: BYOD trial
+      developer_edition: Developer Edition
     clear_playlist:
       success: "%{device}'s playlist has been cleared."
     copy_playlist:
@@ -1528,6 +1576,7 @@ gu:
       history: History
       history_and_logs: History and JS logs
       resize_code_and_history: Resize code, History and JS Logs
+      never_run: Never run yet
     ai_assistant_inline:
       model_locked: Your AI model is set by TRMNL
       composition_prefill: Make this plugin Vestaboard friendly
@@ -1568,6 +1617,7 @@ gu:
       placeholder: Your live preview will appear here.
       the_design_system: the design system
       variables_below: The template variables can be found below.
+      current_time_in_utc: 'The time from "now" shows in UTC, not your time zone. To show local time, add your offset: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
     visual_editor_shortcuts:
       keyboard_and_pointer_shortcuts: Keyboard and pointer shortcuts
       shortcuts: Shortcuts
@@ -1869,6 +1919,16 @@ gu:
       switch_date_label: Start date
       switch_until_label: End date
       switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+    restore:
+      expired: This item can no longer be restored.
+      success: Plugin restored to playlist
+    upsell_trmnl_x_grid:
+      badge: TRMNL X
+      locked_layout: "%{layout}, needs TRMNL X"
+      title: The 3x3 grid needs a TRMNL X
+      description: Its larger screen fits up to nine plugins on one screen. TRMNL OG screens are too small for the grid.
+      see_trmnl_x: See TRMNL X
+      close: Close
   plugins:
     index:
       title: Plugins
@@ -2113,6 +2173,7 @@ gu:
       stopped_notifications_checkbox: Email me when this plugin stops refreshing
       reconnect_account: Reconnect
       account_disconnected: No longer connected
+      lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
     import:
       archive_too_large: ZIP file is too large (%{max_mb} MB maximum)
       missing_entry: The ZIP file does not contain %{filename}
@@ -2196,6 +2257,7 @@ gu:
       submit: Draw icon
       generating: Drawing your icon
       failed: We could not draw an icon. Try again, or change the description.
+      open: Draw with AI
     remixes:
       name: "%{name} Remix"
       create:
@@ -2268,6 +2330,7 @@ gu:
       justification_submit: Save my reason
       your_reason: Your reason. You can submit now, and our team reads it with your recipe.
       failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
+      daily_limit_reached: You can ask trmy %{count} times in 24 hours. You can ask again after %{time}.
     data_flow:
       title: Data flow
       markup: Markup
@@ -2337,6 +2400,7 @@ gu:
       show_password: Show password
       stored: 'Stored: %{value}'
       xhr_endpoint_oauth_gap_html: This dropdown uses <code>endpoint</code>, which runs in the browser and can't send your OAuth token. To call an authenticated API, use a <code>remote:</code> block instead.
+      optional: "(optional)"
     google_photos:
       import_session:
         no_picked_media: No picked media found for this session
@@ -2436,7 +2500,7 @@ gu:
         tidbyt_canvas: Tidbyt canvas
         vestaboard_canvas: Vestaboard canvas
     wall_picture:
-      share: Share on a wall
+      share: Share
       hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
       confirm_button: Make public page
       confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
@@ -2444,6 +2508,13 @@ gu:
     wall_shares:
       create:
         not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+    icon_upload:
+      open: Upload
+      empty: Upload an icon
+    upsell_color_device_nudge:
+      message: Your photos look best on a color screen.
+      frame: See TRMNL Frame
+      bwry: See TRMNL BWRY
   recipes:
     index:
       newest_to_oldest: Newest to Oldest
@@ -3080,6 +3151,7 @@ gu:
         annual_html: Annual &mdash; $%{price}/resource<br>(2 months free)
         interval: Billing interval
         monthly_html: Monthly &mdash; $%{price}/resource
+        trade_in_trial_total: 'Estimated first annual charge after the trial with your trade-in credit: %{total} before taxes or other discounts.'
       tagline: Room schedules on your displays, with Booking with TRMNL via QR code.
       sync_failure_email:
         subject: Booking calendar "%{name}" could not sync
@@ -6503,6 +6575,7 @@ gu:
         chips: Chips
         color_remap: Color remap
         advanced: Advanced
+        mashups: Mashups
       labels:
         advanced: Overrides as YAML
         font: Font
@@ -6556,6 +6629,7 @@ gu:
         violet: Violet
         purple: Purple
         pink: Pink
+        mashup: Mashup style
       picker:
         dark_side: Dark side
         bright_side: Bright side
@@ -6779,6 +6853,8 @@ gu:
         data_not_refetched: cached data reused, no fetch was due
         mirrors_master: mirrors its master's screens
         fetch_timeout: the source did not answer in time
+        markup_reads_clock: markup reads the current time
+        markup_picks_at_random: markup picks something at random
       serve_statuses:
         served: Screen sent to device
         alias: Alias image sent to device
@@ -7384,6 +7460,8 @@ gu:
       hackathon_already_created: A device has already been created for this hackathon entry.
       hackathon_created: Hackathon device created! Check your email.
       virtual_created: Virtual device created!
+      hardware_order: 'This order is for a TRMNL device, so there is nothing to claim here. Connect your TRMNL to Wi-Fi: it then shows its Friendly ID on screen, and you sign up with that ID.'
+      find_your_friendly_id: Find your Friendly ID
   email_unsubscribes:
     switches:
       author_digest_enabled: the weekly author digest
@@ -7553,7 +7631,7 @@ gu:
       author_share: Author Share
       eligibility: Eligibility
       impressions: Impressions
-      minimum_usage: "%{count} total connections"
+      minimum_usage: "%{count} connections on paid devices that checked in the last 30 days"
       payout_factors: Payout Factors
       presence: Presence
       qualifying_plugins:
@@ -7590,6 +7668,7 @@ gu:
       show_again: Show again
       show_more: Show more
       title: Live Instances
+      no_instances: No live instances yet. Health and errors show here once someone puts your plugin on a playlist.
     hidden_errors:
       create:
         success: Hidden. It will not appear here or be emailed to you.
@@ -7629,6 +7708,8 @@ gu:
       reset_errors: Reset Errors
       sizes_hint: Screens running it at each size. A screen showing it more than one way appears in each, so these are counted separately from installs and forks.
       sizes_html: Sizes &mdash; %{sizes}
+      never_run: Never run yet
+      no_new_data: No new data for %{time}
     plugin_installs:
       all_plugins: All Plugins
       title: Installs over Time
@@ -8042,6 +8123,7 @@ gu:
       queue_position_html: 'You are #%{position} in a queue of %{total} orders. See the latest updates in real time %{link}.'
       shipped: Your order has been shipped! Check your email for tracking details.
       updates_link: here
+      same_device_queue_position_html: 'You are #%{position} in line for the same device from the same warehouse, out of %{total} open orders. See the latest updates in real time %{link}.'
     status:
       checking: Checking your order…
   quotes:
@@ -8493,6 +8575,8 @@ gu:
       updated: Updated %{name} with this playlist.
     restore:
       started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+      success: Restored %{name} to %{device}.
+      running: A restore is still running on this device. Try again when it finishes.
     destroy:
       success: Deleted the saved playlist %{name}.
   advanced_section:
@@ -8793,3 +8877,129 @@ gu:
     create:
       pick_days: Pick at least one day.
       pick_dates: Pick a start and an end date.
+  activemodel:
+    errors:
+      models:
+        payout_method_form:
+          shop_account_not_found: We can't find a TRMNL shop account for your email. Contact support and we'll connect it.
+          shop_unreachable: We couldn't reach the TRMNL shop. Try again in a few minutes.
+          attributes:
+            payout_choice:
+              blank: Pick how you want to be paid.
+              plus_unavailable: TRMNL+ months can't be added to this account.
+            paypal_email:
+              invalid: Enter the email address of your PayPal account. PayPal.me links and @usernames can't receive payouts.
+            venmo_username:
+              invalid: 'Venmo usernames are 5 to 30 characters: letters, numbers, - and _.'
+            payout_notes:
+              too_long: Notes can be up to %{count} characters.
+  undo: Undo
+  battery_level_unknown: Battery level unknown
+  passkeys:
+    default_name: Passkey
+    browser_failed: The passkey did not work. Try again, or use your password.
+    sign_in:
+      button: Sign in with a passkey
+      failed: We did not recognize that passkey. Try again, or sign in with your password.
+    options:
+      invalid_password: That password is not right. Enter your current password to add a passkey.
+    create:
+      success: Passkey added.
+      failed: We could not add that passkey. Try again.
+    update:
+      success: Passkey renamed.
+    destroy:
+      success: Passkey removed.
+    section:
+      title: Passkeys
+      hint: Sign in with Touch ID, Face ID, Windows Hello or a security key instead of your password. Your password still works.
+      add: Add a passkey
+      current_password: Current password
+      name: Name
+      rename: Rename
+      remove: Remove
+      remove_confirm: Remove %{name}? You can still sign in with your password.
+      last_used: Last used %{time} ago
+      never_used: Not used yet
+  unwrapped:
+    show:
+      page_title: TRMNL Unwrapped
+      eyebrow: TRMNL Unwrapped · %{year}
+      title: What we don't know about you.
+      lede: Other apps send you a year in review to show how much they know. We counted what we forgot.
+      last_30_days: Last 30 days
+      kept_callout: "← %{count} we kept"
+      drawn_label: screens we drew for your devices
+      kept_label: 'we kept: the newest of each'
+      poster_notice: Notice
+      poster_title_html: HAVE YOU SEEN<br>THIS TRMNL?
+      poster_body_html: "<b>Last seen %{date}.</b> We hope things are okay. If you moved it to open-source BYOS, we love that for you."
+      poster_also_missing: 'Also missing: %{devices}.'
+      poster_also_missing_device: "“%{name}” (since %{date})"
+      memoriam_heading: In loving memory
+      memoriam_dates: screens · %{from} – %{to}
+      memoriam_weather: They showed the weather (probably).
+      memoriam_survived: Survived by %{count}.
+      quiz_eyebrow: Pop quiz
+      quiz_question: What was on your TRMNL at 3:12 p.m. on March 4?
+      quiz_choice_weather: A) The weather
+      quiz_choice_calendar: B) Your calendar
+      quiz_choice_pokemon: C) A Pokémon
+      quiz_answer_html: "<b>Correct answer: we genuinely don't know.</b> We stopped remembering after 30 days. You get full marks for any answer. \U0001F937"
+      declassified: Declassified
+      redacted_html: On %{bar} at %{bar}, your device %{bar} woke up and showed %{bar}. Its battery was %{bar} and its Wi-Fi was %{bar}.
+      redacted_after_html: There was nothing to redact. Device check-ins delete themselves after 30 days, and since July about <b>%{count}</b> of yours have gone.
+      birthday_title: Happy belated birthday, “%{name}.”
+      birthday_body_html: Your oldest TRMNL had a birthday on <b>%{date}</b>. <br>Curious what your first playlist item was? <b>Us too.</b><br>Probably <b>Days Left This Year</b>, because it was our first welcome screen.
+      receipt_title: TRMNL DATA RECEIPT
+      receipt_member_since: Member since %{date}
+      receipt_screens_drawn: Screens drawn (30 days)
+      receipt_screens_kept: Screens kept
+      receipt_check_ins_forgotten: Check-ins forgotten
+      receipt_logs_recent: Device logs, last 14 days
+      receipt_logs_older: Device logs, older
+      receipt_ads: Ads shown
+      receipt_subscription: Subscription fees required
+      receipt_total: SCREENS KEPT
+      receipt_thanks_html: Thank you for not being tracked.<br>No refunds. Nothing to refund.
+      closing_lead: This page will be different tomorrow.
+      closing_rest: Today's oldest check-ins will be gone, and we'll know a little less about you.
+      closing_point: That's the point.
+      card_header: What TRMNL forgot · %{year}
+      card_window: 30 days
+      card_headline: They drew %{drawn} screens for me. They kept %{kept}.
+      card_kept: "← kept"
+      card_tagline: One quiet ePaper display for anything.
+      share_image_alt: My TRMNL showing what TRMNL forgot about me this year
+      share_image_pending: Your share image is on its way. Come back in a minute.
+      share_image_in_progress: Your share image is on its way. It will show up here in a moment.
+      share_text: 'TRMNL Unwrapped: Everything they forgot about me this year.'
+      post_to: Post to %{network}
+      share: Share
+      share_on_label: 'Share on:'
+      save_image: Save image
+      copy_link: Copy link
+      link_copied: Link copied
+      fine_print: Only you can see this page. The share image shows numbers only, never your device or plugin names, and anyone with its link can see it. “Check-ins forgotten” is an estimate from your devices' check-in rate since our telemetry started in July 2026.
+    share:
+      page_title: TRMNL Unwrapped
+      link_preview_title: 'TRMNL Unwrapped: Everything we forgot about you this year.'
+      eyebrow: TRMNL · Unwrapped
+      title: 'TRMNL Unwrapped: Everything they forgot about me this year.'
+      get_trmnl: Get your own TRMNL
+      see_yours: See what we forgot about you
+    coming_soon:
+      page_title: TRMNL Unwrapped
+      eyebrow: TRMNL · Unwrapped
+      title: Coming in December %{year}.
+      body: We're busy forgetting things for you. Come back in December to see how much.
+    signed_out:
+      page_title: TRMNL Unwrapped
+      label: TRMNL Unwrapped
+      lede: Other apps send you a year in review to show how much personal data they keep about you. Instead, ours shows you what we forgot.
+      customers: Have a TRMNL? Log in to see your own.
+      log_in: Log in to see yours
+      sample_alt: 'A sample TRMNL Unwrapped card on a TRMNL: “They drew 4,320 screens for me. They kept 6.”'
+      tagline: If you had a TRMNL, your Unwrapped could look like this.
+      pitch: An ePaper display with privacy, open source compatibility, and revenue directly shared with plugin creators.
+      find_device: Find your TRMNL device

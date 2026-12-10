@@ -751,6 +751,9 @@ ro:
       due: scadent la %{date}
       no_tasks: Nicio sarcină de afișat
       tasks: Sarcini
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Data lansării: %{date}'
       title: Filme
@@ -852,6 +855,8 @@ ro:
         impressions: Impressions
         ctr: CTR
         position: Avg. Position
+        change: Change
       columns:
         query: Query
         page: Page
+      no_rows: Nothing to show for this period
