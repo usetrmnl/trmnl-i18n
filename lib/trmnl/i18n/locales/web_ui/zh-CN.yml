@@ -439,15 +439,15 @@ zh-CN:
       battery_consumption_hint: 启用睡眠模式可节省电量并延长电池寿命。
       battery_learn_more: __点击此处__了解更多关于充电的信息。
       battery_refresh: 刷新
-      click: Click
-      click_action: Advance playlist
-      controls: Controls
+      click: 单击
+      click_action: 切换到播放列表下一项
+      controls: 按键操作
       developer_perks: 开发者选项
       developer_perks_hint: 定制插件开发、可编辑 MAC 地址（仅限自带设备）、固件抢先体验以及 API 访问权限
       device_credentials: 设备密码
       device_credentials_hint: __点击此处__了解如果使用这些密码。
-      device_api_key: Device API Key
-      mac_address: MAC Address
+      device_api_key: 设备 API 密钥
+      mac_address: MAC 地址
       device_name: 设备名称
       device_name_hint: 用于 TRMNL 界面
       device_model: 设备型号
@@ -455,11 +455,11 @@ zh-CN:
       device_model_switch_warning: 这是一个危险操作，__了解详情__。
       device_info: 设备信息
       current_firmware: 当前固件
-      pinned_firmware: Pinned firmware
+      pinned_firmware: 锁定的固件
       unknown: 未知
       never: 从未
-      last_ping: Hardware last ping
-      wifi_band: Wi-Fi band
+      last_ping: 硬件最近一次联网
+      wifi_band: Wi-Fi 频段
       display_calibration: 显示校准
       display_calibration_hint: 微调显示效果。留空以使用型号默认值。
       display_calibration_pixel_ratio: 像素比
@@ -481,16 +481,16 @@ zh-CN:
       identify_device_hint: 点击以在此设备上显示识别信息
       logs: 日志
       logs_hint: 通过实时原始错误日志流对设备和插件进行故障排查。
-      long_press: Long press (6–7s)
-      long_press_action: Reset Wi-Fi credentials
-      longest_press: Longest press (16–18s)
-      longest_press_action: Soft reset
+      long_press: 长按（6–7 秒）
+      long_press_action: 清除 Wi-Fi 配置
+      longest_press: 超长按（16–18 秒）
+      longest_press_action: 软重置
       low_battery_email_notification: 低电量邮件通知
       low_battery_email_notification_hint: 在您的设备电量过低时获得邮件通知。
-      low_battery_screen_disabled: Hide Low Battery Screen
-      low_battery_screen_disabled_hint: Stop the low battery warning screen from showing on this device. Useful if it is always plugged in.
-      medium_press: Medium press (1–2s)
-      medium_press_action: Special Function (above)
+      low_battery_screen_disabled: 隐藏低电量画面
+      low_battery_screen_disabled_hint: 此设备不再显示低电量提醒画面。适合一直插着电源的设备。
+      medium_press: 中按（1–2 秒）
+      medium_press_action: 特殊功能（见上方）
       mirror: 镜像
       mirror_device: 镜像其他设备
       mirror_device_hint: 提供一个（可共享的）设备 ID 以镜像其播放列表。您自己的播放列表仍会显示。
@@ -503,7 +503,7 @@ zh-CN:
       ota_byod_not_supported: 自带设备（BYOD）不支持 OTA 固件更新。请直接从 trmnl.com/flash 刷入兼容版本。
       maximum_compatibility: 启用最大兼容模式
       maximum_compatibility_hint: 解决由某些电子墨水驱动芯片引发的显示问题。禁用快速刷新功能。需固件版本 1.6.0 及以上。
-      image_rotation: Image Rotation
+      image_rotation: 图像旋转
       screen_rotation: 屏幕旋转
       screen_rotation_not_supported: 屏幕旋转目前不支持您的设备。
       palette: 调色板
@@ -523,18 +523,18 @@ zh-CN:
       touchbar_mode_hint: 您的设备应响应哪种类型的手势？
       tidbyt_credentials: Tidbyt 凭据
       tidbyt_credentials_hint: 从 Tidbyt 应用的「设置」→「开发者」→「获取 API 密钥」中输入您的 Tidbyt 设备的 API 凭据。
-      tidbyt_api_key: Tidbyt API Key
+      tidbyt_api_key: Tidbyt API 密钥
       tidbyt_device_id: 设备 ID
       unlink: 解绑
-      unlink_confirm: 您确定吗？解绑仅适用于在将此设备交给他人或切换到自带设备（BYOD）的情况。解绑会删除所有插件设置和播放列表项。如果遇到问题，请访问 help.trmnl.com。
+      unlink_confirm: 您确定吗？仅在将此设备转交他人或切换到自托管服务器（BYOS）时继续。解绑会删除所有插件设置和播放列表项。如果遇到问题，请访问 help.trmnl.com。
       unlink_device: 解绑设备
       unlink_device_hint: 解绑 TRMNL 设备以转移用户
       unlink_device_learn_more: __点击此处__阅读完整说明。
-      visibility: 隐藏
-      visibility_hint: 让 TRMNL 设备显示镜像播放列表
+      visibility: 可见性
+      visibility_hint: 更改下方设置，允许其他设备镜像此 TRMNL 的播放列表。
       visibility_options:
-        standalone: Standalone
-        sharable: Sharable
+        standalone: 独立使用
+        sharable: 可共享
       upgrade_og:
         title: 可升级至 2 位显示
         sub_title: 您的设备可升级至增强型灰度显示，支持从 2 级色彩升级至 4 级。
@@ -542,169 +542,169 @@ zh-CN:
         warning_2: 本人知悉此操作<strong>存在风险</strong>，可能导致设备变砖。
         cta: 升级至 TRMNL OG（2 位）
       persona:
-        persona: Persona
-        persona_hint: A device persona shapes Discover recommendations
-        provisioned_by_html: This device was provisioned by the <strong>%{name}</strong> persona.
-        mirror_disabled_hint: Persona management is disabled for mirrored TRMNLs. Manage recommendations on the master device instead.
-        save_persona: Save persona
-        reset_persona: Reset persona
-        reset_persona_hint: Resetting this device's persona will not affect its settings and playlist
-        reset_persona_confirm: Reset this persona and delete its saved recommendations?
-      low_battery_notification_email: Send This Device's Notification To
-      low_battery_notification_email_hint: Overrides the address on your account, so one display can alert whoever looks after it. Leave blank to use the account address.
-      custom_width: Width (px)
-      custom_height: Height (px)
-      custom_format: Image format
-      framework_size: Framework size
-      maximum_image_bytes: Maximum image bytes
-      dither_pixel_ratio: Dither pixel ratio
-      text_scale: Text Scale
-      text_scale_hint: Adjust the size of text across your plugin screens.
-      text_scale_version_note: Requires Framework 3.1.5 or later. Private plugins pinned to an older version will not be affected.
-      theme: Theme
-      theme_hint: Apply a color theme across your plugin screens.
-      theme_version_note: Requires Framework 3.2 or later. Private plugins pinned to an older version will not be affected.
-      waits_for_next_render: Wait for the next update
-      waits_for_next_render_hint: When this device shows a single plugin or mashup, it waits for that plugin's next scheduled update instead of checking in at the refresh rate above. Turn this off to check in at the refresh rate regardless.
+        persona: 设备画像
+        persona_hint: 设备画像会影响「发现」页的推荐
+        provisioned_by_html: 此设备的设置来自 <strong>%{name}</strong> 画像。
+        mirror_disabled_hint: 正在镜像其他设备的 TRMNL 不能管理画像，请到主设备上管理推荐。
+        save_persona: 保存画像
+        reset_persona: 重置画像
+        reset_persona_hint: 重置画像不会影响此设备的设置和播放列表
+        reset_persona_confirm: 确定重置此画像并删除已保存的推荐吗？
+      low_battery_notification_email: 此设备的通知发送到
+      low_battery_notification_email_hint: 填写后会代替账号邮箱，这样每台设备都能提醒负责照看它的人。留空则使用账号邮箱。
+      custom_width: 宽度（像素）
+      custom_height: 高度（像素）
+      custom_format: 图像格式
+      framework_size: 框架尺寸
+      maximum_image_bytes: 图像大小上限（字节）
+      dither_pixel_ratio: 抖动像素比
+      text_scale: 文字大小
+      text_scale_hint: 调整所有插件画面上的文字大小。
+      text_scale_version_note: 需要 Framework 3.1.5 或更高版本。锁定在旧版本的私有插件不受影响。
+      theme: 主题
+      theme_hint: 给所有插件画面套用一套配色主题。
+      theme_version_note: 需要 Framework 3.2 或更高版本。锁定在旧版本的私有插件不受影响。
+      waits_for_next_render: 等待下次更新
+      waits_for_next_render_hint: 如果眼下屏幕上只可能显示一个项目（单个插件、一个混搭，或者排期只留下一项的播放列表），此设备会等这个项目下次更新，而不是按上面的刷新频率联网。关闭后无论如何都按刷新频率联网。
       battery_advice:
-        title: Battery advice
+        title: 省电建议
         days_per_charge:
-          one: At that rate a charge lasts about a day.
-          other: At that rate a charge lasts about %{count} days.
+          one: 按这个频率，充一次电大约能用一天。
+          other: 按这个频率，充一次电大约能用 %{count} 天。
         gain:
           zero: ''
-          one: "(adds about a day to a charge)"
-          other: "(adds about %{count} days to a charge)"
-        nothing_to_change: Nothing to change here. It already wakes no more often than its plugins update.
+          one: （每次充电约多用一天）
+          other: （每次充电约多用 %{count} 天）
+        nothing_to_change: 这里没什么可改的。它的唤醒次数已经不比插件更新更频繁。
         suggestions:
-          enable_wait: Turn "Wait for the next update" back on, so it sleeps through updates that cannot have changed.
-          match_plugin_interval: Set the refresh rate to %{minutes} minutes, the fastest any of its plugins updates.
-          enable_sleep_mode: Turn on Sleep Mode for the hours nobody is looking.
+          enable_wait: 重新打开「等待下次更新」，让它在内容不可能变化的时候继续睡眠。
+          match_plugin_interval: 将刷新间隔设为 %{minutes} 分钟，与更新最快的插件一致。
+          enable_sleep_mode: 在没人看的时段打开睡眠模式。
         wakes_per_day_measured:
-          one: Over the last 7 days this device woke about once a day.
-          other: Over the last 7 days this device woke about %{count} times a day.
-        stale: Save your changes to work these figures out again for the new setting.
+          one: 过去 7 天，此设备每天大约唤醒 1 次。
+          other: 过去 7 天，此设备每天大约唤醒 %{count} 次。
+        stale: 保存更改后，会按新设置重新计算这些数字。
       check_in_preview:
-        next_check_in: Next check-in %{when}.
-        next_check_in_unknown: 'Next check-in: unknown until it has checked in.'
-        next_check_in_overdue: Check-in overdue since %{when}.
-        why: Why?
+        next_check_in: 下次联网：%{when}。
+        next_check_in_unknown: 下次联网：未知，要等它联网一次后才能算出。
+        next_check_in_overdue: 联网已超时，应在 %{when} 联网。
+        why: 为什么？
         reasons:
-          waiting_for_render: once its plugin has updated
-          sleep_window: when its sleep window starts
-          maximum_wait: the longest a device waits
-          next_screen_change: when the room's next meeting starts or ends
-          asleep: when its sleep window ends
-          rotation: to show the next playlist item
-          render_before_next_poll: after its plugin's next update
-          nothing_served: because its playlist is empty
-          wait_disabled: because waiting for updates is off for this device
-          setup_day: during its first day
-          push_driven: because its plugin updates when data arrives
-          clock_driven: because its screen changes with the clock
-          renders_elsewhere: because a shared master renders its plugin
-          scheduled: because it only shows inside a schedule window
-          feature_off: because waiting for updates is off for everyone
-          no_render_scheduled: because no render is scheduled for its plugin
-          render_running: because its plugin is rendering now
-          schedule_boundary: when a schedule window opens or closes
-          sibling_render: when another playlist item updates
-        next_check_in_due: Check-in due any moment.
-      battery_estimate: 'Estimated battery life at this setting: %{days} days'
-      refreshing_screen_disabled: Hide Refreshing Screen
-      refreshing_screen_disabled_hint: Keep the current screen while a refresh renders instead of showing the "Catching you up" screen. After a refresh press nothing changes until the new screen is ready.
-      sleep_until: Sleep once
-      sleep_until_hint: At its next check-in the device goes to sleep until this time. Press its button to wake it sooner. If it is not asleep yet, clear the field to cancel.
-      font_set_by_theme: Set by %{theme}
-      developer_perks_mac_address_needed: Set the real MAC address for this device here
-      vestaboard_credentials: Vestaboard API token
-      vestaboard_token_saved: Saved
-      vestaboard_token_missing: Not set yet, so nothing is sent to the board
-      vestaboard_credentials_hint: In the Vestaboard app, open Settings, then Advanced Settings, then API. Create a token with Write access and paste it here.
-      guest_mode_not_set: Not set
-      guest_mode_summary: "%{screen} for %{duration}"
-      full_refresh_on_screen_change: Full Refresh When the Screen Changes
-      full_refresh_on_screen_change_hint: Clears any outline of the previous screen. The screen goes black and white for a moment whenever a new image arrives; a screen that did not change stays partial.
+          waiting_for_render: 在它的插件更新之后
+          sleep_window: 在睡眠时段开始时
+          maximum_wait: 设备最长的等待时间
+          next_screen_change: 在会议室下一场会议开始或结束时
+          asleep: 在睡眠时段结束时
+          rotation: 为了显示播放列表的下一项
+          render_before_next_poll: 在它的插件下次更新之后
+          nothing_served: 因为它的播放列表是空的
+          wait_disabled: 因为此设备关闭了「等待下次更新」
+          setup_day: 因为还在启用后的第一天
+          push_driven: 因为它的插件在收到数据时才更新
+          clock_driven: 因为它的画面随时间变化
+          renders_elsewhere: 因为它的插件由共享的主设备渲染
+          scheduled: 因为它只在排期时段内显示
+          feature_off: 因为「等待下次更新」对所有人都已关闭
+          no_render_scheduled: 因为它的插件没有安排渲染
+          render_running: 因为它的插件正在渲染
+          schedule_boundary: 在排期时段开始或结束时
+          sibling_render: 在播放列表里另一项更新时
+        next_check_in_due: 随时会联网。
+      battery_estimate: 按此设置估计电池续航：%{days} 天
+      refreshing_screen_disabled: 隐藏刷新中画面
+      refreshing_screen_disabled_hint: 刷新渲染期间保留当前画面，不显示「正在为您更新」画面。按下刷新后，新画面准备好之前屏幕不会变化。
+      sleep_until: 临时睡眠
+      sleep_until_hint: 设备下次联网时会进入睡眠，直到这个时间。按设备按键可以提前唤醒。如果它还没睡，清空此栏即可取消。
+      font_set_by_theme: 由 %{theme} 设定
+      developer_perks_mac_address_needed: 在这里填写此设备真实的 MAC 地址
+      vestaboard_credentials: Vestaboard API 令牌
+      vestaboard_token_saved: 已保存
+      vestaboard_token_missing: 尚未设置，所以不会向看板发送任何内容
+      vestaboard_credentials_hint: 在 Vestaboard 应用中依次打开「设置」→「高级设置」→「API」，创建一个有写入权限的令牌，粘贴到这里。
+      guest_mode_not_set: 未设置
+      guest_mode_summary: '%{screen}，持续 %{duration}'
+      full_refresh_on_screen_change: 画面变化时全屏刷新
+      full_refresh_on_screen_change_hint: 清除上一个画面留下的残影。每次收到新图像时屏幕会黑白闪一下；画面没变时仍做局部刷新。
       charge_forecast:
-        now: Needs a charge now.
+        now: 现在需要充电。
         days:
-          one: Needs a charge in about 1 day.
-          other: Needs a charge in about %{count} days.
+          one: 大约 1 天后需要充电。
+          other: 大约 %{count} 天后需要充电。
         weeks:
-          one: Needs a charge in about 1 week.
-          other: Needs a charge in about %{count} weeks.
-        month: Needs a charge around %{month}.
-      auto_orientation: Follow device orientation
-      auto_orientation_hint: The device sets portrait or landscape when you turn it.
-      change_firmware_settings: Change firmware settings
-      firmware_channel: Firmware Channel
-      firmware_channel_pinned: This device is pinned to a firmware channel by an administrator.
-      firmware_update_stalled: "⚠ Firmware update stalled after repeated failed attempts."
+          one: 大约 1 周后需要充电。
+          other: 大约 %{count} 周后需要充电。
+        month: 预计 %{month} 前后需要充电。
+      auto_orientation: 跟随设备方向
+      auto_orientation_hint: 转动设备时自动切换横屏或竖屏。
+      change_firmware_settings: 修改固件设置
+      firmware_channel: 固件渠道
+      firmware_channel_pinned: 管理员已将此设备锁定在某个固件渠道。
+      firmware_update_stalled: ⚠ 固件更新多次失败，已停止。
       firmware_versions:
-        current: Current
-        none: none
-        stable: Stable
-        staging: Staging
-      guest_mode_for: for
-      mac_address_format: Must be a 12-digit hexadecimal value (0-9 and A-F), separated by colons.
-      palette_needs_firmware: You must update to firmware v1.6.0 or later to change the palette.
-      pinned_firmware_hint: Support has pinned this device to this firmware build for troubleshooting. While OTA updates are on, the device installs this build again at its next check-in, even after you flash other firmware over USB. To keep your own firmware, turn off OTA updates first.
-      refresh_rate: Refresh Rate
-      rotate_default: 'Default: %{degrees}°'
-      set_time_zone: Set your time zone __here__ to enable this feature.
-      still_stuck: Still stuck? __Manually flash the firmware__ or contact support.
-      upgrade_to_2bit_confirm: Are you absolutely sure you want to upgrade your device? This action cannot be undone and will permanently change your device to 2-bit display mode.
-      refresh_interval_seconds: seconds (admin only)
-      spike_firmware: Spike firmware
-      spike_firmware_hint: The TRMNL team put this device on spike firmware. Contact support to return it to normal updates.
-      screen_transitions: Screen Transitions
-      reveal_transition: Transition
-      reveal_transition_hint: After a new screen appears, its rows, tiles and charts fill in one by one. Works on native plugins.
+        current: 当前
+        none: 无
+        stable: 稳定版
+        staging: 预发布版
+      guest_mode_for: 持续
+      mac_address_format: 必须是 12 位十六进制数（0-9 和 A-F），用冒号分隔。
+      palette_needs_firmware: 需要先把固件升级到 v1.6.0 或更高版本才能修改调色板。
+      pinned_firmware_hint: 为排查问题，技术支持已把此设备锁定在这个固件版本。只要 OTA 更新开着，即使您用 USB 刷了别的固件，设备下次联网时也会重新装回这个版本。想保留自己的固件，请先关闭 OTA 更新。
+      refresh_rate: 刷新频率
+      rotate_default: 默认：%{degrees}°
+      set_time_zone: 请先在__这里__设置您的时区，才能使用此功能。
+      still_stuck: 还是不行？__手动刷入固件__或联系技术支持。
+      upgrade_to_2bit_confirm: 确定要升级您的设备吗？此操作无法撤销，设备会永久切换为 2 位显示模式。
+      refresh_interval_seconds: 秒（仅限管理员）
+      spike_firmware: 试验固件
+      spike_firmware_hint: TRMNL 团队给此设备装了试验固件。如需恢复正常更新，请联系技术支持。
+      screen_transitions: 画面过渡
+      reveal_transition: 过渡效果
+      reveal_transition_hint: 新画面出现后，其中的行、卡片和图表逐个显示出来。适用于原生插件。
       reveal_transitions:
-        'off': 'Off'
-        gentle: Gentle
-        lively: Lively
-      reveal_refresh: Refresh
-      reveal_refresh_hint: Smooth draws the transition in black and white, then refreshes once to bring back the grays. Per region keeps the grays and flashes each part as it appears.
+        'off': 关闭
+        gentle: 柔和
+        lively: 活泼
+      reveal_refresh: 刷新方式
+      reveal_refresh_hint: 「平滑」先用黑白绘制过渡，最后整屏刷新一次恢复灰度。「分区」保留灰度，每个部分出现时各闪一下。
       reveal_refreshes:
-        smooth: Smooth
-        per_region: Per region
-      reveal_preview: Preview
-      reveal_preview_hint: A screen this device showed recently, played with the transition picked above.
-      reveal_preview_replay: Replay
-      reveal_preview_image_alt: A recent screen on this device
-      reveal_preview_empty: None of this device's recent screens has rows, tiles or charts to fill in yet.
-      refresh_preference: Screen Refresh
-      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
-      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+        smooth: 平滑
+        per_region: 分区
+      reveal_preview: 预览
+      reveal_preview_hint: 用上面选的过渡效果播放此设备最近显示过的一个画面。
+      reveal_preview_replay: 重播
+      reveal_preview_image_alt: 此设备最近的一个画面
+      reveal_preview_empty: 此设备最近的画面里还没有可以逐个显示的行、卡片或图表。
+      refresh_preference: 屏幕刷新
+      refresh_preference_hint: 画面变化时，在画质和闪烁之间怎么取舍。
+      choose_custom_for_item_palette: 要给某个播放列表项单独设调色板，请把「屏幕刷新」设为「自定义」。
       refresh_preferences:
         best_quality:
-          name: Best Quality
-          hint: No ghosting, but always flashes on refresh
+          name: 画质优先
+          hint: 没有残影，但每次刷新都会闪
         balanced:
-          name: Balanced
-          hint: Faster refresh with less flashing, but occasional ghosting
+          name: 平衡
+          hint: 刷新更快、闪烁更少，偶尔有残影
         fastest:
-          name: Fastest
-          hint: Fastest refresh with minimal flashing, but black and white
+          name: 速度优先
+          hint: 刷新最快、几乎不闪，但只有黑白
         custom:
-          name: Custom
-          hint: Fine-grained control over bit depth and individual screens
+          name: 自定义
+          hint: 细调色深和各个画面
       battery_full_capacity:
-        one: "%{count} battery, %{mah} mAh in total"
-        other: "%{count} batteries, %{mah} mAh in total"
+        one: '%{count} 块电池，共 %{mah} mAh'
+        other: '%{count} 块电池，共 %{mah} mAh'
       guest_mode_missing_from_saved_playlists:
-        one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
-        other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
+        one: '%{playlists} 里没有这个画面，设备切到它时访客模式会重置。'
+        other: '%{playlists} 里没有这个画面，设备切到它们时访客模式会重置。'
     discover_persona:
-      label: Persona & Discover
-      disabled_hint: Disabled for mirrored TRMNLs. Manage recommendations on the master device instead.
-      completed_hint: Persona is set up for this device
-      setup_hint: Set up a persona for this device
+      label: 画像与发现
+      disabled_hint: 镜像中的 TRMNL 不可用，请到主设备上管理推荐。
+      completed_hint: 此设备已设置画像
+      setup_hint: 为此设备设置画像
     index:
       title: 设备列表
       tagline: 您的 TRMNL 设备
-      virtual: Virtual
+      virtual: 虚拟设备
       add_first_device: 添加您的第一个 TRMNL 设备！
       go_to_settings: 前往设置
       clear_playlist: 清空播放列表
@@ -726,15 +726,15 @@ zh-CN:
       title: 添加新设备
       description: 输入您的设备 ID 以添加新设备
       add_device: 添加新设备
-      friendly_id_hint: The 6 characters shown on your TRMNL's screen during setup.
+      friendly_id_hint: 设置 TRMNL 时屏幕上显示的 6 位字符。
     associate:
-      error: 设备连接错误
-      success: 设备连接成功
-      virtual_after_physical: Can't add a virtual device if physical one already exists
-      already_on_account: That device is already on your account.
-      too_many_failures: Too many tries. Wait an hour, then try again.
-      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
-      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
+      error: 设备绑定错误
+      success: 设备绑定成功
+      virtual_after_physical: 已有实体设备时不能再添加虚拟设备
+      already_on_account: 这台设备已经在您的账号里了。
+      too_many_failures: 尝试次数太多，请一小时后再试。
+      unknown_device: 没有找到这个友好 ID 对应的待添加设备。友好 ID 是设置 TRMNL 时屏幕上显示的 6 位字符。
+      unknown_device_byod: 没有找到这个友好 ID 对应的待添加设备。要连接自己的开发板，请在自带设备（BYOD）的「开发者选项」里填写它的 MAC 地址。
     dissociate:
       error: 设备解绑错误
       success: 设备解绑成功
@@ -753,38 +753,38 @@ zh-CN:
       title: 切换设备
     update:
       error: 设备更新错误
-      success: "“%{device} 更新成功”"
-      choose_palette: "%{device} device model updated. Choose the palette your screen can show."
-    add_device_first: Add a device first
+      success: '%{device} 的设备设置已更新。'
+      choose_palette: '%{device} 的设备型号已更新，请选择您的屏幕能显示的调色板。'
+    add_device_first: 请先添加设备
     image_too_big:
-      message: Your device rejected a %{size} image; this model accepts up to %{limit}.
-      message_without_limit: Your device rejected a %{size} image as too big.
+      message: 设备拒收了一张 %{size} 的图像，这个型号最多接受 %{limit}。
+      message_without_limit: 设备认为 %{size} 的图像太大，拒收了。
     live_mode:
-      title: Live mode
-      hint: Keeps the device awake, so new screens show at once. It starts at the next check-in. Wi-Fi stays on and uses the battery fast, so connect power for long sessions.
-      duration: Live mode duration
-      start: Start live mode
-      ends_at_html: Live until %{time}. The device sleeps again after that.
-      end_now: End now
-      started: Live mode starts at the next check-in.
-      ended: Live mode ended.
+      title: 实时模式
+      hint: 让设备保持唤醒，新画面会立刻显示。从下次联网时开始。Wi-Fi 一直开着，耗电很快，长时间使用请接上电源。
+      duration: 实时模式时长
+      start: 开启实时模式
+      ends_at_html: 实时模式持续到 %{time}，之后设备恢复睡眠。
+      end_now: 立即结束
+      started: 实时模式将在下次联网时开始。
+      ended: 实时模式已结束。
     clock_sync:
-      title: Clock Sync
-      hint: Change the picture only at the times set in the Scheduler. Your Frame sleeps between them to save battery. Press Skip on your Frame to see a change right away.
-      changes_at: Your Frame changes at
-      every_day: Every day
-      no_changes: No times are set in the Scheduler, so your Frame changes only when you press Skip.
-      edit_schedule: Edit times in the Scheduler
+      title: 按时切换
+      hint: 只在定时设置里设好的时间换图，其余时间 Frame 睡眠省电。在 Frame 上按「跳过」可以马上看到下一张。
+      changes_at: Frame 换图时间
+      every_day: 每天
+      no_changes: 定时设置里没有设时间，所以只有按「跳过」时 Frame 才会换图。
+      edit_schedule: 在定时设置里修改时间
     kindle:
-      forbidden: You don't have permission to access this device.
+      forbidden: 您没有访问此设备的权限。
       generate_zip:
-        error: Failed to generate Kindle package. Please try again.
+        error: 生成 Kindle 安装包失败，请重试。
     update_persona:
-      mirrored: Persona management is disabled for mirrored TRMNLs.
-      success: Persona saved. Recommendations were refreshed.
+      mirrored: 正在镜像其他设备的 TRMNL 不能管理画像。
+      success: 画像已保存，推荐已更新。
     upgrade_to_og_2bit:
-      error: Error upgrading your device
-      success: Device upgraded successfully.
+      error: 设备升级出错
+      success: 设备升级成功。
   discovery:
     dashboard_action:
       saved:
