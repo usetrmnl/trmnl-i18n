@@ -716,8 +716,9 @@ ro:
           name: Personalizat
           hint: Alegi adâncimea de culoare și poți regla fiecare ecran în parte.
       battery_full_capacity:
-        one: "%{count} battery, %{mah} mAh in total"
-        other: "%{count} batteries, %{mah} mAh in total"
+        one: "%{count} baterie, %{mah} mAh în total"
+        other: "%{count} de baterii, %{mah} mAh în total"
+        few: "%{count} baterii, %{mah} mAh în total"
       guest_mode_missing_from_saved_playlists:
         one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
         other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
@@ -2204,7 +2205,7 @@ ro:
       stopped_notifications_checkbox: Trimite-mi un e-mail când acest plugin nu se mai reîmprospătează
       reconnect_account: Reconectează contul
       account_disconnected: Cont deconectat
-      lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
+      lat_lon_unavailable: Căutarea locațiilor nu funcționează momentan. Lipește coordonatele, de exemplu 33.74,-84.38.
     import:
       archive_too_large: Fișierul ZIP este prea mare (%{max_mb} MB maxim)
       missing_entry: Fișierul ZIP nu conține %{filename}
@@ -2222,8 +2223,9 @@ ro:
       required_fields_missing: Completează %{fields} pentru a finaliza configurarea pluginului.
       oauth_disconnected: Setările au fost salvate. Conexiunea OAuth a fost întreruptă deoarece permisiunile s-au schimbat. Reconectează contul.
       removed_options_in_use:
-        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
-        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
+        one: 'Modificările au fost salvate. O instalare încă folosește valorile eliminate: %{values}. Ecranul poate să nu se afișeze corect dacă șablonul nu le mai acceptă.'
+        other: 'Modificările au fost salvate. %{count} de instalări încă folosesc valorile eliminate: %{values}. Ecranele pot să nu se afișeze corect dacă șablonul nu le mai acceptă.'
+        few: 'Modificările au fost salvate. %{count} instalări încă folosesc valorile eliminate: %{values}. Ecranele pot să nu se afișeze corect dacă șablonul nu le mai acceptă.'
     add_to_playlist:
       added_to_device: Adăugat în lista de redare a dispozitivului %{device}
     refresh_already_in_progress: Se reîmprospătează deja. Ecranul se va actualiza în curând.
@@ -2289,7 +2291,7 @@ ro:
       submit: Desenează pictograma
       generating: Se desenează pictograma
       failed: Nu am putut desena pictograma. Încearcă din nou sau schimbă descrierea.
-      open: Draw with AI
+      open: Desenează cu AI
     remixes:
       name: Remix %{name}
       create:
@@ -2362,7 +2364,7 @@ ro:
       justification_submit: Salvează explicația
       your_reason: Poți trimite acum rețeta. Echipa noastră va citi și explicația ta.
       failed_too_large: Rețeta depășește limita de %{size} kB de text pe care o poate verifica trmy. Scurteaz-o și cere o nouă verificare sau trimite-o echipei noastre când este gata.
-      daily_limit_reached: You can ask trmy %{count} times in 24 hours. You can ask again after %{time}.
+      daily_limit_reached: Ai atins limita de evaluări trmy în 24 de ore (%{count}). Poți cere o nouă evaluare după %{time}.
     data_flow:
       title: Flux de date
       markup: Cod de afișare
@@ -2432,7 +2434,7 @@ ro:
       show_password: Arată parola
       stored: 'Valoare salvată: %{value}'
       xhr_endpoint_oauth_gap_html: Această listă folosește <code>endpoint</code>, care rulează în browser și nu poate trimite tokenul OAuth. Pentru un API care cere autentificare, folosește un bloc <code>remote:</code>.
-      optional: "(optional)"
+      optional: "(opțional)"
     google_photos:
       import_session:
         no_picked_media: Nu s-au găsit fotografii sau videoclipuri selectate în această sesiune
@@ -2533,7 +2535,7 @@ ro:
         tidbyt_canvas: Suprafață de desen Tidbyt
         vestaboard_canvas: Suprafață de desen Vestaboard
     wall_picture:
-      share: Share
+      share: Partajează
       hint: Creează o pagină publică unde ecranul apare pe un TRMNL montat pe perete. Apoi poți distribui linkul.
       confirm_button: Creează pagina publică
       confirm: Pagina cu acest ecran va fi publică. Oricine are linkul o poate vedea, iar motoarele de căutare o pot indexa.
@@ -2542,12 +2544,12 @@ ro:
       create:
         not_landscape: Ecranul este în format portret sau este rotit, așa că nu încape deocamdată în fotografia de pe perete.
     icon_upload:
-      open: Upload
-      empty: Upload an icon
+      open: Încarcă
+      empty: Încarcă o pictogramă
     upsell_color_device_nudge:
-      message: Your photos look best on a color screen.
-      frame: See TRMNL Frame
-      bwry: See TRMNL BWRY
+      message: Fotografiile tale arată cel mai bine pe un ecran color.
+      frame: Vezi TRMNL Frame
+      bwry: Vezi TRMNL BWRY
   recipes:
     index:
       newest_to_oldest: De la cel mai nou la cel mai vechi
@@ -7420,9 +7422,9 @@ ro:
 
       Conectează contul LinkedIn care administrează pagina, selectează pagina și alege o perioadă de 7, 30 sau 90 de zile. LinkedIn raportează datele cu o întârziere de 2 zile, așa că cele mai recente date afișate sunt de acum 2 zile. Administrezi mai multe pagini? Adaugă pluginul pentru fiecare pagină.
     google_search_console: |-
-      Your Google Search Console stats, on a TRMNL ePaper display. See clicks, impressions, click-through rate and average position, with a daily chart of the metric you choose or your top queries or pages.
+      Vezi pe ecranul ePaper al dispozitivului TRMNL clicurile, afișările, rata de clic și poziția medie din Google Search Console. Poți afișa evoluția zilnică a unui indicator sau un clasament al căutărilor ori al paginilor.
 
-      Connect the Google account that can see your site in Search Console, pick the property, then choose a lookback of 7, 28 or 90 days. Search Console reports these numbers with a 3 day delay, so the screen ends 3 days ago. Run more than 1 site? Add the plugin once per site.
+      Conectează contul Google care are acces la site în Search Console, selectează proprietatea și alege o perioadă de 7, 28 sau 90 de zile. Cele mai recente date afișate sunt de acum 3 zile, deoarece Search Console le raportează cu întârziere. Dacă ai mai multe site-uri, adaugă pluginul pentru fiecare.
   ai_credit_topups:
     fee_line_item: Comision de serviciu
     create:
@@ -8416,9 +8418,9 @@ ro:
     workflowy:
       api_error: 'Eroare API Workflowy: %{code}. %{message}'
     google_search_console:
-      replied: 'Google replied %{code}: %{message}'
-      request_failed: 'Search Console request failed: %{reason}'
-      select_site: Select a Search Console property in the plugin settings
+      replied: 'Google a răspuns cu codul %{code}: %{message}'
+      request_failed: 'Cererea către Search Console a eșuat: %{reason}'
+      select_site: Alege o proprietate Search Console în setările pluginului.
   assistants:
     chat_list:
       label: Chats
@@ -8971,7 +8973,7 @@ ro:
             payout_notes:
               too_long: Notes can be up to %{count} characters.
   undo: Undo
-  battery_level_unknown: Battery level unknown
+  battery_level_unknown: Nivel necunoscut al bateriei
   passkeys:
     default_name: Passkey
     browser_failed: The passkey did not work. Try again, or use your password.
