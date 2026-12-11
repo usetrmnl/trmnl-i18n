@@ -712,8 +712,9 @@ ro:
           name: Personalizat
           hint: Alegi adâncimea de culoare și poți regla fiecare ecran în parte.
       battery_full_capacity:
-        one: "%{count} battery, %{mah} mAh in total"
-        other: "%{count} batteries, %{mah} mAh in total"
+        one: "%{count} baterie, %{mah} mAh în total"
+        other: "%{count} de baterii, %{mah} mAh în total"
+        few: "%{count} baterii, %{mah} mAh în total"
       guest_mode_missing_from_saved_playlists:
         one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
         other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
@@ -2218,8 +2219,9 @@ ro:
       required_fields_missing: Completează %{fields} pentru a finaliza configurarea pluginului.
       oauth_disconnected: Setările au fost salvate. Conexiunea OAuth a fost întreruptă deoarece permisiunile s-au schimbat. Reconectează contul.
       removed_options_in_use:
-        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
-        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
+        one: 'Modificările au fost salvate. O instalare încă folosește valorile eliminate: %{values}. Ecranul poate să nu se afișeze corect dacă șablonul nu le mai acceptă.'
+        other: 'Modificările au fost salvate. %{count} de instalări încă folosesc valorile eliminate: %{values}. Ecranele pot să nu se afișeze corect dacă șablonul nu le mai acceptă.'
+        few: 'Modificările au fost salvate. %{count} instalări încă folosesc valorile eliminate: %{values}. Ecranele pot să nu se afișeze corect dacă șablonul nu le mai acceptă.'
     add_to_playlist:
       added_to_device: Adăugat în lista de redare a dispozitivului %{device}
     refresh_already_in_progress: Se reîmprospătează deja. Ecranul se va actualiza în curând.
@@ -7405,9 +7407,9 @@ ro:
 
       Conectează contul LinkedIn care administrează pagina, selectează pagina și alege o perioadă de 7, 30 sau 90 de zile. LinkedIn raportează datele cu o întârziere de 2 zile, așa că cele mai recente date afișate sunt de acum 2 zile. Administrezi mai multe pagini? Adaugă pluginul pentru fiecare pagină.
     google_search_console: |-
-      Your Google Search Console stats, on a TRMNL ePaper display. See clicks, impressions, click-through rate and average position, with a daily chart of the metric you choose or your top queries or pages.
+      Vezi pe ecranul ePaper al dispozitivului TRMNL clicurile, afișările, rata de clic și poziția medie din Google Search Console. Poți afișa evoluția zilnică a unui indicator sau un clasament al căutărilor ori al paginilor.
 
-      Connect the Google account that can see your site in Search Console, pick the property, then choose a lookback of 7, 28 or 90 days. Search Console reports these numbers with a 3 day delay, so the screen ends 3 days ago. Run more than 1 site? Add the plugin once per site.
+      Conectează contul Google care are acces la site în Search Console, selectează proprietatea și alege o perioadă de 7, 28 sau 90 de zile. Cele mai recente date afișate sunt de acum 3 zile, deoarece Search Console le raportează cu întârziere. Dacă ai mai multe site-uri, adaugă pluginul pentru fiecare.
   ai_credit_topups:
     fee_line_item: Comision de serviciu
     create:
@@ -8401,9 +8403,9 @@ ro:
     workflowy:
       api_error: 'Eroare API Workflowy: %{code}. %{message}'
     google_search_console:
-      replied: 'Google replied %{code}: %{message}'
-      request_failed: 'Search Console request failed: %{reason}'
-      select_site: Select a Search Console property in the plugin settings
+      replied: 'Google a răspuns cu codul %{code}: %{message}'
+      request_failed: 'Cererea către Search Console a eșuat: %{reason}'
+      select_site: Alege o proprietate Search Console în setările pluginului.
   assistants:
     chat_list:
       label: Chats
