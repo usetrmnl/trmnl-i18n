@@ -1919,6 +1919,7 @@ raw:
       switch_date_label: playlist_items.saved_playlists.switch_date_label
       switch_until_label: playlist_items.saved_playlists.switch_until_label
       switch_yearly_hint: playlist_items.saved_playlists.switch_yearly_hint
+      next_switch: playlist_items.saved_playlists.next_switch
     restore:
       expired: playlist_items.restore.expired
       success: playlist_items.restore.success
@@ -1947,6 +1948,9 @@ raw:
       browse_all_recipes: plugins.index.browse_all_recipes
       build_for_other_users: plugins.index.build_for_other_users
       discover_picks: plugins.index.discover_picks
+      discover_view:
+        label: plugins.index.discover_view.label
+        gallery: plugins.index.discover_view.gallery
     search:
       placeholder: plugins.search.placeholder
     my:
@@ -4630,6 +4634,7 @@ raw:
       min_characters: shared.search_bar.min_characters
       sort_by: shared.search_bar.sort_by
       plugin_catalog_placeholder: shared.search_bar.plugin_catalog_placeholder
+      min_two_characters: shared.search_bar.min_two_characters
     search_summary:
       found: shared.search_summary.found
       none: shared.search_summary.none
@@ -6623,6 +6628,7 @@ raw:
         grayscale: user_themes.form.picker.grayscale
       export_bundle: user_themes.form.export_bundle
       fit_to_screen: user_themes.form.fit_to_screen
+      sample_mashup: user_themes.form.sample_mashup
   timelines:
     trace:
       outcomes:
@@ -7158,6 +7164,7 @@ raw:
     out_of_ai_credit:
       title: system_screens.out_of_ai_credit.title
       message: system_screens.out_of_ai_credit.message
+      message_without_plus: system_screens.out_of_ai_credit.message_without_plus
   saving: saving
   missing_devices:
     finish_setup: missing_devices.finish_setup
@@ -7896,6 +7903,8 @@ raw:
       no_screen: plugin_errors.ai_dashboard.no_screen
       no_sources: plugin_errors.ai_dashboard.no_sources
       write_failed: plugin_errors.ai_dashboard.write_failed
+      out_of_credit: plugin_errors.ai_dashboard.out_of_credit
+      out_of_credit_own_api_key_off: plugin_errors.ai_dashboard.out_of_credit_own_api_key_off
     asana:
       task_list_failed: plugin_errors.asana.task_list_failed
       task_list_replied: plugin_errors.asana.task_list_replied
@@ -7980,6 +7989,7 @@ raw:
     screenshot:
       url_required: plugin_errors.screenshot.url_required
       url_scheme: plugin_errors.screenshot.url_scheme
+      url_userinfo: plugin_errors.screenshot.url_userinfo
     shopify:
       credentials_refused: plugin_errors.shopify.credentials_refused
       store_not_found: plugin_errors.shopify.store_not_found
@@ -8020,6 +8030,8 @@ raw:
       replied: plugin_errors.google_search_console.replied
       request_failed: plugin_errors.google_search_console.request_failed
       select_site: plugin_errors.google_search_console.select_site
+    web_page_ai:
+      unreadable: plugin_errors.web_page_ai.unreadable
   assistants:
     chat_list:
       label: assistants.chat_list.label

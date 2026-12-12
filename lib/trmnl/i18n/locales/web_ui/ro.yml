@@ -1945,6 +1945,7 @@ ro:
       switch_date_label: Start date
       switch_until_label: End date
       switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
     restore:
       expired: This item can no longer be restored.
       success: Plugin restored to playlist
@@ -1973,6 +1974,9 @@ ro:
       browse_all_recipes: Vezi toate rețetele
       build_for_other_users: Build for other users
       discover_picks: Not sure what to add? Get picks for %{device}
+      discover_view:
+        label: Discover view
+        gallery: View as Gallery
     search:
       placeholder: Caută pluginuri
     my:
@@ -4694,6 +4698,7 @@ ro:
       min_characters: Introdu cel puțin 3 caractere pentru a căuta
       sort_by: 'Sortează după:'
       plugin_catalog_placeholder: Caută pluginuri după nume, descriere sau categorie
+      min_two_characters: Type at least 2 characters to search
     search_summary:
       found: "%{results} rezultate pentru „%{query}”"
       none: Niciun rezultat pentru „%{query}”. Încearcă un cuvânt mai scurt.
@@ -6701,6 +6706,7 @@ ro:
         grayscale: Tonuri de gri
       export_bundle: Descarcă tema
       fit_to_screen: Potrivește pe ecran
+      sample_mashup: Mashup sample
   timelines:
     trace:
       outcomes:
@@ -7002,8 +7008,8 @@ ro:
       one: credit left
       other: credits left
     about_plugins:
-      one: about 1 plugin
-      other: about %{count} plugins
+      one: enough to build about 1 plugin
+      other: enough to build about %{count} plugins
     left: "%{credits} left"
     left_renews: "%{credits} left · renews %{date}"
     left_expires: "%{credits} left · expires %{date}"
@@ -7417,7 +7423,7 @@ ro:
       unpaid: Plata nu a fost finalizată, deci nu am adăugat credite de utilizare.
       processing: Plata bancară este în curs de procesare. Creditele de utilizare vor fi adăugate când plata se confirmă, în cel mult 4 zile lucrătoare.
     buy_credits: "%{credits} credite · %{price}"
-    credits_hint: Un plugin consumă aproximativ 5 credite. Creditele cumpărate sunt valabile 3 luni. La plată se adaugă un comision pentru costurile cardului și ale furnizorului.
+    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
     credits_line_item: "%{credits} credite AI TRMNL"
   banners:
     got_it: Am înțeles
@@ -7539,6 +7545,7 @@ ro:
     out_of_ai_credit:
       title: Credite AI epuizate
       message: Reîncarcă creditele pe trmnl.com pentru a actualiza %{name}
+      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
   saving: Se salvează…
   missing_devices:
     finish_setup: Configurarea Wi-Fi a acestui TRMNL nu este finalizată. Conectează-l la Wi-Fi pentru a afișa ID-ul de asociere pe ecran. Dacă nu se conectează, contactează asistența.
@@ -8280,6 +8287,8 @@ ro:
       no_screen: AI-ul nu a generat niciun ecran. A returnat doar raționamentul sau textul.
       no_sources: Alege cel puțin un plugin din care să preia date panoul AI.
       write_failed: 'AI-ul nu a putut genera un ecran nou: %{reason}'
+      out_of_credit: Out of AI credit. Reload credit to make a new screen.
+      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
     asana:
       task_list_failed: Lista de sarcini a utilizatorului nu a putut fi preluată
       task_list_replied: 'Lista de sarcini a utilizatorului nu a putut fi preluată: %{code}'
@@ -8364,6 +8373,7 @@ ro:
     screenshot:
       url_required: Introdu un URL
       url_scheme: URL-ul trebuie să înceapă cu http:// sau https://
+      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
     shopify:
       credentials_refused: Shopify a refuzat adresa magazinului, ID-ul clientului sau secretul clientului
       store_not_found: Magazinul Shopify nu a fost găsit sau tokenul de acces nu este valid
@@ -8404,6 +8414,8 @@ ro:
       replied: 'Google replied %{code}: %{message}'
       request_failed: 'Search Console request failed: %{reason}'
       select_site: Select a Search Console property in the plugin settings
+    web_page_ai:
+      unreadable: Could not read the page at %{url}. The site may block automated readers.
   assistants:
     chat_list:
       label: Chats
