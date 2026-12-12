@@ -1943,6 +1943,7 @@ pl:
       switch_date_label: Start date
       switch_until_label: End date
       switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
     restore:
       expired: This item can no longer be restored.
       success: Plugin restored to playlist
@@ -1971,6 +1972,9 @@ pl:
       browse_all_recipes: Przeglądaj wszystkie receptury
       build_for_other_users: Twórz dla innych użytkowników
       discover_picks: Nie wiesz, co dodać? Pobierz rekomendacje dla %{device}
+      discover_view:
+        label: Discover view
+        gallery: View as Gallery
     search:
       placeholder: Szukaj pluginów
     my:
@@ -4670,6 +4674,7 @@ pl:
       min_characters: Wpisz co najmniej 3 znaki, aby wyszukać
       sort_by: 'Sortuj według:'
       plugin_catalog_placeholder: Szukaj pluginów według nazwy, opisu lub kategorii
+      min_two_characters: Type at least 2 characters to search
     search_summary:
       found: "%{results} wyników dla „%{query}”"
       none: Nic nie pasuje do „%{query}”. Spróbuj krótszego słowa.
@@ -6668,6 +6673,7 @@ pl:
         grayscale: Skala szarości
       export_bundle: Pobierz motyw
       fit_to_screen: Dopasuj do ekranu
+      sample_mashup: Mashup sample
   timelines:
     trace:
       outcomes:
@@ -6967,8 +6973,8 @@ pl:
       one: pozostały kredyt
       other: pozostałe kredyty
     about_plugins:
-      one: około 1 pluginu
-      other: 'Liczba pluginów (w przybliżeniu): %{count}'
+      one: enough to build about 1 plugin
+      other: enough to build about %{count} plugins
     left: 'Pozostało: %{credits}'
     left_renews: 'Pozostało: %{credits} · odnowienie %{date}'
     left_expires: 'Pozostało: %{credits} · wygasa %{date}'
@@ -7382,7 +7388,7 @@ pl:
       unpaid: Płatność nie została zakończona, więc limit użycia nie został dodany.
       processing: Twoja płatność bankowa jest przetwarzana. Kredyty zostaną przyznane po zaksięgowaniu płatności, co może zająć do 4 dni roboczych.
     buy_credits: "%{credits} kredytów · %{price}"
-    credits_hint: Jeden plugin zużywa około 5 kredytów. Kupione kredyty są ważne przez 3 miesiące. Do zamówienia doliczana jest opłata za obsługę płatności kartą i dostawcy płatności.
+    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
     credits_line_item: "%{credits} kredytów AI TRMNL"
   banners:
     got_it: Rozumiem
@@ -7504,6 +7510,7 @@ pl:
     out_of_ai_credit:
       title: Wyczerpano kredyty AI
       message: Doładuj kredyty na trmnl.com, aby zaktualizować %{name}
+      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
   saving: Zapisywanie…
   missing_devices:
     finish_setup: Ten TRMNL nie ma jeszcze skonfigurowanego Wi-Fi. Podłącz go do Wi-Fi, aby zobaczyć Przyjazne ID. Jeśli masz kłopoty z podłączeniem, skontaktuj się z pomocą techniczną.
@@ -8242,6 +8249,8 @@ pl:
       no_screen: AI wygenerowała jedynie rozumowanie lub tekst, bez ekranu.
       no_sources: Wybierz co najmniej jeden plugin, z którego Pulpit AI ma odczytywać dane.
       write_failed: 'AI nie mogła utworzyć nowego ekranu: %{reason}'
+      out_of_credit: Out of AI credit. Reload credit to make a new screen.
+      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
     asana:
       task_list_failed: Nie udało się pobrać listy zadań użytkownika
       task_list_replied: 'Nie udało się pobrać listy zadań użytkownika: %{code}'
@@ -8326,6 +8335,7 @@ pl:
     screenshot:
       url_required: Adres URL jest wymagany
       url_scheme: Adres URL musi zaczynać się od http:// lub https://
+      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
     shopify:
       credentials_refused: Shopify odrzucił adres sklepu, identyfikator klienta lub sekret klienta
       store_not_found: Nie znaleziono sklepu Shopify lub token dostępu jest nieprawidłowy
@@ -8366,6 +8376,8 @@ pl:
       replied: 'Google zwrócił kod %{code}: %{message}'
       request_failed: 'Żądanie do Search Console nie powiodło się: %{reason}'
       select_site: Wybierz usługę Search Console w ustawieniach pluginu
+    web_page_ai:
+      unreadable: Could not read the page at %{url}. The site may block automated readers.
   assistants:
     chat_list:
       label: Czaty

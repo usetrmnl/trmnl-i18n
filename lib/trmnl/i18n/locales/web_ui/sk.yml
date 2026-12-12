@@ -1930,6 +1930,7 @@ sk:
       switch_date_label: Start date
       switch_until_label: End date
       switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
     restore:
       expired: This item can no longer be restored.
       success: Plugin restored to playlist
@@ -1958,6 +1959,9 @@ sk:
       browse_all_recipes: Browse all recipes
       build_for_other_users: Build for other users
       discover_picks: Not sure what to add? Get picks for %{device}
+      discover_view:
+        label: Discover view
+        gallery: View as Gallery
     search:
       placeholder: Search Plugins
     my:
@@ -4657,6 +4661,7 @@ sk:
       min_characters: Type at least 3 characters to search
       sort_by: 'Sort by:'
       plugin_catalog_placeholder: Search plugins by name, description or category
+      min_two_characters: Type at least 2 characters to search
     search_summary:
       found: "%{results} found for “%{query}”"
       none: Nothing matches “%{query}”. Try a shorter word.
@@ -6655,6 +6660,7 @@ sk:
         grayscale: Grayscale
       export_bundle: Download theme
       fit_to_screen: Fit to screen
+      sample_mashup: Mashup sample
   timelines:
     trace:
       outcomes:
@@ -6954,8 +6960,8 @@ sk:
       one: credit left
       other: credits left
     about_plugins:
-      one: about 1 plugin
-      other: about %{count} plugins
+      one: enough to build about 1 plugin
+      other: enough to build about %{count} plugins
     left: "%{credits} left"
     left_renews: "%{credits} left · renews %{date}"
     left_expires: "%{credits} left · expires %{date}"
@@ -7369,7 +7375,7 @@ sk:
       unpaid: The payment did not complete, so we added no usage credits.
       processing: Your bank payment is processing. We add the usage credits when it clears, which can take up to 4 business days.
     buy_credits: "%{credits} credits · %{price}"
-    credits_hint: A plugin takes about 5 credits. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
+    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
     credits_line_item: "%{credits} TRMNL AI credits"
   banners:
     got_it: Got it
@@ -7491,6 +7497,7 @@ sk:
     out_of_ai_credit:
       title: Out of AI credit
       message: Reload credit at trmnl.com to update %{name}
+      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
   saving: Saving…
   missing_devices:
     finish_setup: This TRMNL has not finished Wi-Fi setup. Connect it to Wi-Fi and it shows its Friendly ID on screen. If it does not connect, contact support.
@@ -8229,6 +8236,8 @@ sk:
       no_screen: The AI wrote no screen, only reasoning or text.
       no_sources: Select at least one plugin for the AI Dashboard to read.
       write_failed: 'The AI could not write a new screen: %{reason}'
+      out_of_credit: Out of AI credit. Reload credit to make a new screen.
+      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
     asana:
       task_list_failed: Failed to fetch user task list
       task_list_replied: 'Failed to fetch user task list: %{code}'
@@ -8313,6 +8322,7 @@ sk:
     screenshot:
       url_required: URL is required
       url_scheme: URL must start with http:// or https://
+      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
     shopify:
       credentials_refused: Shopify refused the store address, Client ID or Client Secret
       store_not_found: Shopify store not found, or the access token is invalid
@@ -8353,6 +8363,8 @@ sk:
       replied: 'Google replied %{code}: %{message}'
       request_failed: 'Search Console request failed: %{reason}'
       select_site: Select a Search Console property in the plugin settings
+    web_page_ai:
+      unreadable: Could not read the page at %{url}. The site may block automated readers.
   assistants:
     chat_list:
       label: Chats
