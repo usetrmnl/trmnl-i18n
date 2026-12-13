@@ -600,9 +600,13 @@ pt-BR:
           nothing_served: porque a playlist está vazia
           wait_disabled: porque esperar atualizações está desativado para este dispositivo
           setup_day: durante o primeiro dia
+          first_day_after_setup: durante o primeiro dia
           push_driven: porque o plugin é atualizado quando chegam dados
+          updates_when_data_arrives: porque o plugin é atualizado quando chegam dados
           clock_driven: porque a tela muda com o relógio
+          changes_with_the_clock: porque a tela muda com o relógio
           renders_elsewhere: porque um dispositivo principal compartilhado renderiza o plugin
+          rendered_by_shared_master: porque um dispositivo principal compartilhado renderiza o plugin
           scheduled: porque ele só aparece dentro de um horário agendado
           feature_off: porque esperar atualizações está desativado para todos
           no_render_scheduled: porque não há renderização agendada para o plugin
@@ -6743,9 +6747,13 @@ pt-BR:
       nothing_served: ainda não há nada na playlist
       wait_disabled: esperar a próxima atualização está desativado para este dispositivo
       setup_day: configurado há menos de um dia
+      first_day_after_setup: configurado há menos de um dia
       push_driven: o plugin é atualizado sempre que chegam dados
+      updates_when_data_arrives: o plugin é atualizado sempre que chegam dados
       clock_driven: a tela muda com o relógio, não com uma renderização
+      changes_with_the_clock: a tela muda com o relógio, não com uma renderização
       renders_elsewhere: renderizado por um dispositivo principal compartilhado
+      rendered_by_shared_master: renderizado por um dispositivo principal compartilhado
       scheduled: só aparece dentro de um horário agendado
       feature_off: esperar a próxima atualização está desativado para todos
       no_render_scheduled: não há renderização agendada para o plugin
@@ -6801,15 +6809,21 @@ pt-BR:
         owner_mismatch: Pulado — a fonte pertence a outro usuário
         unhealthy: Pausado depois de várias falhas de atualização
         never_later: Já agendado para antes
+        already_scheduled_sooner: Já agendado para antes
         refresh_overdue: Aguardando — uma atualização na fila está atrasada
         not_jit_schedulable: Atualiza na própria agenda
         violates_minimum: Aguardando o intervalo mínimo de atualização
         external_image: Pulado — a imagem é enviada para ele, nada a renderiza
         before_daily_slot: Aguardando — a atualização diária renderiza antes da primeira exibição depois das 00:15
+        waiting_for_daily_render: Aguardando — a atualização diária renderiza antes da primeira exibição depois das 00:15
         daily_catch_up_started: Recuperando — a tela diária foi renderizada antes da atualização de hoje às 00:15
+        late_daily_render_waited: Recuperando — a tela diária foi renderizada antes da atualização de hoje às 00:15
         daily_catch_up_declined: Recuperação pulada — o dispositivo não recebeu tela de espera, então manteve sua tela enquanto a renderização acontecia
+        late_daily_render_not_waited: Recuperação pulada — o dispositivo não recebeu tela de espera, então manteve sua tela enquanto a renderização acontecia
         daily_catch_up_fresh_screen: Em dia — a nova tela diária chegou
+        late_daily_render_new_screen: Em dia — a nova tela diária chegou
         daily_catch_up_kept_screen: Recuperação encerrada — a renderização não chegou a tempo, então a tela anterior ficou
+        late_daily_render_old_screen: Recuperação encerrada — a renderização não chegou a tempo, então a tela anterior ficou
         asleep_at_display: Pulado — o dispositivo ainda vai estar em descanso no próximo check-in
       render_statuses:
         ok: Renderizado
@@ -6821,6 +6835,7 @@ pt-BR:
         first_screen: primeira renderização
         forced: atualização manual
         timely: atualização com horário definido
+        renders_every_time: atualização com horário definido
         no_data_changed: sem mudança nos dados
         all_appearances_fresh: todos os tamanhos de tela ainda estão atualizados
         device_inactive: dispositivo offline

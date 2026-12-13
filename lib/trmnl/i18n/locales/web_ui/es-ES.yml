@@ -600,9 +600,13 @@ es-ES:
           nothing_served: porque su lista de reproducción está vacía
           wait_disabled: porque la espera de actualizaciones está desactivada para este dispositivo
           setup_day: durante su primer día
+          first_day_after_setup: durante su primer día
           push_driven: porque su plugin se actualiza cuando llegan datos
+          updates_when_data_arrives: porque su plugin se actualiza cuando llegan datos
           clock_driven: porque la pantalla cambia según la hora
+          changes_with_the_clock: porque la pantalla cambia según la hora
           renders_elsewhere: porque un dispositivo principal compartido genera la pantalla del plugin
+          rendered_by_shared_master: porque un dispositivo principal compartido genera la pantalla del plugin
           scheduled: porque solo se muestra dentro de un horario
           feature_off: porque la espera de actualizaciones está desactivada para todos
           no_render_scheduled: porque no hay una generación programada para su plugin
@@ -6741,9 +6745,13 @@ es-ES:
       nothing_served: todavía no hay nada en su lista de reproducción
       wait_disabled: la espera de la próxima actualización está desactivada para este dispositivo
       setup_day: se configuró hace menos de un día
+      first_day_after_setup: se configuró hace menos de un día
       push_driven: su plugin se actualiza cuando llegan datos
+      updates_when_data_arrives: su plugin se actualiza cuando llegan datos
       clock_driven: la pantalla cambia según la hora, sin generar una nueva imagen
+      changes_with_the_clock: la pantalla cambia según la hora, sin generar una nueva imagen
       renders_elsewhere: se genera en un dispositivo principal compartido
+      rendered_by_shared_master: se genera en un dispositivo principal compartido
       scheduled: solo se muestra durante un horario programado
       feature_off: la espera de la próxima actualización está desactivada para todos
       no_render_scheduled: no hay una generación programada para su plugin
@@ -6799,15 +6807,21 @@ es-ES:
         owner_mismatch: 'Omitido: la fuente pertenece a otro usuario'
         unhealthy: En pausa tras varios errores de actualización
         never_later: Ya está programado para antes
+        already_scheduled_sooner: Ya está programado para antes
         refresh_overdue: 'Esperando: una actualización en cola lleva retraso'
         not_jit_schedulable: Se actualiza según su propio horario
         violates_minimum: Esperando a que termine el intervalo mínimo entre actualizaciones
         external_image: 'Omitido: la imagen se envía directamente, no se genera aquí'
         before_daily_slot: 'Esperando: la pantalla diaria se genera antes de mostrarse por primera vez después de las 00:15'
+        waiting_for_daily_render: 'Esperando: la pantalla diaria se genera antes de mostrarse por primera vez después de las 00:15'
         daily_catch_up_started: 'Poniéndose al día: la pantalla diaria se generó antes de la actualización de hoy de las 00:15'
+        late_daily_render_waited: 'Poniéndose al día: la pantalla diaria se generó antes de la actualización de hoy de las 00:15'
         daily_catch_up_declined: 'Se ha omitido la puesta al día: el dispositivo no recibió una pantalla de espera y conservó la anterior mientras se generaba la nueva'
+        late_daily_render_not_waited: 'Se ha omitido la puesta al día: el dispositivo no recibió una pantalla de espera y conservó la anterior mientras se generaba la nueva'
         daily_catch_up_fresh_screen: 'Al día: ha llegado la nueva pantalla diaria'
+        late_daily_render_new_screen: 'Al día: ha llegado la nueva pantalla diaria'
         daily_catch_up_kept_screen: 'Puesta al día finalizada: la generación no terminó a tiempo, así que se conservó la pantalla anterior'
+        late_daily_render_old_screen: 'Puesta al día finalizada: la generación no terminó a tiempo, así que se conservó la pantalla anterior'
         asleep_at_display: Skipped — the device is still asleep at its next check-in
       render_statuses:
         ok: Generada
@@ -6819,6 +6833,7 @@ es-ES:
         first_screen: primera generación
         forced: actualización manual
         timely: actualización urgente
+        renders_every_time: actualización urgente
         no_data_changed: sin cambios en los datos
         all_appearances_fresh: todos los tamaños de pantalla están actualizados
         device_inactive: dispositivo sin conexión

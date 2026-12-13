@@ -600,9 +600,13 @@ de:
           nothing_served: weil seine Wiedergabeliste leer ist
           wait_disabled: weil das Warten auf Aktualisierungen für dieses Gerät deaktiviert ist
           setup_day: weil es sich noch in seinem ersten Installations-Tag befindet
+          first_day_after_setup: weil es sich noch in seinem ersten Installations-Tag befindet
           push_driven: weil sich seine Erweiterung aktualisiert, sobald Daten eintreffen
+          updates_when_data_arrives: weil sich seine Erweiterung aktualisiert, sobald Daten eintreffen
           clock_driven: weil sich sein Bildschirm mit der Uhrzeit ändert
+          changes_with_the_clock: weil sich sein Bildschirm mit der Uhrzeit ändert
           renders_elsewhere: weil ein gemeinsames Hauptgerät seine Erweiterung rendert
+          rendered_by_shared_master: weil ein gemeinsames Hauptgerät seine Erweiterung rendert
           scheduled: weil es nur innerhalb eines Zeitplan-Fensters angezeigt wird
           feature_off: weil das Warten auf Aktualisierungen für alle deaktiviert ist
           no_render_scheduled: weil für seine Erweiterung kein Rendering geplant ist
@@ -6743,9 +6747,13 @@ de:
       nothing_served: weil noch nichts auf seiner Wiedergabeliste ist
       wait_disabled: weil das Warten auf die nächste Aktualisierung für dieses Gerät deaktiviert ist
       setup_day: weil es vor weniger als einem Tag eingerichtet wurde
+      first_day_after_setup: weil es vor weniger als einem Tag eingerichtet wurde
       push_driven: weil seine Erweiterung aktualisiert, sobald Daten eintreffen
+      updates_when_data_arrives: weil seine Erweiterung aktualisiert, sobald Daten eintreffen
       clock_driven: weil sich sein Bildschirm mit der Uhrzeit ändert, nicht durch ein Rendering
+      changes_with_the_clock: weil sich sein Bildschirm mit der Uhrzeit ändert, nicht durch ein Rendering
       renders_elsewhere: weil es von einem gemeinsamen Hauptgerät gerendert wird
+      rendered_by_shared_master: weil es von einem gemeinsamen Hauptgerät gerendert wird
       scheduled: weil es nur innerhalb eines Zeitplan-Fensters angezeigt wird
       feature_off: weil das Warten auf die nächste Aktualisierung für alle deaktiviert ist
       no_render_scheduled: weil für seine Erweiterung kein Rendering geplant ist
@@ -6801,15 +6809,21 @@ de:
         owner_mismatch: Übersprungen — Quelle gehört einem anderen Nutzer
         unhealthy: Pausiert nach wiederholt fehlgeschlagenen Aktualisierungen
         never_later: Bereits früher geplant
+        already_scheduled_sooner: Bereits früher geplant
         refresh_overdue: Wartend — eine geplante Aktualisierung ist überfällig
         not_jit_schedulable: Aktualisiert nach eigenem Zeitplan
         violates_minimum: Wartet das Mindest-Aktualisierungsintervall ab
         external_image: Übersprungen — das Bild wird zugestellt, ohne dass etwas rendert
         before_daily_slot: Wartend — die tägliche Aktualisierung rendert vor ihrer ersten Anzeige nach 00:15 Uhr
+        waiting_for_daily_render: Wartend — die tägliche Aktualisierung rendert vor ihrer ersten Anzeige nach 00:15 Uhr
         daily_catch_up_started: Wird nachgeholt — der tägliche Bildschirm wurde vor der heutigen 00:15-Uhr-Aktualisierung gerendert
+        late_daily_render_waited: Wird nachgeholt — der tägliche Bildschirm wurde vor der heutigen 00:15-Uhr-Aktualisierung gerendert
         daily_catch_up_declined: Nachholen übersprungen — das Gerät hatte keinen wartenden Bildschirm, daher behielt es seinen Bildschirm, während das Rendern lief
+        late_daily_render_not_waited: Nachholen übersprungen — das Gerät hatte keinen wartenden Bildschirm, daher behielt es seinen Bildschirm, während das Rendern lief
         daily_catch_up_fresh_screen: Nachgeholt — der frische tägliche Bildschirm ist angekommen
+        late_daily_render_new_screen: Nachgeholt — der frische tägliche Bildschirm ist angekommen
         daily_catch_up_kept_screen: Nachholen beendet — das Rendern kam nicht rechtzeitig an, daher blieb der vorherige Bildschirm
+        late_daily_render_old_screen: Nachholen beendet — das Rendern kam nicht rechtzeitig an, daher blieb der vorherige Bildschirm
         asleep_at_display: Skipped — the device is still asleep at its next check-in
       render_statuses:
         ok: Gerendert
@@ -6821,6 +6835,7 @@ de:
         first_screen: erstes Rendering
         forced: manuelle Aktualisierung
         timely: zeitkritische Aktualisierung
+        renders_every_time: zeitkritische Aktualisierung
         no_data_changed: keine Datenänderung
         all_appearances_fresh: jede Bildschirmgröße ist noch aktuell
         device_inactive: Gerät offline

@@ -600,9 +600,13 @@ raw:
           nothing_served: devices.edit.check_in_preview.reasons.nothing_served
           wait_disabled: devices.edit.check_in_preview.reasons.wait_disabled
           setup_day: devices.edit.check_in_preview.reasons.setup_day
+          first_day_after_setup: devices.edit.check_in_preview.reasons.first_day_after_setup
           push_driven: devices.edit.check_in_preview.reasons.push_driven
+          updates_when_data_arrives: devices.edit.check_in_preview.reasons.updates_when_data_arrives
           clock_driven: devices.edit.check_in_preview.reasons.clock_driven
+          changes_with_the_clock: devices.edit.check_in_preview.reasons.changes_with_the_clock
           renders_elsewhere: devices.edit.check_in_preview.reasons.renders_elsewhere
+          rendered_by_shared_master: devices.edit.check_in_preview.reasons.rendered_by_shared_master
           scheduled: devices.edit.check_in_preview.reasons.scheduled
           feature_off: devices.edit.check_in_preview.reasons.feature_off
           no_render_scheduled: devices.edit.check_in_preview.reasons.no_render_scheduled
@@ -6722,9 +6726,13 @@ raw:
       nothing_served: timelines.reasons.nothing_served
       wait_disabled: timelines.reasons.wait_disabled
       setup_day: timelines.reasons.setup_day
+      first_day_after_setup: timelines.reasons.first_day_after_setup
       push_driven: timelines.reasons.push_driven
+      updates_when_data_arrives: timelines.reasons.updates_when_data_arrives
       clock_driven: timelines.reasons.clock_driven
+      changes_with_the_clock: timelines.reasons.changes_with_the_clock
       renders_elsewhere: timelines.reasons.renders_elsewhere
+      rendered_by_shared_master: timelines.reasons.rendered_by_shared_master
       scheduled: timelines.reasons.scheduled
       feature_off: timelines.reasons.feature_off
       no_render_scheduled: timelines.reasons.no_render_scheduled
@@ -6780,15 +6788,21 @@ raw:
         owner_mismatch: timelines.activity.schedule_reasons.owner_mismatch
         unhealthy: timelines.activity.schedule_reasons.unhealthy
         never_later: timelines.activity.schedule_reasons.never_later
+        already_scheduled_sooner: timelines.activity.schedule_reasons.already_scheduled_sooner
         refresh_overdue: timelines.activity.schedule_reasons.refresh_overdue
         not_jit_schedulable: timelines.activity.schedule_reasons.not_jit_schedulable
         violates_minimum: timelines.activity.schedule_reasons.violates_minimum
         external_image: timelines.activity.schedule_reasons.external_image
         before_daily_slot: timelines.activity.schedule_reasons.before_daily_slot
+        waiting_for_daily_render: timelines.activity.schedule_reasons.waiting_for_daily_render
         daily_catch_up_started: timelines.activity.schedule_reasons.daily_catch_up_started
+        late_daily_render_waited: timelines.activity.schedule_reasons.late_daily_render_waited
         daily_catch_up_declined: timelines.activity.schedule_reasons.daily_catch_up_declined
+        late_daily_render_not_waited: timelines.activity.schedule_reasons.late_daily_render_not_waited
         daily_catch_up_fresh_screen: timelines.activity.schedule_reasons.daily_catch_up_fresh_screen
+        late_daily_render_new_screen: timelines.activity.schedule_reasons.late_daily_render_new_screen
         daily_catch_up_kept_screen: timelines.activity.schedule_reasons.daily_catch_up_kept_screen
+        late_daily_render_old_screen: timelines.activity.schedule_reasons.late_daily_render_old_screen
         asleep_at_display: timelines.activity.schedule_reasons.asleep_at_display
       render_statuses:
         ok: timelines.activity.render_statuses.ok
@@ -6800,6 +6814,7 @@ raw:
         first_screen: timelines.activity.render_reasons.first_screen
         forced: timelines.activity.render_reasons.forced
         timely: timelines.activity.render_reasons.timely
+        renders_every_time: timelines.activity.render_reasons.renders_every_time
         no_data_changed: timelines.activity.render_reasons.no_data_changed
         all_appearances_fresh: timelines.activity.render_reasons.all_appearances_fresh
         device_inactive: timelines.activity.render_reasons.device_inactive

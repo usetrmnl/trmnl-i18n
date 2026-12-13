@@ -622,9 +622,13 @@ pl:
           nothing_served: ponieważ playlista jest pusta
           wait_disabled: ponieważ oczekiwanie na aktualizacje jest wyłączone dla tego urządzenia
           setup_day: w ciągu pierwszego dnia działania
+          first_day_after_setup: w ciągu pierwszego dnia działania
           push_driven: ponieważ plugin aktualizuje się po nadejściu danych
+          updates_when_data_arrives: ponieważ plugin aktualizuje się po nadejściu danych
           clock_driven: ponieważ ekran zmienia się wraz z zegarem
+          changes_with_the_clock: ponieważ ekran zmienia się wraz z zegarem
           renders_elsewhere: ponieważ współdzielone urządzenie nadrzędne renderuje jego plugin
+          rendered_by_shared_master: ponieważ współdzielone urządzenie nadrzędne renderuje jego plugin
           scheduled: ponieważ jest wyświetlane tylko w oknie harmonogramu
           feature_off: ponieważ oczekiwanie na aktualizacje jest wyłączone dla wszystkich
           no_render_scheduled: ponieważ dla jego pluginu nie zaplanowano renderowania
@@ -6767,9 +6771,13 @@ pl:
       nothing_served: na jego playliście jeszcze nic nie ma
       wait_disabled: oczekiwanie na następną aktualizację jest wyłączone dla tego urządzenia
       setup_day: skonfigurowano mniej niż dzień temu
+      first_day_after_setup: skonfigurowano mniej niż dzień temu
       push_driven: jego plugin aktualizuje się przy każdym nadejściu danych
+      updates_when_data_arrives: jego plugin aktualizuje się przy każdym nadejściu danych
       clock_driven: jego ekran zmienia się wraz z zegarem, a nie wskutek renderowania
+      changes_with_the_clock: jego ekran zmienia się wraz z zegarem, a nie wskutek renderowania
       renders_elsewhere: renderowane przez współdzielone urządzenie nadrzędne
+      rendered_by_shared_master: renderowane przez współdzielone urządzenie nadrzędne
       scheduled: wyświetlane tylko w oknie harmonogramu
       feature_off: oczekiwanie na następną aktualizację jest wyłączone dla wszystkich
       no_render_scheduled: dla jego pluginu nie zaplanowano renderowania
@@ -6825,15 +6833,21 @@ pl:
         owner_mismatch: Pominięto — źródło należy do innego użytkownika
         unhealthy: Wstrzymano po powtarzających się nieudanych odświeżeniach
         never_later: Już zaplanowano wcześniej
+        already_scheduled_sooner: Już zaplanowano wcześniej
         refresh_overdue: Oczekiwanie — odświeżenie w kolejce jest spóźnione
         not_jit_schedulable: Odświeża się według własnego harmonogramu
         violates_minimum: Oczekiwanie na upłynięcie minimalnego interwału odświeżania
         external_image: Pominięto — obraz jest do niego wysyłany, nic go nie renderuje
         before_daily_slot: Oczekiwanie — dzienny ekran zostanie wygenerowany przed pierwszym wyświetleniem po 00:15
+        waiting_for_daily_render: Oczekiwanie — dzienny ekran zostanie wygenerowany przed pierwszym wyświetleniem po 00:15
         daily_catch_up_started: Uzupełnianie — dzienny ekran został wygenerowany przed dzisiejszym odświeżeniem o 00:15
+        late_daily_render_waited: Uzupełnianie — dzienny ekran został wygenerowany przed dzisiejszym odświeżeniem o 00:15
         daily_catch_up_declined: Pominięto uzupełnianie — urządzenie nie otrzymało ekranu oczekiwania, więc zachowało poprzedni obraz podczas generowania
+        late_daily_render_not_waited: Pominięto uzupełnianie — urządzenie nie otrzymało ekranu oczekiwania, więc zachowało poprzedni obraz podczas generowania
         daily_catch_up_fresh_screen: Uzupełniono — dotarł nowy dzienny ekran
+        late_daily_render_new_screen: Uzupełniono — dotarł nowy dzienny ekran
         daily_catch_up_kept_screen: Zakończono uzupełnianie — obraz nie dotarł na czas, więc pozostał poprzedni ekran
+        late_daily_render_old_screen: Zakończono uzupełnianie — obraz nie dotarł na czas, więc pozostał poprzedni ekran
         asleep_at_display: Pominięto — urządzenie nadal będzie uśpione podczas następnego połączenia
       render_statuses:
         ok: Wyrenderowano
@@ -6845,6 +6859,7 @@ pl:
         first_screen: pierwsze renderowanie
         forced: ręczne odświeżenie
         timely: odświeżenie zależne od czasu
+        renders_every_time: odświeżenie zależne od czasu
         no_data_changed: brak zmian w danych
         all_appearances_fresh: każdy rozmiar ekranu jest nadal aktualny
         device_inactive: urządzenie offline
