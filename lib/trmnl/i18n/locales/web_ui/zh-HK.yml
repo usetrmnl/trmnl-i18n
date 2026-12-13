@@ -600,9 +600,13 @@ zh-HK:
           nothing_served: 因為播放清單為空
           wait_disabled: 因為此裝置已停用「等候更新」功能
           setup_day: 在首日設定期間
+          first_day_after_setup: 在首日設定期間
           push_driven: 因為外掛會在收到數據時即時更新
+          updates_when_data_arrives: 因為外掛會在收到數據時即時更新
           clock_driven: 因為畫面隨時鐘同步更新
+          changes_with_the_clock: 因為畫面隨時鐘同步更新
           renders_elsewhere: 因為由共用的主裝置負責繪製外掛畫面
+          rendered_by_shared_master: 因為由共用的主裝置負責繪製外掛畫面
           scheduled: 因為僅在排程時段內顯示
           feature_off: 因為系統對所有人停用了「等候更新」功能
           no_render_scheduled: 因為沒有為此外掛排程任何繪製任務
@@ -6743,9 +6747,13 @@ zh-HK:
       nothing_served: nothing on its playlist yet
       wait_disabled: waiting for the next update is off for this device
       setup_day: set up less than a day ago
+      first_day_after_setup: set up less than a day ago
       push_driven: its plugin updates whenever data arrives
+      updates_when_data_arrives: its plugin updates whenever data arrives
       clock_driven: its screen changes with the clock, not a render
+      changes_with_the_clock: its screen changes with the clock, not a render
       renders_elsewhere: rendered by a shared master
+      rendered_by_shared_master: rendered by a shared master
       scheduled: only shows inside a schedule window
       feature_off: waiting for the next update is off for everyone
       no_render_scheduled: no render is scheduled for its plugin
@@ -6801,15 +6809,21 @@ zh-HK:
         owner_mismatch: Skipped — source belongs to another user
         unhealthy: Paused after repeated failed refreshes
         never_later: Already scheduled sooner
+        already_scheduled_sooner: Already scheduled sooner
         refresh_overdue: Waiting — a queued refresh is overdue
         not_jit_schedulable: Refreshes on its own schedule
         violates_minimum: Waiting out its minimum refresh interval
         external_image: Skipped — the image is sent to it, nothing renders it
         before_daily_slot: Waiting — the daily refresh renders before its first display after 00:15
+        waiting_for_daily_render: Waiting — the daily refresh renders before its first display after 00:15
         daily_catch_up_started: Catching up — the daily screen was rendered before today's 00:15 refresh
+        late_daily_render_waited: Catching up — the daily screen was rendered before today's 00:15 refresh
         daily_catch_up_declined: Catch-up skipped — the device got no waiting screen, so it kept its screen while the render ran
+        late_daily_render_not_waited: Catch-up skipped — the device got no waiting screen, so it kept its screen while the render ran
         daily_catch_up_fresh_screen: Caught up — the fresh daily screen arrived
+        late_daily_render_new_screen: Caught up — the fresh daily screen arrived
         daily_catch_up_kept_screen: Catch-up ended — the render did not arrive in time, so the previous screen stayed
+        late_daily_render_old_screen: Catch-up ended — the render did not arrive in time, so the previous screen stayed
         asleep_at_display: Skipped — the device is still asleep at its next check-in
       render_statuses:
         ok: Rendered
@@ -6821,6 +6835,7 @@ zh-HK:
         first_screen: first render
         forced: manual refresh
         timely: time-sensitive refresh
+        renders_every_time: time-sensitive refresh
         no_data_changed: no change in data
         all_appearances_fresh: every screen size is still up to date
         device_inactive: device offline

@@ -619,9 +619,13 @@ ro:
           nothing_served: deoarece lista de redare este goală
           wait_disabled: deoarece așteptarea actualizărilor este dezactivată pentru acest dispozitiv
           setup_day: în prima zi de utilizare
+          first_day_after_setup: în prima zi de utilizare
           push_driven: deoarece pluginul se actualizează la primirea datelor
+          updates_when_data_arrives: deoarece pluginul se actualizează la primirea datelor
           clock_driven: deoarece ecranul se schimbă odată cu ora
+          changes_with_the_clock: deoarece ecranul se schimbă odată cu ora
           renders_elsewhere: deoarece un dispozitiv principal partajat generează ecranul pluginului
+          rendered_by_shared_master: deoarece un dispozitiv principal partajat generează ecranul pluginului
           scheduled: deoarece se afișează doar într-un interval programat
           feature_off: deoarece așteptarea actualizărilor este dezactivată pentru toți
           no_render_scheduled: deoarece pluginul nu are programată generarea unui ecran
@@ -6800,9 +6804,13 @@ ro:
       nothing_served: lista de redare este încă goală
       wait_disabled: așteptarea următoarei actualizări este dezactivată pentru acest dispozitiv
       setup_day: configurat cu mai puțin de o zi în urmă
+      first_day_after_setup: configurat cu mai puțin de o zi în urmă
       push_driven: pluginul se actualizează la fiecare primire de date
+      updates_when_data_arrives: pluginul se actualizează la fiecare primire de date
       clock_driven: ecranul se schimbă odată cu ora, fără regenerare
+      changes_with_the_clock: ecranul se schimbă odată cu ora, fără regenerare
       renders_elsewhere: ecran generat de un dispozitiv principal partajat
+      rendered_by_shared_master: ecran generat de un dispozitiv principal partajat
       scheduled: se afișează doar într-un interval programat
       feature_off: așteptarea următoarei actualizări este dezactivată pentru toți
       no_render_scheduled: pluginul nu are programată generarea unui ecran
@@ -6859,15 +6867,21 @@ ro:
         owner_mismatch: Omis. Sursa aparține altui utilizator
         unhealthy: Suspendat după reîmprospătări eșuate repetat
         never_later: Deja programat mai devreme
+        already_scheduled_sooner: Deja programat mai devreme
         refresh_overdue: În așteptare. O reîmprospătare din coadă întârzie
         not_jit_schedulable: Se reîmprospătează după propriul program
         violates_minimum: Așteaptă expirarea intervalului minim de reîmprospătare
         external_image: Omis. Imaginea este trimisă direct, fără generare
         before_daily_slot: În așteptare. Ecranul se generează zilnic înainte de prima afișare după 00:15
+        waiting_for_daily_render: În așteptare. Ecranul se generează zilnic înainte de prima afișare după 00:15
         daily_catch_up_started: Se actualizează. Ecranul zilnic a fost generat înainte de reîmprospătarea de astăzi de la 00:15
+        late_daily_render_waited: Se actualizează. Ecranul zilnic a fost generat înainte de reîmprospătarea de astăzi de la 00:15
         daily_catch_up_declined: Actualizare omisă. Dispozitivul nu a primit un ecran de așteptare și l-a păstrat pe cel curent în timpul generării
+        late_daily_render_not_waited: Actualizare omisă. Dispozitivul nu a primit un ecran de așteptare și l-a păstrat pe cel curent în timpul generării
         daily_catch_up_fresh_screen: Actualizat. Noul ecran zilnic a sosit
+        late_daily_render_new_screen: Actualizat. Noul ecran zilnic a sosit
         daily_catch_up_kept_screen: Actualizare încheiată. Noul ecran nu a sosit la timp, așa că a fost păstrat cel anterior
+        late_daily_render_old_screen: Actualizare încheiată. Noul ecran nu a sosit la timp, așa că a fost păstrat cel anterior
         asleep_at_display: Skipped — the device is still asleep at its next check-in
       render_statuses:
         ok: Ecran generat
@@ -6879,6 +6893,7 @@ ro:
         first_screen: prima generare de ecran
         forced: reîmprospătare manuală
         timely: reîmprospătare dependentă de timp
+        renders_every_time: reîmprospătare dependentă de timp
         no_data_changed: datele nu s-au schimbat
         all_appearances_fresh: toate dimensiunile de ecran sunt încă la zi
         device_inactive: dispozitiv deconectat
