@@ -88,6 +88,14 @@ raw:
         data_retrieval_failed: renders.netatmo_weather_station.errors.data_retrieval_failed
         session_expired: renders.netatmo_weather_station.errors.session_expired
         indoor_module_missing: renders.netatmo_weather_station.errors.indoor_module_missing
+      humidity: renders.netatmo_weather_station.humidity
+      warmer_than_outdoors: renders.netatmo_weather_station.warmer_than_outdoors
+      cooler_than_outdoors: renders.netatmo_weather_station.cooler_than_outdoors
+      same_as_outdoors: renders.netatmo_weather_station.same_as_outdoors
+      air:
+        good: renders.netatmo_weather_station.air.good
+        elevated: renders.netatmo_weather_station.air.elevated
+        high: renders.netatmo_weather_station.air.high
     parcel:
       delivery_by: parcel.delivery_by
       empty: parcel.empty
