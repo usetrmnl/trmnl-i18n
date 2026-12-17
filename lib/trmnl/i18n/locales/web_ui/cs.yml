@@ -225,6 +225,11 @@ cs:
       api_key_generate: Generate
       offer_emails: Special offers
       offer_emails_hint: Learn more about TRMNL hardware and services.
+      github_verify: Verify with GitHub
+      github_verified: Verified with GitHub
+      offline_emails: Device offline emails
+      offline_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
+      refer_and_earn_reward: You earn %{amount} for each order with your code that ships.
     update:
       success: Profil byl úspěšně aktualizován
     reset_api_key:
@@ -413,6 +418,9 @@ cs:
       another_trmnl: Need another TRMNL?
       gift_card: TRMNL gift card
       gift_heading: Know anyone who'd love a TRMNL?
+      trmnl_og: TRMNL OG
+      trmnl_x: TRMNL X
+      x_heading: Meet TRMNL X
     time_saved:
       title: Ušetřený čas
     discover_callout:
@@ -700,6 +708,8 @@ cs:
       guest_mode_missing_from_saved_playlists:
         one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
         other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
+      offline_email_notification: Offline Email Notification
+      offline_email_notification_hint: Get an email when your device stops checking in, 12 hours after it was due.
     discover_persona:
       label: Persona & Objevovat
       disabled_hint: Zakázáno pro zrcadlené TRMNL. Doporučení spravujte na hlavním zařízení.
@@ -721,6 +731,11 @@ cs:
       byod: BYOD
       byod_trial: BYOD trial
       developer_edition: Developer Edition
+      no_screen_yet: No screen yet
+      view:
+        label: Devices view
+        grid: View as Grid
+        list: View as List
     clear_playlist:
       success: Playlist zařízení %{device} byl vyprázdněn.
     copy_playlist:
@@ -1923,6 +1938,7 @@ cs:
       switch_date_label: Start date
       switch_until_label: End date
       switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
     restore:
       expired: This item can no longer be restored.
       success: Plugin restored to playlist
@@ -1951,6 +1967,9 @@ cs:
       browse_all_recipes: Browse all recipes
       build_for_other_users: Build for other users
       discover_picks: Not sure what to add? Get picks for %{device}
+      discover_view:
+        label: Discover view
+        gallery: View as Gallery
     search:
       placeholder: Hledat pluginy
     my:
@@ -2178,6 +2197,7 @@ cs:
       reconnect_account: Reconnect
       account_disconnected: No longer connected
       lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
+      back_to_dashboard: Back to Dashboard
     import:
       archive_too_large: Soubor ZIP je příliš velký (maximálně %{max_mb} MB)
       missing_entry: Soubor ZIP neobsahuje %{filename}
@@ -2527,6 +2547,7 @@ cs:
       search_placeholder: 'Search eg: Comic'
       filtered_for_device: Showing recipes with a %{device} layout.
       trending: Trending this week
+      recently_updated: Recently Updated
   schedules:
     form:
       append: A během…
@@ -4650,6 +4671,7 @@ cs:
       min_characters: Type at least 3 characters to search
       sort_by: 'Sort by:'
       plugin_catalog_placeholder: Search plugins by name, description or category
+      min_two_characters: Type at least 2 characters to search
     search_summary:
       found: "%{results} found for “%{query}”"
       none: Nothing matches “%{query}”. Try a shorter word.
@@ -5323,6 +5345,8 @@ cs:
       please_wait: Please wait...
       submit: Get My Status
       checking: Checking your order…
+      email_label: Checkout email (optional)
+      email_hint: The email you ordered with. Add it to see your tracking link once your order ships.
     search_insights:
       meta_title: Search Insights
       page_title: Search Insights | %{company_name}
@@ -6648,6 +6672,7 @@ cs:
         grayscale: Grayscale
       export_bundle: Download theme
       fit_to_screen: Fit to screen
+      sample_mashup: Mashup sample
   timelines:
     trace:
       outcomes:
@@ -6958,8 +6983,8 @@ cs:
       one: credit left
       other: credits left
     about_plugins:
-      one: about 1 plugin
-      other: about %{count} plugins
+      one: enough to build about 1 plugin
+      other: enough to build about %{count} plugins
     left: "%{credits} left"
     left_renews: "%{credits} left · renews %{date}"
     left_expires: "%{credits} left · expires %{date}"
@@ -7373,7 +7398,7 @@ cs:
       unpaid: The payment did not complete, so we added no usage credits.
       processing: Your bank payment is processing. We add the usage credits when it clears, which can take up to 4 business days.
     buy_credits: "%{credits} credits · %{price}"
-    credits_hint: A plugin takes about 5 credits. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
+    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
     credits_line_item: "%{credits} TRMNL AI credits"
   banners:
     got_it: Got it
@@ -7485,6 +7510,8 @@ cs:
       health_notification_enabled: health alerts for %{name}
       digest_enabled: Local Art monthly digests
       offer_emails_enabled: special offers
+      offline_notification_enabled: offline emails for %{name}
+      stopped_notification_enabled: stopped emails for %{name}
     footer_link: Unsubscribe from these emails
     show:
       title: Unsubscribe
@@ -7495,6 +7522,7 @@ cs:
     out_of_ai_credit:
       title: Out of AI credit
       message: Reload credit at trmnl.com to update %{name}
+      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
   saving: Saving…
   missing_devices:
     finish_setup: This TRMNL has not finished Wi-Fi setup. Connect it to Wi-Fi and it shows its Friendly ID on screen. If it does not connect, contact support.
@@ -8139,8 +8167,17 @@ cs:
       shipped: Your order has been shipped! Check your email for tracking details.
       updates_link: here
       same_device_queue_position_html: 'You are #%{position} in line for the same device from the same warehouse, out of %{total} open orders. See the latest updates in real time %{link}.'
+      shipped_tracking: Your order has shipped. Follow it with the carrier here.
+      address_check: Your order is on hold because the shipping address could not be verified. If you received an email about your address, use its link. Otherwise reply to your order confirmation with your full address, including the house or unit number and postcode.
+      order_not_found: We could not find an order with this number. Check your order confirmation email and try again.
+      queued_html:
+        zero: Your order has not shipped yet. It is next in line at the warehouse it ships from.
+        one: Your order has not shipped yet. <b>1</b> older order for the same product is ahead of it at the warehouse it ships from.
+        other: Your order has not shipped yet. <b>%{count}</b> older orders for the same product are ahead of it at the warehouse it ships from.
     status:
       checking: Checking your order…
+    create:
+      too_many: Too many lookups from your connection. Please wait a minute and try again.
   quotes:
     cancel:
       body: We will stop emailing you about this quote. You can request a new one any time.
@@ -8233,6 +8270,8 @@ cs:
       no_screen: The AI wrote no screen, only reasoning or text.
       no_sources: Select at least one plugin for the AI Dashboard to read.
       write_failed: 'The AI could not write a new screen: %{reason}'
+      out_of_credit: Out of AI credit. Reload credit to make a new screen.
+      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
     asana:
       task_list_failed: Failed to fetch user task list
       task_list_replied: 'Failed to fetch user task list: %{code}'
@@ -8317,6 +8356,7 @@ cs:
     screenshot:
       url_required: URL is required
       url_scheme: URL must start with http:// or https://
+      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
     shopify:
       credentials_refused: Shopify refused the store address, Client ID or Client Secret
       store_not_found: Shopify store not found, or the access token is invalid
@@ -8357,6 +8397,8 @@ cs:
       replied: 'Google replied %{code}: %{message}'
       request_failed: 'Search Console request failed: %{reason}'
       select_site: Select a Search Console property in the plugin settings
+    web_page_ai:
+      unreadable: Could not read the page at %{url}. The site may block automated readers.
   assistants:
     chat_list:
       label: Chats
@@ -8936,3 +8978,7 @@ cs:
       remove_confirm: Remove %{name}? You can still sign in with your password.
       last_used: Last used %{time} ago
       never_used: Not used yet
+  github_logins:
+    create:
+      failed: GitHub did not confirm your login. Please try again.
+      verified: Verified as %{login} on GitHub.
