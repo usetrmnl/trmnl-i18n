@@ -1270,7 +1270,7 @@ es-ES:
         borders: Bordes
         both: Ambos
         bottom: Abajo
-        break: Interrumpir
+        break: Salto
         cannot_multi_edit: Los elementos seleccionados no se pueden editar a la vez.
         capture: Capturar
         case: Mayúsculas y minúsculas
@@ -1496,7 +1496,7 @@ es-ES:
         save: Guardar
         save_detail_dirty: " · guardado %{relative} · %{absolute}"
         save_failed_status: No se ha podido guardar (%{status})
-        save_state: Guardar estado
+        save_state: Estado de guardado
         saved_at: 'Guardado: %{absolute}'
         saving: Guardando…
         script: Script
@@ -2524,7 +2524,7 @@ es-ES:
         tidbyt_canvas: Lienzo de Tidbyt
         vestaboard_canvas: Lienzo de Vestaboard
     wall_picture:
-      share: Share
+      share: Compartir
       hint: Crea una página pública que muestre esta pantalla en un TRMNL colgado en una pared. Puedes compartirla donde quieras.
       confirm_button: Crear página pública
       confirm: Se creará una página pública con esta pantalla. Cualquiera que tenga el enlace podrá verla y los buscadores podrán indexarla.
@@ -4926,9 +4926,9 @@ es-ES:
       states:
         degraded: presenta problemas
         erroring: está dando errores
-      subject: Tu %{noun} de TRMNL «%{name}» %{state}
+      subject: Tu %{noun} de TRMNL «%{name}» está %{state}
       subject_google_photos: Vuelve a elegir las fotos de tu TRMNL
-      transitioned_html: Acabamos de detectar que tu %{noun} «<strong>%{name}</strong>» <strong>%{state}</strong>.
+      transitioned_html: Tu %{noun} «<strong>%{name}</strong>» acaba de pasar a <strong>%{state}</strong>.
     recipe_review_failed:
       subject: trmy no ha podido revisar «%{name}»
       greeting: 'Hola:'
@@ -5115,7 +5115,7 @@ es-ES:
         calendar_next: Calendario · Próximo evento
       eyebrow: La visita
       intro_title: Entra. Te enseñamos cada habitación.
-      intro_body: Sigue bajando. La cámara recorre el piso habitación por habitación y cada TRMNL te enseña la información que tienes a mano allí.
+      intro_body: Sigue bajando. La cámara recorre el piso habitación por habitación y cada TRMNL te cuenta qué está vigilando discretamente.
       tour_label: Visita al piso
       tour_role: visita que avanza al desplazarte
       apartment_alt: Vista isométrica del interior de un piso, con una pantalla ePaper TRMNL en cada habitación
@@ -5316,7 +5316,7 @@ es-ES:
       joining_label: "¿A qué hackathon quieres apuntarte?"
       email_label: "¿Cuál es tu correo electrónico?"
       email_hint: Lo usaremos para ponernos en contacto contigo durante el periodo de participación.
-      claim_device: Vincular un dispositivo
+      claim_device: Obtener un dispositivo
       log_in_prompt_html: "¿Quieres enviar tu proyecto? %{link} y vuelve a esta página."
       log_in: Inicia sesión
       og_description: Empieza a crear o envía tu proyecto.
@@ -5527,7 +5527,7 @@ es-ES:
         no_branding: Sin marca (opcional)
         no_branding_description: TRMNL X no tiene logotipos en el frontal. Todo el espacio para tu marca.
         partners_guide: guía para socios
-        preload: App Preload
+        preload: Precargar app
         preload_description: Elige tus plugins una vez. Se instalarán en cada dispositivo del pedido al vincularlo a una cuenta.
         upfront_pricing: Precio claro desde el principio
         upfront_pricing_description: Paga una sola vez por un lote de dispositivos o de códigos promocionales. Sin facturas mensuales.
@@ -5580,7 +5580,7 @@ es-ES:
         addons_subheading: Extras opcionales, con precio por dispositivo.
         address: Dirección
         address_placeholder: Calle Mayor 123, oficina 400
-        back: Atrás
+        back: Trasera
         black: Negro
         buy_now: Comprar ahora
         bwry_spec: Paneles de escritorio · ePaper de 4 colores · admite temas
@@ -5949,7 +5949,7 @@ es-ES:
             - Refresh history and logging
             - Adaptive refresh rate support
             - Open source, maintained by senior Android engineer
-            tag: Guía de desbloqueo y configuración
+            tag: Guía de desbloqueo y panel
           byod:
             button: Empezar
             description: Monta tu propio dispositivo con nuestro firmware adaptado y conéctalo a nuestros servidores. No sale tan barato como comprarlo directamente, pero es ideal si quieres hardware a medida con nuestro software.
@@ -6328,7 +6328,7 @@ es-ES:
       glyph_tables:
         bold: Negrita
         description: Tamaños nativos / Variantes regular y negrita
-        footer_left: Mayúsculas, minúsculas, cifras, signos y marcas en los tres tamaños
+        footer_left: Mayúsculas, minúsculas, cifras, signos de puntuación y marcas en las tres variantes
         footer_right: Regular y negrita
         native_size: "%{size} px nativos"
         regular: Regular
@@ -6990,8 +6990,8 @@ es-ES:
       one: crédito disponible
       other: créditos disponibles
     about_plugins:
-      one: enough to build about 1 plugin
-      other: enough to build about %{count} plugins
+      one: suficiente para crear aprox. 1 plugin
+      other: suficiente para crear aprox. %{count} plugins
     left: "%{credits} disponibles"
     left_renews: "%{credits} disponibles · se renuevan el %{date}"
     left_expires: "%{credits} disponibles · caducan el %{date}"
@@ -7293,9 +7293,9 @@ es-ES:
 
       Ordena por populares, nuevos o destacados y elige un intervalo desde la última hora hasta todo el historial. Se omiten las publicaciones fijadas, que suelen cambiar poco. Muestra u oculta los votos y el nombre de usuario bajo los títulos y limita los títulos largos a una línea para mostrar más publicaciones.
     redirect: |-
-      Una herramienta para desarrolladores que generan sus propias imágenes. Cuando tu pantalla TRMNL de tinta electrónica se conecta, consultamos una URL de tu servidor y enviamos la respuesta directamente al dispositivo: la dirección de la imagen, su nombre de archivo y cuánto debe dormir antes de volver a conectarse.
+      Una herramienta para desarrolladores que generan sus propias imágenes. Cuando tu pantalla ePaper de TRMNL se conecta, consultamos una URL de tu servidor y enviamos la respuesta directamente al dispositivo: la dirección de la imagen, su nombre de archivo y cuánto tiempo debe estar en reposo antes de volver a conectarse.
 
-      Tu servidor decide qué mostrar y cuándo en cada conexión. La URL puede cambiar en cada solicitud y apuntar incluso a tu red local. Si envías dos veces el mismo nombre de archivo, la pantalla no se redibuja, lo que ahorra parpadeos y batería. Puedes establecer intervalos de reposo de hasta solo un minuto. Si ya usas Alias y necesitas más control, esta es la siguiente opción.
+      Tu servidor decide qué mostrar y cuándo en cada conexión. La URL puede cambiar en cada solicitud y apuntar incluso a tu red local. Si envías dos veces el mismo nombre de archivo, la pantalla no se redibuja, lo que ahorra parpadeos y batería. Tú eliges el tiempo de reposo, con un mínimo de 1 minuto. Si ya usas Alias y necesitas más control, este es el siguiente paso.
     rss_feed: |-
       Cualquier feed RSS o Atom en una pantalla TRMNL de tinta electrónica. Pega su dirección y elige un diseño.
 
@@ -7405,7 +7405,7 @@ es-ES:
       unpaid: El pago no se ha completado, así que no se han añadido créditos de uso.
       processing: Tu banco está procesando el pago. Añadiremos los créditos cuando se confirme, lo que puede tardar hasta 4 días laborables.
     buy_credits: "%{credits} créditos · %{price}"
-    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
+    credits_hint: Crear un plugin cuesta unos 5 créditos. AI Dashboard y Web Page AI usan menos de 1 crédito por cada pantalla nueva. Los créditos comprados duran 3 meses. Al pagar se añade una comisión para cubrir los costes de la tarjeta y el proveedor.
     credits_line_item: "%{credits} créditos de IA de TRMNL"
   banners:
     got_it: Entendido
@@ -7681,7 +7681,7 @@ es-ES:
       author_share: Parte del autor
       eligibility: Requisitos
       impressions: Impresiones
-      minimum_usage: "%{count} connections on paid devices that checked in the last 30 days"
+      minimum_usage: "%{count} conexiones en dispositivos de pago que se han conectado en los últimos 30 días"
       payout_factors: Factores que influyen en el pago
       presence: Presencia
       qualifying_plugins:
@@ -7786,7 +7786,7 @@ es-ES:
     message_html:
       one: 'Prueba gratis: <strong>queda %{count} día</strong>'
       other: 'Prueba gratis: <strong>quedan %{count} días</strong>'
-    upgrade: Adquirir licencia por $%{price}
+    upgrade: Mejorar por %{price} $
   code_example:
     copied: Copiado
   form_section_modal:
