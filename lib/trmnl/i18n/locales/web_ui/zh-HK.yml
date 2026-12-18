@@ -153,7 +153,7 @@ zh-HK:
       low_battery_notification_email: 低電量通知電郵
       low_battery_notification_email_hint: 將裝置的低電量電郵傳送到此處，而不是你的帳戶地址。留空則使用你的帳戶地址。
       explore_apps: 探索應用程式
-      explore_apps_hint: TRMNL預約房間、車隊管理等等。
+      explore_apps_hint: TRMNL預約房間、裝置群管理等等。
       manage_themes: 管理主題
       plus_subscription_lifetime: 你已擁有永久 TRMNL+ 訂閱。感謝你的支援！
       delete_account: 刪除帳戶
@@ -435,9 +435,9 @@ zh-HK:
   date:
     formats:
       day_month_long: "%-m月%-d日 (%A)"
-      month_year: "%B %Y"
-      month_day: "%B %-d"
-      month_day_short: "%b %-d"
+      month_year: "%Y年%-m月"
+      month_day: "%-m月%-d日"
+      month_day_short: "%-m月%-d日"
   devices:
     edit:
       accepts_beta_firmware: 韌體搶先體驗
@@ -632,7 +632,7 @@ zh-HK:
       vestaboard_credentials: Vestaboard API Token
       vestaboard_token_saved: 已儲存
       vestaboard_token_missing: 尚未設定，因此不會傳送任何內容至看板
-      vestaboard_credentials_hint: 在 Vestaboard 應用程式中，前往「Settings → Advanced Settings → API」。建立一個具備寫入 (Write) 權限的權杖並貼在此處。
+      vestaboard_credentials_hint: 在Vestaboard應用程式中，前往「Settings → Advanced Settings → API」。建立一個具備寫入 (Write) 權限的權杖並貼在此處。
       guest_mode_not_set: Not set
       guest_mode_summary: "%{screen} for %{duration}"
       full_refresh_on_screen_change: Full Refresh When the Screen Changes
@@ -1141,55 +1141,55 @@ zh-HK:
     no_merge_variables:
       no_variables_detected: 未偵測到變數。
     visual_editor:
-      back: Back
-      choose_your_layout: Choose your layout
-      clear_logs: Clear logs
-      click_to_copy: Click to copy
-      close: Close
-      code: Code
-      code_agent_panel: Code Agent panel
-      components: Components
-      develop_on_github: Develop on GitHub
-      documentation: Documentation
-      edit_settings: Edit Settings
-      element_tree_sidebar: Element Tree sidebar
-      element_tree_sidebar_contents: 'Element Tree sidebar: element tree, Code Agent'
-      force_refresh: Force Refresh
-      import: Import
-      js_logs: JS Logs
-      keyboard_shortcuts: Keyboard shortcuts
-      keyboard_shortcuts_dialog: Visual Editor keyboard shortcuts
-      last_refresh: Last refresh
-      open_visual_editor: Open Visual Editor
-      preview_only: Preview only
-      preview_placeholder: Your live preview will appear here
-      properties: Properties
-      redo: Redo
-      refresh: Refresh
-      resize_element_tree_and_code_agent: Resize element tree and code agent
-      resize_left_sidebar: Resize left sidebar
-      resize_preview_and_code: Resize preview and code
-      save_cmd_s: Save (Cmd+S)
-      saved: Saved
-      select_view_hint: Select this view to define its layout
+      back: 返回
+      choose_your_layout: 選擇版面配置
+      clear_logs: 清除記錄檔
+      click_to_copy: 點擊即可複製
+      close: 關閉
+      code: 程式碼
+      code_agent_panel: Code Agent面板
+      components: 組件
+      develop_on_github: 在GitHub上進行開發
+      documentation: 開發文件
+      edit_settings: 編輯設定
+      element_tree_sidebar: 元素樹側邊欄
+      element_tree_sidebar_contents: 元素樹側邊欄：元素樹、Code Agent
+      force_refresh: 強制重新整理
+      import: 匯入
+      js_logs: JS記錄檔
+      keyboard_shortcuts: 鍵盤快捷鍵
+      keyboard_shortcuts_dialog: 視覺化編輯器鍵盤快捷鍵
+      last_refresh: 上次重新整理
+      open_visual_editor: 開啟視覺化編輯器
+      preview_only: 只供預覽
+      preview_placeholder: 即時預覽將在此處顯示
+      properties: 屬性
+      redo: 重做
+      refresh: 重新整理
+      resize_element_tree_and_code_agent: 調整元素樹及Code Agent大小
+      resize_left_sidebar: 調整左側邊欄大小
+      resize_preview_and_code: 調整預覽與程式碼大小
+      save_cmd_s: 儲存 (Cmd+S)
+      saved: 已儲存
+      select_view_hint: 選擇此檢視以定義其版面配置
       serverless: Serverless
-      serverless_language: Serverless language
-      shared: Shared
-      show_at_startup: Show at startup
-      side_by_side_layout: Side by side layout
-      stacked_layout: Stacked layout
-      state: State
-      switch_private_plugin: Switch private plugin
-      templates: Templates
-      to_get_started: To get started
-      toggle_code_agent: 'Code Agent: show or hide the Code Agent panel'
-      toggle_properties: 'Properties: show or hide the properties panel'
-      undo: Undo
-      variables: Variables
-      what_you_can_do: What you can do
-      workspace_ready: Your workspace is set how you like.
-      zoom_in: Zoom in
-      zoom_out: Zoom out
+      serverless_language: Serverless語言
+      shared: 共用
+      show_at_startup: 啟動時顯示
+      side_by_side_layout: 並排版面配置
+      stacked_layout: 上下堆疊版面配置
+      state: 狀態
+      switch_private_plugin: 切換私有外掛
+      templates: 範本
+      to_get_started: 準備開始使用
+      toggle_code_agent: Code Agent：顯示或隱藏Code Agent面板
+      toggle_properties: 屬性：顯示或隱藏屬性面板
+      undo: 復原
+      variables: 變數
+      what_you_can_do: 你可以執行的操作
+      workspace_ready: 你的工作區已按你的喜好設定完成。
+      zoom_in: 放大
+      zoom_out: 縮小
       script_run:
         running: Running script…
         ran:
@@ -1597,10 +1597,10 @@ zh-HK:
       resize_code_and_history: Resize code, History and JS Logs
       never_run: Never run yet
     ai_assistant_inline:
-      model_locked: Your AI model is set by TRMNL
-      composition_prefill: Make this plugin Vestaboard friendly
-      composition_empty_state: Builds a Vestaboard board from your markup and live data.
-      composition_placeholder: Ask for a change to the board…
+      model_locked: 你的AI模型由TRMNL設定
+      composition_prefill: 使此外掛支援Vestaboard
+      composition_empty_state: 根據你的標記碼及即時數據構建Vestaboard看板。
+      composition_placeholder: 提出對看板的修改需求⋯
       ai_assistance_settings: AI assistance settings
       chat_tabs: Chat tabs
       choose_model: Choose model for this session
@@ -2585,14 +2585,14 @@ zh-HK:
       apps/room_booking/app: 預訂
       apps/fleet/app: 裝置群
       plugin_uninstall_feedback:
-        one: Feedback
-        other: Feedback
-      apps/chess/app: Chess
-      apps/preload/app: Preload
+        one: 意見回饋
+        other: 意見回饋
+      apps/chess/app: 國際象棋
+      apps/preload/app: 預載
     attributes:
       plugin_setting:
-        ai_coauthored: AI Coauthored
-        recipe_overview: Search engine index description
+        ai_coauthored: AI共同創作
+        recipe_overview: 搜尋引擎索引描述
       user:
         anthropic_api_key: Anthropic API key
         openrouter_api_key: OpenRouter API key
@@ -2615,19 +2615,19 @@ zh-HK:
         account_membership:
           attributes:
             email:
-              owner: is the account owner's own address
+              owner: 為帳戶擁有者自身的電郵地址
             owner:
-              admin: is an admin login and cannot be shared
+              admin: 為管理員登入帳戶，無法進行共用
         github_sync:
           attributes:
             directory:
-              invalid_folder: must be a folder path like plugins/clock
-              taken_by_another_plugin: is already synced to another plugin in this repository
+              invalid_folder: 必須為資料夾路徑，例如 plugins/clock
+              taken_by_another_plugin: 已在此儲存庫中同步至另一個外掛
               is_a_file: is a file in this repository. Pick a folder name that no file uses
         device:
           attributes:
             sleep_end_time:
-              same_as_start: must differ from the start time, or the device would never sleep
+              same_as_start: 必須與開始時間不同，否則裝置將永遠不會進入睡眠
             base:
               cannot_unlink_byod: Can't unlink a BYOD device
               cannot_unlink_virtual: Can't unlink a virtual device
@@ -2639,7 +2639,7 @@ zh-HK:
         plugin_setting:
           attributes:
             recipe_overview:
-              too_few_words: needs at least %{count} words, or leave it blank
+              too_few_words: 需要至少%{count}個字，或留空
             base:
               invalid_markup_size: 'Invalid markup size: %{file}'
               link_account_first: Please link your account before proceeding.
