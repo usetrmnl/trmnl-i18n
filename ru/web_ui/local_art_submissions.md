@@ -1,0 +1,33 @@
+# `ru` · web_ui · `local_art_submissions`
+
+[`ru`](../README.md) · [All locales](../../README.md) · 27 of 27 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `local_art_submissions.new.title` | Submit your art to TRMNL Local Art | English | [line 7608](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7608) |
+| `local_art_submissions.new.eyebrow` | TRMNL Local Art | English | [line 7609](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7609) |
+| `local_art_submissions.new.heading` | Show your art on walls near you | English | [line 7610](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7610) |
+| `local_art_submissions.new.intro` | TRMNL owners choose a city, and your work rotates on their ePaper displays with your deta… | English | [line 7611](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7611) |
+| `local_art_submissions.new.artist_name` | Your name | English | [line 7612](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7612) |
+| `local_art_submissions.new.email` | Email | English | [line 7613](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7613) |
+| `local_art_submissions.new.email_hint` | We email you when we review your work, and once a month with how often it was shown. | English | [line 7614](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7614) |
+| `local_art_submissions.new.artwork_title` | Title of the work | English | [line 7615](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7615) |
+| `local_art_submissions.new.medium` | Medium | English | [line 7616](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7616) |
+| `local_art_submissions.new.choose` | Choose one | English | [line 7617](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7617) |
+| `local_art_submissions.new.region` | Where you live | English | [line 7618](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7618) |
+| `local_art_submissions.new.region_not_listed` | My city is not listed | English | [line 7619](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7619) |
+| `local_art_submissions.new.requested_city` | Your city | English | [line 7620](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7620) |
+| `local_art_submissions.new.requested_city_placeholder` | Atlanta, Georgia | English | [line 7621](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7621) |
+| `local_art_submissions.new.image` | Image | English | [line 7622](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7622) |
+| `local_art_submissions.new.image_hint` | JPEG or PNG, up to 25 MB, at least 1440 pixels on the shortest side. | English | [line 7623](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7623) |
+| `local_art_submissions.new.link_url` | Link (optional) | English | [line 7624](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7624) |
+| `local_art_submissions.new.link_url_hint` | Without a link, the screen shows no QR code. | English | [line 7625](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7625) |
+| `local_art_submissions.new.link_kind` | What the link is for | English | [line 7626](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7626) |
+| `local_art_submissions.new.rights` | I made this work and own the rights to it. TRMNL may show it on TRMNL devices and use it … | English | [line 7627](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7627) |
+| `local_art_submissions.new.submit` | Submit my art | English | [line 7628](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7628) |
+| `local_art_submissions.new.submitting` | Sending… | English | [line 7629](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7629) |
+| `local_art_submissions.new.too_many` | That is a lot of submissions from one network. Please wait an hour and try again. | English | [line 7630](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7630) |
+| `local_art_submissions.thanks.title` | Thanks for your submission | English | [line 7632](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7632) |
+| `local_art_submissions.thanks.heading` | Thank you! | English | [line 7633](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7633) |
+| `local_art_submissions.thanks.body` | We review every piece by hand and will email you when we have looked at yours. | English | [line 7634](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7634) |
+| `local_art_submissions.thanks.another` | Submit another piece | English | [line 7635](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/ru.yml#L7635) |

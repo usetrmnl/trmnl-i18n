@@ -1,0 +1,14 @@
+# `de` · web_ui · `plugin_recipes`
+
+[`de`](../README.md) · [All locales](../../README.md) · 8 of 21 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `plugin_recipes.show.strategies.async_polling` | Async Polling | English | [line 2061](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L2061) |
+| `plugin_recipes.show.strategies.none` | None | English | [line 2062](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L2062) |
+| `plugin_recipes.show.strategies.plugin_merge` | Plugin Merge | English | [line 2063](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L2063) |
+| `plugin_recipes.show.strategies.polling` | Polling | English | [line 2064](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L2064) |
+| `plugin_recipes.show.strategies.static` | Static | English | [line 2065](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L2065) |
+| `plugin_recipes.show.strategies.webhook` | Webhook | English | [line 2066](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L2066) |
+| `plugin_recipes.demo.preparing` | Preparing preview… | English | [line 2070](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L2070) |
+| `plugin_recipes.install_device_label` | Add to | English | [line 2071](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/de.yml#L2071) |

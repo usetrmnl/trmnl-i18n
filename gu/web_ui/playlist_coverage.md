@@ -1,0 +1,13 @@
+# `gu` · web_ui · `playlist_coverage`
+
+[`gu`](../README.md) · [All locales](../../README.md) · 7 of 7 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `playlist_coverage.title` | Playlist coverage | English | [line 4550](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/gu.yml#L4550) |
+| `playlist_coverage.your_timezone` | your timezone | English | [line 4551](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/gu.yml#L4551) |
+| `playlist_coverage.timezone_hint` | Times shown in %{zone}. | English | [line 4552](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/gu.yml#L4552) |
+| `playlist_coverage.explanation` | Your device shows the "You're caught up!" screen during these times because no playlist i… | English | [line 4553](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/gu.yml#L4553) |
+| `playlist_coverage.notice.one` | Your playlist has 1 uncovered period. | English | [line 4555](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/gu.yml#L4555) |
+| `playlist_coverage.notice.other` | Your playlist has %{count} uncovered periods. | English | [line 4556](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/gu.yml#L4556) |
+| `playlist_coverage.view` | See when | English | [line 4557](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/gu.yml#L4557) |
