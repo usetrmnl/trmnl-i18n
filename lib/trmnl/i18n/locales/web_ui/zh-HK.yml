@@ -131,7 +131,7 @@ zh-HK:
       refer_and_earn_redemptions: 兌換次數
       email_address_hint: 用於登入TRMNL及接收系統訊息。
       first_name_hint: 我們使用你的名字讓TRMNL介面更具親切感。
-      github_username_hint: 用於將開源貢獻歸屬至創作者基金 (Creator Fund)。
+      github_username_hint: 用於將開源貢獻歸屬至創作者基金。
       password_hint: 用於保護你的TRMNL帳戶。
       enable_2fa: 啟用雙重驗證(2FA)？
       enable_2fa_hint: __按此__啟用OTP。
@@ -202,39 +202,39 @@ zh-HK:
           title: AI Agent
           hint: 用量點數、模型選擇與自備金鑰 (BYOK)
         emails:
-          title: Emails
-          hint: Choose which optional emails TRMNL sends you
+          title: 電郵
+          hint: 選擇你想接收的TRMNL可選電郵
         payouts:
-          title: Payouts
-          hint: How we pay your Creator Fund and referral earnings
-          not_set: Not set
-          needs_update: Needs update
-      author_digest: Author digest
-      author_digest_hint: A weekly email about your published plugins, sent only when there is something new.
-      community_emails: Community emails
-      community_emails_hint: Review requests and referral rewards.
-      emails_on_for: 'On for:'
-      low_battery_emails: Low battery emails
-      low_battery_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
-      health_alerts: Plugin health alerts
-      health_alerts_off: Off for every plugin. Turn them on in a plugin's settings under __Plugins__.
-      stopped_emails: Stopped plugin emails
-      stopped_emails_on: On for every plugin and mashup. Each email has a link to turn it off for that one.
-      stopped_emails_off_for: 'On for every plugin and mashup except:'
-      api_key_revoke_confirm: Revoke this key? Anything that uses it stops working.
-      api_key_generate: Generate
-      offer_emails: Special offers
-      offer_emails_hint: Learn more about TRMNL hardware and services.
-      github_verify: Verify with GitHub
-      github_verified: Verified with GitHub
-      offline_emails: Device offline emails
-      offline_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
-      refer_and_earn_reward: You earn %{amount} for each order with your code that ships.
+          title: 收款
+          hint: 我們如何向你支付創作者基金及推薦收益
+          not_set: 未設定
+          needs_update: 需要更新
+      author_digest: 作者摘要
+      author_digest_hint: 關於你已發佈外掛的每週電郵，只在有新動態時發送。
+      community_emails: 社群電郵
+      community_emails_hint: 評價邀請及推薦獎賞。
+      emails_on_for: 已開啟：
+      low_battery_emails: 低電量電郵
+      low_battery_emails_off: 所有裝置均已關閉。你可在__裝置__中的裝置電池設定內開啟。
+      health_alerts: 外掛健康警示
+      health_alerts_off: 所有外掛均已關閉。你可在__外掛__中的外掛設定內開啟。
+      stopped_emails: 外掛停止運作電郵
+      stopped_emails_on: 所有外掛及混搭畫面均已開啟。每封電郵均附有連結可個別關閉通知。
+      stopped_emails_off_for: 所有外掛及混搭畫面均已開啟，以下除外：
+      api_key_revoke_confirm: 確定撤銷此金鑰？所有使用它的服務將會停止運作。
+      api_key_generate: 產生
+      offer_emails: 特別優惠
+      offer_emails_hint: 了解TRMNL硬件及服務的最新消息。
+      github_verify: 透過GitHub驗證
+      github_verified: 已透過GitHub驗證
+      offline_emails: 裝置離線電郵
+      offline_emails_off: 所有裝置均已關閉。你可在__裝置__中的裝置電池設定內開啟。
+      refer_and_earn_reward: 每張使用你的推薦碼並已出貨的訂單，你可獲得%{amount}。
     update:
       success: 成功更新個人資料
     reset_api_key:
       success: 成功重新生成API金鑰
-      generated: API key was generated successfully
+      generated: 已成功產生API金鑰
     ai_agent_settings:
       title: AI Agent
       tagline: 設定你的AI Agent。針對Claude Sonnet 5.5構建，但也適用於其他模型。
@@ -271,11 +271,11 @@ zh-HK:
       byok_title: 自備金鑰 (BYOK)
       byok_hint: 新增你自己的金鑰以選擇任何模型。此時Agent將會使用你的金鑰，而非用量點數。
       model_hosted: 在上方新增OpenRouter或Anthropic金鑰以選擇其他模型。
-      earn_credits_title: Earn up to %{credits} credits, free
-      earn_credits_hint: Share a photo, a review or a video of your TRMNL. We check it and add the credits.
-      earn_credits_link: Ways to earn
-      show_ai_features: Show AI features
-      show_ai_features_hint: Turn this off to hide trmy and the code agent everywhere in TRMNL.
+      earn_credits_title: 免費賺取高達%{credits}點數
+      earn_credits_hint: 分享你的TRMNL相片、評價或影片，經我們審核後即可獲得點數。
+      earn_credits_link: 賺取方式
+      show_ai_features: 顯示AI功能
+      show_ai_features_hint: 關閉此選項後，TRMNL各處將隱藏trmy及Code Agent。
     shared_accounts:
       title: 與你共用的帳戶
       hint: 選擇一個帳戶以管理其裝置、播放清單與外掛，或選擇離開。
@@ -335,57 +335,57 @@ zh-HK:
       name: 名稱
       create: 建立帳戶API金鑰
       legacy_hint: 舊版金鑰。只能存取其原始端點。如需使用較新功能，請在上方建立帳戶API金鑰。
-      older_key: Older key, used by the Home Assistant integration
-      device_key_hint: 'BYOD devices and mirror apps use the device API key, not an account key. Each device shows its own under Developer Perks:'
-      developer_edition_needed: API keys, also the one the Home Assistant integration needs, come with __Developer Edition__.
-      upgrade: Upgrade
-      home_assistant_hint: A Home Assistant dashboard needs no key. Use the Webhook URL from the __Home Assistant Screenshot__ plugin.
+      older_key: 舊版金鑰，供Home Assistant整合使用
+      device_key_hint: BYOD裝置及鏡像應用程式會使用裝置API金鑰，而非帳戶金鑰。每部裝置的專屬金鑰均顯示於「開發者福利」欄位：
+      developer_edition_needed: API金鑰（包括Home Assistant整合所需的金鑰）隨__開發者版本__附送。
+      upgrade: 升級
+      home_assistant_hint: Home Assistant儀表板無需金鑰，請使用__Home Assistant Screenshot__外掛提供的Webhook URL。
     destroy:
       account_deleted: 你的帳戶及所有資料已被刪除。
       account_deleted_refunded: 你的帳戶及所有資料已被刪除，並已向你退還1美元。
-      not_eligible: 自助刪除僅適用於BYOD試用期間。請聯絡 support@trmnl.com。
+      not_eligible: 自助刪除只適用於BYOD試用期間。請聯絡 support@trmnl.com。
       trial_device_deleted: 已刪除試用裝置。
       trial_device_deleted_refunded: 已刪除試用裝置，並已向你退還1美元。
     cli_hint: 使用 __TRMNL CLI__ 從終端機進行操作。
     revoke_api_key:
-      success: API key was revoked
+      success: 已撤銷API金鑰
     stripe_callback:
-      success: Subscription updated successfully
+      success: 已成功更新訂閱
     payouts:
-      intro: How we pay your Creator Fund and Refer and Earn earnings. We pay early each month for the month before, with what is saved here.
-      method_label: Payout method
+      intro: 我們如何向你支付創作者基金及推薦獎賞收益。我們會於每月初按此處儲存的資料支付上月收益。
+      method_label: 收款方式
       methods:
         paypal: PayPal
         venmo: Venmo
-        store_credit: Store credit
+        store_credit: 商店點數
         plus: TRMNL+
-        decline: Decline earnings
-      wire_title: 'Current method: Wire transfer'
-      wire_set_by: Set up by TRMNL
-      wire_body: We keep paying you by wire. To switch, pick a method below and save. Only TRMNL can set up a wire.
-      paypal_email: PayPal email
-      paypal_email_help: The email you sign in to PayPal with. It can differ from your TRMNL email.
-      paypal_username_notice: PayPal payouts now need the email address of your PayPal account. Until you change this, we keep paying your @username by hand.
-      venmo_username: Venmo username
-      venmo_help: Venmo works with US accounts only.
-      store_credit_body: We add %{multiplier}× your earnings as credit in the TRMNL shop. Spend it on anything there. It never expires.
-      shop_account: 'Shop account: %{email}'
-      shop_account_connected: 'Shop account: connected.'
-      wrong_account: Wrong account?
-      contact_support: Contact support
-      shop_account_not_found_html: We can't find a TRMNL shop account for %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Contact support</a> and we'll connect it.
-      plus_body: Each %{amount} you earn adds 1 month of TRMNL+ to this account, so %{example_amount} adds %{example_months} months. If TRMNL+ is already on, we extend it.
-      plus_timing: We add the months when we send each payout.
-      plus_unavailable_lifetime: 'Not available: you have lifetime TRMNL+.'
-      plus_unavailable_paid: 'Not available: you already pay for TRMNL+.'
-      notes_label: Notes for TRMNL
-      optional: "(optional)"
-      notes_hint: Anything we should know when we pay you, like “hold until I reach $200”.
-      notes_warning: Never paste bank account numbers here.
-      email_footer: We email %{email} each time this changes.
-      saved: Payouts saved.
-      saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
-      decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
+        decline: 放棄收益
+      wire_title: 現時方式：電匯
+      wire_set_by: 由TRMNL設定
+      wire_body: 我們會繼續透過電匯付款。如要更改，請在下方選擇其他方式並儲存。只有TRMNL可以設定電匯。
+      paypal_email: PayPal電郵
+      paypal_email_help: 用於登入PayPal的電郵，可與你的TRMNL電郵不同。
+      paypal_username_notice: PayPal收款現需填寫PayPal帳戶的電郵地址。在你更新之前，我們會繼續手動付款至你的@username。
+      venmo_username: Venmo用戶名稱
+      venmo_help: Venmo只支援美國帳戶。
+      store_credit_body: 我們會將你收益的%{multiplier}倍加入TRMNL商店作為儲值額，可用於購買店內任何商品，且永久有效。
+      shop_account: 商店帳戶：%{email}
+      shop_account_connected: 商店帳戶：已連接。
+      wrong_account: 帳戶有誤？
+      contact_support: 聯絡支援團隊
+      shop_account_not_found_html: "我們找不到%{email}對應的TRMNL商店帳戶。請<a href=\"%{support_url}\" target=\"_blank\" rel=\"noopener\" class=\"underline\">聯絡支援團隊</a>，我們會協助你連接。"
+      plus_body: 每賺取%{amount}即可為此帳戶增添1個月TRMNL+，因此%{example_amount}可增添%{example_months}個月。如已訂閱TRMNL+，會自動延長有效期。
+      plus_timing: 我們會在每次發放收益時加入月份。
+      plus_unavailable_lifetime: 不適用：你已擁有永久TRMNL+。
+      plus_unavailable_paid: 不適用：你現已付費訂閱TRMNL+。
+      notes_label: 給TRMNL的備註
+      optional: （選填）
+      notes_hint: 付款時需要我們留意的事項，例如「累積至$200後再發放」。
+      notes_warning: 切勿在此貼上銀行帳戶號碼。
+      email_footer: 每次變更時，我們都會發送電郵至%{email}。
+      saved: 已儲存收款設定。
+      saved_and_emailed: 已儲存收款設定，確認電郵已發送至%{email}。
+      decline_body: 開啟此選項期間，我們不會向你付款，亦不會保留該筆收益。你的創作者基金份額將分配予其他作者。
   dashboard:
     index:
       title: 儀表板
@@ -615,7 +615,7 @@ zh-HK:
           changes_with_the_clock: 因為畫面隨時鐘同步更新
           renders_elsewhere: 因為由共用的主裝置負責繪製外掛畫面
           rendered_by_shared_master: 因為由共用的主裝置負責繪製外掛畫面
-          scheduled: 因為僅在排程時段內顯示
+          scheduled: 因為只在排程時段內顯示
           feature_off: 因為系統對所有人停用了「等候更新」功能
           no_render_scheduled: 因為沒有為此外掛排程任何繪製任務
           render_running: 因為外掛正在繪製畫面
@@ -633,83 +633,83 @@ zh-HK:
       vestaboard_token_saved: 已儲存
       vestaboard_token_missing: 尚未設定，因此不會傳送任何內容至看板
       vestaboard_credentials_hint: 在Vestaboard應用程式中，前往「Settings → Advanced Settings → API」。建立一個具備寫入 (Write) 權限的權杖並貼在此處。
-      guest_mode_not_set: Not set
-      guest_mode_summary: "%{screen} for %{duration}"
-      full_refresh_on_screen_change: Full Refresh When the Screen Changes
-      full_refresh_on_screen_change_hint: Clears any outline of the previous screen. The screen goes black and white for a moment whenever a new image arrives; a screen that did not change stays partial.
+      guest_mode_not_set: 未設定
+      guest_mode_summary: "%{screen}，持續%{duration}"
+      full_refresh_on_screen_change: 畫面變更時完整重新整理
+      full_refresh_on_screen_change_hint: 清除上一個畫面的殘影。每當有新圖片時，螢幕會短暫閃動黑白；未變更的畫面則維持局部更新。
       charge_forecast:
-        now: Needs a charge now.
+        now: 現在需要充電。
         days:
-          one: Needs a charge in about 1 day.
-          other: Needs a charge in about %{count} days.
+          one: 約1日後需要充電。
+          other: 約%{count}日後需要充電。
         weeks:
-          one: Needs a charge in about 1 week.
-          other: Needs a charge in about %{count} weeks.
-        month: Needs a charge around %{month}.
-      auto_orientation: Follow device orientation
-      auto_orientation_hint: The device sets portrait or landscape when you turn it.
-      change_firmware_settings: Change firmware settings
-      firmware_channel: Firmware Channel
-      firmware_channel_pinned: This device is pinned to a firmware channel by an administrator.
-      firmware_update_stalled: "⚠ Firmware update stalled after repeated failed attempts."
+          one: 約1週後需要充電。
+          other: 約%{count}週後需要充電。
+        month: 約於%{month}需要充電。
+      auto_orientation: 跟隨裝置方向
+      auto_orientation_hint: 轉動裝置時自動切換直向或橫向。
+      change_firmware_settings: 變更韌體設定
+      firmware_channel: 韌體頻道
+      firmware_channel_pinned: 此裝置已由管理員固定於特定韌體頻道。
+      firmware_update_stalled: ⚠ 韌體更新在多次失敗後已停頓。
       firmware_versions:
-        current: Current
-        none: none
-        stable: Stable
-        staging: Staging
-      guest_mode_for: for
-      mac_address_format: Must be a 12-digit hexadecimal value (0-9 and A-F), separated by colons.
-      palette_needs_firmware: You must update to firmware v1.6.0 or later to change the palette.
-      pinned_firmware_hint: Support has pinned this device to this firmware build for troubleshooting. While OTA updates are on, the device installs this build again at its next check-in, even after you flash other firmware over USB. To keep your own firmware, turn off OTA updates first.
-      refresh_rate: Refresh Rate
-      rotate_default: 'Default: %{degrees}°'
-      set_time_zone: Set your time zone __here__ to enable this feature.
-      still_stuck: Still stuck? __Manually flash the firmware__ or contact support.
-      upgrade_to_2bit_confirm: Are you absolutely sure you want to upgrade your device? This action cannot be undone and will permanently change your device to 2-bit display mode.
-      refresh_interval_seconds: seconds (admin only)
-      spike_firmware: Spike firmware
-      spike_firmware_hint: The TRMNL team put this device on spike firmware. Contact support to return it to normal updates.
-      screen_transitions: Screen Transitions
-      reveal_transition: Transition
-      reveal_transition_hint: After a new screen appears, its rows, tiles and charts fill in one by one. Works on native plugins.
+        current: 現時
+        none: 無
+        stable: 穩定版
+        staging: 測試版
+      guest_mode_for: 持續
+      mac_address_format: 必須為12位十六進制數值（0-9及A-F），並以冒號分隔。
+      palette_needs_firmware: 必須更新至韌體v1.6.0或更新版本方可變更色盤。
+      pinned_firmware_hint: 支援團隊已將此裝置固定於此韌體版本以進行疑難排解。只要OTA更新維持開啟，即使你透過USB刷入其他韌體，裝置仍會在下次連線時重新安裝此版本。如要保留自訂韌體，請先關閉OTA更新。
+      refresh_rate: 重新整理頻率
+      rotate_default: 預設：%{degrees}度
+      set_time_zone: 請在__此處__設定時區以啟用此功能。
+      still_stuck: 仍然卡住？請__手動刷寫韌體__或聯絡支援團隊。
+      upgrade_to_2bit_confirm: 你確定要升級裝置嗎？此操作無法復原，並會將裝置永久轉換為2-bit顯示模式。
+      refresh_interval_seconds: 秒（只限管理員）
+      spike_firmware: 臨時測試韌體
+      spike_firmware_hint: TRMNL團隊已將此裝置切換至臨時測試韌體。如要恢復正常更新，請聯絡支援團隊。
+      screen_transitions: 畫面過場效果
+      reveal_transition: 過場效果
+      reveal_transition_hint: 新畫面出現後，列表、方塊及圖表會逐一顯示。只適用於原生外掛。
       reveal_transitions:
-        'off': 'Off'
-        gentle: Gentle
-        lively: Lively
-      reveal_refresh: Refresh
-      reveal_refresh_hint: Smooth draws the transition in black and white, then refreshes once to bring back the grays. Per region keeps the grays and flashes each part as it appears.
+        'off': 關閉
+        gentle: 柔和
+        lively: 生動
+      reveal_refresh: 重新整理
+      reveal_refresh_hint: 平滑模式會先以黑白繪製過場，再重新整理一次還原灰階；分區模式則保留灰階，並在各部分出現時閃動更新。
       reveal_refreshes:
-        smooth: Smooth
-        per_region: Per region
-      reveal_preview: Preview
-      reveal_preview_hint: A screen this device showed recently, played with the transition picked above.
-      reveal_preview_replay: Replay
-      reveal_preview_image_alt: A recent screen on this device
-      reveal_preview_empty: None of this device's recent screens has rows, tiles or charts to fill in yet.
-      refresh_preference: Screen Refresh
-      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
-      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+        smooth: 平滑
+        per_region: 分區
+      reveal_preview: 預覽
+      reveal_preview_hint: 使用上方所選的過場效果重播此裝置近期顯示的畫面。
+      reveal_preview_replay: 重播
+      reveal_preview_image_alt: 此裝置近期顯示的畫面
+      reveal_preview_empty: 此裝置近期的畫面暫時沒有包含列表、方塊或圖表。
+      refresh_preference: 畫面重新整理
+      refresh_preference_hint: 決定畫面切換時如何平衡畫質與閃動。
+      choose_custom_for_item_palette: 如要為播放清單項目設定獨立色盤，請將「畫面重新整理」設為「自訂」。
       refresh_preferences:
         best_quality:
-          name: Best Quality
-          hint: No ghosting, but always flashes on refresh
+          name: 最佳畫質
+          hint: 沒有殘影，但每次重新整理均會閃動
         balanced:
-          name: Balanced
-          hint: Faster refresh with less flashing, but occasional ghosting
+          name: 平衡
+          hint: 重新整理較快且減少閃動，但偶爾會有殘影
         fastest:
-          name: Fastest
-          hint: Fastest refresh with minimal flashing, but black and white
+          name: 最快
+          hint: 最快速度及最少閃動，但只限黑白顯示
         custom:
-          name: Custom
-          hint: Fine-grained control over bit depth and individual screens
+          name: 自訂
+          hint: 精細控制位元深度及個別畫面設定
       battery_full_capacity:
-        one: "%{count} battery, %{mah} mAh in total"
-        other: "%{count} batteries, %{mah} mAh in total"
+        one: "%{count}顆電池，總計%{mah} mAh"
+        other: "%{count}顆電池，總計%{mah} mAh"
       guest_mode_missing_from_saved_playlists:
-        one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
-        other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
-      offline_email_notification: Offline Email Notification
-      offline_email_notification_hint: Get an email when your device stops checking in, 12 hours after it was due.
+        one: "%{playlists}不包含此畫面。當裝置切換至該播放清單時，訪客模式將會重設。"
+        other: "%{playlists}不包含此畫面。當裝置切換至這些播放清單時，訪客模式將會重設。"
+      offline_email_notification: 離線電郵通知
+      offline_email_notification_hint: 當裝置逾期12小時未連線時接收電郵通知。
     discover_persona:
       label: 人格設定與探索
       disabled_hint: 鏡像TRMNL裝置無法使用此功能。請改為在主裝置上管理推薦項目。
@@ -729,13 +729,13 @@ zh-HK:
       copy_playlist_to_device_label: 目標
       copy_playlist_non_destructive: 現有的播放清單項目將不會被清除。
       byod: BYOD
-      byod_trial: BYOD trial
-      developer_edition: Developer Edition
-      no_screen_yet: No screen yet
+      byod_trial: BYOD試用
+      developer_edition: 開發者版本
+      no_screen_yet: 暫無畫面
       view:
-        label: Devices view
-        grid: View as Grid
-        list: View as List
+        label: 裝置檢視方式
+        grid: 網格檢視
+        list: 清單檢視
     clear_playlist:
       success: "「%{device}」的播放清單已清空。"
     copy_playlist:
@@ -749,11 +749,11 @@ zh-HK:
     associate:
       error: 連結裝置時發生錯誤
       success: 成功連結裝置
-      virtual_after_physical: Can't add a virtual device if physical one already exists
-      already_on_account: That device is already on your account.
-      too_many_failures: Too many tries. Wait an hour, then try again.
-      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
-      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
+      virtual_after_physical: 已有實體裝置時無法新增虛擬裝置
+      already_on_account: 該裝置已綁定至你的帳戶。
+      too_many_failures: 嘗試次數過多，請一小時後再試。
+      unknown_device: 找不到對應此Friendly ID的可新增裝置。該6個字元會於設定期間顯示在TRMNL螢幕上。
+      unknown_device_byod: 找不到對應此Friendly ID的可新增裝置。如要連接自訂開發板，請在BYOD裝置的「開發者福利」欄位輸入其MAC位址。
     dissociate:
       error: 中斷連接裝置時發生錯誤
       success: 成功中斷連接裝置
@@ -779,31 +779,31 @@ zh-HK:
       message: 你的裝置拒絕了容量為%{size}的影像；此型號最多支援%{limit}。
       message_without_limit: 你的裝置因影像容量過大 (%{size}) 而拒絕接收。
     live_mode:
-      title: Live mode
-      hint: Keeps the device awake, so new screens show at once. It starts at the next check-in. Wi-Fi stays on and uses the battery fast, so connect power for long sessions.
-      duration: Live mode duration
-      start: Start live mode
-      ends_at_html: Live until %{time}. The device sleeps again after that.
-      end_now: End now
-      started: Live mode starts at the next check-in.
-      ended: Live mode ended.
+      title: 即時模式
+      hint: 讓裝置保持喚醒，新畫面會立即顯示，並於下次連線時啟動。Wi-Fi會保持開啟而較快耗電，長時間使用請連接電源。
+      duration: 即時模式持續時間
+      start: 啟動即時模式
+      ends_at_html: 即時模式將於%{time}結束，之後裝置會重新進入睡眠。
+      end_now: 立即結束
+      started: 即時模式將於下次連線時啟動。
+      ended: 即時模式已結束。
     clock_sync:
-      title: Clock Sync
-      hint: Change the picture only at the times set in the Scheduler. Your Frame sleeps between them to save battery. Press Skip on your Frame to see a change right away.
-      changes_at: Your Frame changes at
-      every_day: Every day
-      no_changes: No times are set in the Scheduler, so your Frame changes only when you press Skip.
-      edit_schedule: Edit times in the Scheduler
+      title: 時鐘同步
+      hint: 只在排程器設定的時間更換圖片，Frame會在空檔進入睡眠以節省電量。在Frame上按下Skip即可立即切換。
+      changes_at: 你的Frame將於以下時間切換
+      every_day: 每日
+      no_changes: 排程器未設定任何時間，因此Frame只會在你按下Skip時切換。
+      edit_schedule: 在排程器中編輯時間
     kindle:
-      forbidden: You don't have permission to access this device.
+      forbidden: 你沒有權限存取此裝置。
       generate_zip:
-        error: Failed to generate Kindle package. Please try again.
+        error: 無法產生Kindle檔案包，請稍後再試。
     update_persona:
-      mirrored: Persona management is disabled for mirrored TRMNLs.
-      success: Persona saved. Recommendations were refreshed.
+      mirrored: 鏡像TRMNL已停用人格設定管理。
+      success: 已儲存人格設定，並已重新整理推薦內容。
     upgrade_to_og_2bit:
-      error: Error upgrading your device
-      success: Device upgraded successfully.
+      error: 升級裝置時發生錯誤
+      success: 已成功升級裝置。
   discovery:
     dashboard_action:
       saved:
@@ -1751,14 +1751,14 @@ zh-HK:
           heading: 此播放清單為空
           description: 點擊上方的「新增外掛」以加入你的其中一個外掛。
           cta: 尋找新功能？瀏覽外掛列表
-        ask_trmy: or set up with trmy
-        ask_trmy_message: Help me set up the playlist for %{device}
+        ask_trmy: 或讓trmy協助設定
+        ask_trmy_message: 請協助我為%{device}設定播放清單
       unused_plugin_setting:
-        message: "%{name} is not on any playlist now. Delete the plugin too?"
-        delete: Delete plugin
-        keep: Keep plugin
-      repeat_screen: Repeat screen
-      repeat_screen_hint: Show the current screen again at each wake, with fresh data, until you press the button.
+        message: "%{name}現時不在任何播放清單上。要一併刪除此外掛嗎？"
+        delete: 刪除外掛
+        keep: 保留外掛
+      repeat_screen: 重複顯示畫面
+      repeat_screen_hint: 每次喚醒時以最新數據重複顯示現時畫面，直至你按下按鈕為止。
     playlist_item:
       adjust_schedule: 調整時間表
       delete: 確定要移除此項目嗎？外掛會保持連接，只是不會在裝置上顯示。
@@ -1780,15 +1780,15 @@ zh-HK:
       next_render: 將於%{time}再次繪製
       render_overdue: 繪製任務自%{time}起已逾期
       no_next_render: 在此之前不會繪製，%{reason}
-      configure: Configure
-      more_options: More options
-      select_item: Select %{title}
-      preview_item: Preview %{name}
-      repeat_screen: Repeat this screen
+      configure: 設定
+      more_options: 更多選項
+      select_item: 選擇%{title}
+      preview_item: 預覽%{name}
+      repeat_screen: 重複顯示此畫面
     create:
       success: 已更新播放清單
       error: 更新播放清單時發生錯誤
-      error_adding: Error adding to playlist
+      error_adding: 加入播放清單時發生錯誤
     destroy:
       error: 從播放清單移除項目時發生錯誤
       success: 已從播放清單移除外掛
@@ -1815,8 +1815,8 @@ zh-HK:
       important_active: 重要項目播放中
       stale: 內容過期
       pending: 尚未繪製
-      hidden_by_important: Hidden by Important
-      repeated: Repeated
+      hidden_by_important: 被重要項目隱藏
+      repeated: 重複顯示中
     status_description:
       error: 經過多次失敗後已停止重新整理。請開啟其設定以進行修復。
       setup: 請先完成此項目的設定，方可在裝置上顯示。
@@ -1827,8 +1827,8 @@ zh-HK:
       important_active: 目前由一個「重要」項目佔用了此時段。
       stale: 智能跳過功能已跳過此項目 — 其畫面已有一段時間未有更新。
       pending: 其首次繪製將於裝置下一次簽到時開始。
-      hidden_by_important: Important items are scheduled for every hour this device is awake, so this item never shows.
-      repeated: Repeat screen is on, so the device shows this screen again at each wake. Turn off Repeat screen at the top of the page to rotate again.
+      hidden_by_important: 重要項目已排程於裝置喚醒的每一小時顯示，所以此項目不會出現。
+      repeated: 已開啟「重複顯示畫面」，因此裝置每次喚醒都會顯示此畫面。如要恢復輪播，請於頁面頂部關閉此選項。
     schedule:
       always: 總是顯示
       important_title: 重要
@@ -1847,13 +1847,13 @@ zh-HK:
         hide: 已隱藏項目
         show: 已顯示項目
         destroy: 已從播放清單移除項目
-        refresh_interval: Refresh rate updated
+        refresh_interval: 已更新重新整理頻率
         refresh_interval_skipped:
-          one: Refresh rate updated, except for 1 item that has no refresh rate. For an Alias, set its duration in the item's schedule.
-          other: Refresh rate updated, except for %{count} items that have no refresh rate. For an Alias, set its duration in the item's schedule.
+          one: 已更新重新整理頻率，其中1個項目不支援重新整理頻率故已略過。如為別名項目，請在其排程中設定顯示時間。
+          other: 已更新重新整理頻率，其中%{count}個項目不支援重新整理頻率故已略過。如為別名項目，請在其排程中設定顯示時間。
       error: 批量操作失敗
-      refresh_rate: Refresh rate
-      selected: selected
+      refresh_rate: 重新整理頻率
+      selected: 已選擇
     smart_skip_modal:
       title: 智能跳過
       apply: 完成
@@ -1873,82 +1873,82 @@ zh-HK:
       window_option: "%{count}小時"
       render_marker: 繪製
       asleep_window: 睡眠中 %{from} → %{to} (%{duration})
-      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
+      then_switches: 其後按已儲存的播放清單切換排程，於%{day} %{time}切換至%{name}。
     action_items:
-      no_plugins_available: No plugins available
+      no_plugins_available: 沒有可用的外掛
     appearance:
       invalid:
-        font_family: Invalid font family
-        palette_id: Invalid color palette
-        text_scale: Invalid text scale
-        theme: Invalid theme
+        font_family: 無效的字體
+        palette_id: 無效的色盤
+        text_scale: 無效的文字縮放比例
+        theme: 無效的佈景主題
       updated:
-        font_family: Font family updated
-        palette_id: Color palette updated
-        text_scale: Text scale updated
-        theme: Theme updated
+        font_family: 已更新字體
+        palette_id: 已更新色盤
+        text_scale: 已更新文字縮放比例
+        theme: 已更新佈景主題
     mashup_grid_editor_modal:
-      continue: Continue
-      instructions: Click one corner of a rectangle, then the opposite corner to merge every cell inside it (e.g. top-left then bottom-right for a 2×2). Click a merged cell twice to split it.
-      reset: Reset
-      title: Compose 3×3 layout
+      continue: 繼續
+      instructions: 先按一下矩形的一個角，再按一下對角以合併範圍內的所有儲存格（例如左上角再按右下角可合併為2×2）。按兩下已合併的儲存格即可拆分。
+      reset: 重設
+      title: 組合3×3版面配置
     presentation_options:
-      device_default: Device Default
+      device_default: 裝置預設
     repeat:
-      success: Your device repeats this screen from its next refresh.
-      unavailable: This screen cannot be repeated.
+      success: 裝置將於下次重新整理起重複顯示此畫面。
+      unavailable: 此畫面無法重複顯示。
     saved_playlists:
-      button: Saved playlists
-      title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other.
-      name_label: Name
-      name_placeholder: Weekdays
-      save: Save this playlist
-      empty: No saved playlists yet.
+      button: 已儲存的播放清單
+      title: 已儲存的播放清單
+      description: 儲存此播放清單，方便日後套用至此裝置或其他裝置。
+      name_label: 名稱
+      name_placeholder: 平日
+      save: 儲存此播放清單
+      empty: 暫無已儲存的播放清單。
       item_count:
-        one: 1 item
-        other: "%{count} items"
-      restore: Restore
-      delete: Delete
-      delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
-      switches_title: Switch automatically
-      switches_description: Each switch puts a saved playlist on this device at a set time. It shows until the next switch, and changes you make in between are kept in that saved playlist.
-      on_device: This device shows %{name}.
-      switch_summary: "%{days} from %{time}"
-      switch_playlist_label: Saved playlist
-      switch_time_label: From
-      switch_days_label: Days
-      add_switch: Add switch
-      remove_switch: Remove
-      switch_yearly_summary: Each year from %{date} to %{until}, at %{time}
-      on_device_badge: On this device
-      update: Update with this playlist
-      update_confirm: Replace what %{name} holds with this playlist?
-      restore_question: What should happen to the playlist %{device} shows now?
-      keep_in_current: Save it in %{name}
-      keep_as_new: Save it as a new playlist
-      keep_as_new_name: Before %{name}
-      discard_changes: Don't save it
-      schedule_link: Switch between saved playlists at set times
-      schedule_button: Switch automatically
-      schedule_empty: Save a playlist first. Then you can switch between saved playlists at set times.
-      switch_repeats_label: Repeats
-      switch_repeats_weekly: Every week
-      switch_repeats_yearly: Every year
-      switch_date_label: Start date
-      switch_until_label: End date
-      switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
-      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
+        one: 1個項目
+        other: "%{count}個項目"
+      restore: 還原
+      delete: 刪除
+      delete_confirm: 確定刪除已儲存的播放清單%{name}？裝置上現有的播放清單不會受到影響。
+      switches_title: 自動切換
+      switches_description: 每次切換會於指定時間在此裝置上載入已儲存的播放清單，並持續顯示至下次切換；期間所作的變更會保留於該已儲存的播放清單內。
+      on_device: 此裝置現正顯示%{name}。
+      switch_summary: "%{days}，%{time}起"
+      switch_playlist_label: 已儲存的播放清單
+      switch_time_label: 開始時間
+      switch_days_label: 星期
+      add_switch: 新增切換排程
+      remove_switch: 移除
+      switch_yearly_summary: 每年%{date}至%{until}，%{time}
+      on_device_badge: 現正套用
+      update: 以此播放清單更新
+      update_confirm: 確定以此播放清單取代%{name}的內容？
+      restore_question: 要如何處理%{device}現時顯示的播放清單？
+      keep_in_current: 儲存至%{name}
+      keep_as_new: 另存為新播放清單
+      keep_as_new_name: "%{name}之前"
+      discard_changes: 不儲存
+      schedule_link: 於指定時間自動切換已儲存的播放清單
+      schedule_button: 自動切換
+      schedule_empty: 請先儲存播放清單，之後便可在指定時間自動切換。
+      switch_repeats_label: 重複頻率
+      switch_repeats_weekly: 每週
+      switch_repeats_yearly: 每年
+      switch_date_label: 開始日期
+      switch_until_label: 結束日期
+      switch_yearly_hint: 每週切換會暫停至結束日期，其後會自動恢復每週播放清單。
+      next_switch: 下次切換：%{name}，%{date} %{time}。
     restore:
-      expired: This item can no longer be restored.
-      success: Plugin restored to playlist
+      expired: 此項目已無法還原。
+      success: 已將外掛還原至播放清單
     upsell_trmnl_x_grid:
       badge: TRMNL X
-      locked_layout: "%{layout}, needs TRMNL X"
-      title: The 3x3 grid needs a TRMNL X
-      description: Its larger screen fits up to nine plugins on one screen. TRMNL OG screens are too small for the grid.
-      see_trmnl_x: See TRMNL X
-      close: Close
+      locked_layout: "%{layout}，需要TRMNL X"
+      title: 3×3格線版面需要TRMNL X
+      description: 其較大螢幕可在單一畫面容納最多九個外掛。TRMNL OG螢幕尺寸較小，不支援格線版面。
+      see_trmnl_x: 了解TRMNL X
+      close: 關閉
   plugins:
     index:
       title: 外掛功能
@@ -2594,22 +2594,22 @@ zh-HK:
         ai_coauthored: AI共同創作
         recipe_overview: 搜尋引擎索引描述
       user:
-        anthropic_api_key: Anthropic API key
-        openrouter_api_key: OpenRouter API key
-        tavily_api_key: Tavily API key
+        anthropic_api_key: Anthropic API金鑰
+        openrouter_api_key: OpenRouter API金鑰
+        tavily_api_key: Tavily API金鑰
       artwork:
-        artist_name: Your name
-        artist_email: Email
-        image: Image
-        link_kind: Link type
-        link_url: Link
-        medium: Medium
-        region: City
-        requested_city: City
-        rights_confirmed_at: Confirmation
-        title: Title
+        artist_name: 你的姓名
+        artist_email: 電郵
+        image: 圖片
+        link_kind: 連結類型
+        link_url: 連結
+        medium: 媒介
+        region: 城市
+        requested_city: 城市
+        rights_confirmed_at: 確認
+        title: 標題
       device:
-        refresh_preference: Screen Refresh
+        refresh_preference: 畫面重新整理
     errors:
       models:
         account_membership:
@@ -2623,70 +2623,70 @@ zh-HK:
             directory:
               invalid_folder: 必須為資料夾路徑，例如 plugins/clock
               taken_by_another_plugin: 已在此儲存庫中同步至另一個外掛
-              is_a_file: is a file in this repository. Pick a folder name that no file uses
+              is_a_file: 是此儲存庫中的檔案。請選擇未有檔案使用的資料夾名稱
         device:
           attributes:
             sleep_end_time:
               same_as_start: 必須與開始時間不同，否則裝置將永遠不會進入睡眠
             base:
-              cannot_unlink_byod: Can't unlink a BYOD device
-              cannot_unlink_virtual: Can't unlink a virtual device
-              guest_mode_item_not_owned: This item does not belong to you
-              serial_too_short: Serial should be 5+ characters
+              cannot_unlink_byod: 無法解除連結BYOD裝置
+              cannot_unlink_virtual: 無法解除連結虛擬裝置
+              guest_mode_item_not_owned: 此項目不屬於你
+              serial_too_short: 序號須為5個字元或以上
             mac_address:
-              mac_address_format: must be a valid MAC address (e.g. AA:BB:CC:DD:EE:FF)
-              not_hardware: is not the MAC address of a real device
+              mac_address_format: 必須為有效的MAC地址（例如AA:BB:CC:DD:EE:FF）
+              not_hardware: 不是真實裝置的MAC地址
         plugin_setting:
           attributes:
             recipe_overview:
               too_few_words: 需要至少%{count}個字，或留空
             base:
-              invalid_markup_size: 'Invalid markup size: %{file}'
-              link_account_first: Please link your account before proceeding.
-              read_only_recipe_install: This is a read-only install of a recipe; fork it to edit its settings or markup
-              recipe_has_installs: Recipe can't be deleted while installs still use it.
-              recipe_master_undeletable: Recipe can't be deleted.
-          async_polling_callback_url_missing: Async Polling needs {{ callback_url }} in the Polling URL, so your server knows where to send the data.
+              invalid_markup_size: 無效的標記大小：%{file}
+              link_account_first: 請先連結你的帳戶再繼續。
+              read_only_recipe_install: 這是模板的唯讀安裝版本；請先建立分支(fork)以編輯其設定或標記
+              recipe_has_installs: 仍有安裝項目使用此模板，無法刪除。
+              recipe_master_undeletable: 無法刪除此模板。
+          async_polling_callback_url_missing: 非同步輪詢需要在Polling URL中加入{{ callback_url }}，以便你的伺服器知道應將資料傳送至何處。
         user:
-          api_key_prefix: must start with %{prefix}. Clear the field if your browser filled it in.
-          invalid_characters: contains invalid characters
+          api_key_prefix: 必須以%{prefix}開頭。如果瀏覽器自動填寫了此欄位，請將其清除。
+          invalid_characters: 包含無效字元
           attributes:
             email:
-              no_mail_server: cannot receive mail. Check the spelling after the @.
+              no_mail_server: 無法接收電郵。請檢查@符號後的拼寫。
         artwork:
           attributes:
             image:
-              invalid: must be a JPEG or PNG image
-              too_large: must be 25 MB or smaller
-              too_small: must be at least 1440 pixels on its shortest side
+              invalid: 必須為JPEG或PNG圖片
+              too_large: 必須為25 MB或以下
+              too_small: 最短邊必須至少為1440像素
             region:
-              blank: must be chosen, or type your city
+              blank: 必須選擇或輸入你的城市
             rights_confirmed_at:
-              blank: is needed before we can show your work
+              blank: 需要先確認，我們才能展示你的作品
         playlist_item:
           attributes:
             schedule:
-              show_time_taken: already has another screen at %{time} on %{day}
+              show_time_taken: 在%{day}%{time}已有另一個畫面
         apps/fleet/membership:
           attributes:
             device:
-              legacy_mirrored: is using legacy mirroring; stop mirroring before joining a fleet
+              legacy_mirrored: 正在使用舊版鏡像；請先停止鏡像再加入裝置群
             device_id:
-              already_in_fleet: is already in a fleet
+              already_in_fleet: 已在裝置群中
             role:
-              master_taken: fleet already has a master
+              master_taken: 裝置群已有主裝置
         plus_earning:
           attributes:
             kind:
-              already_submitted: already submitted
+              already_submitted: 已經提交
             url:
-              full_http_link: must be a full http(s) link
+              full_http_link: 必須為完整的http(s)連結
       messages:
-        bmp_or_png: must be BMP or PNG
-        png_or_svg: must be PNG or SVG
-        publish_during_byod_trial: Publishing is available after you purchase a license (your BYOD free trial is active).
-        under_500_kilobytes: must be under 500 kilobytes
-        under_5_megabytes: must be under 5 megabytes
+        bmp_or_png: 必須為BMP或PNG
+        png_or_svg: 必須為PNG或SVG
+        publish_during_byod_trial: 購買授權後即可發佈（你的BYOD免費試用現已啟用）。
+        under_500_kilobytes: 必須少於500 KB
+        under_5_megabytes: 必須少於5 MB
   apps:
     core:
       public:
@@ -7786,76 +7786,76 @@ zh-HK:
     configure: Configure
   plus:
     benefits:
-      ai_tokens: free AI tokens
-      ai_tokens_note: "(topped up monthly)"
-      early_access: early access to new features
-      refresh_rate: up to 5 minute per-plugin refresh rate
-      webhook_payloads: '10kb webhook payloads (default: 5kb)'
-      webhook_rate: up to 30 webhooks /hour per private plugin
+      ai_tokens: 免費AI代幣
+      ai_tokens_note: （每月補發）
+      early_access: 優先體驗新功能
+      refresh_rate: 每個外掛最高5分鐘重新整理頻率
+      webhook_payloads: 10kb webhook負載（預設：5kb）
+      webhook_rate: 每個私人外掛每小時最多30次webhook
     create_earning:
-      already_submitted: Kind already submitted
-      unknown_option: Unknown earn option
+      already_submitted: 此類別已經提交
+      unknown_option: 未知的賺取選項
     earn:
-      ai_credits: AI credits
-      apply_for_code_html: Apply for %{link}.
-      copy_link: Copy link
-      credits_benefits_title: What credits get you
-      credits_lifetime: credits last 3 months from the day we approve your link
-      credits_per_plugin: a plugin takes about 5 credits to build
-      description_credits_html: Share TRMNL in public and we add usage credits for the AI Agent. %{up_to}
-      description_plus_html: Usually $%{price} per device, per month. %{or_free} if you're willing to share something in public.
-      fine_print: Fine print
+      ai_credits: AI額度
+      apply_for_code_html: 申請%{link}。
+      copy_link: 複製連結
+      credits_benefits_title: 額度的用途
+      credits_lifetime: 額度由我們批准連結當日起計有效3個月
+      credits_per_plugin: 建立一個外掛約需5個額度
+      description_credits_html: 公開分享TRMNL，我們便會為你加入AI Agent使用額度。%{up_to}
+      description_plus_html: 平常為每部裝置每月$%{price}。如果你願意公開分享，即可%{or_free}。
+      fine_print: 細則
       fine_print_credits:
-        one: 'Every submission is checked by a human within %{count} business day. Each link earns one reward, picked when you submit: all five earns you %{reward}.'
-        other: 'Every submission is checked by a human within %{count} business days. Each link earns one reward, picked when you submit: all five earns you %{reward}.'
-      fine_print_html: "%{label}: content must be public for at least 7 days. Real opinions only — glowing not required."
+        one: 每次提交均會於%{count}個工作天內由人手審核。每條連結只可獲一項獎勵，於提交時選擇：完成全部五項可獲%{reward}。
+        other: 每次提交均會於%{count}個工作天內由人手審核。每條連結只可獲一項獎勵，於提交時選擇：完成全部五項可獲%{reward}。
+      fine_print_html: "%{label}：內容必須公開至少7日。只需分享真實意見，毋須一味讚美。"
       fine_print_plus:
-        one: 'Every submission is checked by a human within %{count} business day, and months stack across your account: all five earns you 16 months of TRMNL+, without referring a single friend.'
-        other: 'Every submission is checked by a human within %{count} business days, and months stack across your account: all five earns you 16 months of TRMNL+, without referring a single friend.'
-      in_review: in review
-      meta_title_credits: Earn AI credits
-      meta_title_plus: Earn TRMNL+
-      or_free: Or free
-      plus_benefits_title: Benefits of TRMNL+
-      plus_months: TRMNL+ months
-      queued_up: "%{reward} queued up"
-      referral_badge: "+1 month each"
-      referral_description: Every friend who buys a device with your link earns you another month. No cap.
-      referral_link_hint: Your personal link. No proof needed — months appear automatically when a friend's order ships.
-      referral_title: Refer a friend
-      start_referring: Start referring (+ earn cash at the same time).
-      title_credits: AI credits, on the house
-      title_plus: TRMNL+, on the house
-      up_to_free: Up to %{reward}, free.
-      ways_to_earn_credits: Five ways to earn — stack them all
-      ways_to_earn_plus: Six ways to earn — stack them all
-      your_own_code: your own code
-      your_reward: Your reward
+        one: 每次提交均會於%{count}個工作天內由人手審核，獲獎月份可累積至你的帳戶：完成全部五項即可獲16個月TRMNL+，毋須推薦任何朋友。
+        other: 每次提交均會於%{count}個工作天內由人手審核，獲獎月份可累積至你的帳戶：完成全部五項即可獲16個月TRMNL+，毋須推薦任何朋友。
+      in_review: 審核中
+      meta_title_credits: 賺取AI額度
+      meta_title_plus: 賺取TRMNL+
+      or_free: 免費獲取
+      plus_benefits_title: TRMNL+禮遇
+      plus_months: TRMNL+月份
+      queued_up: "%{reward}已排隊處理"
+      referral_badge: 每位+1個月
+      referral_description: 每位透過你的連結購買裝置的朋友，均可為你額外賺取一個月，不設上限。
+      referral_link_hint: 你的個人連結。毋須提交證明——朋友的訂單出貨後，月份便會自動入帳。
+      referral_title: 推薦朋友
+      start_referring: 開始推薦（並可同時賺取現金）。
+      title_credits: 免費AI額度
+      title_plus: 免費TRMNL+
+      up_to_free: 最高可免費獲享%{reward}。
+      ways_to_earn_credits: 五種賺取方式——全部均可累積
+      ways_to_earn_plus: 六種賺取方式——全部均可累積
+      your_own_code: 你專屬的推薦碼
+      your_reward: 你的獎勵
     index:
-      annual_html: Annual &mdash; $%{price}/device<br>(2 months free)
-      billing_interval: Billing interval
-      description: More features for power users.
-      lifetime_html: Lifetime &mdash; $%{price} once
-      lifetime_per_device_html: Lifetime &mdash; $%{price}/device once
-      meta_title: Upgrade to TRMNL Plus
-      monthly_html: Monthly &mdash; $%{price}/device
-      title: Subscribe to TRMNL+
+      annual_html: 年繳 &mdash; 每部裝置$%{price}<br>（免費獲贈2個月）
+      billing_interval: 結帳週期
+      description: 為進階用戶提供更多功能。
+      lifetime_html: 終身 &mdash; 一次付費$%{price}
+      lifetime_per_device_html: 終身 &mdash; 每部裝置一次付費$%{price}
+      meta_title: 升級至TRMNL Plus
+      monthly_html: 月繳 &mdash; 每部裝置$%{price}
+      title: 訂閱TRMNL+
     options:
-      approved_html: Approved &mdash; %{reward} added to your account.
-      earned: "+%{reward} earned"
-      in_review: In review
-      paste_link: Paste the link here.
-      submit: Submit for review
+      approved_html: 已批准 &mdash; %{reward}已加入你的帳戶。
+      earned: 已賺取+%{reward}
+      in_review: 審核中
+      paste_link: 在此貼上連結。
+      submit: 提交審核
       submitted_credits_html:
-        one: Nice. A human is on it &mdash; your credits land within %{count} business day.
-        other: Nice. A human is on it &mdash; your credits land within %{count} business days.
+        one: 太好了！已交由專人處理 &mdash; 額度將於%{count}個工作天內入帳。
+        other: 太好了！已交由專人處理 &mdash; 額度將於%{count}個工作天內入帳。
       submitted_months_html:
-        one: Nice. A human is on it &mdash; your months land within %{count} business day.
-        other: Nice. A human is on it &mdash; your months land within %{count} business days.
+        one: 太好了！已交由專人處理 &mdash; 月份將於%{count}個工作天內入帳。
+        other: 太好了！已交由專人處理 &mdash; 月份將於%{count}個工作天內入帳。
     subscription_guard:
-      already_subscribed: You're already subscribed
-      lifetime: You already have lifetime TRMNL+
-      subscribed: You're already subscribed. To switch to lifetime, cancel your subscription first, then come back.
+      already_subscribed: 你已經訂閱
+      lifetime: 你已擁有終身版TRMNL+
+      subscribed: 你已經訂閱。如要改用終身版，請先取消訂閱，然後再返回此頁。
   plus_earnings:
     options:
       blog:
@@ -8061,54 +8061,54 @@ zh-HK:
         download_pdf: Download PDF
   ecosystem:
     show:
-      along: Along %{line}
-      already_exists: Already exists
-      back_to_overview: Back to the overview
-      change_for: Change for %{lines}
-      community_note: Stops made by the community are maintained by people outside TRMNL. Check a repo's recent activity before you build on it.
-      developer_docs: Developer docs
-      developer_link: Are you a developer?
-      find_your_way: Find your way
-      finder_label: About to build something? Check here first.
-      finder_placeholder: my own server, a design system, a Kindle dashboard
-      heading_emphasis: on a map.
-      heading_html: Explore everything %{emphasis}
-      help_center: Help center
-      how_to_read: How to read the map
-      interchange: Interchange
-      legend_interchange_html: An <b>interchange</b> is where two ways of using TRMNL meet.
-      legend_line_html: A <b>line</b> is a way in. Pick the one that sounds like you.
-      legend_stop_html: A <b>stop</b> is something you can use today.
-      made_by_community: Made by the community
-      made_by_trmnl: Made by TRMNL
-      map_title: 'Transit-style map of the TRMNL ecosystem: one line for each way to start, with stops for products, open source projects, programs and partners.'
-      more_resources: More resources
-      network: TRMNL Network
-      network_counts: "%{lines} lines · %{stops} stops · %{interchanges} interchanges"
-      no_results_body: See what people search for and cannot find, or ask for it as a bounty.
-      no_results_label: No stop matches that
-      no_results_title: Maybe nobody built it yet
-      not_to_scale: NOT TO SCALE
-      often_built_twice: Often built twice
-      open_source: Open source
+      along: 沿%{line}
+      already_exists: 已經存在
+      back_to_overview: 返回總覽
+      change_for: 轉乘%{lines}
+      community_note: 由社群建立的站點由TRMNL以外的人士維護。基於這些項目開發前，請先檢查儲存庫近期的活動。
+      developer_docs: 開發者文件
+      developer_link: 你是開發者嗎？
+      find_your_way: 尋找方向
+      finder_label: 準備建立新項目？先在這裡看看。
+      finder_placeholder: 自建伺服器、設計系統、Kindle儀表板
+      heading_emphasis: 盡在地圖之上。
+      heading_html: 探索一切，%{emphasis}
+      help_center: 說明中心
+      how_to_read: 如何閱讀地圖
+      interchange: 轉乘站
+      legend_interchange_html: <b>轉乘站</b>是兩種TRMNL使用方式的交會點。
+      legend_line_html: <b>路線</b>代表一種入門方式，選擇最適合你的一條。
+      legend_stop_html: <b>站點</b>是你今日即可使用的項目。
+      made_by_community: 由社群建立
+      made_by_trmnl: 由TRMNL建立
+      map_title: TRMNL生態系統路線圖：每種入門方式各成一條路線，並以站點標示產品、開源項目、計劃與合作夥伴。
+      more_resources: 更多資源
+      network: TRMNL網絡
+      network_counts: "%{lines}條路線 · %{stops}個站點 · %{interchanges}個轉乘站"
+      no_results_body: 查看大家搜尋但找不到的內容，或以懸賞形式提出需求。
+      no_results_label: 沒有符合的站點
+      no_results_title: 或許尚未有人建立
+      not_to_scale: 非按比例繪製
+      often_built_twice: 常被重複建立
+      open_source: 開源
       options_to_consider:
-        one: "%{count} option to consider."
-        other: "%{count} options to consider."
-      overview_title: Start anywhere. No dead ends.
-      partner: Partner
-      results_title: Look here before you build
-      show_all: Show all
-      skip_building: Skip building
-      skip_building_with_text: Skip building %{text}
-      starting_points: Starting points
-      stat_devices_shipped: devices shipped
-      stat_plugins: plugins
-      stat_ways_to_start: ways to start
-      stop_meaning_line_one: 1 STOP = 1 THING YOU
-      stop_meaning_line_two: DON'T HAVE TO BUILD
-      title: TRMNL Ecosystem
-      zoom_in: Zoom in
-      og_description: 'Every way to use TRMNL on one map: devices, BYOD, self-hosted servers, plugins, the API, MCP, Framework, and the programs that pay creators.'
+        one: "%{count}個可考慮的選項。"
+        other: "%{count}個可考慮的選項。"
+      overview_title: 從任何地方開始，絕無死胡同。
+      partner: 合作夥伴
+      results_title: 動手建立前先看看這裡
+      show_all: 顯示全部
+      skip_building: 免去自行建立
+      skip_building_with_text: 免去自行建立%{text}
+      starting_points: 起點
+      stat_devices_shipped: 已出貨裝置
+      stat_plugins: 外掛
+      stat_ways_to_start: 入門方式
+      stop_meaning_line_one: 1個站點＝1件你
+      stop_meaning_line_two: 毋須自行建立的事物
+      title: TRMNL生態系統
+      zoom_in: 放大
+      og_description: 一圖看盡TRMNL的各種使用方式：裝置、BYOD、自託管伺服器、外掛、API、MCP、Framework，以及獎勵創作者的計劃。
   experts:
     expert:
       message_html: Message <strong>%{username}</strong> in TRMNL Discord
