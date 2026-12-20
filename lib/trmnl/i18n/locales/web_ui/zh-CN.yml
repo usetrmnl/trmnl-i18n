@@ -8267,138 +8267,138 @@ zh-CN:
     page_expired: This page has expired. Reload and try again.
   plugin_errors:
     ai_dashboard:
-      no_screen: The AI wrote no screen, only reasoning or text.
-      no_sources: Select at least one plugin for the AI Dashboard to read.
-      write_failed: 'The AI could not write a new screen: %{reason}'
-      out_of_credit: Out of AI credit. Reload credit to make a new screen.
-      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
+      no_screen: AI 只返回了推理过程或文本，未生成画面。
+      no_sources: 请至少选择一个插件作为 AI 仪表盘的数据源。
+      write_failed: 'AI 无法生成新画面：%{reason}'
+      out_of_credit: AI 额度已用完。请充值后再生成新画面。
+      out_of_credit_own_api_key_off: AI 额度已用完。请充值，或在此插件的设置中开启“Use my own AI key”（使用自己的 AI 密钥）。
     asana:
-      task_list_failed: Failed to fetch user task list
-      task_list_replied: 'Failed to fetch user task list: %{code}'
-      tasks_failed: Failed to fetch tasks
-      tasks_replied: 'Failed to fetch tasks: %{code}'
+      task_list_failed: 无法获取用户任务列表
+      task_list_replied: '无法获取用户任务列表：%{code}'
+      tasks_failed: 无法获取任务
+      tasks_replied: '无法获取任务：%{code}'
     basecamp:
-      no_todoset: Basecamp project has no todoset
+      no_todoset: 该 Basecamp 项目没有待办事项列表
     bitcoin_wallet_balance:
-      invalid_address: invalid address
+      invalid_address: 钱包地址无效
     calendar:
-      companion_app_not_synced: Open the TRMNL Companion app on your iPhone to sync your calendars
-      no_usable_ics_feeds: No usable ICS feeds
+      companion_app_not_synced: 请在 iPhone 上打开 TRMNL Companion 应用以同步日历
+      no_usable_ics_feeds: 没有可用的 ICS 订阅源
     chatgpt:
-      unavailable: ChatGPT API unavailable
+      unavailable: ChatGPT API 暂不可用
     clicky:
-      unavailable: Clicky stats unavailable
+      unavailable: 暂时无法获取 Clicky 统计数据
     dates:
-      birthday_invalid: Birthday is not a valid date
-      date_format_invalid: Date Format is not a valid format
-      end_date_invalid: End Date is not a valid date
-      end_date_required: End Date is required
-      start_date_invalid: Start Date is not a valid date
-      start_date_required: Start Date is required
+      birthday_invalid: 出生日期无效
+      date_format_invalid: 日期格式无效
+      end_date_invalid: 结束日期无效
+      end_date_required: 请填写结束日期
+      start_date_invalid: 开始日期无效
+      start_date_required: 请填写开始日期
     eight_sleep:
-      auth_unavailable: Eight Sleep auth unavailable
-      metrics_unavailable: Eight Sleep metrics unavailable
-      unavailable: Eight Sleep unavailable
+      auth_unavailable: Eight Sleep 身份验证服务暂不可用
+      metrics_unavailable: 暂时无法获取 Eight Sleep 指标数据
+      unavailable: Eight Sleep 暂不可用
     email_meter:
-      replied: 'Email Meter replied: %{error}'
+      replied: 'Email Meter 返回错误：%{error}'
     ethereum_wallet_balance:
-      exchange_rate_unavailable: Coinbase exchange rate unavailable
+      exchange_rate_unavailable: 暂时无法获取 Coinbase 汇率
     fera:
-      metrics_unavailable: Fera metrics unavailable
-      reviews_unavailable: Fera reviews unavailable
+      metrics_unavailable: 暂时无法获取 Fera 指标数据
+      reviews_unavailable: 暂时无法获取 Fera 评价
     fetch:
-      server_unreachable: 'Could not reach the server: %{reason}'
-      timeout: The server did not answer in time
+      server_unreachable: '无法连接到服务器：%{reason}'
+      timeout: 服务器响应超时
     homey:
-      no_homey: No Homey was found on this Athom account.
+      no_homey: 此 Athom 账户下未找到 Homey 设备。
     hubspot:
-      replied: HubSpot replied %{code}
-      unavailable: HubSpot API unavailable
+      replied: HubSpot 返回状态码 %{code}
+      unavailable: HubSpot API 暂不可用
     huckleberry:
-      child_not_found: Child not found on this Huckleberry account — re-select it in settings
-      login_rejected: Huckleberry rejected your login (%{reason})
-      no_children: No children found on this Huckleberry account
-      unavailable: Huckleberry unavailable
+      child_not_found: 此 Huckleberry 账户下未找到所选孩子的档案，请在设置中重新选择
+      login_rejected: Huckleberry 拒绝了登录请求（%{reason}）
+      no_children: 此 Huckleberry 账户下未找到孩子的档案
+      unavailable: Huckleberry 暂不可用
     image_display:
-      address_required: Image Address is required
-      replied: The image address replied %{code}
+      address_required: 请填写图片地址
+      replied: 请求图片时收到状态码 %{code}
     kickstarter:
-      unavailable: Kickstarter unavailable
+      unavailable: Kickstarter 暂不可用
     language_learning:
-      language_missing: Language is not set
+      language_missing: 尚未设置语言
     letterboxd:
-      credentials_missing: Letterboxd API credentials not configured
-      unavailable: Letterboxd unavailable
+      credentials_missing: 尚未配置 Letterboxd API 凭据
+      unavailable: Letterboxd 暂不可用
     linkedin_page:
-      replied: 'LinkedIn replied %{code}: %{message}'
-      request_failed: 'LinkedIn request failed: %{reason}'
-      select_page: Select a LinkedIn Page in the plugin settings
+      replied: 'LinkedIn 返回状态码 %{code}：%{message}'
+      request_failed: 'LinkedIn 请求失败：%{reason}'
+      select_page: 请在插件设置中选择 LinkedIn 主页
     lunch_money:
-      token_invalid: Lunch Money access token is no longer valid
+      token_invalid: Lunch Money 访问令牌已失效
     poetry_today:
-      no_short_poem: No poem short enough to display
+      no_short_poem: 未找到能完整显示的短诗
     private_plugin:
-      not_configured: 'Plugin is not configured — fill in: %{fields}'
-      payload_too_large: 'Large payload received (%{size} bytes), should be less than 100kb. Solution: Serverless VM, https://help.trmnl.com/en/articles/14130649-serverless'
-      transform_input_not_object: Transform input must be a JSON object
+      not_configured: '插件尚未配置，请填写以下字段：%{fields}'
+      payload_too_large: '收到的数据过大（%{size} 字节），应小于 100 KB。可使用 Serverless VM 解决此问题，详见 https://help.trmnl.com/en/articles/14130649-serverless'
+      transform_input_not_object: 传给 Transform 的数据必须是 JSON 对象
     profit_well:
-      unavailable: ProfitWell metrics unavailable
+      unavailable: 暂时无法获取 ProfitWell 指标数据
     readwise:
-      highlights_unavailable: Readwise highlights unavailable
-      token_invalid: Readwise token is invalid
+      highlights_unavailable: 暂时无法获取 Readwise 划线内容
+      token_invalid: Readwise 令牌无效
     reddit:
-      no_posts: No Reddit posts found
-      unavailable: Reddit API unavailable
+      no_posts: 未找到 Reddit 帖子
+      unavailable: Reddit API 暂不可用
     rss_feed:
-      http_error: RSS feed returned HTTP %{code}
-      invalid_url: RSS feed URL is not a valid URL
-      no_usable_response: RSS feed returned no usable response
+      http_error: RSS 订阅源返回 HTTP 状态码 %{code}
+      invalid_url: RSS 订阅源网址无效
+      no_usable_response: RSS 订阅源未返回可用内容
     screenshot:
-      url_required: URL is required
-      url_scheme: URL must start with http:// or https://
-      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
+      url_required: 请填写网址
+      url_scheme: 网址必须以 http:// 或 https:// 开头
+      url_userinfo: 网址中不能包含用户名和密码。请在 Headers 字段中添加 Authorization 请求头来传递这些信息
     shopify:
-      credentials_refused: Shopify refused the store address, Client ID or Client Secret
-      store_not_found: Shopify store not found, or the access token is invalid
+      credentials_refused: Shopify 验证失败，请检查店铺地址、Client ID 或 Client Secret
+      store_not_found: 未找到 Shopify 店铺，或访问令牌无效
     statuspage:
-      unreadable_feeds: Couldn't read a status feed from %{feeds}.
+      unreadable_feeds: 无法从 %{feeds} 读取状态订阅源。
     tempest_weather_station:
-      forecast_unavailable: Tempest forecast unavailable
-      location_invalid: Invalid Tempest lat/lon
-      location_required: Latitude/Longitude is required
-      stations_unavailable: Tempest stations unavailable
+      forecast_unavailable: 暂时无法获取 Tempest 天气预报
+      location_invalid: Tempest 经纬度无效
+      location_required: 请填写纬度和经度
+      stations_unavailable: 暂时无法获取 Tempest 气象站列表
     the_office:
-      unavailable: The Office quote unavailable
+      unavailable: 暂时无法获取《办公室》台词
     third_party_plugin:
-      markup_unavailable: Plugin markup unavailable
+      markup_unavailable: 暂时无法获取插件的标记代码
     ticktick:
-      reconnect: TickTick no longer accepts this connection. Reconnect TickTick in the plugin settings.
-      replied: TickTick replied %{code}
+      reconnect: TickTick 连接已失效。请在插件设置中重新连接 TickTick。
+      replied: TickTick 返回状态码 %{code}
     todoist:
-      project_not_found: Todoist no longer knows the chosen project. Choose your Todoist project again in the plugin settings.
-      reconnect: Todoist no longer accepts this connection. Reconnect Todoist in the plugin settings.
-      replied: Todoist replied %{code}
-      replied_with_error: 'Todoist replied %{code}: %{error}'
-      unavailable: Todoist tasks unavailable
+      project_not_found: Todoist 找不到所选项目。请在插件设置中重新选择 Todoist 项目。
+      reconnect: Todoist 连接已失效。请在插件设置中重新连接 Todoist。
+      replied: Todoist 返回状态码 %{code}
+      replied_with_error: 'Todoist 返回状态码 %{code}：%{error}'
+      unavailable: 暂时无法获取 Todoist 任务
     unsplash:
-      unavailable: Unsplash image unavailable
+      unavailable: 暂时无法获取 Unsplash 图片
     upcoming_movies:
-      unavailable: Upcoming movies unavailable
+      unavailable: 暂时无法获取即将上映的电影信息
     weather:
-      api_unavailable: Weather API unavailable
-      forecast_unavailable: Weather forecast unavailable
+      api_unavailable: 天气 API 暂不可用
+      forecast_unavailable: 暂时无法获取天气预报
     wiki_random_article:
-      no_featured_article: Wikipedia has no featured article for today
+      no_featured_article: 维基百科今天没有特色条目
     withings:
-      unavailable: Withings API unavailable
+      unavailable: Withings API 暂不可用
     workflowy:
-      api_error: 'Workflowy API error: %{code} - %{message}'
+      api_error: 'Workflowy API 错误：%{code} - %{message}'
     google_search_console:
-      replied: 'Google replied %{code}: %{message}'
-      request_failed: 'Search Console request failed: %{reason}'
-      select_site: Select a Search Console property in the plugin settings
+      replied: 'Google 返回状态码 %{code}：%{message}'
+      request_failed: 'Search Console 请求失败：%{reason}'
+      select_site: 请在插件设置中选择 Search Console 资源
     web_page_ai:
-      unreadable: Could not read the page at %{url}. The site may block automated readers.
+      unreadable: 无法读取网页 %{url}。该网站可能禁止自动抓取。
   assistants:
     chat_list:
       label: Chats
