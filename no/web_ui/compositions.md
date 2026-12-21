@@ -1,0 +1,109 @@
+# `no` · web_ui · `compositions`
+
+[`no`](../README.md) · [All locales](../../README.md) · 103 of 104 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `compositions.form.add_layer` | Add layer | English | [line 4601](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4601) |
+| `compositions.form.adjust_layer_panel_height` | Adjust layer panel height | English | [line 4602](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4602) |
+| `compositions.form.adjust_pane_size` | Adjust pane size | English | [line 4603](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4603) |
+| `compositions.form.auto` | Auto | English | [line 4604](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4604) |
+| `compositions.form.background_color` | Background color | English | [line 4605](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4605) |
+| `compositions.form.backgrounds` | Backgrounds | English | [line 4606](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4606) |
+| `compositions.form.box` | Box | English | [line 4607](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4607) |
+| `compositions.form.center` | Center | English | [line 4608](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4608) |
+| `compositions.form.choose_image` | Choose Image | English | [line 4609](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4609) |
+| `compositions.form.choose_image_prompt` | Choose image... | English | [line 4610](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4610) |
+| `compositions.form.color` | Color | English | [line 4611](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4611) |
+| `compositions.form.content` | Content | English | [line 4612](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4612) |
+| `compositions.form.delete_layer` | Delete layer | English | [line 4613](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4613) |
+| `compositions.form.enable_led_preview` | Enable LED preview | English | [line 4614](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4614) |
+| `compositions.form.eraser_e` | Eraser (E) | English | [line 4615](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4615) |
+| `compositions.form.fill` | Fill | English | [line 4616](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4616) |
+| `compositions.form.fill_f` | Fill (F) | English | [line 4617](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4617) |
+| `compositions.form.font` | Font | English | [line 4618](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4618) |
+| `compositions.form.graphic_hint` | Select a preset or choose your own bitmap-sized graphic. | English | [line 4619](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4619) |
+| `compositions.form.hide_layer` | Hide layer | English | [line 4620](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4620) |
+| `compositions.form.icons` | Icons | English | [line 4621](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4621) |
+| `compositions.form.layer_settings` | Layer Settings | English | [line 4622](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4622) |
+| `compositions.form.layers` | Layers | English | [line 4623](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4623) |
+| `compositions.form.layout` | Layout | English | [line 4624](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4624) |
+| `compositions.form.left` | Left | English | [line 4625](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4625) |
+| `compositions.form.letter_spacing` | Letter spacing | English | [line 4626](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4626) |
+| `compositions.form.lock_layer` | Lock layer | English | [line 4627](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4627) |
+| `compositions.form.marquee_m` | Marquee (M) | English | [line 4628](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4628) |
+| `compositions.form.pencil_p` | Pencil (P) | English | [line 4629](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4629) |
+| `compositions.form.picker_i` | Picker (I) | English | [line 4630](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4630) |
+| `compositions.form.place_assets_hint_html` | Add 64×32 assets under %{path}. | English | [line 4631](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4631) |
+| `compositions.form.place_graphic` | Place Graphic | English | [line 4632](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4632) |
+| `compositions.form.primary_color` | Primary color | English | [line 4633](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4633) |
+| `compositions.form.rectangle_r` | Rectangle (R) | English | [line 4634](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4634) |
+| `compositions.form.redo` | Redo | English | [line 4635](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4635) |
+| `compositions.form.rename_layer` | Rename layer | English | [line 4636](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4636) |
+| `compositions.form.right` | Right | English | [line 4637](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4637) |
+| `compositions.form.secondary_color` | Secondary color | English | [line 4638](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4638) |
+| `compositions.form.select_v` | Select (V) | English | [line 4639](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4639) |
+| `compositions.form.side_by_side_layout` | Side by side layout | English | [line 4640](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4640) |
+| `compositions.form.stacked_layout` | Stacked layout | English | [line 4641](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4641) |
+| `compositions.form.swap_colors` | Swap colors | English | [line 4642](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4642) |
+| `compositions.form.text_alignment` | Text alignment | English | [line 4643](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4643) |
+| `compositions.form.toggle_grid` | Toggle grid | English | [line 4644](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4644) |
+| `compositions.form.toggle_lock` | Toggle lock | English | [line 4645](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4645) |
+| `compositions.form.toggle_visibility` | Toggle visibility | English | [line 4646](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4646) |
+| `compositions.form.undo` | Undo | English | [line 4647](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4647) |
+| `compositions.form.variables` | Variables | English | [line 4648](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4648) |
+| `compositions.form.visible_if` | Visible if... | English | [line 4649](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4649) |
+| `compositions.form.width` | Width | English | [line 4650](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4650) |
+| `compositions.form.recolor_flaps` | Recolor every flap on this layer | English | [line 4651](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4651) |
+| `compositions.form.board_characters` | Board characters | English | [line 4652](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4652) |
+| `compositions.form.board_characters_hint` | Click a character to insert it. A color inserts as {63} to {69} and fills one flap. | English | [line 4653](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4653) |
+| `compositions.form.unsupported_characters` | Not on the board: %{characters}. Like spaces, they show the layer below or the background… | English | [line 4654](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4654) |
+| `compositions.form.box_width_hint` | Width is in cells. The board is %{columns} cells wide. | English | [line 4655](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4655) |
+| `compositions.form.flap_colors.label` | Flap colors | English | [line 4657](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4657) |
+| `compositions.form.flap_colors.red` | Red | English | [line 4658](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4658) |
+| `compositions.form.flap_colors.orange` | Orange | English | [line 4659](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4659) |
+| `compositions.form.flap_colors.yellow` | Yellow | English | [line 4660](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4660) |
+| `compositions.form.flap_colors.green` | Green | English | [line 4661](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4661) |
+| `compositions.form.flap_colors.blue` | Blue | English | [line 4662](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4662) |
+| `compositions.form.flap_colors.violet` | Violet | English | [line 4663](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4663) |
+| `compositions.form.flap_colors.white` | White | English | [line 4664](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4664) |
+| `compositions.form.flap_colors.black` | Black (blank) | English | [line 4665](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4665) |
+| `compositions.form.toggle_agent` | Show or hide the Agent | English | [line 4667](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4667) |
+| `compositions.form.resize_agent_panel` | Resize the Agent panel | English | [line 4668](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4668) |
+| `compositions.form.add_bitmap_layer` | Add bitmap layer | English | [line 4669](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4669) |
+| `compositions.form.add_fill` | Add fill | English | [line 4670](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4670) |
+| `compositions.form.add_text_layer` | Add text layer | English | [line 4671](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4671) |
+| `compositions.form.color_controls` | Color controls | English | [line 4672](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4672) |
+| `compositions.form.composition_actions` | Composition actions | English | [line 4673](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4673) |
+| `compositions.form.edit_composition_for` | Edit composition for %{name} | English | [line 4674](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4674) |
+| `compositions.form.history_actions` | History actions | English | [line 4675](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4675) |
+| `compositions.form.no_variables_match` | No variables match this search. Try a different name or keyword. | English | [line 4676](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4676) |
+| `compositions.form.opacity` | Opacity | English | [line 4677](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4677) |
+| `compositions.form.pane_orientation_controls` | Pane orientation controls | English | [line 4678](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4678) |
+| `compositions.form.place_ellipsis` | Place... | English | [line 4679](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4679) |
+| `compositions.form.preview_mode` | Preview mode | English | [line 4680](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4680) |
+| `compositions.form.remove_fill` | Remove fill | English | [line 4681](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4681) |
+| `compositions.form.search` | Search | English | [line 4682](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4682) |
+| `compositions.form.select_a_layer` | Select a layer to edit its settings. | English | [line 4683](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4683) |
+| `compositions.form.show_raw_json` | Show raw JSON | English | [line 4684](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4684) |
+| `compositions.form.tools` | Tools | English | [line 4685](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4685) |
+| `compositions.form.x_position` | X position | English | [line 4686](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4686) |
+| `compositions.form.y_position` | Y position | English | [line 4687](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4687) |
+| `compositions.form.too_large_to_preview` | Too large to show here. You can still insert it into your markup. | English | [line 4688](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4688) |
+| `compositions.form.too_large_for_tree` | Too large to show as a tree. The start of its JSON is below, and you can still insert it … | English | [line 4689](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4689) |
+| `compositions.editor_labels.composition_not_ready` | Composition is not ready yet. | English | [line 4691](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4691) |
+| `compositions.editor_labels.could_not_load_selected_image` | Could not load the selected image. | English | [line 4692](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4692) |
+| `compositions.editor_labels.could_not_read_selected_file` | Could not read the selected file. | English | [line 4693](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4693) |
+| `compositions.editor_labels.ctrl_plus` | Ctrl+ | English | [line 4694](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4694) |
+| `compositions.editor_labels.ctrl_shift_plus` | Ctrl+Shift+ | English | [line 4695](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4695) |
+| `compositions.editor_labels.disable_led_preview` | Disable LED preview | English | [line 4696](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4696) |
+| `compositions.editor_labels.export_failed` | Export failed | English | [line 4697](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4697) |
+| `compositions.editor_labels.image_too_large` | Image is %{width}×%{height}. Maximum supported size is %{max_width}×%{max_height}. | English | [line 4698](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4698) |
+| `compositions.editor_labels.sent` | Sent! | English | [line 4699](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4699) |
+| `compositions.editor_labels.show_layer` | Show layer | English | [line 4700](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4700) |
+| `compositions.editor_labels.unable_to_load_preset_image` | Unable to load preset image. | English | [line 4701](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4701) |
+| `compositions.editor_labels.unable_to_place_image` | Unable to place image. Please try a different file. | English | [line 4702](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4702) |
+| `compositions.editor_labels.unable_to_read_pixels` | Unable to read pixels from image. | English | [line 4703](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4703) |
+| `compositions.editor_labels.unlock_layer` | Unlock layer | English | [line 4704](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4704) |
+| `compositions.editor_labels.visibility_controlled_by_condition` | Visibility is controlled by condition | English | [line 4705](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4705) |
+| `compositions.editor_labels.webp_export_unsupported` | WebP export is not supported in this browser | English | [line 4706](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/no.yml#L4706) |

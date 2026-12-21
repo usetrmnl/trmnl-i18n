@@ -1,0 +1,9 @@
+# `cs` · web_ui · `byod_trial_banner`
+
+[`cs`](../README.md) · [All locales](../../README.md) · 3 of 3 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `byod_trial_banner.message_html.one` | Free trial: <strong>%{count} day left</strong> | English | [line 7565](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/cs.yml#L7565) |
+| `byod_trial_banner.message_html.other` | Free trial: <strong>%{count} days left</strong> | English | [line 7566](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/cs.yml#L7566) |
+| `byod_trial_banner.upgrade` | Upgrade for $%{price} | English | [line 7567](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/cs.yml#L7567) |
