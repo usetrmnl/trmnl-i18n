@@ -4,17 +4,17 @@ fr:
     and_x_more_prefix: Et
     and_x_more_suffix: de plus
     calendars:
-      no_upcoming_events: No upcoming events
-      no_events_today: No events today
-      all_day: all-day
-      upcoming_events: Upcoming Events
+      no_upcoming_events: Aucun événement à venir
+      no_events_today: Aucun événement aujourd'hui
+      all_day: toute la journée
+      upcoming_events: Événements à venir
     days_left_year:
       title: Jours restants cette année
       days_passed: Jours passés
       days_left: Jours restants
       board:
-        days_gone: days gone
-        to_go: to go
+        days_gone: jours passés
+        to_go: restants
     lunar_calendar:
       title: Calendrier lunaire
       age: Âge lunaire
@@ -87,15 +87,15 @@ fr:
         connection_failed: Impossible de se connecter à la station Netatmo. Vérifiez votre connexion Internet.
         data_retrieval_failed: Impossible de récupérer les données météo. Veuillez réessayer plus tard.
         session_expired: Session expirée. Veuillez reconnecter votre compte Netatmo dans les paramètres.
-        indoor_module_missing: Selected indoor module not found. Please reconfigure in settings.
-      humidity: Humidity
-      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
-      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
-      same_as_outdoors: Same as outdoors
+        indoor_module_missing: Module intérieur sélectionné introuvable. À reconfigurer dans les paramètres.
+      humidity: Humidité
+      warmer_than_outdoors: "%{degrees}° de plus que dehors"
+      cooler_than_outdoors: "%{degrees}° de moins que dehors"
+      same_as_outdoors: Comme à l'extérieur
       air:
-        good: Fresh
-        elevated: Open a window
-        high: Air it out
+        good: Frais
+        elevated: Ouvre une fenêtre
+        high: Aère la pièce
     parcel:
       delivery_by: Livraison par
       empty: Aucune livraison
@@ -124,8 +124,8 @@ fr:
       today: Aujourd'hui
       tomorrow: Demain
       board:
-        delivering: delivering
-        in_transit: in transit
+        delivering: en cours de livraison
+        in_transit: en transit
     weather:
       title: Météo
       temperature: Température
@@ -144,20 +144,20 @@ fr:
         conditions:
           clear: Clair
           cloudy: Nuageux
-          extreme_rain: Extreme Rain
+          extreme_rain: Pluie torrentielle
           foggy: Brumeux
-          heavy_rain: Heavy Rain
-          light_rain: Light Rain
-          moderate_rain: Moderate Rain
+          heavy_rain: Forte pluie
+          light_rain: Pluie légère
+          moderate_rain: Pluie modérée
           partly_cloudy: Partiellement nuageux
           rain_likely: Pluie probable
           rain_possible: Pluie possible
           snow: Neige
-          snow_likely: Snow Likely
+          snow_likely: Neige probable
           snow_possible: Neige possible
           thunderstorms_likely: Orages probables
           thunderstorms_possible: Orages possibles
-          very_heavy_rain: Very Heavy Rain
+          very_heavy_rain: Très forte pluie
           very_light_rain: Pluie très légère
           windy: Venteux
           wintry_mix_likely: Mélange hivernal probable
@@ -350,60 +350,60 @@ fr:
         - code: 1282
           day: Orage et neige
           night: Orage et neige
-      dew_point: Dew Point
-      dew_point_short: Dew Pt
-      precip_chance: Chance
+      dew_point: Point de rosée
+      dew_point_short: Pt de rosée
+      precip_chance: Risque
     place_of_the_day:
-      title: Place of the Day
+      title: Lieu du jour
       wikipedia_credit: Wikipedia CC BY-SA
       type: Type
       population: Population
-      coordinates: Coordinates
-      founded: Founded
-      elevation: Elevation
-      area: Area
-      local_time: Local time
+      coordinates: Coordonnées
+      founded: Fondation
+      elevation: Altitude
+      area: Superficie
+      local_time: Heure locale
       year_bc: "%{count} BC"
       metres: "%{count} m"
       square_km: "%{count} km²"
-      city: City
-      wonder: Wonder
+      city: Ville
+      wonder: Merveille
     welcome:
       title: Bienvenue
       greeting: Bonjour %{name}
       greeting_blank: Bonjour
     homey:
       'on': 'On'
-      'off': 'Off'
-      offline: Offline
-      all_offline: Every device is offline
+      'off': Éteint
+      offline: Hors ligne
+      all_offline: Tous les appareils sont hors ligne
       all_offline_hint:
-        one: One device is unreachable
-        other: All %{count} devices are unreachable
+        one: Un appareil est injoignable
+        other: Les %{count} appareils sont injoignables
       batteries_healthy:
-        one: Battery
+        one: Batterie
         other: Batteries
       batteries_low:
-        one: Needs a cell
-        other: Need a cell
-      no_batteries: No batteries to watch
-      no_batteries_hint: Nothing here reports a battery level
+        one: Pile à changer
+        other: Piles à changer
+      no_batteries: Aucune batterie à surveiller
+      no_batteries_hint: Aucun appareil n'indique de niveau de batterie
       insights: Insights
-      no_chart: No chart
-      no_insights: No series pushed yet
-      no_insights_hint: A Homey app can push an Insights log to chart here
-      no_devices: Waiting for your first devices
-      no_devices_hint: They appear after the first push or cloud sync
-      state: State
-      closed: Closed
-      open: Open
-      locked: Locked
-      unlocked: Unlocked
+      no_chart: Aucun graphique
+      no_insights: Pas encore de série envoyée
+      no_insights_hint: Une app Homey peut envoyer un journal Insights à afficher ici
+      no_devices: En attente des premiers appareils
+      no_devices_hint: Ils apparaissent après le premier envoi ou la synchro cloud
+      state: État
+      closed: Fermé
+      open: Ouvert
+      locked: Verrouillé
+      unlocked: Déverrouillé
       errors:
-        choose_homey: Choose which Homey to display in plugin settings.
-        connect: Connect your Homey account, or push a snapshot from a Homey app — in plugin settings.
-        session_expired: Your Homey session expired. Please reconnect in plugin settings.
-        unreachable: Unable to reach Homey right now. Please try again shortly.
+        choose_homey: Choisis le Homey à afficher dans les paramètres du plugin.
+        connect: Connecte ton compte Homey ou envoie un instantané depuis une app Homey — dans les paramètres du plugin.
+        session_expired: Ta session Homey a expiré. Reconnecte-toi dans les paramètres du plugin.
+        unreachable: Impossible de joindre Homey pour le moment. Réessaie dans un instant.
     mazevo:
       in_use: In use
       available: Available
@@ -493,7 +493,7 @@ fr:
         overdue: Overdue
         priority: Priority %{priority}
     apple_photos:
-      setup_album: Please set up your album.
+      setup_album: Configure ton album.
     asana:
       due: due %{date}
     beehiiv:
