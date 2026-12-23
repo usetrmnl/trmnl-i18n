@@ -88,6 +88,14 @@ fr:
         data_retrieval_failed: Impossible de récupérer les données météo. Veuillez réessayer plus tard.
         session_expired: Session expirée. Veuillez reconnecter votre compte Netatmo dans les paramètres.
         indoor_module_missing: Selected indoor module not found. Please reconfigure in settings.
+      humidity: Humidity
+      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
+      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
+      same_as_outdoors: Same as outdoors
+      air:
+        good: Fresh
+        elevated: Open a window
+        high: Air it out
     parcel:
       delivery_by: Livraison par
       empty: Aucune livraison
@@ -174,9 +182,45 @@ fr:
         - code: 1009
           day: Couvert
           night: Couvert
+        - code: 1012
+          day: Haze
+          night: Haze
+        - code: 1015
+          day: Dust Haze
+          night: Dust Haze
+        - code: 1018
+          day: Blowing Dust
+          night: Blowing Dust
+        - code: 1021
+          day: Dust Storm
+          night: Dust Storm
+        - code: 1024
+          day: Sandstorm
+          night: Sandstorm
+        - code: 1027
+          day: Severe Sandstorm
+          night: Severe Sandstorm
         - code: 1030
           day: Brume
           night: Brume
+        - code: 1033
+          day: Smoke
+          night: Smoke
+        - code: 1036
+          day: Smoky Haze
+          night: Smoky Haze
+        - code: 1039
+          day: Smog
+          night: Smog
+        - code: 1042
+          day: Severe Smog
+          night: Severe Smog
+        - code: 1045
+          day: Saharan Dust
+          night: Saharan Dust
+        - code: 1048
+          day: Dust
+          night: Dust
         - code: 1063
           day: Pluie légère
           night: Pluie légère
@@ -501,17 +545,17 @@ fr:
     dropbox_photo_album:
       add_images: Please add images to your Dropbox account under /Apps/usetrmnl.com
     eight_sleep:
-      deep_sleep: Deep Sleep
-      quality: Quality
+      deep_sleep: Sommeil profond
+      quality: Qualité
       ratings:
-        fair: Fair
-        good: Good
-        low: Low
-        pay_attention: Pay Attention
-      rem_sleep: REM Sleep
-      sleep_duration: Sleep Duration
-      snoring: Snoring
-      time_to_sleep: Time to Sleep
+        fair: Moyen
+        good: Bon
+        low: Faible
+        pay_attention: À surveiller
+      rem_sleep: Sommeil paradoxal
+      sleep_duration: Durée du sommeil
+      snoring: Ronflements
+      time_to_sleep: Temps d'endormissement
     email_meter:
       average_response_time: Avg Response Time
       messages_received: Messages Received
@@ -519,22 +563,22 @@ fr:
       recipients: Recipients
       senders: Senders
     enphase:
-      instance_updated: "%{instance} (updated %{time})"
-      no_production_today: No production data yet today
+      instance_updated: "%{instance} (mis à jour %{time})"
+      no_production_today: Pas encore de données de production aujourd'hui
       labels:
-        battery: Battery
-        battery_charge: Battery · %{percent}%
-        consumed: Consumed
-        current_power: Producing now
-        exported: Exported
-        grid_dependence: Grid dependence
-        imported: Imported
-        lifetime: Lifetime
-        net_export: Net export
-        net_import: Net import
-        peak_power: Peak today
-        produced: Produced
-        solar_offset: Solar offset
+        battery: Batterie
+        battery_charge: Batterie · %{percent} %
+        consumed: Consommé
+        current_power: Production actuelle
+        exported: Exporté
+        grid_dependence: Dépendance au réseau
+        imported: Importé
+        lifetime: Total cumulé
+        net_export: Export net
+        net_import: Import net
+        peak_power: Pic du jour
+        produced: Produit
+        solar_offset: Couverture solaire
     ethereum_wallet_balance:
       change_7_days: 7 day change
       change_90_days: 90 day change
@@ -740,6 +784,9 @@ fr:
       due: due %{date}
       no_tasks: No tasks to show
       tasks: Tasks
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Release Date: %{date}'
       title: Movies
@@ -750,21 +797,21 @@ fr:
     wiki_random_article:
       article_of_the_day: Article of the day
     withings:
-      average_suffix: " (%{value} avg)"
-      body_fat: Body-fat %
-      current_weight: Current Weight
-      daily_sleep_goal: Daily Sleep Goal
-      daily_step_goal: Daily Step Goal
-      hours: "%{hours} hrs"
-      hours_slept: Hours Slept
-      last_measurement: Last Measurement
-      muscle: Muscle %
-      sleep_efficiency: Sleep Efficiency
-      sleep_goal: Sleep Goal
-      sleep_score: Sleep Score
-      step_goal: Step Goal
-      steps_today: Steps Today
-      this_period: This Period
+      average_suffix: " (moy. %{value})"
+      body_fat: Masse grasse %
+      current_weight: Poids actuel
+      daily_sleep_goal: Objectif de sommeil quotidien
+      daily_step_goal: Objectif de pas quotidien
+      hours: "%{hours} h"
+      hours_slept: Heures de sommeil
+      last_measurement: Dernière mesure
+      muscle: Masse musculaire %
+      sleep_efficiency: Efficacité du sommeil
+      sleep_goal: Objectif de sommeil
+      sleep_score: Score de sommeil
+      step_goal: Objectif de pas
+      steps_today: Pas aujourd'hui
+      this_period: Cette période
     workflowy:
       no_items: No items to display
     youtube_analytics:
@@ -821,26 +868,28 @@ fr:
         title: We're having technical difficulties
         message: Our team is investigating. Scan the QR code for details
     google_analytics:
-      chart_label: "%{stat}, last %{days} days"
-      event_option: 'Event: %{name}'
+      chart_label: "%{stat}, sur les %{days} derniers jours"
+      event_option: 'Événement : %{name}'
       metrics:
-        engaged_sessions: Engaged Sessions
-        mins_on_page: Mins Per Session
-        new_users: New Users
-        pageviews: Pageviews
+        engaged_sessions: Sessions avec engagement
+        mins_on_page: Minutes par session
+        new_users: Nouveaux utilisateurs
+        pageviews: Pages vues
         sessions: Sessions
-        visitors: Visitors
-      visitors_option: Visitors (Active Users)
+        visitors: Visiteurs
+      visitors_option: Visiteurs (utilisateurs actifs)
     plugin_stopped:
       title: "%{name} stopped updating"
       message: Last updated %{date}. Fix it at trmnl.com
       message_undated: This screen is out of date. Fix it at trmnl.com
     google_search_console:
       metrics:
-        clicks: Clicks
+        clicks: Clics
         impressions: Impressions
-        ctr: CTR
-        position: Avg. Position
+        ctr: Taux de clics
+        position: Position moyenne
+        change: Change
       columns:
-        query: Query
+        query: Requête
         page: Page
+      no_rows: Nothing to show for this period

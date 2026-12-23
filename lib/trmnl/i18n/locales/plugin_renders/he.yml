@@ -88,6 +88,14 @@ he:
         data_retrieval_failed: Unable to retrieve weather data. Please try again later.
         session_expired: Session expired. Please reconnect your Netatmo account in settings.
         indoor_module_missing: Selected indoor module not found. Please reconfigure in settings.
+      humidity: Humidity
+      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
+      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
+      same_as_outdoors: Same as outdoors
+      air:
+        good: Fresh
+        elevated: Open a window
+        high: Air it out
     parcel:
       delivery_by: Delivery by
       empty: There are no deliveries
@@ -174,9 +182,45 @@ he:
         - code: 1009
           day: Overcast
           night: Overcast
+        - code: 1012
+          day: Haze
+          night: Haze
+        - code: 1015
+          day: Dust Haze
+          night: Dust Haze
+        - code: 1018
+          day: Blowing Dust
+          night: Blowing Dust
+        - code: 1021
+          day: Dust Storm
+          night: Dust Storm
+        - code: 1024
+          day: Sandstorm
+          night: Sandstorm
+        - code: 1027
+          day: Severe Sandstorm
+          night: Severe Sandstorm
         - code: 1030
           day: Mist
           night: Mist
+        - code: 1033
+          day: Smoke
+          night: Smoke
+        - code: 1036
+          day: Smoky Haze
+          night: Smoky Haze
+        - code: 1039
+          day: Smog
+          night: Smog
+        - code: 1042
+          day: Severe Smog
+          night: Severe Smog
+        - code: 1045
+          day: Saharan Dust
+          night: Saharan Dust
+        - code: 1048
+          day: Dust
+          night: Dust
         - code: 1063
           day: Light Rain
           night: Light Rain
@@ -740,6 +784,9 @@ he:
       due: due %{date}
       no_tasks: No tasks to show
       tasks: Tasks
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Release Date: %{date}'
       title: Movies
@@ -841,6 +888,8 @@ he:
         impressions: Impressions
         ctr: CTR
         position: Avg. Position
+        change: Change
       columns:
         query: Query
         page: Page
+      no_rows: Nothing to show for this period

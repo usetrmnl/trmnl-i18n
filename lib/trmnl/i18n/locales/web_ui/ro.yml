@@ -66,9 +66,6 @@ ro:
   status: Stare
   help_center: Asistență
   unsaved_changes: Ai modificări nesalvate
-  collaboration_request: Vrei să colaborezi?
-  collaboration_request_hint: Parteneriate, vânzări pentru grupuri sau proiecte speciale. Tu alegi.
-  collaboration_request_cta: Să vorbim
   welcome: Bun venit
   time:
     formats:
@@ -145,7 +142,6 @@ ro:
       refer_and_earn_redemptions: Utilizări
       email_address_hint: Folosită pentru autentificarea în TRMNL și primirea mesajelor de sistem.
       first_name_hint: Folosim numele tău pentru a personaliza interfața TRMNL.
-      last_name_hint: Folosim numele tău pentru a personaliza interfața TRMNL.
       github_username_hint: Folosit pentru atribuirea contribuțiilor open source în cadrul Creator Fund.
       password_hint: Folosit pentru a proteja contul tău TRMNL.
       enable_2fa: Activează 2FA?
@@ -222,6 +218,11 @@ ro:
         emails:
           title: E-mailuri
           hint: Alege ce e-mailuri opționale primești de la TRMNL
+        payouts:
+          title: Payouts
+          hint: How we pay your Creator Fund and referral earnings
+          not_set: Not set
+          needs_update: Needs update
       author_digest: Rezumat pentru autori
       author_digest_hint: Un e-mail săptămânal despre pluginurile tale publicate, trimis doar când apar noutăți.
       community_emails: E-mailuri din comunitate
@@ -236,6 +237,13 @@ ro:
       stopped_emails_off_for: 'Activate pentru toate pluginurile și compozițiile, cu excepția:'
       api_key_revoke_confirm: Revoci cheia? Tot ce o folosește nu va mai funcționa.
       api_key_generate: Generate
+      offer_emails: Special offers
+      offer_emails_hint: Learn more about TRMNL hardware and services.
+      github_verify: Verify with GitHub
+      github_verified: Verified with GitHub
+      offline_emails: Device offline emails
+      offline_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
+      refer_and_earn_reward: You earn %{amount} for each order with your code that ships.
     update:
       success: Profil actualizat cu succes
     reset_api_key:
@@ -280,6 +288,8 @@ ro:
       earn_credits_title: Primește gratuit până la %{credits} credite
       earn_credits_hint: Distribuie o fotografie, o recenzie sau un videoclip cu TRMNL-ul tău. Le verificăm și îți adăugăm creditele.
       earn_credits_link: Cum primești credite
+      show_ai_features: Show AI features
+      show_ai_features_hint: Turn this off to hide trmy and the code agent everywhere in TRMNL.
     shared_accounts:
       title: Conturi partajate cu tine
       hint: Alege un cont pentru a-i gestiona dispozitivele, listele de redare și pluginurile sau renunță la acces.
@@ -357,6 +367,41 @@ ro:
       success: Cheia API a fost revocată
     stripe_callback:
       success: Subscription updated successfully
+    payouts:
+      intro: How we pay your Creator Fund and Refer and Earn earnings. We pay early each month for the month before, with what is saved here.
+      method_label: Payout method
+      methods:
+        paypal: PayPal
+        venmo: Venmo
+        store_credit: Store credit
+        plus: TRMNL+
+        decline: Decline earnings
+      wire_title: 'Current method: Wire transfer'
+      wire_set_by: Set up by TRMNL
+      wire_body: We keep paying you by wire. To switch, pick a method below and save. Only TRMNL can set up a wire.
+      paypal_email: PayPal email
+      paypal_email_help: The email you sign in to PayPal with. It can differ from your TRMNL email.
+      paypal_username_notice: PayPal payouts now need the email address of your PayPal account. Until you change this, we keep paying your @username by hand.
+      venmo_username: Venmo username
+      venmo_help: Venmo works with US accounts only.
+      store_credit_body: We add %{multiplier}× your earnings as credit in the TRMNL shop. Spend it on anything there. It never expires.
+      shop_account: 'Shop account: %{email}'
+      shop_account_connected: 'Shop account: connected.'
+      wrong_account: Wrong account?
+      contact_support: Contact support
+      shop_account_not_found_html: We can't find a TRMNL shop account for %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Contact support</a> and we'll connect it.
+      plus_body: Each %{amount} you earn adds 1 month of TRMNL+ to this account, so %{example_amount} adds %{example_months} months. If TRMNL+ is already on, we extend it.
+      plus_timing: We add the months when we send each payout.
+      plus_unavailable_lifetime: 'Not available: you have lifetime TRMNL+.'
+      plus_unavailable_paid: 'Not available: you already pay for TRMNL+.'
+      notes_label: Notes for TRMNL
+      optional: "(optional)"
+      notes_hint: Anything we should know when we pay you, like “hold until I reach $200”.
+      notes_warning: Never paste bank account numbers here.
+      email_footer: We email %{email} each time this changes.
+      saved: Payouts saved.
+      saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
+      decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
   dashboard:
     index:
       title: Panou de control
@@ -372,6 +417,10 @@ ro:
       cta: Editează lista de redare
       pieces_of_content_displayed: Conținut afișat
       needs_configuration: Needs configuration
+      waiting_on_you:
+        one: 1 waiting on you
+        other: "%{count} waiting on you"
+      more_waiting: "+%{count} more"
     plugins:
       title: Pluginuri
       cta: Mergi la pluginuri
@@ -383,6 +432,11 @@ ro:
     shop:
       title: Magazin
       another_trmnl: Mai ai nevoie de un TRMNL?
+      gift_card: TRMNL gift card
+      gift_heading: Know anyone who'd love a TRMNL?
+      trmnl_og: TRMNL OG
+      trmnl_x: TRMNL X
+      x_heading: Meet TRMNL X
     time_saved:
       title: Timp economisit
     discover_callout:
@@ -393,19 +447,7 @@ ro:
       evening_salutation: Bună seara
     playlist_setup_progress:
       configure: Configure
-      configured_count: "%{configured} of %{total} configured"
-      eyebrow: Playlist configuration
-      needs_configuration: Needs configuration
       needs_values: Needs values for %{fields}
-      plugin_fallback: Plugin
-      show_all: Show all (%{count})
-      show_less: Show less
-      title: Finish configuring your playlist
-    trmy_invite:
-      title: Try the Assistant
-      body: Ask for a plugin, mashup, or a fix in plain words.
-      cta: Ask trmy
-      dismiss: Dismiss
   date:
     formats:
       day_month_long: "%A, %-d %B"
@@ -585,9 +627,13 @@ ro:
           nothing_served: deoarece lista de redare este goală
           wait_disabled: deoarece așteptarea actualizărilor este dezactivată pentru acest dispozitiv
           setup_day: în prima zi de utilizare
+          first_day_after_setup: în prima zi de utilizare
           push_driven: deoarece pluginul se actualizează la primirea datelor
+          updates_when_data_arrives: deoarece pluginul se actualizează la primirea datelor
           clock_driven: deoarece ecranul se schimbă odată cu ora
+          changes_with_the_clock: deoarece ecranul se schimbă odată cu ora
           renders_elsewhere: deoarece un dispozitiv principal partajat generează ecranul pluginului
+          rendered_by_shared_master: deoarece un dispozitiv principal partajat generează ecranul pluginului
           scheduled: deoarece se afișează doar într-un interval programat
           feature_off: deoarece așteptarea actualizărilor este dezactivată pentru toți
           no_render_scheduled: deoarece pluginul nu are programată generarea unui ecran
@@ -661,22 +707,30 @@ ro:
       reveal_preview_replay: Redă din nou
       reveal_preview_image_alt: Un ecran afișat recent pe acest dispozitiv
       reveal_preview_empty: Niciun ecran recent nu are rânduri, casete sau grafice care să poată apărea pe rând.
-      refresh_preference: Screen Refresh
-      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
-      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+      refresh_preference: Reîmprospătarea ecranului
+      refresh_preference_hint: Alege cât de des pâlpâie ecranul și ce calitate are imaginea la reîmprospătare.
+      choose_custom_for_item_palette: Pentru a alege o paletă de culori pentru un singur element din lista de redare, selectează „Personalizat” la „Reîmprospătarea ecranului”.
       refresh_preferences:
         best_quality:
-          name: Best Quality
-          hint: No ghosting, but always flashes on refresh
+          name: Calitate maximă
+          hint: Imaginea anterioară nu lasă urme, dar ecranul pâlpâie la fiecare reîmprospătare.
         balanced:
-          name: Balanced
-          hint: Faster refresh with less flashing, but occasional ghosting
+          name: Echilibrat
+          hint: Ecranul se reîmprospătează mai repede și pâlpâie mai puțin, dar uneori rămân urme ale imaginii anterioare.
         fastest:
-          name: Fastest
-          hint: Fastest refresh with minimal flashing, but black and white
+          name: Viteză maximă
+          hint: Cea mai rapidă reîmprospătare, cu pâlpâire minimă. Imaginea este alb-negru.
         custom:
-          name: Custom
-          hint: Fine-grained control over bit depth and individual screens
+          name: Personalizat
+          hint: Alegi adâncimea de culoare și poți regla fiecare ecran în parte.
+      battery_full_capacity:
+        one: "%{count} battery, %{mah} mAh in total"
+        other: "%{count} batteries, %{mah} mAh in total"
+      guest_mode_missing_from_saved_playlists:
+        one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
+        other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
+      offline_email_notification: Offline Email Notification
+      offline_email_notification_hint: Get an email when your device stops checking in, 12 hours after it was due.
     discover_persona:
       label: Profil de utilizare și Descoperă
       disabled_hint: Dezactivat pentru dispozitivele TRMNL oglindite. Gestionează recomandările pe dispozitivul principal.
@@ -695,6 +749,14 @@ ro:
       copy_playlist_from_device: De la
       copy_playlist_to_device_label: La
       copy_playlist_non_destructive: Elementele existente în lista de redare nu vor fi șterse.
+      byod: BYOD
+      byod_trial: BYOD trial
+      developer_edition: Developer Edition
+      no_screen_yet: No screen yet
+      view:
+        label: Devices view
+        grid: View as Grid
+        list: View as List
     clear_playlist:
       success: Lista de redare a dispozitivului %{device} a fost golită.
     copy_playlist:
@@ -708,11 +770,11 @@ ro:
     associate:
       error: Eroare la asocierea dispozitivului
       success: Dispozitiv asociat cu succes
-      virtual_after_physical: Can't add a virtual device if physical one already exists
-      already_on_account: That device is already on your account.
-      too_many_failures: Too many tries. Wait an hour, then try again.
-      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
-      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
+      virtual_after_physical: Nu poți adăuga un dispozitiv virtual dacă ai deja unul fizic.
+      already_on_account: Dispozitivul este deja în contul tău.
+      too_many_failures: Prea multe încercări. Încearcă din nou peste o oră.
+      unknown_device: Nu am găsit niciun dispozitiv cu acest ID de asociere. Introdu cele 6 caractere afișate pe ecranul TRMNL în timpul configurării.
+      unknown_device_byod: Nu am găsit niciun dispozitiv cu acest ID de asociere. Ca să conectezi propria placă, introdu adresa ei MAC la „Beneficii pentru dezvoltatori” pe dispozitivul BYOD.
     dissociate:
       error: Eroare la deconectarea dispozitivului
       success: Dispozitiv dezasociat cu succes
@@ -754,15 +816,15 @@ ro:
       no_changes: Nu ai setat nicio oră în program. Imaginea se schimbă doar când apeși „Skip”.
       edit_schedule: Modifică orele din program
     kindle:
-      forbidden: You don't have permission to access this device.
+      forbidden: Nu ai acces la acest dispozitiv.
       generate_zip:
-        error: Failed to generate Kindle package. Please try again.
+        error: Nu s-a putut genera pachetul pentru Kindle. Încearcă din nou.
     update_persona:
-      mirrored: Persona management is disabled for mirrored TRMNLs.
-      success: Persona saved. Recommendations were refreshed.
+      mirrored: Nu poți modifica profilul de utilizare pe un dispozitiv oglindit.
+      success: Profilul de utilizare a fost salvat, iar recomandările au fost actualizate.
     upgrade_to_og_2bit:
-      error: Error upgrading your device
-      success: Device upgraded successfully.
+      error: Nu s-a putut actualiza dispozitivul.
+      success: Dispozitivul a fost actualizat.
   discovery:
     dashboard_action:
       saved:
@@ -1555,6 +1617,7 @@ ro:
       history: History
       history_and_logs: History and JS logs
       resize_code_and_history: Resize code, History and JS Logs
+      never_run: Never run yet
     ai_assistant_inline:
       model_locked: Modelul AI este stabilit de TRMNL
       composition_prefill: Adaptează acest plugin pentru Vestaboard
@@ -1595,6 +1658,7 @@ ro:
       placeholder: Your live preview will appear here.
       the_design_system: the design system
       variables_below: The template variables can be found below.
+      current_time_in_utc: 'The time from "now" shows in UTC, not your time zone. To show local time, add your offset: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
     visual_editor_shortcuts:
       keyboard_and_pointer_shortcuts: Keyboard and pointer shortcuts
       shortcuts: Shortcuts
@@ -1710,8 +1774,8 @@ ro:
           heading: Lista de redare este goală
           description: Selectează „Adaugă un plugin” de mai sus pentru a adăuga unul dintre pluginurile tale.
           cta: Cauți ceva nou? Explorează pluginurile
-        ask_trmy: or set up with trmy
-        ask_trmy_message: Help me set up the playlist for %{device}
+        ask_trmy: sau configurează lista cu trmy
+        ask_trmy_message: Ajută-mă să configurez lista de redare pentru %{device}.
       unused_plugin_setting:
         message: "%{name} nu mai este în nicio listă de redare. Ștergi și pluginul?"
         delete: Șterge pluginul
@@ -1834,7 +1898,7 @@ ro:
       window_option: "%{count} h"
       render_marker: Ecrane generate
       asleep_window: În repaus %{from} → %{to} (%{duration})
-      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
+      then_switches: 'Următoarea schimbare programată: %{day}, la %{time}, se activează lista „%{name}”.'
     action_items:
       no_plugins_available: Niciun plugin disponibil
     appearance:
@@ -1859,29 +1923,58 @@ ro:
       success: Dispozitivul va repeta acest ecran de la următoarea reîmprospătare.
       unavailable: Acest ecran nu poate fi repetat.
     saved_playlists:
-      button: Saved playlists
-      title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other. Saving under a name you already have updates that one.
-      name_label: Name
-      name_placeholder: Weekdays
-      save: Save this playlist
-      empty: No saved playlists yet.
+      button: Liste de redare salvate
+      title: Liste de redare salvate
+      description: Save this playlist to put it back later, on this device or any other.
+      name_label: Nume
+      name_placeholder: Zile lucrătoare
+      save: Salvează lista
+      empty: Nu ai încă liste de redare salvate.
       item_count:
-        one: 1 item
-        other: "%{count} items"
-      restore: Restore
-      restore_confirm: Replace %{device}'s playlist with %{name}? Its current items will be removed.
-      delete: Delete
-      delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
-      switches_title: Switch automatically
-      switches_description: Each switch puts a saved playlist on this device at a set time. It shows until the next switch, and changes you make in between are kept in that saved playlist.
-      on_device: This device shows %{name}.
-      switch_summary: "%{days} from %{time}"
-      switch_playlist_label: Saved playlist
-      switch_time_label: From
-      switch_days_label: Days
-      add_switch: Add switch
-      remove_switch: Remove
+        one: 1 element
+        other: "%{count} de elemente"
+        few: "%{count} elemente"
+      restore: Restaurează
+      delete: Șterge
+      delete_confirm: Ștergi lista salvată „%{name}”? Lista de pe dispozitivele tale rămâne neschimbată.
+      switches_title: Schimbă automat lista
+      switches_description: Alege când se activează fiecare listă pe acest dispozitiv. Lista rămâne activă până la următoarea schimbare și păstrează modificările pe care le faci între timp.
+      on_device: Acest dispozitiv afișează lista „%{name}”.
+      switch_summary: "%{days}, de la %{time}"
+      switch_playlist_label: Listă de redare salvată
+      switch_time_label: De la
+      switch_days_label: Zile
+      add_switch: Adaugă o schimbare
+      remove_switch: Elimină
+      switch_yearly_summary: Each year from %{date} to %{until}, at %{time}
+      on_device_badge: On this device
+      update: Update with this playlist
+      update_confirm: Replace what %{name} holds with this playlist?
+      restore_question: What should happen to the playlist %{device} shows now?
+      keep_in_current: Save it in %{name}
+      keep_as_new: Save it as a new playlist
+      keep_as_new_name: Before %{name}
+      discard_changes: Don't save it
+      schedule_link: Switch between saved playlists at set times
+      schedule_button: Switch automatically
+      schedule_empty: Save a playlist first. Then you can switch between saved playlists at set times.
+      switch_repeats_label: Repeats
+      switch_repeats_weekly: Every week
+      switch_repeats_yearly: Every year
+      switch_date_label: Start date
+      switch_until_label: End date
+      switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
+    restore:
+      expired: This item can no longer be restored.
+      success: Plugin restored to playlist
+    upsell_trmnl_x_grid:
+      badge: TRMNL X
+      locked_layout: "%{layout}, needs TRMNL X"
+      title: The 3x3 grid needs a TRMNL X
+      description: Its larger screen fits up to nine plugins on one screen. TRMNL OG screens are too small for the grid.
+      see_trmnl_x: See TRMNL X
+      close: Close
   plugins:
     index:
       title: Pluginuri
@@ -1897,9 +1990,11 @@ ro:
       categories: Categorii
       discover: Descoperă
       you_may_also_like: Ți-ar putea plăcea și
-      browse_all_recipes: Vezi toate rețetele
       build_for_other_users: Build for other users
       discover_picks: Not sure what to add? Get picks for %{device}
+      discover_view:
+        label: Discover view
+        gallery: View as Gallery
     search:
       placeholder: Caută pluginuri
     my:
@@ -1924,7 +2019,7 @@ ro:
       refresh_every: Interval de reîmprospătare acceptat
       refresh_every_hint: Cel mai scurt interval de reîmprospătare acceptat de pluginul tău.
       description: Descriere
-      description_hint: Maximum 50 de caractere
+      description_hint: Maximum 35 de caractere
       icon: Pictogramă
       icon_hint: Se recomandă 512x512px
       installation_url: URL de instalare
@@ -2127,6 +2222,8 @@ ro:
       stopped_notifications_checkbox: Trimite-mi un e-mail când acest plugin nu se mai reîmprospătează
       reconnect_account: Reconectează contul
       account_disconnected: Cont deconectat
+      lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
+      back_to_dashboard: Back to Dashboard
     import:
       archive_too_large: Fișierul ZIP este prea mare (%{max_mb} MB maxim)
       missing_entry: Fișierul ZIP nu conține %{filename}
@@ -2143,9 +2240,11 @@ ro:
       success: Configurația pluginului actualizată cu succes
       required_fields_missing: Completează %{fields} pentru a finaliza configurarea pluginului.
       oauth_disconnected: Setările au fost salvate. Conexiunea OAuth a fost întreruptă deoarece permisiunile s-au schimbat. Reconectează contul.
+      removed_options_in_use:
+        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
+        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Adăugat în lista de redare a dispozitivului %{device}
-    refresh_already_in_progress: Se reîmprospătează deja. Ecranul se va actualiza în curând.
     remote_select:
       awaiting_connection: Conectează contul în secțiunea OAuth de mai sus, apoi reîncarcă pagina.
       connection_broken: Conexiunea OAuth nu funcționează. Reconectează contul în secțiunea OAuth, apoi reîncarcă pagina.
@@ -2203,11 +2302,11 @@ ro:
       default_name: Alt cont Google
     preview_updated_just_now: Actualizat chiar acum.
     icon_generation:
-      summary: Desenează o pictogramă cu AI
       hint: Descrie pictograma sau păstrează descrierea generată din pluginul tău. Este gratuit și înlocuiește pictograma curentă.
       submit: Desenează pictograma
       generating: Se desenează pictograma
       failed: Nu am putut desena pictograma. Încearcă din nou sau schimbă descrierea.
+      open: Draw with AI
     remixes:
       name: Remix %{name}
       create:
@@ -2268,7 +2367,6 @@ ro:
       trmy: trmy
       failed: trmy nu a putut evalua rețeta. Încearcă din nou sau trimite-o când este gata, iar un membru al echipei o va verifica.
       empty: Nu ai cerut încă o evaluare de la trmy.
-      rate_limited: Ai cerut prea multe evaluări astăzi. Încearcă din nou mâine.
       back: Înapoi la pluginul tău
       modal_title_required: trmy verifică fiecare rețetă înainte de trimitere
       modal_intro_required: trmy, agentul nostru de revizuire, rulează testele trmnlp pentru pluginul tău pe TRMNL OG și TRMNL X, în mod portret și peisaj. Când trmy nu mai găsește probleme care împiedică publicarea, poți trimite rețeta echipei noastre de asistență pentru verificare. Găsești răspunsul lui trmy aici, iar noi îți trimitem linkul prin e-mail, de obicei în cel mult o oră.
@@ -2280,7 +2378,8 @@ ro:
       justification_placeholder: Am ales intenționat un font mai mic pe TRMNL X, ca să încapă toată săptămâna pe un ecran.
       justification_submit: Salvează explicația
       your_reason: Poți trimite acum rețeta. Echipa noastră va citi și explicația ta.
-      failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
+      failed_too_large: Rețeta depășește limita de %{size} kB de text pe care o poate verifica trmy. Scurteaz-o și cere o nouă verificare sau trimite-o echipei noastre când este gata.
+      daily_limit_reached: You can ask trmy %{count} times in 24 hours. You can ask again after %{time}.
     data_flow:
       title: Flux de date
       markup: Cod de afișare
@@ -2350,6 +2449,7 @@ ro:
       show_password: Arată parola
       stored: 'Valoare salvată: %{value}'
       xhr_endpoint_oauth_gap_html: Această listă folosește <code>endpoint</code>, care rulează în browser și nu poate trimite tokenul OAuth. Pentru un API care cere autentificare, folosește un bloc <code>remote:</code>.
+      optional: "(optional)"
     google_photos:
       import_session:
         no_picked_media: Nu s-au găsit fotografii sau videoclipuri selectate în această sesiune
@@ -2450,14 +2550,21 @@ ro:
         tidbyt_canvas: Suprafață de desen Tidbyt
         vestaboard_canvas: Suprafață de desen Vestaboard
     wall_picture:
-      share: Share on a wall
-      hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
-      confirm_button: Make public page
-      confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
-      making: Making picture…
+      share: Share
+      hint: Creează o pagină publică unde ecranul apare pe un TRMNL montat pe perete. Apoi poți distribui linkul.
+      confirm_button: Creează pagina publică
+      confirm: Pagina cu acest ecran va fi publică. Oricine are linkul o poate vedea, iar motoarele de căutare o pot indexa.
+      making: Se creează imaginea…
     wall_shares:
       create:
-        not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+        not_landscape: Ecranul este în format portret sau este rotit, așa că nu încape deocamdată în fotografia de pe perete.
+    icon_upload:
+      open: Upload
+      empty: Upload an icon
+    upsell_color_device_nudge:
+      message: Your photos look best on a color screen.
+      frame: See TRMNL Frame
+      bwry: See TRMNL BWRY
   recipes:
     index:
       newest_to_oldest: De la cel mai nou la cel mai vechi
@@ -2466,6 +2573,7 @@ ro:
       search_placeholder: 'Caută, de ex.: benzi desenate'
       filtered_for_device: Sunt afișate rețetele cu un format pentru %{device}.
       trending: Populare săptămâna aceasta
+      recently_updated: Recently Updated
   schedules:
     form:
       append: Și în timpul…
@@ -2528,7 +2636,7 @@ ro:
         rights_confirmed_at: Confirmare
         title: Titlu
       device:
-        refresh_preference: Screen Refresh
+        refresh_preference: Reîmprospătarea ecranului
     errors:
       models:
         account_membership:
@@ -2569,6 +2677,9 @@ ro:
         user:
           api_key_prefix: trebuie să înceapă cu %{prefix}. Golește câmpul dacă browserul l-a completat automat.
           invalid_characters: contains invalid characters
+          attributes:
+            email:
+              no_mail_server: cannot receive mail. Check the spelling after the @.
         artwork:
           attributes:
             image:
@@ -3103,6 +3214,7 @@ ro:
         annual_html: Annual &mdash; $%{price}/resource<br>(2 months free)
         interval: Billing interval
         monthly_html: Monthly &mdash; $%{price}/resource
+        trade_in_trial_total: 'Estimated first annual charge after the trial with your trade-in credit: %{total} before taxes or other discounts.'
       tagline: Programele sălilor pe ecranele tale, cu rezervări prin cod QR folosind TRMNL.
       sync_failure_email:
         subject: Calendarul de rezervări „%{name}” nu s-a putut sincroniza
@@ -4144,6 +4256,19 @@ ro:
         busy: Too many cost estimates right now. Try again in a few minutes.
       subscription_calculator:
         annual_breakdown: "%{quantity} × %{price} a year"
+      setup_reminder_email:
+        subject: Finish setting up Booking
+        intro: You installed Booking a few days ago, but no room shows on a TRMNL yet.
+        instructions: Connect a calendar, pick the rooms you want to show, and add each room to a device. It takes a few minutes.
+        finish_setup: Finish setup
+        help: Questions? Reply to this email and our team will help.
+      sync_failure_digest_email:
+        subject:
+          one: Booking calendar "%{name}" could not sync
+          other: "%{count} Booking calendars could not sync"
+        intro:
+          one: 'Booking has not synced this calendar for more than %{days} days:'
+          other: 'Booking has not synced these %{count} calendars for more than %{days} days:'
     fleet:
       tagline: Oglindește ecranul și setările unui dispozitiv pe mai multe ecrane.
       check_ins:
@@ -4588,9 +4713,9 @@ ro:
       managing: Gestionezi %{name}
       back_to_my_account: Înapoi la contul meu
     search_bar:
-      min_characters: Introdu cel puțin 3 caractere pentru a căuta
       sort_by: 'Sortează după:'
       plugin_catalog_placeholder: Caută pluginuri după nume, descriere sau categorie
+      min_two_characters: Type at least 2 characters to search
     search_summary:
       found: "%{results} rezultate pentru „%{query}”"
       none: Niciun rezultat pentru „%{query}”. Încearcă un cuvânt mai scurt.
@@ -4666,196 +4791,6 @@ ro:
       switched: Gestionezi acum contul lui %{name}
     revoked: Accesul tău la acel cont a fost eliminat
     own_account_only: Revino mai întâi la propriul cont
-  user_mailer:
-    account_invitation:
-      subject: "%{name} te-a invitat să îi gestionezi contul TRMNL"
-      greeting: Salut,
-      body: "%{inviter} te-a invitat să îi gestionezi contul TRMNL: dispozitivele, listele de redare și pluginurile."
-      accept: Acceptă invitația
-      expiry: Acest link va funcționa timp de %{days} zile.
-    plus_trial_ending:
-      earn_body: publică o fotografie, scrie o recenzie sau filmează un scurt videoclip și îți adăugăm luni gratuite.
-      earn_link: Câștigă luni gratuite
-      earn_title: Obține-l gratuit
-      greeting: Salut, %{name},
-      greeting_without_name: Salut,
-      subject: Perioada de probă TRMNL+ se încheie într-o săptămână
-      subscribe_link: Abonează-te
-      subscribe_price: "%{monthly} $/dispozitiv/lună sau %{annual} $/dispozitiv/an (2 luni gratuite)."
-      subscribe_title: Abonează-te
-      trial_ends_html: 'Perioada de probă TRMNL+ se încheie la <strong>%{date}</strong>. Ai două opțiuni pentru a păstra beneficiile Plus:'
-    recipe_review_answered:
-      subject: trmy a evaluat %{name}
-      greeting: Salut,
-      ready: trmy, agentul nostru intern, a terminat verificarea rețetei %{name}.
-      read: Citește observațiile
-      next: Când ești mulțumit de rezultat, trimite rețeta. Un membru al echipei o va evalua.
-    author_digest:
-      subject_prefix: Rezumat TRMNL pentru autori
-      greeting: Salut, %{name}!
-      greeting_without_name: Salut!
-      intro: Iată cum a fost săptămâna ta pe TRMNL, de la %{from} până la %{to}.
-      needs_a_fix: De remediat
-      failing:
-        one: "%{name} are erori pe un ecran, ultima dată la %{date}."
-        other: "%{name} are erori pe %{count} de ecrane, ultima dată la %{date}."
-        few: "%{name} are erori pe %{count} ecrane, ultima dată la %{date}."
-      open_plugin: Deschide %{name}
-      others_failing:
-        one: Încă un ecran afișează erori cauzate de un serviciu extern sau de o configurare nefinalizată de utilizator. Nu trebuie să intervii.
-        other: Încă %{count} de ecrane afișează erori cauzate de un serviciu extern sau de o configurare nefinalizată de utilizator. Nu trebuie să intervii.
-        few: Încă %{count} ecrane afișează erori cauzate de un serviciu extern sau de o configurare nefinalizată de utilizator. Nu trebuie să intervii.
-      uninstalls: Ce au spus utilizatorii la dezinstalare
-      reasons:
-        one: 'O dezinstalare săptămâna aceasta: %{reasons}.'
-        other: "%{count} de dezinstalări săptămâna aceasta: %{reasons}."
-        few: "%{count} dezinstalări săptămâna aceasta: %{reasons}."
-      creator_fund: Aproape de Creator Fund
-      qualified: "%{name} a depășit săptămâna aceasta pragul de conexiuni (%{minimum}) și va fi inclus la următoarea plată Creator Fund."
-      near_miss_intro: 'Pragul de conexiuni pentru venituri este %{threshold}. Câteva distribuiri le-ar ajuta pe aceste pluginuri să îl atingă:'
-      near_miss_counts: 'Conexiuni: %{connections} · Mai sunt necesare: %{needed}'
-      share_text: Descoperă %{name} pentru TRMNL
-      post_on_x: Publică pe X
-      post_on_bluesky: Bluesky
-      post_on_reddit: Reddit
-      numbers: Săptămâna ta în cifre
-      installs_line:
-        one: "+1 instalare · Total conexiuni: %{total}"
-        other: "+%{count} de instalări · Total conexiuni: %{total}"
-        few: "+%{count} instalări · Total conexiuni: %{total}"
-      top_growers: 'Cea mai mare creștere: %{list}'
-      top_layouts: Pluginurile tale sunt afișate cel mai des %{list}.
-      see_analytics: Vezi toate statisticile
-      sign_off: Concentrează-te pe ce contează,
-      footer: Primești acest e-mail săptămânal pentru că publici pluginuri pe TRMNL. Îl trimitem doar când apar noutăți.
-      headlines:
-        qualified: "%{name} se califică acum pentru Creator Fund"
-        nearest_goal:
-          one: "%{name} mai are nevoie de o instalare pentru a genera venituri"
-          other: "%{name} mai are nevoie de %{count} de instalări pentru a genera venituri"
-          few: "%{name} mai are nevoie de %{count} instalări pentru a genera venituri"
-        failing:
-          one: "%{name} are erori pe un ecran"
-          other: "%{name} are erori pe %{count} de ecrane"
-          few: "%{name} are erori pe %{count} ecrane"
-        new_installs:
-          one: O instalare nouă
-          other: "%{count} de instalări noi"
-          few: "%{count} instalări noi"
-        plugins_to_fix:
-          one: Un plugin de remediat
-          other: "%{count} de pluginuri de remediat"
-          few: "%{count} pluginuri de remediat"
-        uninstall_reasons:
-          one: O persoană a explicat motivul dezinstalării
-          other: "%{count} de persoane au explicat motivul dezinstalării"
-          few: "%{count} persoane au explicat motivul dezinstalării"
-    bank_payment_failed:
-      subject: Plata ta bancară către TRMNL nu a fost finalizată
-      greeting: Salut, %{name},
-      greeting_without_name: Salut,
-      byod_license: Plata bancară pentru licența BYOD nu a fost finalizată, așa că dispozitivul a revenit la perioada de probă.
-      byod_trial: Plata bancară de 1 $ pentru perioada de probă BYOD nu a fost finalizată, așa că perioada de probă s-a încheiat.
-      developer_edition: Plata bancară pentru Ediția pentru dezvoltatori nu a fost finalizată, așa că aceasta a fost dezactivată pe dispozitiv.
-      plus: Plata bancară pentru TRMNL+ nu a fost finalizată, așa că abonamentul a fost dezactivat.
-      pay_again: Poți plăti din nou aici, cu un card sau din alt cont.
-      sign_off: Toate cele bune,
-      team: echipa TRMNL
-    greeting_hey: hey %{name},
-    greeting_hey_without_name: hey,
-    greeting_name_dash: "%{name} –"
-    sign_off_staying_focused: to staying focused,
-    team_ryan: Ryan and the TRMNL team
-    booking_billing_starting:
-      body: Booking becomes a paid app on %{date} — %{days} from now. You have %{resources} on displays, which will be $%{total} per month (or 2 months free on annual).
-      days:
-        one: "%{count} day"
-        other: "%{count} days"
-      resources:
-        one: "%{count} resource"
-        other: "%{count} resources"
-      set_up_billing: Set up billing
-      subject:
-        one: Booking becomes a paid app in %{count} day
-        other: Booking becomes a paid app in %{count} days
-    byod_review_request:
-      ask: if you're up and running, would you mind sharing your experience with us?
-      subject: the TRMNL team would really appreciate your feedback
-      thanks: thanks for picking up a BYOD license. we hope your DIY device is coming along nicely.
-    byod_trial_expired:
-      body: Your TRMNL BYOD free trial has ended and your device is paused. Upgrade to a lifetime license to reactivate it, or delete your account and data (your $1 is refunded on deletion).
-      subject: Your TRMNL BYOD trial has ended
-      upgrade_or_delete: Upgrade or delete
-    byod_trial_reminder:
-      body: Your TRMNL BYOD free trial ends in about a day. Upgrade to a lifetime license to keep your device running — your $1 trial fee is credited toward the $%{price} license.
-      subject: Your TRMNL BYOD trial ends tomorrow
-      upgrade_now: Upgrade now
-    invite_to_creator_fund:
-      body_html: good news — your published %{noun} "%{name}" just passed the install threshold that qualifies it for a revenue share from the TRMNL %{link}.
-      creator_fund: Creator Fund
-      participate: if you'd like to participate, just reply to this email.
-      plugin: plugin
-      recipe: recipe
-      sign_off: thanks for building on TRMNL,
-      subject: congrats - you qualify for the TRMNL Creator Fund
-    invite_to_discord:
-      api_docs: 'Get started with all of the above in our API docs:'
-      discord: Also, click the link below to join our developer-only Discord server where you can swap code and ideas with other users.
-      subject: 'Invitation: Developer-only Discord server'
-      upgraded: Thanks for upgrading your TRMNL device to Developer edition. You just unlocked access to private plugins, third party plugins (install or create), your device's access token, and more.
-    low_battery_notification:
-      battery_settings: device battery settings
-      body: we just detected that your "%{name}" device has a low battery (%{voltage}V – %{percent}%), and should be charged soon.
-      subject: Your TRMNL (%{name}) needs to be charged
-      unsubscribe_html: to stop these emails, turn off "Low battery email notification" in your %{link}.
-    plus_earning_approved:
-      landed: Your submission checked out — %{reward} just landed on your account.
-      runs_until_html: TRMNL+ runs until <strong>%{date}</strong>.
-      stack_more_html: Stack more at %{link}.
-      subject: You earned %{reward}
-    plus_earning_rejected:
-      not_approved: We looked at your "%{title}" submission but couldn't approve it.
-      not_approved_with_reason: 'We looked at your "%{title}" submission but couldn''t approve it: %{reason}'
-      resubmit: resubmit
-      resubmit_html: 'The good news: the slot is open again, so you can %{link} with a different link any time.'
-      subject: About your TRMNL+ submission
-    referral_code_used:
-      counted: this redemption will be counted on trmnl.com/account once the order is fulfilled.
-      ordered: congrats. someone just ordered a TRMNL with your referral code, %{code}.
-      subject: cha-ching! your TRMNL referral code was used
-    send_content:
-      subject: "%{company_name} content you just requested (%{name})"
-    send_friendly_id:
-      device_id_html: here's your %{license_type} Device ID:<br>%{friendly_id}
-      get_started_html: get started at %{link}
-      greeting: hey there,
-      license_types:
-        byod: byod
-        native: native
-        virtual: virtual
-      subject: Your TRMNL device ID
-    health_alert:
-      error_message_label: 'error message:'
-      google_photos_body: your TRMNL lost access to your Google Photos selection — this usually means the photo selection expired. your account is still connected; you just need to pick your photos again.
-      greeting: hey %{name},
-      manage_alerts: manage these alerts in your %{noun} settings.
-      mashup: mashup
-      open_settings: open %{noun} settings
-      plugin: plugin
-      reselect_photos: reselect your photos
-      sign_off: "—Ryan and the TRMNL team"
-      states:
-        degraded: degraded
-        erroring: erroring
-      subject: your TRMNL %{noun} "%{name}" is %{state}
-      subject_google_photos: 'action needed: reselect your TRMNL photos'
-      transitioned_html: your %{noun} "<strong>%{name}</strong>" just transitioned to <strong>%{state}</strong>.
-    recipe_review_failed:
-      subject: trmy couldn't review %{name}
-      greeting: Hi,
-      failed: trmy, our internal review agent, couldn't review %{name}.
-      read: Open your review
-      next: You can still submit it when you're ready, and a person on our team will look at it.
   pages:
     flash_firmware:
       linux_warning: Instalarea firmware-ului din Linux eșuează adesea deoarece Chrome nu poate deschide portul serial. Adaugă utilizatorul în grupul dialout (sudo usermod -aG dialout $USER), deconectează-te și conectează-te din nou, apoi reîncearcă. Dacă problema persistă, folosește Chrome sau Edge pe un Mac ori un PC cu Windows.
@@ -4913,6 +4848,7 @@ ro:
       x_still_in_flashing_mode: If the screen does not change within 2 minutes, the X is still in flashing mode. Keep the cable in and click the button below.
       x_restart_button: Restart my X
       x_restart_sent: Restart sent. The screen changes within a few seconds.
+      x_screen_frozen: If the screen does not change within 2 minutes, or it was frozen before you flashed, the X may still be in flashing mode. Keep the cable in, wait 2 minutes, then click the button below.
     home:
       hero:
         title: Când verifici ceva pe telefon, rareori te oprești acolo
@@ -5272,6 +5208,8 @@ ro:
       please_wait: Please wait...
       submit: Get My Status
       checking: Checking your order…
+      email_label: Checkout email (optional)
+      email_hint: The email you ordered with. Add it to see your tracking link once your order ships.
     search_insights:
       meta_title: Search Insights
       page_title: Search Insights | %{company_name}
@@ -6409,6 +6347,7 @@ ro:
       rss_feed: TRMNL RSS feed
       social_profile: TRMNL on %{network}
       terms: Terms
+      digital_signage: Digital Signage
     nav:
       case_studies: Case Studies
       close_menu: Close menu
@@ -6527,6 +6466,7 @@ ro:
         chips: Etichete
         color_remap: Remaparea culorilor
         advanced: Avansat
+        mashups: Mashups
       labels:
         advanced: Suprascrieri în YAML
         font: Font
@@ -6580,6 +6520,7 @@ ro:
         violet: Violet
         purple: Purpuriu
         pink: Roz
+        mashup: Mashup style
       picker:
         dark_side: Partea întunecată
         bright_side: Partea luminoasă
@@ -6594,6 +6535,7 @@ ro:
         grayscale: Tonuri de gri
       export_bundle: Descarcă tema
       fit_to_screen: Potrivește pe ecran
+      sample_mashup: Mashup sample
   timelines:
     trace:
       outcomes:
@@ -6693,9 +6635,13 @@ ro:
       nothing_served: lista de redare este încă goală
       wait_disabled: așteptarea următoarei actualizări este dezactivată pentru acest dispozitiv
       setup_day: configurat cu mai puțin de o zi în urmă
+      first_day_after_setup: configurat cu mai puțin de o zi în urmă
       push_driven: pluginul se actualizează la fiecare primire de date
+      updates_when_data_arrives: pluginul se actualizează la fiecare primire de date
       clock_driven: ecranul se schimbă odată cu ora, fără regenerare
+      changes_with_the_clock: ecranul se schimbă odată cu ora, fără regenerare
       renders_elsewhere: ecran generat de un dispozitiv principal partajat
+      rendered_by_shared_master: ecran generat de un dispozitiv principal partajat
       scheduled: se afișează doar într-un interval programat
       feature_off: așteptarea următoarei actualizări este dezactivată pentru toți
       no_render_scheduled: pluginul nu are programată generarea unui ecran
@@ -6752,15 +6698,21 @@ ro:
         owner_mismatch: Omis. Sursa aparține altui utilizator
         unhealthy: Suspendat după reîmprospătări eșuate repetat
         never_later: Deja programat mai devreme
+        already_scheduled_sooner: Deja programat mai devreme
         refresh_overdue: În așteptare. O reîmprospătare din coadă întârzie
         not_jit_schedulable: Se reîmprospătează după propriul program
         violates_minimum: Așteaptă expirarea intervalului minim de reîmprospătare
         external_image: Omis. Imaginea este trimisă direct, fără generare
         before_daily_slot: În așteptare. Ecranul se generează zilnic înainte de prima afișare după 00:15
+        waiting_for_daily_render: În așteptare. Ecranul se generează zilnic înainte de prima afișare după 00:15
         daily_catch_up_started: Se actualizează. Ecranul zilnic a fost generat înainte de reîmprospătarea de astăzi de la 00:15
+        late_daily_render_waited: Se actualizează. Ecranul zilnic a fost generat înainte de reîmprospătarea de astăzi de la 00:15
         daily_catch_up_declined: Actualizare omisă. Dispozitivul nu a primit un ecran de așteptare și l-a păstrat pe cel curent în timpul generării
+        late_daily_render_not_waited: Actualizare omisă. Dispozitivul nu a primit un ecran de așteptare și l-a păstrat pe cel curent în timpul generării
         daily_catch_up_fresh_screen: Actualizat. Noul ecran zilnic a sosit
+        late_daily_render_new_screen: Actualizat. Noul ecran zilnic a sosit
         daily_catch_up_kept_screen: Actualizare încheiată. Noul ecran nu a sosit la timp, așa că a fost păstrat cel anterior
+        late_daily_render_old_screen: Actualizare încheiată. Noul ecran nu a sosit la timp, așa că a fost păstrat cel anterior
         asleep_at_display: Skipped — the device is still asleep at its next check-in
       render_statuses:
         ok: Ecran generat
@@ -6772,6 +6724,7 @@ ro:
         first_screen: prima generare de ecran
         forced: reîmprospătare manuală
         timely: reîmprospătare dependentă de timp
+        renders_every_time: reîmprospătare dependentă de timp
         no_data_changed: datele nu s-au schimbat
         all_appearances_fresh: toate dimensiunile de ecran sunt încă la zi
         device_inactive: dispozitiv deconectat
@@ -6804,6 +6757,8 @@ ro:
         data_not_refetched: datele din cache au fost reutilizate; nu era necesară o nouă preluare
         mirrors_master: oglindește ecranele dispozitivului principal
         fetch_timeout: sursa nu a răspuns la timp
+        markup_reads_clock: markup reads the current time
+        markup_picks_at_random: markup picks something at random
       serve_statuses:
         served: Ecran trimis dispozitivului
         alias: Imagine Alias trimisă dispozitivului
@@ -6878,7 +6833,7 @@ ro:
     plugin_settings_added_today: Un cont poate adăuga cel mult %{count} pluginuri pe zi. Încearcă din nou mâine.
     mashups_held: Un cont poate avea cel mult %{count} compoziții. Elimină una înainte de a adăuga alta.
     playlist_items_held: Un dispozitiv poate avea cel mult %{count} elemente în lista de redare. Elimină unul înainte de a adăuga altul.
-    saved_playlists_held: An account can hold at most %{count} saved playlists. Remove one before adding another.
+    saved_playlists_held: Ai atins limita de liste de redare salvate pe cont (%{count}). Șterge o listă înainte să adaugi alta.
   catalog_installations:
     choices:
       install: Instalează
@@ -6893,8 +6848,8 @@ ro:
       one: credit left
       other: credits left
     about_plugins:
-      one: about 1 plugin
-      other: about %{count} plugins
+      one: enough to build about 1 plugin
+      other: enough to build about %{count} plugins
     left: "%{credits} left"
     left_renews: "%{credits} left · renews %{date}"
     left_expires: "%{credits} left · expires %{date}"
@@ -7288,9 +7243,9 @@ ro:
 
       Lipește tokenul API Workflowy pentru a te conecta. Implicit vezi lista principală. Vrei un singur proiect? Adaugă ID-ul elementului, iar pluginul îl tratează ca nivel superior. Afișează până la 25 de elemente și alege dacă apar și cele finalizate (cu bifă și text tăiat).
     youtube_analytics: |-
-      Your YouTube channel stats, on a TRMNL ePaper display. Views and hours watched lead the screen, followed by average view duration, subscribers gained, view through rate, likes, comments and shares.
+      Statisticile canalului YouTube, pe un ecran TRMNL ePaper. Vizualizările și orele urmărite apar primele, apoi durata medie de vizionare, abonații câștigați, rata de vizionare, aprecierile, comentariile și distribuirile.
 
-      Connect with the Google account that owns your channel (managers of a shared channel can't connect it), then choose a lookback of 7, 28, 90 or 365 days, or Lifetime for totals since the channel started. Run more than 1 channel? Add the plugin once per channel and name each one so you can tell them apart.
+      Conectează-te cu contul Google care deține canalul (administratorii unui canal partajat nu îl pot conecta), apoi alege 7, 28, 90 sau 365 de zile. Pentru totalurile de la crearea canalului, alege „De la început”. Ai mai multe canale? Adaugă pluginul pentru fiecare și denumește-le pentru a le deosebi.
     linkedin_page: |-
       Statisticile paginii tale de companie LinkedIn, pe un ecran TRMNL ePaper. Vezi urmăritorii, urmăritorii noi, afișările, clicurile, rata de interacțiune, reacțiile, comentariile și distribuirile, cu un grafic zilnic pentru indicatorul ales.
 
@@ -7308,7 +7263,7 @@ ro:
       unpaid: Plata nu a fost finalizată, deci nu am adăugat credite de utilizare.
       processing: Plata bancară este în curs de procesare. Creditele de utilizare vor fi adăugate când plata se confirmă, în cel mult 4 zile lucrătoare.
     buy_credits: "%{credits} credite · %{price}"
-    credits_hint: Un plugin consumă aproximativ 5 credite. Creditele cumpărate sunt valabile 3 luni. La plată se adaugă un comision pentru costurile cardului și ale furnizorului.
+    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
     credits_line_item: "%{credits} credite AI TRMNL"
   banners:
     got_it: Am înțeles
@@ -7324,7 +7279,6 @@ ro:
     enable: Enable this plugin
     hero:
       description: Your favorite tools, all the juice, without the squeeze.
-      learn_more: Learn More
       title: Plugins
     icon_alt: "%{name} TRMNL plugin"
     list:
@@ -7334,20 +7288,8 @@ ro:
     meta_title: "%{name} Plugin"
     newly_added: Newly Added
     popular_plugins: Popular Plugins
-    preview_alt: "%{name} plugin preview"
-    ranking: NO. %{rank} MOST POPULAR PLUGIN
     request:
-      body: Request a plugin - the TRMNL team is here to help.
-      card_description: Contribute to our roadmap!
-      card_name: Something else?
       title: Can't find what you want?
-    results:
-      community_recipes: Community recipes
-    scroll_gallery:
-      details_unavailable: Plugin details not available
-      user_count:
-        one: "%{users} user"
-        other: "%{users} users"
     similar_plugins: Similar Plugins
     catalog_og_description: Connect your favorite tools to stay focused.
     og_description: "%{name} on TRMNL. %{description}."
@@ -7423,6 +7365,8 @@ ro:
       hackathon_already_created: A device has already been created for this hackathon entry.
       hackathon_created: Hackathon device created! Check your email.
       virtual_created: Virtual device created!
+      hardware_order: 'This order is for a TRMNL device, so there is nothing to claim here. Connect your TRMNL to Wi-Fi: it then shows its Friendly ID on screen, and you sign up with that ID.'
+      find_your_friendly_id: Find your Friendly ID
   email_unsubscribes:
     switches:
       author_digest_enabled: rezumatul săptămânal pentru autori
@@ -7430,7 +7374,9 @@ ro:
       low_battery_notification_enabled: e-mailurile pentru bateria descărcată a dispozitivului %{name}
       health_notification_enabled: alertele de funcționare pentru %{name}
       digest_enabled: Rezumatele lunare Local Art
-    footer_link: Dezabonează-te de la aceste e-mailuri
+      offer_emails_enabled: special offers
+      offline_notification_enabled: offline emails for %{name}
+      stopped_notification_enabled: stopped emails for %{name}
     show:
       title: Dezabonare
       confirm: Nu mai vrei să primești %{emails}?
@@ -7440,6 +7386,7 @@ ro:
     out_of_ai_credit:
       title: Credite AI epuizate
       message: Reîncarcă creditele pe trmnl.com pentru a actualiza %{name}
+      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
   saving: Se salvează…
   missing_devices:
     finish_setup: Configurarea Wi-Fi a acestui TRMNL nu este finalizată. Conectează-l la Wi-Fi pentru a afișa ID-ul de asociere pe ecran. Dacă nu se conectează, contactează asistența.
@@ -7528,38 +7475,6 @@ ro:
       heading: Mulțumim!
       body: Verificăm fiecare lucrare în parte. Îți trimitem un e-mail după ce o verificăm pe a ta.
       another: Trimite altă lucrare
-  artist_mailer:
-    greeting: Salut, %{name}!
-    approved:
-      subject: "„%{title}” este acum în TRMNL Local Art"
-      body: Lucrarea ta „%{title}” a fost aprobată. De acum apare prin rotație pe ecranele TRMNL setate pentru %{region}, alături de numele tău.
-      digest_note: În prima zi a fiecărei luni îți trimitem un e-mail cu numărul de afișări.
-    rejected:
-      subject: Despre lucrarea „%{title}” trimisă la Local Art
-      body: 'Mulțumim că ai trimis „%{title}”. Nu o putem adăuga în galerie. Iată motivul:'
-      resubmit: Poți trimite din nou o lucrare.
-    monthly_digest:
-      subject: Statisticile tale TRMNL Local Art pentru %{month}
-      intro: Iată de câte ori au fost afișate lucrările tale pe ecranele TRMNL în %{month}.
-      headline: Lucrarea ta a fost afișată de %{shows} pe %{devices} din %{countries}.
-      show_count:
-        one: "%{number} dată"
-        other: "%{number} de ori"
-        few: "%{number} ori"
-      device_count:
-        one: "%{number} dispozitiv"
-        other: "%{number} de dispozitive"
-        few: "%{number} dispozitive"
-      country_count:
-        one: "%{number} țară"
-        other: "%{number} de țări"
-        few: "%{number} țări"
-      piece: Lucrare
-      shows: Afișări
-      devices: Dispozitive
-      countries: Țări
-      scans: Scanări ale codului QR
-      submit_more: Ai o lucrare nouă? Trimite-o aici.
   blog_posts:
     youtube_embed:
       title: Videoclip YouTube
@@ -7584,6 +7499,7 @@ ro:
         provider: API key not configured. Set an %{provider} key in Account Settings.
       out_of_credits: You used all of your usage credits. Top up, or set an OpenRouter or Anthropic key, in Account Settings to continue.
       server_busy: Server busy. Please try again in a moment.
+      secret: This looks like %{kind}. Never paste secrets here; type it into the plugin's settings form instead, in polling headers or a password field, which the AI cannot read.
     screenshot_prefs:
       too_many_combinations: Too many combinations (%{count}). Max %{max} — pick fewer views or devices.
   analytics:
@@ -7593,7 +7509,7 @@ ro:
       author_share: Author Share
       eligibility: Eligibility
       impressions: Impressions
-      minimum_usage: "%{count} total connections"
+      minimum_usage: "%{count} connections on paid devices that checked in the last 30 days"
       payout_factors: Payout Factors
       presence: Presence
       qualifying_plugins:
@@ -7630,6 +7546,7 @@ ro:
       show_again: Show again
       show_more: Show more
       title: Live Instances
+      no_instances: No live instances yet. Health and errors show here once someone puts your plugin on a playlist.
     hidden_errors:
       create:
         success: Hidden. It will not appear here or be emailed to you.
@@ -7669,6 +7586,8 @@ ro:
       reset_errors: Reset Errors
       sizes_hint: Screens running it at each size. A screen showing it more than one way appears in each, so these are counted separately from installs and forks.
       sizes_html: Sizes &mdash; %{sizes}
+      never_run: Never run yet
+      no_new_data: No new data for %{time}
     plugin_installs:
       all_plugins: All Plugins
       title: Installs over Time
@@ -7944,13 +7863,6 @@ ro:
       write_settings:
         active: Updating settings
         past: Updated settings
-  devise:
-    mailer:
-      reset_password_instructions:
-        greeting: Hello %{name}!
-        ignore: If you didn't request this, just ignore this email.
-        requested: Someone requested a link to change your password. You can do this through the link below.
-        unchanged: Your password won't change until you access the link above and create a new one.
   case_studies:
     read_case_study: Read Case Study
     back_to_all: Back to all case studies
@@ -8061,10 +7973,6 @@ ro:
       saved_by_trmnl: Saved by TRMNL
       setup_heading: How to set up your %{name}
       show_photo_large: Show this photo large
-      trial_note:
-        one: Try it for %{count} day, no risk
-        other: Try it for %{count} days, no risk
-      try_with_your_device: Try with your device
       wizard_link: Use our setup wizard →
       wizard_prompt_html: Want it one step at a time? %{link}
       build_your_own: Build your own
@@ -8082,8 +7990,18 @@ ro:
       queue_position_html: 'You are #%{position} in a queue of %{total} orders. See the latest updates in real time %{link}.'
       shipped: Your order has been shipped! Check your email for tracking details.
       updates_link: here
+      same_device_queue_position_html: 'You are #%{position} in line for the same device from the same warehouse, out of %{total} open orders. See the latest updates in real time %{link}.'
+      shipped_tracking: Your order has shipped. Follow it with the carrier here.
+      address_check: Your order is on hold because the shipping address could not be verified. If you received an email about your address, use its link. Otherwise reply to your order confirmation with your full address, including the house or unit number and postcode.
+      order_not_found: We could not find an order with this number. Check your order confirmation email and try again.
+      queued_html:
+        zero: Your order has not shipped yet. It is next in line at the warehouse it ships from.
+        one: Your order has not shipped yet. <b>1</b> older order for the same product is ahead of it at the warehouse it ships from.
+        other: Your order has not shipped yet. <b>%{count}</b> older orders for the same product are ahead of it at the warehouse it ships from.
     status:
       checking: Checking your order…
+    create:
+      too_many: Too many lookups from your connection. Please wait a minute and try again.
   quotes:
     cancel:
       body: We will stop emailing you about this quote. You can request a new one any time.
@@ -8176,6 +8094,8 @@ ro:
       no_screen: AI-ul nu a generat niciun ecran. A returnat doar raționamentul sau textul.
       no_sources: Alege cel puțin un plugin din care să preia date panoul AI.
       write_failed: 'AI-ul nu a putut genera un ecran nou: %{reason}'
+      out_of_credit: Out of AI credit. Reload credit to make a new screen.
+      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
     asana:
       task_list_failed: Lista de sarcini a utilizatorului nu a putut fi preluată
       task_list_replied: 'Lista de sarcini a utilizatorului nu a putut fi preluată: %{code}'
@@ -8260,6 +8180,7 @@ ro:
     screenshot:
       url_required: Introdu un URL
       url_scheme: URL-ul trebuie să înceapă cu http:// sau https://
+      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
     shopify:
       credentials_refused: Shopify a refuzat adresa magazinului, ID-ul clientului sau secretul clientului
       store_not_found: Magazinul Shopify nu a fost găsit sau tokenul de acces nu este valid
@@ -8300,6 +8221,8 @@ ro:
       replied: 'Google replied %{code}: %{message}'
       request_failed: 'Search Console request failed: %{reason}'
       select_site: Select a Search Console property in the plugin settings
+    web_page_ai:
+      unreadable: Could not read the page at %{url}. The site may block automated readers.
   assistants:
     chat_list:
       label: Chats
@@ -8332,6 +8255,7 @@ ro:
       busy: Please wait for the current reply to finish.
       too_many_steps: trmy stopped this reply after too many steps. Ask again with a smaller request.
       allowance_used: trmy stopped this reply because today's free messages and your AI credit are used up.
+      stopped: trmy stopped before it answered. Please try again.
     event:
       run_action_html: "<strong>%{action}</strong>?"
       confirm: Confirm
@@ -8350,6 +8274,10 @@ ro:
       private_target_html: The server runs <strong>%{action}</strong> with these values and your secret.
       playlist_item_on_device: "%{item} on %{device}"
       confirm_all: Confirm all %{count}
+      sent: Sent. Waiting for trmy…
+      clear_playlist_warning:
+        one: Removes the only item from %{device}'s playlist.
+        other: Removes all %{count} items from %{device}'s playlist.
     field_list:
       'yes': 'Yes'
       'no': 'No'
@@ -8492,6 +8420,7 @@ ro:
     mode_switch:
       label: Home view
       trmy: trmy
+      new: New
     thinking_panel:
       label: trmy is thinking
     ask_for_plugin:
@@ -8523,11 +8452,108 @@ ro:
       open_picture: Open the full-size picture
   saved_playlists:
     create:
-      success: Saved this playlist as %{name}.
-      updated: Updated %{name} with this playlist.
+      success: Ai salvat lista cu numele „%{name}”.
+      updated: Ai actualizat lista „%{name}” cu elementele din lista curentă.
     restore:
-      started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+      success: Restored %{name} to %{device}.
+      running: A restore is still running on this device. Try again when it finishes.
     destroy:
-      success: Deleted the saved playlist %{name}.
+      success: Ai șters lista salvată „%{name}”.
   advanced_section:
     title: Advanced
+  tv_pairings:
+    sample_menu_name: Sample menu
+    show:
+      title: Add a TV
+      description: 'Type the code shown on your TV. Works with smart TVs and streaming sticks: Google TV, Android TV and Fire TV.'
+      code: Code on your TV
+      code_hint: The 8 characters shown on your TV.
+      add_tv: Add TV
+      adds: 'Adds $%{unit} per %{interval}. Your new total: $%{total} per %{interval}.'
+      free_until: Free until %{date}.
+    create:
+      success: Your TV is added. It shows your playlist in a few seconds.
+      invalid_code: This code is not valid. Codes change every 10 minutes, so check the code on your TV and type it again.
+  signage_billing:
+    active: Your TV subscription is active.
+    incomplete: The payment is not complete. Your TVs keep working until the trial ends.
+    already_subscribed: This account already has a TV subscription.
+    bill:
+      month: month
+      year: year
+      total_month:
+        one: 1 TV × $%{unit} = $%{total} per month
+        other: "%{count} TVs × $%{unit} = $%{total} per month"
+      total_year:
+        one: 1 TV × $%{unit} = $%{total} per year
+        other: "%{count} TVs × $%{unit} = $%{total} per year"
+      first_charge: Free until %{date}. Your first charge is on that day.
+      trial_ended: Your free trial ended on %{date}. Your TVs show a subscription notice until you subscribe.
+      next_charge: Next charge on %{date}.
+      proration_note: When you add a TV partway through a billing period, the next bill also includes a partial charge for that TV.
+    banner:
+      trial:
+        one: 1 TV · $%{total} per month, starting %{date} when your free trial ends.
+        other: "%{count} TVs · $%{total} per month, starting %{date} when your free trial ends."
+      locked: Your TVs show a subscription notice. Subscribe to show your content again.
+      subscribe: Subscribe
+    show:
+      title: TV subscription
+      description: Each TV costs $%{monthly} per month, or $%{annual} per year. Add or remove a TV at any time, and we adjust the bill.
+      subscribe_monthly: Pay monthly · $%{total}
+      subscribe_annual: Pay yearly · $%{total} (save $%{saving})
+      manage: Manage billing
+  last_seen: Last seen %{ago}
+  never_checked_in: Never checked in
+  saved_playlist_switches:
+    create:
+      pick_days: Pick at least one day.
+      pick_dates: Pick a start and an end date.
+  activemodel:
+    errors:
+      models:
+        payout_method_form:
+          shop_account_not_found: We can't find a TRMNL shop account for your email. Contact support and we'll connect it.
+          shop_unreachable: We couldn't reach the TRMNL shop. Try again in a few minutes.
+          attributes:
+            payout_choice:
+              blank: Pick how you want to be paid.
+              plus_unavailable: TRMNL+ months can't be added to this account.
+            paypal_email:
+              invalid: Enter the email address of your PayPal account. PayPal.me links and @usernames can't receive payouts.
+            venmo_username:
+              invalid: 'Venmo usernames are 5 to 30 characters: letters, numbers, - and _.'
+            payout_notes:
+              too_long: Notes can be up to %{count} characters.
+  undo: Undo
+  battery_level_unknown: Battery level unknown
+  passkeys:
+    default_name: Passkey
+    browser_failed: The passkey did not work. Try again, or use your password.
+    sign_in:
+      button: Sign in with a passkey
+      failed: We did not recognize that passkey. Try again, or sign in with your password.
+    options:
+      invalid_password: That password is not right. Enter your current password to add a passkey.
+    create:
+      success: Passkey added.
+      failed: We could not add that passkey. Try again.
+    update:
+      success: Passkey renamed.
+    destroy:
+      success: Passkey removed.
+    section:
+      title: Passkeys
+      hint: Sign in with Touch ID, Face ID, Windows Hello or a security key instead of your password. Your password still works.
+      add: Add a passkey
+      current_password: Current password
+      name: Name
+      rename: Rename
+      remove: Remove
+      remove_confirm: Remove %{name}? You can still sign in with your password.
+      last_used: Last used %{time} ago
+      never_used: Not used yet
+  github_logins:
+    create:
+      failed: GitHub did not confirm your login. Please try again.
+      verified: Verified as %{login} on GitHub.

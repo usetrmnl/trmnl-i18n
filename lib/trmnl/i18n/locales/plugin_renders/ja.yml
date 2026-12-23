@@ -88,6 +88,14 @@ ja:
         data_retrieval_failed: Unable to retrieve weather data. Please try again later.
         session_expired: Session expired. Please reconnect your Netatmo account in settings.
         indoor_module_missing: Selected indoor module not found. Please reconfigure in settings.
+      humidity: Humidity
+      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
+      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
+      same_as_outdoors: Same as outdoors
+      air:
+        good: Fresh
+        elevated: Open a window
+        high: Air it out
     parcel:
       delivery_by: Delivery by
       empty: There are no deliveries
@@ -174,9 +182,45 @@ ja:
         - code: 1009
           day: Overcast
           night: Overcast
+        - code: 1012
+          day: Haze
+          night: Haze
+        - code: 1015
+          day: Dust Haze
+          night: Dust Haze
+        - code: 1018
+          day: Blowing Dust
+          night: Blowing Dust
+        - code: 1021
+          day: Dust Storm
+          night: Dust Storm
+        - code: 1024
+          day: Sandstorm
+          night: Sandstorm
+        - code: 1027
+          day: Severe Sandstorm
+          night: Severe Sandstorm
         - code: 1030
           day: Mist
           night: Mist
+        - code: 1033
+          day: Smoke
+          night: Smoke
+        - code: 1036
+          day: Smoky Haze
+          night: Smoky Haze
+        - code: 1039
+          day: Smog
+          night: Smog
+        - code: 1042
+          day: Severe Smog
+          night: Severe Smog
+        - code: 1045
+          day: Saharan Dust
+          night: Saharan Dust
+        - code: 1048
+          day: Dust
+          night: Dust
         - code: 1063
           day: Light Rain
           night: Light Rain
@@ -329,37 +373,37 @@ ja:
       greeting: こんにちは、%{name}さん
       greeting_blank: こんにちは
     homey:
-      'on': 'On'
-      'off': 'Off'
-      offline: Offline
-      all_offline: Every device is offline
+      'on': オン
+      'off': オフ
+      offline: オフライン
+      all_offline: すべてのデバイスがオフラインです
       all_offline_hint:
-        one: One device is unreachable
-        other: All %{count} devices are unreachable
+        one: 1 台のデバイスに接続できません
+        other: "%{count} 台すべてのデバイスに接続できません"
       batteries_healthy:
-        one: Battery
-        other: Batteries
+        one: バッテリー
+        other: バッテリー
       batteries_low:
-        one: Needs a cell
-        other: Need a cell
-      no_batteries: No batteries to watch
-      no_batteries_hint: Nothing here reports a battery level
-      insights: Insights
-      no_chart: No chart
-      no_insights: No series pushed yet
-      no_insights_hint: A Homey app can push an Insights log to chart here
-      no_devices: Waiting for your first devices
-      no_devices_hint: They appear after the first push or cloud sync
-      state: State
-      closed: Closed
-      open: Open
-      locked: Locked
-      unlocked: Unlocked
+        one: 電池交換が必要
+        other: 電池交換が必要
+      no_batteries: 監視するバッテリーはありません
+      no_batteries_hint: バッテリー残量を報告するデバイスがありません
+      insights: インサイト
+      no_chart: グラフなし
+      no_insights: まだデータ系列が送られていません
+      no_insights_hint: Homey アプリから Insights のログを送ると、ここにグラフが表示されます
+      no_devices: 最初のデバイスを待っています
+      no_devices_hint: 最初の送信またはクラウド同期の後に表示されます
+      state: 状態
+      closed: 閉
+      open: 開
+      locked: 施錠
+      unlocked: 解錠
       errors:
-        choose_homey: Choose which Homey to display in plugin settings.
-        connect: Connect your Homey account, or push a snapshot from a Homey app — in plugin settings.
-        session_expired: Your Homey session expired. Please reconnect in plugin settings.
-        unreachable: Unable to reach Homey right now. Please try again shortly.
+        choose_homey: プラグインの設定で、表示する Homey を選んでください。
+        connect: プラグインの設定で Homey アカウントを接続するか、Homey アプリからスナップショットを送信してください。
+        session_expired: Homey のセッションが切れました。プラグインの設定で再接続してください。
+        unreachable: 現在 Homey に接続できません。しばらくしてからもう一度お試しください。
     mazevo:
       in_use: In use
       available: Available
@@ -385,31 +429,31 @@ ja:
       target: 'Target: %{date}'
       title: Days Left Until...
     home_assistant:
-      no_area: No area
-      lights_on: Lights on
-      unlocked: Unlocked
-      open: Open
-      no_entities: Nothing to show yet
-      no_entities_hint: Pick entities in Home Assistant to show them here
-      no_message: No messages yet
-      no_message_hint: Messages from Home Assistant show here
+      no_area: エリアなし
+      lights_on: 点灯中の照明
+      unlocked: 解錠
+      open: 開
+      no_entities: まだ表示するものがありません
+      no_entities_hint: Home Assistant でエンティティを選ぶと、ここに表示されます
+      no_message: メッセージはまだありません
+      no_message_hint: Home Assistant からのメッセージがここに表示されます
       states:
-        'on': 'On'
-        'off': 'Off'
-        open: Open
-        closed: Closed
-        locked: Locked
-        unlocked: Unlocked
-        detected: Detected
-        clear: Clear
-        home: Home
-        away: Away
-        wet: Wet
-        dry: Dry
-        playing: Playing
-        paused: Paused
-        idle: Idle
-        unavailable: Unavailable
+        'on': オン
+        'off': オフ
+        open: 開
+        closed: 閉
+        locked: 施錠
+        unlocked: 解錠
+        detected: 検知
+        clear: 検知なし
+        home: 在宅
+        away: 外出
+        wet: 濡れ
+        dry: 乾燥
+        playing: 再生中
+        paused: 一時停止
+        idle: 待機中
+        unavailable: 利用不可
     mashup:
       empty_slot_message: Please add a plugin to this mashup.
       empty_slot_title: Empty Slot
@@ -501,17 +545,17 @@ ja:
     dropbox_photo_album:
       add_images: Please add images to your Dropbox account under /Apps/usetrmnl.com
     eight_sleep:
-      deep_sleep: Deep Sleep
-      quality: Quality
+      deep_sleep: 深い睡眠
+      quality: 睡眠の質
       ratings:
-        fair: Fair
-        good: Good
-        low: Low
-        pay_attention: Pay Attention
-      rem_sleep: REM Sleep
-      sleep_duration: Sleep Duration
-      snoring: Snoring
-      time_to_sleep: Time to Sleep
+        fair: 普通
+        good: 良好
+        low: 低め
+        pay_attention: 要注意
+      rem_sleep: レム睡眠
+      sleep_duration: 睡眠時間
+      snoring: いびき
+      time_to_sleep: 入眠までの時間
     email_meter:
       average_response_time: Avg Response Time
       messages_received: Messages Received
@@ -519,22 +563,22 @@ ja:
       recipients: Recipients
       senders: Senders
     enphase:
-      instance_updated: "%{instance} (updated %{time})"
-      no_production_today: No production data yet today
+      instance_updated: "%{instance}（%{time} 更新）"
+      no_production_today: 本日の発電データはまだありません
       labels:
-        battery: Battery
-        battery_charge: Battery · %{percent}%
-        consumed: Consumed
-        current_power: Producing now
-        exported: Exported
-        grid_dependence: Grid dependence
-        imported: Imported
-        lifetime: Lifetime
-        net_export: Net export
-        net_import: Net import
-        peak_power: Peak today
-        produced: Produced
-        solar_offset: Solar offset
+        battery: バッテリー
+        battery_charge: バッテリー · %{percent}%
+        consumed: 消費量
+        current_power: 現在の発電電力
+        exported: 売電量
+        grid_dependence: 系統依存率
+        imported: 買電量
+        lifetime: 累計
+        net_export: 正味売電量
+        net_import: 正味買電量
+        peak_power: 本日のピーク
+        produced: 発電量
+        solar_offset: 太陽光自給率
     ethereum_wallet_balance:
       change_7_days: 7 day change
       change_90_days: 90 day change
@@ -594,8 +638,8 @@ ja:
         one: "%{score} vote"
         other: "%{score} votes"
     home_assistant_screenshot:
-      no_image: No Image
-      upload_screenshot: Upload a screenshot from Home Assistant.
+      no_image: 画像なし
+      upload_screenshot: Home Assistant からスクリーンショットをアップロードしてください。
     hubspot:
       via: via %{user}
     huckleberry:
@@ -740,6 +784,9 @@ ja:
       due: due %{date}
       no_tasks: No tasks to show
       tasks: Tasks
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Release Date: %{date}'
       title: Movies
@@ -750,21 +797,21 @@ ja:
     wiki_random_article:
       article_of_the_day: Article of the day
     withings:
-      average_suffix: " (%{value} avg)"
-      body_fat: Body-fat %
-      current_weight: Current Weight
-      daily_sleep_goal: Daily Sleep Goal
-      daily_step_goal: Daily Step Goal
-      hours: "%{hours} hrs"
-      hours_slept: Hours Slept
-      last_measurement: Last Measurement
-      muscle: Muscle %
-      sleep_efficiency: Sleep Efficiency
-      sleep_goal: Sleep Goal
-      sleep_score: Sleep Score
-      step_goal: Step Goal
-      steps_today: Steps Today
-      this_period: This Period
+      average_suffix: "（平均 %{value}）"
+      body_fat: 体脂肪率（%）
+      current_weight: 現在の体重
+      daily_sleep_goal: 1日の睡眠目標
+      daily_step_goal: 1日の歩数目標
+      hours: "%{hours}時間"
+      hours_slept: 睡眠時間
+      last_measurement: 前回の測定
+      muscle: 筋肉率（%）
+      sleep_efficiency: 睡眠効率
+      sleep_goal: 睡眠目標
+      sleep_score: 睡眠スコア
+      step_goal: 歩数目標
+      steps_today: 今日の歩数
+      this_period: この期間
     workflowy:
       no_items: No items to display
     youtube_analytics:
@@ -782,65 +829,67 @@ ja:
       total_views: Total Views
     system_screens:
       byod_error:
-        title: License needed
-        message_html: To use this feature, you need a physical device<br>or a BYOD (Bring Your Own Device) license.
+        title: ライセンスが必要です
+        message_html: この機能を使うには、実機デバイスか<br>BYOD（Bring Your Own Device）ライセンスが必要です。
       byod_trial_expired:
-        title: BYOD trial ended
-        message: Visit trmnl.com to convert your license and reactivate this device.
+        title: BYOD の試用期間が終了しました
+        message: trmnl.com でライセンスを切り替えて、このデバイスを再度有効にしてください。
       empty_state:
-        title: You're caught up!
-        message: Add more plugins to your playlist, or go enjoy the outdoors
+        title: すべて表示しました！
+        message: プレイリストにプラグインを追加するか、外の空気を楽しんでください
       identify:
-        message: Your Friendly ID
+        message: あなたのデバイス ID
       low_battery:
-        title: Low battery
-        message: Please charge your TRMNL
+        title: バッテリー残量が少なくなっています
+        message: TRMNL を充電してください
       mac_not_found:
-        title: MAC Address not registered
-        message: Visit trmnl.com/go/byod for next steps
+        title: MAC アドレスが登録されていません
+        message: 次の手順は trmnl.com/go/byod をご覧ください
       mfa_reset:
-        title: New MFA code
+        title: 新しい二要素認証コード
       rate_limit:
-        title: Rate limit exceeded (429)
-        message: Please refresh your device less often
+        title: リクエストの上限を超えました（429）
+        message: デバイスの更新頻度を下げてください
       needs_setup:
-        title: Finish setting up %{name}
-        message: Fill in %{fields} at trmnl.com
+        title: "%{name} の設定を完了してください"
+        message: trmnl.com で %{fields} を入力してください
       redirect_erroring:
-        title: Redirect plugin error
-        message: Please fix the plugin settings to resume
+        title: リダイレクトプラグインのエラー
+        message: 再開するにはプラグインの設定を修正してください
       refresh_failed:
-        title: Couldn't get an update
-        message: Showing your last screen while we try again
+        title: 更新できませんでした
+        message: 再試行中のため、前回の画面を表示しています
       refreshing:
-        title: Catching you up
-        message: Your screen will update automatically
+        title: 更新しています
+        message: 画面は自動で更新されます
       setup:
-        message: Add this Device ID at trmnl.com/start
+        message: trmnl.com/start でこのデバイス ID を追加してください
       technical_difficulties:
-        title: We're having technical difficulties
-        message: Our team is investigating. Scan the QR code for details
+        title: 技術的な問題が発生しています
+        message: 現在調査中です。詳しくは QR コードを読み取ってください
     google_analytics:
-      chart_label: "%{stat}, last %{days} days"
-      event_option: 'Event: %{name}'
+      chart_label: "%{stat}（過去 %{days} 日間）"
+      event_option: 'イベント: %{name}'
       metrics:
-        engaged_sessions: Engaged Sessions
-        mins_on_page: Mins Per Session
-        new_users: New Users
-        pageviews: Pageviews
-        sessions: Sessions
-        visitors: Visitors
-      visitors_option: Visitors (Active Users)
+        engaged_sessions: エンゲージのあったセッション
+        mins_on_page: セッションあたりの時間（分）
+        new_users: 新規ユーザー
+        pageviews: ページビュー
+        sessions: セッション
+        visitors: 訪問者
+      visitors_option: 訪問者（アクティブユーザー）
     plugin_stopped:
       title: "%{name} stopped updating"
       message: Last updated %{date}. Fix it at trmnl.com
       message_undated: This screen is out of date. Fix it at trmnl.com
     google_search_console:
       metrics:
-        clicks: Clicks
-        impressions: Impressions
+        clicks: クリック数
+        impressions: 表示回数
         ctr: CTR
-        position: Avg. Position
+        position: 平均掲載順位
+        change: Change
       columns:
-        query: Query
-        page: Page
+        query: クエリ
+        page: ページ
+      no_rows: Nothing to show for this period

@@ -88,6 +88,14 @@ ro:
         data_retrieval_failed: Datele meteo nu pot fi preluate. Încearcă din nou mai târziu.
         session_expired: Sesiunea a expirat. Reconectează-ți contul Netatmo în setări.
         indoor_module_missing: Modulul de interior selectat nu a fost găsit. Reconfigurează-l în setări.
+      humidity: Humidity
+      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
+      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
+      same_as_outdoors: Same as outdoors
+      air:
+        good: Fresh
+        elevated: Open a window
+        high: Air it out
     parcel:
       delivery_by: Livrare până la
       empty: Nu există livrări
@@ -176,9 +184,45 @@ ro:
         - code: 1009
           day: Acoperit
           night: Acoperit
+        - code: 1012
+          day: Haze
+          night: Haze
+        - code: 1015
+          day: Dust Haze
+          night: Dust Haze
+        - code: 1018
+          day: Blowing Dust
+          night: Blowing Dust
+        - code: 1021
+          day: Dust Storm
+          night: Dust Storm
+        - code: 1024
+          day: Sandstorm
+          night: Sandstorm
+        - code: 1027
+          day: Severe Sandstorm
+          night: Severe Sandstorm
         - code: 1030
           day: Ceață ușoară
           night: Ceață ușoară
+        - code: 1033
+          day: Smoke
+          night: Smoke
+        - code: 1036
+          day: Smoky Haze
+          night: Smoky Haze
+        - code: 1039
+          day: Smog
+          night: Smog
+        - code: 1042
+          day: Severe Smog
+          night: Severe Smog
+        - code: 1045
+          day: Saharan Dust
+          night: Saharan Dust
+        - code: 1048
+          day: Dust
+          night: Dust
         - code: 1063
           day: Ploaie ușoară
           night: Ploaie ușoară
@@ -751,6 +795,9 @@ ro:
       due: scadent la %{date}
       no_tasks: Nicio sarcină de afișat
       tasks: Sarcini
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Data lansării: %{date}'
       title: Filme
@@ -843,15 +890,17 @@ ro:
         visitors: Vizitatori
       visitors_option: Vizitatori (utilizatori activi)
     plugin_stopped:
-      title: "%{name} stopped updating"
-      message: Last updated %{date}. Fix it at trmnl.com
-      message_undated: This screen is out of date. Fix it at trmnl.com
+      title: "%{name} nu se mai actualizează"
+      message: 'Ultima actualizare: %{date}. Remediază problema pe trmnl.com'
+      message_undated: Ecranul nu mai este la zi. Remediază problema pe trmnl.com
     google_search_console:
       metrics:
         clicks: Clicks
         impressions: Impressions
         ctr: CTR
         position: Avg. Position
+        change: Change
       columns:
         query: Query
         page: Page
+      no_rows: Nothing to show for this period
