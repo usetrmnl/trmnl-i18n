@@ -227,10 +227,10 @@ pl:
           title: Wiadomości e-mail
           hint: Wybierz, które opcjonalne wiadomości e-mail chcesz otrzymywać od TRMNL
         payouts:
-          title: Payouts
-          hint: How we pay your Creator Fund and referral earnings
-          not_set: Not set
-          needs_update: Needs update
+          title: Wypłaty
+          hint: Jak wypłacamy środki z Funduszu Twórców i nagrody za polecenia
+          not_set: Nie ustawiono
+          needs_update: Wymaga aktualizacji
       author_digest: Tygodniowe podsumowanie dla twórców
       author_digest_hint: Cotygodniowa wiadomość o opublikowanych przez Ciebie pluginach, wysyłana tylko wtedy, gdy pojawi się coś nowego.
       community_emails: Wiadomości od społeczności
@@ -245,13 +245,13 @@ pl:
       stopped_emails_off_for: 'Włączone dla wszystkich pluginów i mashupów z wyjątkiem:'
       api_key_revoke_confirm: Unieważnić ten klucz? Wszystko, co go używa, przestanie działać.
       api_key_generate: Wygeneruj
-      offer_emails: Special offers
-      offer_emails_hint: Learn more about TRMNL hardware and services.
-      github_verify: Verify with GitHub
-      github_verified: Verified with GitHub
-      offline_emails: Device offline emails
-      offline_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
-      refer_and_earn_reward: You earn %{amount} for each order with your code that ships.
+      offer_emails: Oferty specjalne
+      offer_emails_hint: Dowiedz się więcej o sprzęcie i usługach TRMNL.
+      github_verify: Zweryfikuj za pomocą konta GitHub
+      github_verified: Zweryfikowano za pomocą konta GitHub
+      offline_emails: Powiadomienia e-mail o utracie łączności z urządzeniem
+      offline_emails_off: Wyłączone dla wszystkich urządzeń. Włącz je w ustawieniach baterii danego urządzenia w sekcji __Urządzenia__.
+      refer_and_earn_reward: Za każde wysłane zamówienie z Twoim kodem otrzymujesz %{amount}.
     update:
       success: Pomyślnie zaktualizowano profil
     reset_api_key:
@@ -296,8 +296,8 @@ pl:
       earn_credits_title: Zdobądź bezpłatnie nawet %{credits} kredytów
       earn_credits_hint: Udostępnij zdjęcie, recenzję lub film przedstawiający Twój TRMNL. Sprawdzimy materiał i przyznamy kredyty.
       earn_credits_link: Sposoby zdobywania kredytów
-      show_ai_features: Show AI features
-      show_ai_features_hint: Turn this off to hide trmy and the code agent everywhere in TRMNL.
+      show_ai_features: Pokaż funkcje AI
+      show_ai_features_hint: Wyłącz tę opcję, aby ukryć trmy i Agenta kodu w całym TRMNL.
     shared_accounts:
       title: Konta udostępnione Tobie
       hint: Wybierz konto, aby zarządzać jego urządzeniami, playlistami i pluginami, albo je opuść.
@@ -374,40 +374,40 @@ pl:
     stripe_callback:
       success: Pomyślnie zaktualizowano subskrypcję
     payouts:
-      intro: How we pay your Creator Fund and Refer and Earn earnings. We pay early each month for the month before, with what is saved here.
-      method_label: Payout method
+      intro: Tutaj wybierasz sposób wypłaty środków z Funduszu Twórców i programu "Polecaj i Zarabiaj". Na początku każdego miesiąca wypłacamy środki za poprzedni miesiąc zgodnie z zapisanymi tu ustawieniami.
+      method_label: Metoda wypłaty
       methods:
         paypal: PayPal
         venmo: Venmo
-        store_credit: Store credit
+        store_credit: Środki do wykorzystania w sklepie
         plus: TRMNL+
-        decline: Decline earnings
-      wire_title: 'Current method: Wire transfer'
-      wire_set_by: Set up by TRMNL
-      wire_body: We keep paying you by wire. To switch, pick a method below and save. Only TRMNL can set up a wire.
-      paypal_email: PayPal email
-      paypal_email_help: The email you sign in to PayPal with. It can differ from your TRMNL email.
-      paypal_username_notice: PayPal payouts now need the email address of your PayPal account. Until you change this, we keep paying your @username by hand.
-      venmo_username: Venmo username
-      venmo_help: Venmo works with US accounts only.
-      store_credit_body: We add %{multiplier}× your earnings as credit in the TRMNL shop. Spend it on anything there. It never expires.
-      shop_account: 'Shop account: %{email}'
-      shop_account_connected: 'Shop account: connected.'
-      wrong_account: Wrong account?
-      contact_support: Contact support
-      shop_account_not_found_html: We can't find a TRMNL shop account for %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Contact support</a> and we'll connect it.
-      plus_body: Each %{amount} you earn adds 1 month of TRMNL+ to this account, so %{example_amount} adds %{example_months} months. If TRMNL+ is already on, we extend it.
-      plus_timing: We add the months when we send each payout.
-      plus_unavailable_lifetime: 'Not available: you have lifetime TRMNL+.'
-      plus_unavailable_paid: 'Not available: you already pay for TRMNL+.'
-      notes_label: Notes for TRMNL
-      optional: "(optional)"
-      notes_hint: Anything we should know when we pay you, like “hold until I reach $200”.
-      notes_warning: Never paste bank account numbers here.
-      email_footer: We email %{email} each time this changes.
-      saved: Payouts saved.
-      saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
-      decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
+        decline: Rezygnuję z wynagrodzenia
+      wire_title: Obecna metoda wypłaty – przelew bankowy
+      wire_set_by: Skonfigurowano przez TRMNL
+      wire_body: Nadal będziemy wypłacać Ci środki przelewem. Aby to zmienić, wybierz poniżej inną metodę i zapisz zmiany. Tylko TRMNL może skonfigurować przelew bankowy.
+      paypal_email: Adres e-mail konta PayPal
+      paypal_email_help: Adres e-mail, którego używasz do logowania się do PayPal. Może się różnić od adresu używanego w TRMNL.
+      paypal_username_notice: Wypłaty przez PayPal wymagają teraz adresu e-mail powiązanego z kontem PayPal. Do czasu zmiany tego ustawienia nadal będziemy ręcznie wysyłać pieniądze na Twoje konto @username.
+      venmo_username: Nazwa użytkownika Venmo
+      venmo_help: Venmo obsługuje tylko konta z USA.
+      store_credit_body: Zasilimy Twoje konto w sklepie TRMNL kwotą równą Twoim zarobkom pomnożonym przez %{multiplier}. Środki możesz wydać na dowolne produkty w sklepie. Ich ważność nigdy nie wygasa.
+      shop_account: 'Konto w sklepie: %{email}'
+      shop_account_connected: Konto w sklepie jest połączone.
+      wrong_account: To nie Twoje konto?
+      contact_support: Skontaktuj się z pomocą techniczną
+      shop_account_not_found_html: Nie znaleźliśmy w sklepie TRMNL konta powiązanego z adresem %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Skontaktuj się z pomocą techniczną</a>, a połączymy Twoje konta.
+      plus_body: Za każde zarobione %{amount} dodajemy do tego konta miesiąc TRMNL+. Przykładowo za %{example_amount} otrzymasz TRMNL+ na %{example_months} mies. Jeśli masz już TRMNL+, przedłużymy subskrypcję.
+      plus_timing: Miesiące dodajemy przy każdej wypłacie.
+      plus_unavailable_lifetime: Opcja niedostępna – masz dożywotni dostęp do TRMNL+.
+      plus_unavailable_paid: Opcja niedostępna – już płacisz za TRMNL+.
+      notes_label: Uwagi dla TRMNL
+      optional: "(opcjonalnie)"
+      notes_hint: Wpisz informacje, które powinniśmy uwzględnić przy wypłacie, np. "wstrzymaj wypłatę, dopóki nie uzbieram 200 PLN".
+      notes_warning: Nigdy nie wklejaj tutaj numerów kont bankowych.
+      email_footer: O każdej zmianie powiadomimy Cię e-mailem na adres %{email}.
+      saved: Zapisano ustawienia wypłat.
+      saved_and_emailed: Zapisano ustawienia wypłat. Potwierdzenie wysłaliśmy na adres %{email}.
+      decline_body: Gdy ta opcja jest włączona, nie wypłacamy Ci wynagrodzenia ani nie odkładamy go na później. Twoją część Funduszu Twórców dzielimy między pozostałych autorów.
   dashboard:
     index:
       title: Pulpit
@@ -424,9 +424,9 @@ pl:
       pieces_of_content_displayed: Wyświetlane treści
       needs_configuration: Wymaga konfiguracji
       waiting_on_you:
-        one: 1 waiting on you
-        other: "%{count} waiting on you"
-      more_waiting: "+%{count} more"
+        one: 'Do zrobienia: 1'
+        other: 'Do zrobienia: %{count}'
+      more_waiting: i jeszcze %{count}
     plugins:
       title: Pluginy
       cta: Przejdź do pluginów
@@ -438,11 +438,11 @@ pl:
     shop:
       title: Sklep
       another_trmnl: Potrzebujesz kolejnego urządzenia TRMNL?
-      gift_card: TRMNL gift card
-      gift_heading: Know anyone who'd love a TRMNL?
+      gift_card: Karta podarunkowa TRMNL
+      gift_heading: Znasz kogoś, komu spodobałby się TRMNL?
       trmnl_og: TRMNL OG
       trmnl_x: TRMNL X
-      x_heading: Meet TRMNL X
+      x_heading: Poznaj TRMNL X
     time_saved:
       title: Zaoszczędzony czas
     discover_callout:
@@ -534,7 +534,7 @@ pl:
       maximum_compatibility: Włącz maksymalną kompatybilność
       maximum_compatibility_hint: Rozwiązuje problemy z wyświetlaniem na niektórych wyświetlaczach ePapierowych. Wyłącza szybkie odświeżanie. Wymaga oprogramowania 1.6.0 lub nowszego.
       image_rotation: Obrót obrazu
-      screen_rotation: Obrót ekranu
+      screen_rotation: Orientacja ekranu
       screen_rotation_not_supported: Obrót ekranu nie jest obecnie obsługiwany na Twoim urządzeniu.
       palette: Paleta kolorów
       palette_hint: Wybierz zestaw kolorów, który ma być wyświetlany na tym urządzeniu. Większa paleta wygląda lepiej, ale mniejsza jest szybciej rysowana na wyświetlaczach e-papierowych. Ustawienie to da się zmienić indywidualnie dla każdego elementu playlisty.
@@ -725,13 +725,13 @@ pl:
           name: Niestandardowy
           hint: Szczegółowa kontrola głębi bitowej i poszczególnych ekranów
       battery_full_capacity:
-        one: "%{count} battery, %{mah} mAh in total"
-        other: "%{count} batteries, %{mah} mAh in total"
+        one: '%{count} bateria o pojemności %{mah} mAh'
+        other: 'Liczba baterii: %{count}, łączna pojemność: %{mah} mAh'
       guest_mode_missing_from_saved_playlists:
-        one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
-        other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
-      offline_email_notification: Offline Email Notification
-      offline_email_notification_hint: Get an email when your device stops checking in, 12 hours after it was due.
+        one: Playlista %{playlists} nie zawiera tego ekranu. Gdy urządzenie przełączy się na tę playlistę, tryb gościa zostanie zresetowany.
+        other: Playlisty %{playlists} nie zawierają tego ekranu. Gdy urządzenie przełączy się na którąś z nich, tryb gościa zostanie zresetowany.
+      offline_email_notification: Powiadomienie e-mail o utracie łączności
+      offline_email_notification_hint: Otrzymasz e-mail, jeśli urządzenie nie połączy się z serwerem w ciągu 12 godzin od planowanego połączenia.
     discover_persona:
       label: Persona i Odkrywaj
       disabled_hint: Wyłączone dla urządzeń TRMNL będących kopiami lustrzanymi. Zamiast tego zarządzaj rekomendacjami na urządzeniu nadrzędnym.
@@ -751,13 +751,13 @@ pl:
       copy_playlist_to_device_label: Cel
       copy_playlist_non_destructive: Żadne istniejące elementy playlisty nie zostaną usunięte.
       byod: BYOD
-      byod_trial: BYOD trial
-      developer_edition: Developer Edition
-      no_screen_yet: No screen yet
+      byod_trial: Okres próbny BYOD
+      developer_edition: Edycja deweloperska
+      no_screen_yet: Nie ma jeszcze ekranu
       view:
-        label: Devices view
-        grid: View as Grid
-        list: View as List
+        label: Widok urządzeń
+        grid: Pokaż jako siatkę
+        list: Pokaż jako listę
     clear_playlist:
       success: Playlista urządzenia %{device} została wyczyszczona.
     copy_playlist:
@@ -1617,7 +1617,7 @@ pl:
       history: Historia
       history_and_logs: Historia i logi JS
       resize_code_and_history: Zmień rozmiar kodu, historii i logów JS
-      never_run: Never run yet
+      never_run: Jeszcze nie uruchomiono
     ai_assistant_inline:
       model_locked: Twój model AI jest ustawiany przez TRMNL
       composition_prefill: Dostosuj ten plugin do Vestaboard
@@ -1658,7 +1658,7 @@ pl:
       placeholder: Tutaj pojawi się podgląd na żywo.
       the_design_system: system projektowania
       variables_below: Zmienne szablonu znajdziesz poniżej.
-      current_time_in_utc: 'The time from "now" shows in UTC, not your time zone. To show local time, add your offset: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
+      current_time_in_utc: '"now" podaje czas UTC. Aby wyświetlić czas lokalny, dodaj przesunięcie swojej strefy czasowej: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
     visual_editor_shortcuts:
       keyboard_and_pointer_shortcuts: Skróty klawiaturowe i akcje myszy
       shortcuts: Skróty
@@ -1922,7 +1922,7 @@ pl:
     saved_playlists:
       button: Zapisane playlisty
       title: Zapisane playlisty
-      description: Save this playlist to put it back later, on this device or any other.
+      description: Zapisz tę playlistę, aby później przywrócić ją na tym lub innym urządzeniu.
       name_label: Nazwa
       name_placeholder: Dni robocze
       save: Zapisz tę playlistę
@@ -1944,35 +1944,35 @@ pl:
       switch_days_label: Dni
       add_switch: Dodaj regułę przełączania
       remove_switch: Usuń
-      switch_yearly_summary: Each year from %{date} to %{until}, at %{time}
-      on_device_badge: On this device
-      update: Update with this playlist
-      update_confirm: Replace what %{name} holds with this playlist?
-      restore_question: What should happen to the playlist %{device} shows now?
-      keep_in_current: Save it in %{name}
-      keep_as_new: Save it as a new playlist
-      keep_as_new_name: Before %{name}
-      discard_changes: Don't save it
-      schedule_link: Switch between saved playlists at set times
-      schedule_button: Switch automatically
-      schedule_empty: Save a playlist first. Then you can switch between saved playlists at set times.
-      switch_repeats_label: Repeats
-      switch_repeats_weekly: Every week
-      switch_repeats_yearly: Every year
-      switch_date_label: Start date
-      switch_until_label: End date
-      switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
-      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
+      switch_yearly_summary: Co roku od %{date} do %{until} o %{time}
+      on_device_badge: Na tym urządzeniu
+      update: Zaktualizuj za pomocą tej playlisty
+      update_confirm: Zastąpić zawartość playlisty %{name} bieżącą playlistą?
+      restore_question: Co zrobić z playlistą wyświetlaną teraz na urządzeniu %{device}?
+      keep_in_current: Zapisz ją w %{name}
+      keep_as_new: Zapisz jako nową playlistę
+      keep_as_new_name: Przed %{name}
+      discard_changes: Nie zapisuj
+      schedule_link: Przełączaj zapisane playlisty o wybranych porach
+      schedule_button: Przełączaj automatycznie
+      schedule_empty: Najpierw zapisz playlistę. Potem możesz przełączać zapisane playlisty o wybranych porach.
+      switch_repeats_label: Powtarzanie
+      switch_repeats_weekly: Co tydzień
+      switch_repeats_yearly: Co roku
+      switch_date_label: Data rozpoczęcia
+      switch_until_label: Data zakończenia
+      switch_yearly_hint: Cotygodniowe przełączanie zostanie wstrzymane do daty zakończenia. Potem urządzenie wróci do playlisty z harmonogramu tygodniowego.
+      next_switch: 'Następne przełączenie: %{name}, %{date} o %{time}.'
     restore:
-      expired: This item can no longer be restored.
-      success: Plugin restored to playlist
+      expired: Tego elementu nie można już przywrócić.
+      success: Przywrócono plugin na playliście
     upsell_trmnl_x_grid:
       badge: TRMNL X
-      locked_layout: "%{layout}, needs TRMNL X"
-      title: The 3x3 grid needs a TRMNL X
-      description: Its larger screen fits up to nine plugins on one screen. TRMNL OG screens are too small for the grid.
-      see_trmnl_x: See TRMNL X
-      close: Close
+      locked_layout: '%{layout}, wymaga TRMNL X'
+      title: Siatka 3×3 wymaga TRMNL X
+      description: Na większym ekranie TRMNL X zmieści się jednocześnie do dziewięciu pluginów. Ekrany TRMNL OG są za małe na taką siatkę.
+      see_trmnl_x: Zobacz TRMNL X
+      close: Zamknij
   plugins:
     index:
       title: Pluginy
@@ -1991,8 +1991,8 @@ pl:
       build_for_other_users: Twórz dla innych użytkowników
       discover_picks: Nie wiesz, co dodać? Pobierz rekomendacje dla %{device}
       discover_view:
-        label: Discover view
-        gallery: View as Gallery
+        label: Widok sekcji „Odkrywaj”
+        gallery: Pokaż jako galerię
     search:
       placeholder: Szukaj pluginów
     my:
@@ -2219,8 +2219,8 @@ pl:
       stopped_notifications_checkbox: Powiadom mnie e-mailem, gdy plugin przestanie się odświeżać
       reconnect_account: Połącz ponownie
       account_disconnected: Nie jest już połączone
-      lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
-      back_to_dashboard: Back to Dashboard
+      lat_lon_unavailable: Wyszukiwanie lokalizacji chwilowo nie działa. Wklej współrzędne, np. 50.26,19.02.
+      back_to_dashboard: Wróć do panelu
     import:
       archive_too_large: Archiwum ZIP jest zbyt duże (maksimum %{max_mb} MB)
       missing_entry: Archiwum ZIP nie zawiera %{filename}
@@ -2238,8 +2238,8 @@ pl:
       required_fields_missing: Wypełnij %{fields}, aby dokończyć konfigurację tego pluginu.
       oauth_disconnected: Zapisano ustawienia. Połączenie OAuth zostało rozłączone z powodu zmiany zakresów uprawnień. Połącz ponownie.
       removed_options_in_use:
-        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
-        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
+        one: Zapisano. Jedna instalacja nadal używa usuniętych wartości (%{values}). Jeśli szablon już ich nie obsługuje, ekran może wyświetlać się nieprawidłowo.
+        other: 'Zapisano. Liczba instalacji nadal korzystających z usuniętych wartości (%{values}): %{count}. Jeśli szablon już ich nie obsługuje, ekrany mogą wyświetlać się nieprawidłowo.'
     add_to_playlist:
       added_to_device: Dodano do playlisty urządzenia %{device}
     remote_select:
@@ -2302,7 +2302,7 @@ pl:
       submit: Wygeneruj ikonę
       generating: Generowanie ikony
       failed: Nie udało się wygenerować ikony. Spróbuj ponownie lub zmień opis.
-      open: Draw with AI
+      open: Rysuj z pomocą AI
     remixes:
       name: 'Remiks: %{name}'
       create:
@@ -2375,7 +2375,7 @@ pl:
       justification_submit: Zapisz moje uzasadnienie
       your_reason: Twoje uzasadnienie. Możesz teraz przesłać recepturę, a nasz zespół zapozna się z nim podczas weryfikacji.
       failed_too_large: trmy nie dała rady tego sprawdzić, bo receptura zawiera ponad %{size} kB tekstu. Zmniejsz jej objętość i spróbuj ponownie lub wyślij do zatwierdzenia, gdy będzie gotowa, aby ktoś z naszego zespołu ją przejrzał.
-      daily_limit_reached: You can ask trmy %{count} times in 24 hours. You can ask again after %{time}.
+      daily_limit_reached: W ciągu 24 godzin możesz zapytać trmy %{count} razy. Kolejne pytanie możesz zadać po %{time}.
     data_flow:
       title: Przepływ danych
       markup: Kod szablonu
@@ -2445,7 +2445,7 @@ pl:
       show_password: Pokaż hasło
       stored: 'Zapisano: %{value}'
       xhr_endpoint_oauth_gap_html: Ta lista rozwijana korzysta z <code>endpoint</code>, który działa w przeglądarce i nie może wysłać Twojego tokenu OAuth. Aby wywołać uwierzytelnione API, użyj zamiast tego bloku <code>remote:</code>.
-      optional: "(optional)"
+      optional: "(opcjonalnie)"
     google_photos:
       import_session:
         no_picked_media: Nie znaleziono wybranych multimediów dla tej sesji
@@ -2545,7 +2545,7 @@ pl:
         tidbyt_canvas: Obszar roboczy Tidbyt
         vestaboard_canvas: Obszar roboczy Vestaboard
     wall_picture:
-      share: Share
+      share: Udostępnij
       hint: Utwórz publiczną stronę przedstawiającą ten ekran na urządzeniu TRMNL zawieszonym na ścianie, aby móc udostępnić go w dowolnym miejscu.
       confirm_button: Utwórz publiczną stronę
       confirm: Spowoduje to utworzenie publicznej strony z tym ekranem. Każdy, kto posiada link, będzie mógł ją wyświetlić, a wyszukiwarki mogą ją indeksować.
@@ -2554,12 +2554,12 @@ pl:
       create:
         not_landscape: Ten ekran ma orientację pionową lub jest obrócony, dlatego obecnie nie można umieścić go na zdjęciu ściany.
     icon_upload:
-      open: Upload
-      empty: Upload an icon
+      open: Prześlij
+      empty: Prześlij ikonę
     upsell_color_device_nudge:
-      message: Your photos look best on a color screen.
-      frame: See TRMNL Frame
-      bwry: See TRMNL BWRY
+      message: Twoje zdjęcia wyglądają najlepiej na kolorowym ekranie.
+      frame: Zobacz TRMNL Frame
+      bwry: Zobacz TRMNL BWRY
   recipes:
     index:
       newest_to_oldest: Od najnowszych do najstarszych
@@ -2568,7 +2568,7 @@ pl:
       search_placeholder: 'Szukaj, np.: Komiks'
       filtered_for_device: Wyświetlanie receptur z układem dla urządzenia %{device}.
       trending: Popularne w tym tygodniu
-      recently_updated: Recently Updated
+      recently_updated: Ostatnio zaktualizowane
   schedules:
     form:
       append: Oraz…
@@ -2630,7 +2630,7 @@ pl:
         rights_confirmed_at: Potwierdzenie
         title: Tytuł
       device:
-        refresh_preference: Screen Refresh
+        refresh_preference: Odświeżanie ekranu
     errors:
       models:
         account_membership:
@@ -2673,7 +2673,7 @@ pl:
           invalid_characters: zawiera niedozwolone znaki
           attributes:
             email:
-              no_mail_server: cannot receive mail. Check the spelling after the @.
+              no_mail_server: nie może odbierać wiadomości. Sprawdź pisownię po znaku @.
         artwork:
           attributes:
             image:
@@ -3197,7 +3197,7 @@ pl:
         annual_html: Rocznie &mdash; $%{price}/zasób<br>(2 miesiące gratis)
         interval: Okres rozliczeniowy
         monthly_html: Miesięcznie &mdash; $%{price}/zasób
-        trade_in_trial_total: 'Estimated first annual charge after the trial with your trade-in credit: %{total} before taxes or other discounts.'
+        trade_in_trial_total: 'Szacowana opłata za pierwszy rok po okresie próbnym, z uwzględnieniem rabatu za oddane urządzenie, bez podatków i pozostałych rabatów: %{total}.'
       tagline: Harmonogramy sal na wyświetlaczach z rezerwacją na miejscu przez kod QR.
       sync_failure_email:
         subject: Nie udało się zsynchronizować kalendarza Rezerwacji "%{name}"
@@ -4239,18 +4239,18 @@ pl:
       subscription_calculator:
         annual_breakdown: "%{quantity} × %{price} rocznie"
       setup_reminder_email:
-        subject: Finish setting up Booking
-        intro: You installed Booking a few days ago, but no room shows on a TRMNL yet.
-        instructions: Connect a calendar, pick the rooms you want to show, and add each room to a device. It takes a few minutes.
-        finish_setup: Finish setup
-        help: Questions? Reply to this email and our team will help.
+        subject: Dokończ konfigurację Booking
+        intro: Od instalacji Booking minęło już kilka dni, ale na żadnym urządzeniu TRMNL nie widać jeszcze sal.
+        instructions: Podłącz kalendarz, wybierz sale, które chcesz wyświetlać, i dodaj każdą z nich do urządzenia. Zajmie to kilka minut.
+        finish_setup: Dokończ konfigurację
+        help: Masz pytania? Odpowiedz na tę wiadomość, a nasz zespół Ci pomoże.
       sync_failure_digest_email:
         subject:
-          one: Booking calendar "%{name}" could not sync
-          other: "%{count} Booking calendars could not sync"
+          one: Nie udało się zsynchronizować kalendarza „%{name}” w Booking
+          other: 'Błąd synchronizacji kalendarzy w Booking (liczba kalendarzy: %{count})'
         intro:
-          one: 'Booking has not synced this calendar for more than %{days} days:'
-          other: 'Booking has not synced these %{count} calendars for more than %{days} days:'
+          one: 'Od ponad %{days} dni Booking nie synchronizuje tego kalendarza:'
+          other: 'Od ponad %{days} dni Booking nie synchronizuje poniższych kalendarzy (%{count}):'
     fleet:
       tagline: Odzwierciedlaj ekran i ustawienia jednego urządzenia na wielu wyświetlaczach.
       check_ins:
@@ -4691,7 +4691,7 @@ pl:
     search_bar:
       sort_by: 'Sortuj według:'
       plugin_catalog_placeholder: Szukaj pluginów według nazwy, opisu lub kategorii
-      min_two_characters: Type at least 2 characters to search
+      min_two_characters: Wpisz co najmniej 2 znaki, aby wyszukać
     search_summary:
       found: "%{results} wyników dla „%{query}”"
       none: Nic nie pasuje do „%{query}”. Spróbuj krótszego słowa.
@@ -4824,7 +4824,7 @@ pl:
       x_still_in_flashing_mode: Jeśli ekran nie zmieni się w ciągu 2 minut, X nadal jest w trybie wgrywania firmware'u. Pozostaw przewód podłączony i kliknij poniższy przycisk.
       x_restart_button: Uruchom ponownie mojego X
       x_restart_sent: Wysłano polecenie restartu. Ekran zmieni się w ciągu kilku sekund.
-      x_screen_frozen: If the screen does not change within 2 minutes, or it was frozen before you flashed, the X may still be in flashing mode. Keep the cable in, wait 2 minutes, then click the button below.
+      x_screen_frozen: Jeśli ekran nie zmieni się w ciągu 2 minut lub przestał reagować jeszcze przed wgraniem firmware, TRMNL X może nadal być w trybie wgrywania firmware. Pozostaw kabel podłączony, odczekaj 2 minuty i kliknij poniższy przycisk.
     home:
       hero:
         title: Sprawdzenie jednej rzeczy w telefonie nigdy nie kończy się na jednej rzeczy
@@ -5184,8 +5184,8 @@ pl:
       please_wait: Proszę czekać...
       submit: Sprawdź status
       checking: Sprawdzanie zamówienia…
-      email_label: Checkout email (optional)
-      email_hint: The email you ordered with. Add it to see your tracking link once your order ships.
+      email_label: Adres e-mail podany przy zakupie (opcjonalnie)
+      email_hint: Podaj adres e-mail użyty przy składaniu zamówienia, aby po wysyłce zobaczyć link do śledzenia przesyłki.
     search_insights:
       meta_title: Statystyki wyszukiwania
       page_title: Statystyki wyszukiwania | %{company_name}
@@ -6323,7 +6323,7 @@ pl:
       rss_feed: Kanał RSS TRMNL
       social_profile: TRMNL na %{network}
       terms: Regulamin
-      digital_signage: Digital Signage
+      digital_signage: Wyświetlacze informacyjne
     nav:
       case_studies: Studia przypadków
       close_menu: Zamknij menu
@@ -6496,7 +6496,7 @@ pl:
         violet: Fioletowy
         purple: Purpurowy
         pink: Różowy
-        mashup: Mashup style
+        mashup: Styl mashupu
       picker:
         dark_side: Ciemna strona
         bright_side: Jasna strona
@@ -6511,7 +6511,7 @@ pl:
         grayscale: Skala szarości
       export_bundle: Pobierz motyw
       fit_to_screen: Dopasuj do ekranu
-      sample_mashup: Mashup sample
+      sample_mashup: Przykładowy mashup
   timelines:
     trace:
       outcomes:
@@ -6732,8 +6732,8 @@ pl:
         data_not_refetched: ponownie użyto danych z pamięci podręcznej, ponowne pobranie nie było jeszcze wymagane
         mirrors_master: odzwierciedla ekrany urządzenia nadrzędnego
         fetch_timeout: źródło nie odpowiedziało w wymaganym czasie
-        markup_reads_clock: markup reads the current time
-        markup_picks_at_random: markup picks something at random
+        markup_reads_clock: kod szablonu odczytuje bieżący czas
+        markup_picks_at_random: kod szablonu dokonuje losowego wyboru
       serve_statuses:
         served: Ekran wysłany do urządzenia
         alias: Obraz aliasu wysłany do urządzenia
@@ -6822,8 +6822,8 @@ pl:
       one: pozostały kredyt
       other: pozostałe kredyty
     about_plugins:
-      one: enough to build about 1 plugin
-      other: enough to build about %{count} plugins
+      one: wystarczy na stworzenie około 1 pluginu
+      other: 'orientacyjna liczba pluginów, które możesz stworzyć: %{count}'
     left: 'Pozostało: %{credits}'
     left_renews: 'Pozostało: %{credits} · odnowienie %{date}'
     left_expires: 'Pozostało: %{credits} · wygasa %{date}'
@@ -7237,7 +7237,7 @@ pl:
       unpaid: Płatność nie została zakończona, więc limit użycia nie został dodany.
       processing: Twoja płatność bankowa jest przetwarzana. Kredyty zostaną przyznane po zaksięgowaniu płatności, co może zająć do 4 dni roboczych.
     buy_credits: "%{credits} kredytów · %{price}"
-    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
+    credits_hint: Stworzenie pluginu kosztuje około 5 kredytów. AI Dashboard i Web Page AI zużywają mniej niż 1 kredyt na każdy nowy ekran. Kupione kredyty są ważne przez 3 miesiące. Przy zakupie doliczamy opłatę za obsługę płatności kartą i usługi dostawcy.
     credits_line_item: "%{credits} kredytów AI TRMNL"
   banners:
     got_it: Rozumiem
@@ -7300,12 +7300,12 @@ pl:
     default: Domyślne
     device: Urządzenie
     font_family: Rodzina czcionek
-    landscape: Poziomy
+    landscape: Pozioma
     light: Jasny
     light_mode: Tryb jasny
     orientation: Orientacja
     palette: Paleta kolorów
-    portrait: Pionowy
+    portrait: Pionowa
     preview: Podgląd
     raw: Obraz źródłowy
     reset: Resetuj
@@ -7339,8 +7339,8 @@ pl:
       hackathon_already_created: Dla tego zgłoszenia do hackathonu utworzono już urządzenie.
       hackathon_created: Utworzono urządzenie na potrzeby hackathonu! Sprawdź pocztę e-mail.
       virtual_created: Utworzono urządzenie wirtualne!
-      hardware_order: 'This order is for a TRMNL device, so there is nothing to claim here. Connect your TRMNL to Wi-Fi: it then shows its Friendly ID on screen, and you sign up with that ID.'
-      find_your_friendly_id: Find your Friendly ID
+      hardware_order: To zamówienie dotyczy urządzenia TRMNL, więc nie musisz tu niczego odbierać. Połącz TRMNL z siecią Wi-Fi. Na ekranie pojawi się Przyjazne ID, którego użyjesz do rejestracji.
+      find_your_friendly_id: Znajdź swoje Przyjazne ID
   email_unsubscribes:
     switches:
       author_digest_enabled: cotygodniowe podsumowanie dla twórców
@@ -7348,9 +7348,9 @@ pl:
       low_battery_notification_enabled: powiadomienia e-mail o niskim poziomie baterii urządzenia %{name}
       health_notification_enabled: powiadomienia o problemach z pluginem %{name}
       digest_enabled: Miesięczne podsumowania Local Art
-      offer_emails_enabled: special offers
-      offline_notification_enabled: offline emails for %{name}
-      stopped_notification_enabled: stopped emails for %{name}
+      offer_emails_enabled: oferty specjalne
+      offline_notification_enabled: powiadomienia e-mail o utracie łączności z urządzeniem %{name}
+      stopped_notification_enabled: powiadomienia e-mail o wstrzymaniu odświeżania %{name}
     show:
       title: Anuluj subskrypcję
       confirm: Przestać wysyłać %{emails}?
@@ -7360,7 +7360,7 @@ pl:
     out_of_ai_credit:
       title: Wyczerpano kredyty AI
       message: Doładuj kredyty na trmnl.com, aby zaktualizować %{name}
-      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
+      message_without_plus: Wykup TRMNL+ lub doładuj kredyty na trmnl.com, aby zaktualizować %{name}
   saving: Zapisywanie…
   missing_devices:
     finish_setup: Ten TRMNL nie ma jeszcze skonfigurowanego Wi-Fi. Podłącz go do Wi-Fi, aby zobaczyć Przyjazne ID. Jeśli masz kłopoty z podłączeniem, skontaktuj się z pomocą techniczną.
@@ -7473,7 +7473,7 @@ pl:
         provider: Nie skonfigurowano klucza API. Ustaw klucz %{provider} w ustawieniach konta.
       out_of_credits: Wykorzystano wszystkie kredyty. Aby kontynuować, doładuj je lub ustaw klucz OpenRouter albo Anthropic w ustawieniach konta.
       server_busy: Serwer jest zajęty. Spróbuj ponownie za chwilę.
-      secret: This looks like %{kind}. Never paste secrets here; type it into the plugin's settings form instead, in polling headers or a password field, which the AI cannot read.
+      secret: Wygląda na to, że to %{kind}. Nigdy nie wklejaj tu poufnych danych. Wprowadź je w ustawieniach pluginu, w nagłówkach zapytań lub w polu hasła. AI nie ma do nich dostępu.
     screenshot_prefs:
       too_many_combinations: Zbyt wiele kombinacji (%{count}). Maksymalnie %{max} — wybierz mniej widoków lub urządzeń.
   analytics:
@@ -7483,7 +7483,7 @@ pl:
       author_share: Udział twórcy
       eligibility: Kryteria kwalifikacji
       impressions: Wyświetlenia
-      minimum_usage: "%{count} connections on paid devices that checked in the last 30 days"
+      minimum_usage: 'Wymagana liczba połączeń na płatnych urządzeniach, które zgłosiły się w ciągu ostatnich 30 dni: %{count}'
       payout_factors: Czynniki wpływające na wypłatę
       presence: Obecność
       qualifying_plugins:
@@ -7520,7 +7520,7 @@ pl:
       show_again: Pokaż ponownie
       show_more: Pokaż więcej
       title: Aktywne instancje
-      no_instances: No live instances yet. Health and errors show here once someone puts your plugin on a playlist.
+      no_instances: Brak aktywnych instancji. Gdy ktoś doda Twój plugin do playlisty, zobaczysz tu informacje o jego stanie i błędach.
     hidden_errors:
       create:
         success: Ukryto. Komunikat nie będzie tutaj wyświetlany ani wysyłany pocztą e-mail.
@@ -7560,8 +7560,8 @@ pl:
       reset_errors: Resetuj błędy
       sizes_hint: Ekrany wykorzystujące plugin w każdym rozmiarze. Ekran wyświetlający go na kilka sposobów jest uwzględniany w każdym z nich, więc są one liczone niezależnie od instalacji i forków.
       sizes_html: Rozmiary &mdash; %{sizes}
-      never_run: Never run yet
-      no_new_data: No new data for %{time}
+      never_run: Jeszcze nie uruchomiono
+      no_new_data: Brak nowych danych od %{time}
     plugin_installs:
       all_plugins: Wszystkie pluginy
       title: Instalacje w czasie
@@ -7964,18 +7964,18 @@ pl:
       queue_position_html: Twoje miejsce w kolejce to %{position} z %{total} zamówień. Najnowsze informacje w czasie rzeczywistym znajdziesz %{link}.
       shipped: Twoje zamówienie zostało wysłane! Sprawdź pocztę e-mail, aby uzyskać informacje o śledzeniu przesyłki.
       updates_link: tutaj
-      same_device_queue_position_html: 'You are #%{position} in line for the same device from the same warehouse, out of %{total} open orders. See the latest updates in real time %{link}.'
-      shipped_tracking: Your order has shipped. Follow it with the carrier here.
-      address_check: Your order is on hold because the shipping address could not be verified. If you received an email about your address, use its link. Otherwise reply to your order confirmation with your full address, including the house or unit number and postcode.
-      order_not_found: We could not find an order with this number. Check your order confirmation email and try again.
+      same_device_queue_position_html: 'Twoje miejsce w kolejce zamówień na to samo urządzenie z tego samego magazynu: %{position} z %{total}. Bieżące informacje znajdziesz tutaj: %{link}.'
+      shipped_tracking: Zamówienie zostało wysłane. Tutaj możesz śledzić przesyłkę na stronie przewoźnika.
+      address_check: Wstrzymaliśmy realizację zamówienia, ponieważ nie udało się zweryfikować adresu dostawy. Jeśli masz od nas e-mail w sprawie adresu, skorzystaj z zawartego w nim linku. W przeciwnym razie odpowiedz na potwierdzenie zamówienia, podając pełny adres z numerem domu lub mieszkania i kodem pocztowym.
+      order_not_found: Nie znaleźliśmy zamówienia o tym numerze. Sprawdź numer w e-mailu z potwierdzeniem zamówienia i spróbuj ponownie.
       queued_html:
-        zero: Your order has not shipped yet. It is next in line at the warehouse it ships from.
-        one: Your order has not shipped yet. <b>1</b> older order for the same product is ahead of it at the warehouse it ships from.
-        other: Your order has not shipped yet. <b>%{count}</b> older orders for the same product are ahead of it at the warehouse it ships from.
+        zero: Twoje zamówienie czeka na wysyłkę. Jest pierwsze w kolejce w magazynie, z którego zostanie wysłane.
+        one: Twoje zamówienie czeka na wysyłkę. W tym samym magazynie przed nim jest <b>1</b> wcześniejsze zamówienie na ten sam produkt.
+        other: 'Twoje zamówienie czeka na wysyłkę. Liczba wcześniejszych zamówień na ten sam produkt w kolejce w tym magazynie: <b>%{count}</b>.'
     status:
       checking: Sprawdzanie zamówienia…
     create:
-      too_many: Too many lookups from your connection. Please wait a minute and try again.
+      too_many: Z Twojego adresu wysłano zbyt wiele zapytań. Odczekaj minutę i spróbuj ponownie.
   quotes:
     cancel:
       body: Przestaniemy wysyłać Ci wiadomości dotyczące tej oferty. W każdej chwili możesz poprosić o nową.
@@ -8068,8 +8068,8 @@ pl:
       no_screen: AI wygenerowała jedynie rozumowanie lub tekst, bez ekranu.
       no_sources: Wybierz co najmniej jeden plugin, z którego Pulpit AI ma odczytywać dane.
       write_failed: 'AI nie mogła utworzyć nowego ekranu: %{reason}'
-      out_of_credit: Out of AI credit. Reload credit to make a new screen.
-      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
+      out_of_credit: Wyczerpano kredyty AI. Doładuj je, aby utworzyć nowy ekran.
+      out_of_credit_own_api_key_off: Wyczerpano kredyty AI. Doładuj je lub włącz opcję „Użyj własnego klucza AI” w ustawieniach tego pluginu.
     asana:
       task_list_failed: Nie udało się pobrać listy zadań użytkownika
       task_list_replied: 'Nie udało się pobrać listy zadań użytkownika: %{code}'
@@ -8154,7 +8154,7 @@ pl:
     screenshot:
       url_required: Adres URL jest wymagany
       url_scheme: Adres URL musi zaczynać się od http:// lub https://
-      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
+      url_userinfo: Adres URL nie może zawierać nazwy użytkownika i hasła. Należy je przesłać jako nagłówek "Authorization" w polu "Headers".
     shopify:
       credentials_refused: Shopify odrzucił adres sklepu, identyfikator klienta lub sekret klienta
       store_not_found: Nie znaleziono sklepu Shopify lub token dostępu jest nieprawidłowy
@@ -8196,7 +8196,7 @@ pl:
       request_failed: 'Żądanie do Search Console nie powiodło się: %{reason}'
       select_site: Wybierz usługę Search Console w ustawieniach pluginu
     web_page_ai:
-      unreadable: Could not read the page at %{url}. The site may block automated readers.
+      unreadable: Nie udało się odczytać strony pod adresem %{url}. Witryna może blokować automatyczny dostęp do treści.
   assistants:
     chat_list:
       label: Czaty
@@ -8229,7 +8229,7 @@ pl:
       busy: Poczekaj na zakończenie bieżącej odpowiedzi.
       too_many_steps: trmy przerwał tę odpowiedź po wykonaniu zbyt wielu kroków. Spróbuj ponownie z mniejszym zadaniem.
       allowance_used: trmy przerwał tę odpowiedź, ponieważ wyczerpano dzisiejsze bezpłatne wiadomości i Twoje kredyty AI.
-      stopped: trmy stopped before it answered. Please try again.
+      stopped: trmy przerwał działanie przed udzieleniem odpowiedzi. Spróbuj ponownie.
     event:
       run_action_html: "<strong>%{action}</strong>?"
       confirm: Potwierdź
@@ -8248,10 +8248,10 @@ pl:
       private_target_html: Serwer wykonuje <strong>%{action}</strong> z tymi wartościami i Twoim sekretem.
       playlist_item_on_device: "%{item} na %{device}"
       confirm_all: Potwierdź wszystkie %{count}
-      sent: Sent. Waiting for trmy…
+      sent: Wysłano. Czekam na odpowiedź trmy…
       clear_playlist_warning:
-        one: Removes the only item from %{device}'s playlist.
-        other: Removes all %{count} items from %{device}'s playlist.
+        one: Spowoduje to usunięcie jedynego elementu z playlisty urządzenia %{device}.
+        other: 'Spowoduje to usunięcie wszystkich elementów z playlisty urządzenia %{device} (łącznie: %{count}).'
     field_list:
       'yes': Tak
       'no': Nie
@@ -8429,105 +8429,105 @@ pl:
       success: Zapisano playlistę jako %{name}.
       updated: Zaktualizowano zapisaną playlistę %{name} zawartością bieżącej playlisty.
     restore:
-      success: Restored %{name} to %{device}.
-      running: A restore is still running on this device. Try again when it finishes.
+      success: Przywrócono playlistę %{name} na urządzeniu %{device}.
+      running: Na tym urządzeniu nadal trwa przywracanie playlisty. Spróbuj ponownie po zakończeniu.
     destroy:
       success: Usunięto zapisaną playlistę %{name}.
   advanced_section:
     title: Zaawansowane
   tv_pairings:
-    sample_menu_name: Sample menu
+    sample_menu_name: Przykładowe menu
     show:
-      title: Add a TV
-      description: 'Type the code shown on your TV. Works with smart TVs and streaming sticks: Google TV, Android TV and Fire TV.'
-      code: Code on your TV
-      code_hint: The 8 characters shown on your TV.
-      add_tv: Add TV
-      adds: 'Adds $%{unit} per %{interval}. Your new total: $%{total} per %{interval}.'
-      free_until: Free until %{date}.
+      title: Dodaj telewizor
+      description: Wpisz kod wyświetlany na telewizorze. Obsługujemy telewizory Smart TV i przystawki z systemami Google TV, Android TV i Fire TV.
+      code: Kod z telewizora
+      code_hint: 8 znaków widocznych na ekranie telewizora.
+      add_tv: Dodaj telewizor
+      adds: 'Dodatkowy koszt: $%{unit} za %{interval}. Nowa łączna opłata: $%{total} za %{interval}.'
+      free_until: Bezpłatnie do %{date}.
     create:
-      success: Your TV is added. It shows your playlist in a few seconds.
-      invalid_code: This code is not valid. Codes change every 10 minutes, so check the code on your TV and type it again.
+      success: Dodano telewizor. Za kilka sekund pojawi się na nim Twoja playlista.
+      invalid_code: Kod jest nieprawidłowy. Kody zmieniają się co 10 minut. Sprawdź aktualny kod na telewizorze i wpisz go ponownie.
   signage_billing:
-    active: Your TV subscription is active.
-    incomplete: The payment is not complete. Your TVs keep working until the trial ends.
-    already_subscribed: This account already has a TV subscription.
+    active: Twoja subskrypcja TV jest aktywna.
+    incomplete: Płatność nie została zakończona. Telewizory będą działać do końca okresu próbnego.
+    already_subscribed: Na tym koncie jest już aktywna subskrypcja TV.
     bill:
-      month: month
-      year: year
+      month: miesiąc
+      year: rok
       total_month:
-        one: 1 TV × $%{unit} = $%{total} per month
-        other: "%{count} TVs × $%{unit} = $%{total} per month"
+        one: 1 TV × $%{unit} = $%{total} miesięcznie
+        other: '%{count} TV × $%{unit} = $%{total} miesięcznie'
       total_year:
-        one: 1 TV × $%{unit} = $%{total} per year
-        other: "%{count} TVs × $%{unit} = $%{total} per year"
-      first_charge: Free until %{date}. Your first charge is on that day.
-      trial_ended: Your free trial ended on %{date}. Your TVs show a subscription notice until you subscribe.
-      next_charge: Next charge on %{date}.
-      proration_note: When you add a TV partway through a billing period, the next bill also includes a partial charge for that TV.
+        one: 1 TV × $%{unit} = $%{total} rocznie
+        other: '%{count} TV × $%{unit} = $%{total} rocznie'
+      first_charge: Bezpłatnie do %{date}. Tego dnia pobierzemy pierwszą opłatę.
+      trial_ended: Bezpłatny okres próbny zakończył się %{date}. Do czasu wykupienia subskrypcji na telewizorach będzie wyświetlany komunikat o subskrypcji.
+      next_charge: Następną opłatę pobierzemy %{date}.
+      proration_note: Jeśli dodasz telewizor w trakcie okresu rozliczeniowego, na kolejnym rachunku uwzględnimy też opłatę za część okresu, w której telewizor był dodany do konta.
     banner:
       trial:
-        one: 1 TV · $%{total} per month, starting %{date} when your free trial ends.
-        other: "%{count} TVs · $%{total} per month, starting %{date} when your free trial ends."
-      locked: Your TVs show a subscription notice. Subscribe to show your content again.
-      subscribe: Subscribe
+        one: 1 TV · $%{total} miesięcznie od %{date}, po zakończeniu bezpłatnego okresu próbnego.
+        other: '%{count} TV · $%{total} miesięcznie od %{date}, po zakończeniu bezpłatnego okresu próbnego.'
+      locked: Na telewizorach widać komunikat o subskrypcji. Wykup subskrypcję, aby ponownie wyświetlać swoje treści.
+      subscribe: Subskrybuj
     show:
-      title: TV subscription
-      description: Each TV costs $%{monthly} per month, or $%{annual} per year. Add or remove a TV at any time, and we adjust the bill.
-      subscribe_monthly: Pay monthly · $%{total}
-      subscribe_annual: Pay yearly · $%{total} (save $%{saving})
-      manage: Manage billing
-  last_seen: Last seen %{ago}
-  never_checked_in: Never checked in
+      title: Subskrypcja TV
+      description: Każdy telewizor kosztuje $%{monthly} miesięcznie lub $%{annual} rocznie. Możesz dodawać i usuwać telewizory w dowolnym momencie, a my odpowiednio przeliczymy opłatę.
+      subscribe_monthly: Płać co miesiąc · $%{total}
+      subscribe_annual: Płać co rok · $%{total} (oszczędzasz $%{saving})
+      manage: Zarządzaj płatnościami
+  last_seen: 'Ostatnie połączenie: %{ago}'
+  never_checked_in: Brak połączeń z serwerem
   saved_playlist_switches:
     create:
-      pick_days: Pick at least one day.
-      pick_dates: Pick a start and an end date.
+      pick_days: Wybierz co najmniej jeden dzień.
+      pick_dates: Wybierz datę rozpoczęcia i zakończenia.
   activemodel:
     errors:
       models:
         payout_method_form:
-          shop_account_not_found: We can't find a TRMNL shop account for your email. Contact support and we'll connect it.
-          shop_unreachable: We couldn't reach the TRMNL shop. Try again in a few minutes.
+          shop_account_not_found: Nie znaleźliśmy w sklepie TRMNL konta powiązanego z Twoim adresem e-mail. Skontaktuj się z pomocą techniczną, a połączymy Twoje konta.
+          shop_unreachable: Nie udało się połączyć ze sklepem TRMNL. Spróbuj ponownie za kilka minut.
           attributes:
             payout_choice:
-              blank: Pick how you want to be paid.
-              plus_unavailable: TRMNL+ months can't be added to this account.
+              blank: Wybierz metodę wypłaty.
+              plus_unavailable: Do tego konta nie można dodać miesięcy TRMNL+.
             paypal_email:
-              invalid: Enter the email address of your PayPal account. PayPal.me links and @usernames can't receive payouts.
+              invalid: Podaj adres e-mail powiązany z kontem PayPal. Nie można wysyłać wypłat na linki PayPal.me ani na nazwy użytkowników w formacie @username.
             venmo_username:
-              invalid: 'Venmo usernames are 5 to 30 characters: letters, numbers, - and _.'
+              invalid: Nazwa użytkownika Venmo musi mieć od 5 do 30 znaków. Dozwolone są litery, cyfry, łącznik (-) i podkreślenie (_).
             payout_notes:
-              too_long: Notes can be up to %{count} characters.
-  undo: Undo
-  battery_level_unknown: Battery level unknown
+              too_long: 'Maksymalna liczba znaków w uwagach: %{count}.'
+  undo: Cofnij
+  battery_level_unknown: Nieznany poziom naładowania baterii
   passkeys:
-    default_name: Passkey
-    browser_failed: The passkey did not work. Try again, or use your password.
+    default_name: Klucz dostępu
+    browser_failed: Klucz dostępu nie zadziałał. Spróbuj ponownie lub użyj hasła.
     sign_in:
-      button: Sign in with a passkey
-      failed: We did not recognize that passkey. Try again, or sign in with your password.
+      button: Zaloguj się kluczem dostępu
+      failed: Nie rozpoznaliśmy tego klucza dostępu. Spróbuj ponownie lub zaloguj się hasłem.
     options:
-      invalid_password: That password is not right. Enter your current password to add a passkey.
+      invalid_password: Nieprawidłowe hasło. Aby dodać klucz dostępu, wpisz aktualne hasło.
     create:
-      success: Passkey added.
-      failed: We could not add that passkey. Try again.
+      success: Dodano klucz dostępu.
+      failed: Nie udało się dodać klucza dostępu. Spróbuj ponownie.
     update:
-      success: Passkey renamed.
+      success: Zmieniono nazwę klucza dostępu.
     destroy:
-      success: Passkey removed.
+      success: Usunięto klucz dostępu.
     section:
-      title: Passkeys
-      hint: Sign in with Touch ID, Face ID, Windows Hello or a security key instead of your password. Your password still works.
-      add: Add a passkey
-      current_password: Current password
-      name: Name
-      rename: Rename
-      remove: Remove
-      remove_confirm: Remove %{name}? You can still sign in with your password.
-      last_used: Last used %{time} ago
-      never_used: Not used yet
+      title: Klucze dostępu
+      hint: Loguj się za pomocą Touch ID, Face ID, Windows Hello lub klucza bezpieczeństwa zamiast hasła. Nadal możesz też używać hasła.
+      add: Dodaj klucz dostępu
+      current_password: Aktualne hasło
+      name: Nazwa
+      rename: Zmień nazwę
+      remove: Usuń
+      remove_confirm: Usunąć klucz dostępu „%{name}”? Nadal możesz logować się hasłem.
+      last_used: Ostatnio użyto %{time} temu
+      never_used: Jeszcze nie użyto
   github_logins:
     create:
-      failed: GitHub did not confirm your login. Please try again.
-      verified: Verified as %{login} on GitHub.
+      failed: GitHub nie potwierdził Twojego loginu. Spróbuj ponownie.
+      verified: Zweryfikowano konto GitHub o loginie %{login}.
