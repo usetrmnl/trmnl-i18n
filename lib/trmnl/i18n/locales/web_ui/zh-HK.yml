@@ -131,7 +131,7 @@ zh-HK:
       refer_and_earn_redemptions: 兌換次數
       email_address_hint: 用於登入TRMNL及接收系統訊息。
       first_name_hint: 我們使用你的名字讓TRMNL介面更具親切感。
-      github_username_hint: 用於將開源貢獻歸屬至創作者基金 (Creator Fund)。
+      github_username_hint: 用於將開源貢獻歸屬至創作者基金。
       password_hint: 用於保護你的TRMNL帳戶。
       enable_2fa: 啟用雙重驗證(2FA)？
       enable_2fa_hint: __按此__啟用OTP。
@@ -153,7 +153,7 @@ zh-HK:
       low_battery_notification_email: 低電量通知電郵
       low_battery_notification_email_hint: 將裝置的低電量電郵傳送到此處，而不是你的帳戶地址。留空則使用你的帳戶地址。
       explore_apps: 探索應用程式
-      explore_apps_hint: TRMNL預約房間、車隊管理等等。
+      explore_apps_hint: TRMNL預約房間、裝置群管理等等。
       manage_themes: 管理主題
       plus_subscription_lifetime: 你已擁有永久 TRMNL+ 訂閱。感謝你的支援！
       delete_account: 刪除帳戶
@@ -202,29 +202,39 @@ zh-HK:
           title: AI Agent
           hint: 用量點數、模型選擇與自備金鑰 (BYOK)
         emails:
-          title: Emails
-          hint: Choose which optional emails TRMNL sends you
-      author_digest: Author digest
-      author_digest_hint: A weekly email about your published plugins, sent only when there is something new.
-      community_emails: Community emails
-      community_emails_hint: Review requests and referral rewards.
-      emails_on_for: 'On for:'
-      low_battery_emails: Low battery emails
-      low_battery_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
-      health_alerts: Plugin health alerts
-      health_alerts_off: Off for every plugin. Turn them on in a plugin's settings under __Plugins__.
-      stopped_emails: Stopped plugin emails
-      stopped_emails_on: On for every plugin and mashup. Each email has a link to turn it off for that one.
-      stopped_emails_off_for: 'On for every plugin and mashup except:'
-      api_key_revoke_confirm: Revoke this key? Anything that uses it stops working.
-      api_key_generate: Generate
-      offer_emails: Special offers
-      offer_emails_hint: Learn more about TRMNL hardware and services.
+          title: 電郵
+          hint: 選擇你想接收的TRMNL可選電郵
+        payouts:
+          title: 收款
+          hint: 我們如何向你支付創作者基金及推薦收益
+          not_set: 未設定
+          needs_update: 需要更新
+      author_digest: 作者摘要
+      author_digest_hint: 關於你已發佈外掛的每週電郵，只在有新動態時發送。
+      community_emails: 社群電郵
+      community_emails_hint: 評價邀請及推薦獎賞。
+      emails_on_for: 已開啟：
+      low_battery_emails: 低電量電郵
+      low_battery_emails_off: 所有裝置均已關閉。你可在__裝置__中的裝置電池設定內開啟。
+      health_alerts: 外掛健康警示
+      health_alerts_off: 所有外掛均已關閉。你可在__外掛__中的外掛設定內開啟。
+      stopped_emails: 外掛停止運作電郵
+      stopped_emails_on: 所有外掛及混搭畫面均已開啟。每封電郵均附有連結可個別關閉通知。
+      stopped_emails_off_for: 所有外掛及混搭畫面均已開啟，以下除外：
+      api_key_revoke_confirm: 確定撤銷此金鑰？所有使用它的服務將會停止運作。
+      api_key_generate: 產生
+      offer_emails: 特別優惠
+      offer_emails_hint: 了解TRMNL硬件及服務的最新消息。
+      github_verify: 透過GitHub驗證
+      github_verified: 已透過GitHub驗證
+      offline_emails: 裝置離線電郵
+      offline_emails_off: 所有裝置均已關閉。你可在__裝置__中的裝置電池設定內開啟。
+      refer_and_earn_reward: 每張使用你的推薦碼並已出貨的訂單，你可獲得%{amount}。
     update:
       success: 成功更新個人資料
     reset_api_key:
       success: 成功重新生成API金鑰
-      generated: API key was generated successfully
+      generated: 已成功產生API金鑰
     ai_agent_settings:
       title: AI Agent
       tagline: 設定你的AI Agent。針對Claude Sonnet 5.5構建，但也適用於其他模型。
@@ -261,9 +271,11 @@ zh-HK:
       byok_title: 自備金鑰 (BYOK)
       byok_hint: 新增你自己的金鑰以選擇任何模型。此時Agent將會使用你的金鑰，而非用量點數。
       model_hosted: 在上方新增OpenRouter或Anthropic金鑰以選擇其他模型。
-      earn_credits_title: Earn up to %{credits} credits, free
-      earn_credits_hint: Share a photo, a review or a video of your TRMNL. We check it and add the credits.
-      earn_credits_link: Ways to earn
+      earn_credits_title: 免費賺取高達%{credits}點數
+      earn_credits_hint: 分享你的TRMNL相片、評價或影片，經我們審核後即可獲得點數。
+      earn_credits_link: 賺取方式
+      show_ai_features: 顯示AI功能
+      show_ai_features_hint: 關閉此選項後，TRMNL各處將隱藏trmy及Code Agent。
     shared_accounts:
       title: 與你共用的帳戶
       hint: 選擇一個帳戶以管理其裝置、播放清單與外掛，或選擇離開。
@@ -323,22 +335,57 @@ zh-HK:
       name: 名稱
       create: 建立帳戶API金鑰
       legacy_hint: 舊版金鑰。只能存取其原始端點。如需使用較新功能，請在上方建立帳戶API金鑰。
-      older_key: Older key, used by the Home Assistant integration
-      device_key_hint: 'BYOD devices and mirror apps use the device API key, not an account key. Each device shows its own under Developer Perks:'
-      developer_edition_needed: API keys, also the one the Home Assistant integration needs, come with __Developer Edition__.
-      upgrade: Upgrade
-      home_assistant_hint: A Home Assistant dashboard needs no key. Use the Webhook URL from the __Home Assistant Screenshot__ plugin.
+      older_key: 舊版金鑰，供Home Assistant整合使用
+      device_key_hint: BYOD裝置及鏡像應用程式會使用裝置API金鑰，而非帳戶金鑰。每部裝置的專屬金鑰均顯示於「開發者福利」欄位：
+      developer_edition_needed: API金鑰（包括Home Assistant整合所需的金鑰）隨__開發者版本__附送。
+      upgrade: 升級
+      home_assistant_hint: Home Assistant儀表板無需金鑰，請使用__Home Assistant Screenshot__外掛提供的Webhook URL。
     destroy:
       account_deleted: 你的帳戶及所有資料已被刪除。
       account_deleted_refunded: 你的帳戶及所有資料已被刪除，並已向你退還1美元。
-      not_eligible: 自助刪除僅適用於BYOD試用期間。請聯絡 support@trmnl.com。
+      not_eligible: 自助刪除只適用於BYOD試用期間。請聯絡 support@trmnl.com。
       trial_device_deleted: 已刪除試用裝置。
       trial_device_deleted_refunded: 已刪除試用裝置，並已向你退還1美元。
     cli_hint: 使用 __TRMNL CLI__ 從終端機進行操作。
     revoke_api_key:
-      success: API key was revoked
+      success: 已撤銷API金鑰
     stripe_callback:
-      success: Subscription updated successfully
+      success: 已成功更新訂閱
+    payouts:
+      intro: 我們如何向你支付創作者基金及推薦獎賞收益。我們會於每月初按此處儲存的資料支付上月收益。
+      method_label: 收款方式
+      methods:
+        paypal: PayPal
+        venmo: Venmo
+        store_credit: 商店點數
+        plus: TRMNL+
+        decline: 放棄收益
+      wire_title: 現時方式：電匯
+      wire_set_by: 由TRMNL設定
+      wire_body: 我們會繼續透過電匯付款。如要更改，請在下方選擇其他方式並儲存。只有TRMNL可以設定電匯。
+      paypal_email: PayPal電郵
+      paypal_email_help: 用於登入PayPal的電郵，可與你的TRMNL電郵不同。
+      paypal_username_notice: PayPal收款現需填寫PayPal帳戶的電郵地址。在你更新之前，我們會繼續手動付款至你的@username。
+      venmo_username: Venmo用戶名稱
+      venmo_help: Venmo只支援美國帳戶。
+      store_credit_body: 我們會將你收益的%{multiplier}倍加入TRMNL商店作為儲值額，可用於購買店內任何商品，且永久有效。
+      shop_account: 商店帳戶：%{email}
+      shop_account_connected: 商店帳戶：已連接。
+      wrong_account: 帳戶有誤？
+      contact_support: 聯絡支援團隊
+      shop_account_not_found_html: 我們找不到%{email}對應的TRMNL商店帳戶。請<a href="%{support_url}" target="_blank" rel="noopener" class="underline">聯絡支援團隊</a>，我們會協助你連接。
+      plus_body: 每賺取%{amount}即可為此帳戶增添1個月TRMNL+，因此%{example_amount}可增添%{example_months}個月。如已訂閱TRMNL+，會自動延長有效期。
+      plus_timing: 我們會在每次發放收益時加入月份。
+      plus_unavailable_lifetime: 不適用：你已擁有永久TRMNL+。
+      plus_unavailable_paid: 不適用：你現已付費訂閱TRMNL+。
+      notes_label: 給TRMNL的備註
+      optional: "（選填）"
+      notes_hint: 付款時需要我們留意的事項，例如「累積至$200後再發放」。
+      notes_warning: 切勿在此貼上銀行帳戶號碼。
+      email_footer: 每次變更時，我們都會發送電郵至%{email}。
+      saved: 已儲存收款設定。
+      saved_and_emailed: 已儲存收款設定，確認電郵已發送至%{email}。
+      decline_body: 開啟此選項期間，我們不會向你付款，亦不會保留該筆收益。你的創作者基金份額將分配予其他作者。
   dashboard:
     index:
       title: 儀表板
@@ -371,6 +418,9 @@ zh-HK:
       another_trmnl: Need another TRMNL?
       gift_card: TRMNL gift card
       gift_heading: Know anyone who'd love a TRMNL?
+      trmnl_og: TRMNL OG
+      trmnl_x: TRMNL X
+      x_heading: Meet TRMNL X
     time_saved:
       title: 已節省時間
     discover_callout:
@@ -385,9 +435,9 @@ zh-HK:
   date:
     formats:
       day_month_long: "%-m月%-d日 (%A)"
-      month_year: "%B %Y"
-      month_day: "%B %-d"
-      month_day_short: "%b %-d"
+      month_year: "%Y年%-m月"
+      month_day: "%-m月%-d日"
+      month_day_short: "%-m月%-d日"
   devices:
     edit:
       accepts_beta_firmware: 韌體搶先體驗
@@ -558,10 +608,14 @@ zh-HK:
           nothing_served: 因為播放清單為空
           wait_disabled: 因為此裝置已停用「等候更新」功能
           setup_day: 在首日設定期間
+          first_day_after_setup: 在首日設定期間
           push_driven: 因為外掛會在收到數據時即時更新
+          updates_when_data_arrives: 因為外掛會在收到數據時即時更新
           clock_driven: 因為畫面隨時鐘同步更新
+          changes_with_the_clock: 因為畫面隨時鐘同步更新
           renders_elsewhere: 因為由共用的主裝置負責繪製外掛畫面
-          scheduled: 因為僅在排程時段內顯示
+          rendered_by_shared_master: 因為由共用的主裝置負責繪製外掛畫面
+          scheduled: 因為只在排程時段內顯示
           feature_off: 因為系統對所有人停用了「等候更新」功能
           no_render_scheduled: 因為沒有為此外掛排程任何繪製任務
           render_running: 因為外掛正在繪製畫面
@@ -578,79 +632,84 @@ zh-HK:
       vestaboard_credentials: Vestaboard API Token
       vestaboard_token_saved: 已儲存
       vestaboard_token_missing: 尚未設定，因此不會傳送任何內容至看板
-      vestaboard_credentials_hint: 在 Vestaboard 應用程式中，前往「Settings → Advanced Settings → API」。建立一個具備寫入 (Write) 權限的權杖並貼在此處。
-      guest_mode_not_set: Not set
-      guest_mode_summary: "%{screen} for %{duration}"
-      full_refresh_on_screen_change: Full Refresh When the Screen Changes
-      full_refresh_on_screen_change_hint: Clears any outline of the previous screen. The screen goes black and white for a moment whenever a new image arrives; a screen that did not change stays partial.
+      vestaboard_credentials_hint: 在Vestaboard應用程式中，前往「Settings → Advanced Settings → API」。建立一個具備寫入 (Write) 權限的權杖並貼在此處。
+      guest_mode_not_set: 未設定
+      guest_mode_summary: "%{screen}，持續%{duration}"
+      full_refresh_on_screen_change: 畫面變更時完整重新整理
+      full_refresh_on_screen_change_hint: 清除上一個畫面的殘影。每當有新圖片時，螢幕會短暫閃動黑白；未變更的畫面則維持局部更新。
       charge_forecast:
-        now: Needs a charge now.
+        now: 現在需要充電。
         days:
-          one: Needs a charge in about 1 day.
-          other: Needs a charge in about %{count} days.
+          one: 約1日後需要充電。
+          other: 約%{count}日後需要充電。
         weeks:
-          one: Needs a charge in about 1 week.
-          other: Needs a charge in about %{count} weeks.
-        month: Needs a charge around %{month}.
-      auto_orientation: Follow device orientation
-      auto_orientation_hint: The device sets portrait or landscape when you turn it.
-      change_firmware_settings: Change firmware settings
-      firmware_channel: Firmware Channel
-      firmware_channel_pinned: This device is pinned to a firmware channel by an administrator.
-      firmware_update_stalled: "⚠ Firmware update stalled after repeated failed attempts."
+          one: 約1週後需要充電。
+          other: 約%{count}週後需要充電。
+        month: 約於%{month}需要充電。
+      auto_orientation: 跟隨裝置方向
+      auto_orientation_hint: 轉動裝置時自動切換直向或橫向。
+      change_firmware_settings: 變更韌體設定
+      firmware_channel: 韌體頻道
+      firmware_channel_pinned: 此裝置已由管理員固定於特定韌體頻道。
+      firmware_update_stalled: "⚠ 韌體更新在多次失敗後已停頓。"
       firmware_versions:
-        current: Current
-        none: none
-        stable: Stable
-        staging: Staging
-      guest_mode_for: for
-      mac_address_format: Must be a 12-digit hexadecimal value (0-9 and A-F), separated by colons.
-      palette_needs_firmware: You must update to firmware v1.6.0 or later to change the palette.
-      pinned_firmware_hint: Support has pinned this device to this firmware build for troubleshooting. While OTA updates are on, the device installs this build again at its next check-in, even after you flash other firmware over USB. To keep your own firmware, turn off OTA updates first.
-      refresh_rate: Refresh Rate
-      rotate_default: 'Default: %{degrees}°'
-      set_time_zone: Set your time zone __here__ to enable this feature.
-      still_stuck: Still stuck? __Manually flash the firmware__ or contact support.
-      upgrade_to_2bit_confirm: Are you absolutely sure you want to upgrade your device? This action cannot be undone and will permanently change your device to 2-bit display mode.
-      refresh_interval_seconds: seconds (admin only)
-      spike_firmware: Spike firmware
-      spike_firmware_hint: The TRMNL team put this device on spike firmware. Contact support to return it to normal updates.
-      screen_transitions: Screen Transitions
-      reveal_transition: Transition
-      reveal_transition_hint: After a new screen appears, its rows, tiles and charts fill in one by one. Works on native plugins.
+        current: 現時
+        none: 無
+        stable: 穩定版
+        staging: 測試版
+      guest_mode_for: 持續
+      mac_address_format: 必須為12位十六進制數值（0-9及A-F），並以冒號分隔。
+      palette_needs_firmware: 必須更新至韌體v1.6.0或更新版本方可變更色盤。
+      pinned_firmware_hint: 支援團隊已將此裝置固定於此韌體版本以進行疑難排解。只要OTA更新維持開啟，即使你透過USB刷入其他韌體，裝置仍會在下次連線時重新安裝此版本。如要保留自訂韌體，請先關閉OTA更新。
+      refresh_rate: 重新整理頻率
+      rotate_default: 預設：%{degrees}度
+      set_time_zone: 請在__此處__設定時區以啟用此功能。
+      still_stuck: 仍然卡住？請__手動刷寫韌體__或聯絡支援團隊。
+      upgrade_to_2bit_confirm: 你確定要升級裝置嗎？此操作無法復原，並會將裝置永久轉換為2-bit顯示模式。
+      refresh_interval_seconds: 秒（只限管理員）
+      spike_firmware: 臨時測試韌體
+      spike_firmware_hint: TRMNL團隊已將此裝置切換至臨時測試韌體。如要恢復正常更新，請聯絡支援團隊。
+      screen_transitions: 畫面過場效果
+      reveal_transition: 過場效果
+      reveal_transition_hint: 新畫面出現後，列表、方塊及圖表會逐一顯示。只適用於原生外掛。
       reveal_transitions:
-        'off': 'Off'
-        gentle: Gentle
-        lively: Lively
-      reveal_refresh: Refresh
-      reveal_refresh_hint: Smooth draws the transition in black and white, then refreshes once to bring back the grays. Per region keeps the grays and flashes each part as it appears.
+        'off': 關閉
+        gentle: 柔和
+        lively: 生動
+      reveal_refresh: 重新整理
+      reveal_refresh_hint: 平滑模式會先以黑白繪製過場，再重新整理一次還原灰階；分區模式則保留灰階，並在各部分出現時閃動更新。
       reveal_refreshes:
-        smooth: Smooth
-        per_region: Per region
-      reveal_preview: Preview
-      reveal_preview_hint: A screen this device showed recently, played with the transition picked above.
-      reveal_preview_replay: Replay
-      reveal_preview_image_alt: A recent screen on this device
-      reveal_preview_empty: None of this device's recent screens has rows, tiles or charts to fill in yet.
-      refresh_preference: Screen Refresh
-      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
-      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+        smooth: 平滑
+        per_region: 分區
+      reveal_preview: 預覽
+      reveal_preview_hint: 使用上方所選的過場效果重播此裝置近期顯示的畫面。
+      reveal_preview_replay: 重播
+      reveal_preview_image_alt: 此裝置近期顯示的畫面
+      reveal_preview_empty: 此裝置近期的畫面暫時沒有包含列表、方塊或圖表。
+      refresh_preference: 畫面重新整理
+      refresh_preference_hint: 決定畫面切換時如何平衡畫質與閃動。
+      choose_custom_for_item_palette: 如要為播放清單項目設定獨立色盤，請將「畫面重新整理」設為「自訂」。
       refresh_preferences:
         best_quality:
-          name: Best Quality
-          hint: No ghosting, but always flashes on refresh
+          name: 最佳畫質
+          hint: 沒有殘影，但每次重新整理均會閃動
         balanced:
-          name: Balanced
-          hint: Faster refresh with less flashing, but occasional ghosting
+          name: 平衡
+          hint: 重新整理較快且減少閃動，但偶爾會有殘影
         fastest:
-          name: Fastest
-          hint: Fastest refresh with minimal flashing, but black and white
+          name: 最快
+          hint: 最快速度及最少閃動，但只限黑白顯示
         custom:
-          name: Custom
-          hint: Fine-grained control over bit depth and individual screens
+          name: 自訂
+          hint: 精細控制位元深度及個別畫面設定
       battery_full_capacity:
-        one: "%{count} battery, %{mah} mAh in total"
-        other: "%{count} batteries, %{mah} mAh in total"
+        one: "%{count}顆電池，總計%{mah} mAh"
+        other: "%{count}顆電池，總計%{mah} mAh"
+      guest_mode_missing_from_saved_playlists:
+        one: "%{playlists}不包含此畫面。當裝置切換至該播放清單時，訪客模式將會重設。"
+        other: "%{playlists}不包含此畫面。當裝置切換至這些播放清單時，訪客模式將會重設。"
+      offline_email_notification: 離線電郵通知
+      offline_email_notification_hint: 當裝置逾期12小時未連線時接收電郵通知。
     discover_persona:
       label: 人格設定與探索
       disabled_hint: 鏡像TRMNL裝置無法使用此功能。請改為在主裝置上管理推薦項目。
@@ -669,6 +728,14 @@ zh-HK:
       copy_playlist_from_device: 來源
       copy_playlist_to_device_label: 目標
       copy_playlist_non_destructive: 現有的播放清單項目將不會被清除。
+      byod: BYOD
+      byod_trial: BYOD試用
+      developer_edition: 開發者版本
+      no_screen_yet: 暫無畫面
+      view:
+        label: 裝置檢視方式
+        grid: 網格檢視
+        list: 清單檢視
     clear_playlist:
       success: "「%{device}」的播放清單已清空。"
     copy_playlist:
@@ -682,11 +749,11 @@ zh-HK:
     associate:
       error: 連結裝置時發生錯誤
       success: 成功連結裝置
-      virtual_after_physical: Can't add a virtual device if physical one already exists
-      already_on_account: That device is already on your account.
-      too_many_failures: Too many tries. Wait an hour, then try again.
-      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
-      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
+      virtual_after_physical: 已有實體裝置時無法新增虛擬裝置
+      already_on_account: 該裝置已綁定至你的帳戶。
+      too_many_failures: 嘗試次數過多，請一小時後再試。
+      unknown_device: 找不到對應此Friendly ID的可新增裝置。該6個字元會於設定期間顯示在TRMNL螢幕上。
+      unknown_device_byod: 找不到對應此Friendly ID的可新增裝置。如要連接自訂開發板，請在BYOD裝置的「開發者福利」欄位輸入其MAC位址。
     dissociate:
       error: 中斷連接裝置時發生錯誤
       success: 成功中斷連接裝置
@@ -712,31 +779,31 @@ zh-HK:
       message: 你的裝置拒絕了容量為%{size}的影像；此型號最多支援%{limit}。
       message_without_limit: 你的裝置因影像容量過大 (%{size}) 而拒絕接收。
     live_mode:
-      title: Live mode
-      hint: Keeps the device awake, so new screens show at once. It starts at the next check-in. Wi-Fi stays on and uses the battery fast, so connect power for long sessions.
-      duration: Live mode duration
-      start: Start live mode
-      ends_at_html: Live until %{time}. The device sleeps again after that.
-      end_now: End now
-      started: Live mode starts at the next check-in.
-      ended: Live mode ended.
+      title: 即時模式
+      hint: 讓裝置保持喚醒，新畫面會立即顯示，並於下次連線時啟動。Wi-Fi會保持開啟而較快耗電，長時間使用請連接電源。
+      duration: 即時模式持續時間
+      start: 啟動即時模式
+      ends_at_html: 即時模式將於%{time}結束，之後裝置會重新進入睡眠。
+      end_now: 立即結束
+      started: 即時模式將於下次連線時啟動。
+      ended: 即時模式已結束。
     clock_sync:
-      title: Clock Sync
-      hint: Change the picture only at the times set in the Scheduler. Your Frame sleeps between them to save battery. Press Skip on your Frame to see a change right away.
-      changes_at: Your Frame changes at
-      every_day: Every day
-      no_changes: No times are set in the Scheduler, so your Frame changes only when you press Skip.
-      edit_schedule: Edit times in the Scheduler
+      title: 時鐘同步
+      hint: 只在排程器設定的時間更換圖片，Frame會在空檔進入睡眠以節省電量。在Frame上按下Skip即可立即切換。
+      changes_at: 你的Frame將於以下時間切換
+      every_day: 每日
+      no_changes: 排程器未設定任何時間，因此Frame只會在你按下Skip時切換。
+      edit_schedule: 在排程器中編輯時間
     kindle:
-      forbidden: You don't have permission to access this device.
+      forbidden: 你沒有權限存取此裝置。
       generate_zip:
-        error: Failed to generate Kindle package. Please try again.
+        error: 無法產生Kindle檔案包，請稍後再試。
     update_persona:
-      mirrored: Persona management is disabled for mirrored TRMNLs.
-      success: Persona saved. Recommendations were refreshed.
+      mirrored: 鏡像TRMNL已停用人格設定管理。
+      success: 已儲存人格設定，並已重新整理推薦內容。
     upgrade_to_og_2bit:
-      error: Error upgrading your device
-      success: Device upgraded successfully.
+      error: 升級裝置時發生錯誤
+      success: 已成功升級裝置。
   discovery:
     dashboard_action:
       saved:
@@ -1074,55 +1141,55 @@ zh-HK:
     no_merge_variables:
       no_variables_detected: 未偵測到變數。
     visual_editor:
-      back: Back
-      choose_your_layout: Choose your layout
-      clear_logs: Clear logs
-      click_to_copy: Click to copy
-      close: Close
-      code: Code
-      code_agent_panel: Code Agent panel
-      components: Components
-      develop_on_github: Develop on GitHub
-      documentation: Documentation
-      edit_settings: Edit Settings
-      element_tree_sidebar: Element Tree sidebar
-      element_tree_sidebar_contents: 'Element Tree sidebar: element tree, Code Agent'
-      force_refresh: Force Refresh
-      import: Import
-      js_logs: JS Logs
-      keyboard_shortcuts: Keyboard shortcuts
-      keyboard_shortcuts_dialog: Visual Editor keyboard shortcuts
-      last_refresh: Last refresh
-      open_visual_editor: Open Visual Editor
-      preview_only: Preview only
-      preview_placeholder: Your live preview will appear here
-      properties: Properties
-      redo: Redo
-      refresh: Refresh
-      resize_element_tree_and_code_agent: Resize element tree and code agent
-      resize_left_sidebar: Resize left sidebar
-      resize_preview_and_code: Resize preview and code
-      save_cmd_s: Save (Cmd+S)
-      saved: Saved
-      select_view_hint: Select this view to define its layout
+      back: 返回
+      choose_your_layout: 選擇版面配置
+      clear_logs: 清除記錄檔
+      click_to_copy: 點擊即可複製
+      close: 關閉
+      code: 程式碼
+      code_agent_panel: Code Agent面板
+      components: 組件
+      develop_on_github: 在GitHub上進行開發
+      documentation: 開發文件
+      edit_settings: 編輯設定
+      element_tree_sidebar: 元素樹側邊欄
+      element_tree_sidebar_contents: 元素樹側邊欄：元素樹、Code Agent
+      force_refresh: 強制重新整理
+      import: 匯入
+      js_logs: JS記錄檔
+      keyboard_shortcuts: 鍵盤快捷鍵
+      keyboard_shortcuts_dialog: 視覺化編輯器鍵盤快捷鍵
+      last_refresh: 上次重新整理
+      open_visual_editor: 開啟視覺化編輯器
+      preview_only: 只供預覽
+      preview_placeholder: 即時預覽將在此處顯示
+      properties: 屬性
+      redo: 重做
+      refresh: 重新整理
+      resize_element_tree_and_code_agent: 調整元素樹及Code Agent大小
+      resize_left_sidebar: 調整左側邊欄大小
+      resize_preview_and_code: 調整預覽與程式碼大小
+      save_cmd_s: 儲存 (Cmd+S)
+      saved: 已儲存
+      select_view_hint: 選擇此檢視以定義其版面配置
       serverless: Serverless
-      serverless_language: Serverless language
-      shared: Shared
-      show_at_startup: Show at startup
-      side_by_side_layout: Side by side layout
-      stacked_layout: Stacked layout
-      state: State
-      switch_private_plugin: Switch private plugin
-      templates: Templates
-      to_get_started: To get started
-      toggle_code_agent: 'Code Agent: show or hide the Code Agent panel'
-      toggle_properties: 'Properties: show or hide the properties panel'
-      undo: Undo
-      variables: Variables
-      what_you_can_do: What you can do
-      workspace_ready: Your workspace is set how you like.
-      zoom_in: Zoom in
-      zoom_out: Zoom out
+      serverless_language: Serverless語言
+      shared: 共用
+      show_at_startup: 啟動時顯示
+      side_by_side_layout: 並排版面配置
+      stacked_layout: 上下堆疊版面配置
+      state: 狀態
+      switch_private_plugin: 切換私有外掛
+      templates: 範本
+      to_get_started: 準備開始使用
+      toggle_code_agent: Code Agent：顯示或隱藏Code Agent面板
+      toggle_properties: 屬性：顯示或隱藏屬性面板
+      undo: 復原
+      variables: 變數
+      what_you_can_do: 你可以執行的操作
+      workspace_ready: 你的工作區已按你的喜好設定完成。
+      zoom_in: 放大
+      zoom_out: 縮小
       script_run:
         running: Running script…
         ran:
@@ -1528,11 +1595,12 @@ zh-HK:
       history: History
       history_and_logs: History and JS logs
       resize_code_and_history: Resize code, History and JS Logs
+      never_run: Never run yet
     ai_assistant_inline:
-      model_locked: Your AI model is set by TRMNL
-      composition_prefill: Make this plugin Vestaboard friendly
-      composition_empty_state: Builds a Vestaboard board from your markup and live data.
-      composition_placeholder: Ask for a change to the board…
+      model_locked: 你的AI模型由TRMNL設定
+      composition_prefill: 使此外掛支援Vestaboard
+      composition_empty_state: 根據你的標記碼及即時數據構建Vestaboard看板。
+      composition_placeholder: 提出對看板的修改需求⋯
       ai_assistance_settings: AI assistance settings
       chat_tabs: Chat tabs
       choose_model: Choose model for this session
@@ -1568,6 +1636,7 @@ zh-HK:
       placeholder: Your live preview will appear here.
       the_design_system: the design system
       variables_below: The template variables can be found below.
+      current_time_in_utc: 'The time from "now" shows in UTC, not your time zone. To show local time, add your offset: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
     visual_editor_shortcuts:
       keyboard_and_pointer_shortcuts: Keyboard and pointer shortcuts
       shortcuts: Shortcuts
@@ -1682,14 +1751,14 @@ zh-HK:
           heading: 此播放清單為空
           description: 點擊上方的「新增外掛」以加入你的其中一個外掛。
           cta: 尋找新功能？瀏覽外掛列表
-        ask_trmy: or set up with trmy
-        ask_trmy_message: Help me set up the playlist for %{device}
+        ask_trmy: 或讓trmy協助設定
+        ask_trmy_message: 請協助我為%{device}設定播放清單
       unused_plugin_setting:
-        message: "%{name} is not on any playlist now. Delete the plugin too?"
-        delete: Delete plugin
-        keep: Keep plugin
-      repeat_screen: Repeat screen
-      repeat_screen_hint: Show the current screen again at each wake, with fresh data, until you press the button.
+        message: "%{name}現時不在任何播放清單上。要一併刪除此外掛嗎？"
+        delete: 刪除外掛
+        keep: 保留外掛
+      repeat_screen: 重複顯示畫面
+      repeat_screen_hint: 每次喚醒時以最新數據重複顯示現時畫面，直至你按下按鈕為止。
     playlist_item:
       adjust_schedule: 調整時間表
       delete: 確定要移除此項目嗎？外掛會保持連接，只是不會在裝置上顯示。
@@ -1711,15 +1780,15 @@ zh-HK:
       next_render: 將於%{time}再次繪製
       render_overdue: 繪製任務自%{time}起已逾期
       no_next_render: 在此之前不會繪製，%{reason}
-      configure: Configure
-      more_options: More options
-      select_item: Select %{title}
-      preview_item: Preview %{name}
-      repeat_screen: Repeat this screen
+      configure: 設定
+      more_options: 更多選項
+      select_item: 選擇%{title}
+      preview_item: 預覽%{name}
+      repeat_screen: 重複顯示此畫面
     create:
       success: 已更新播放清單
       error: 更新播放清單時發生錯誤
-      error_adding: Error adding to playlist
+      error_adding: 加入播放清單時發生錯誤
     destroy:
       error: 從播放清單移除項目時發生錯誤
       success: 已從播放清單移除外掛
@@ -1746,8 +1815,8 @@ zh-HK:
       important_active: 重要項目播放中
       stale: 內容過期
       pending: 尚未繪製
-      hidden_by_important: Hidden by Important
-      repeated: Repeated
+      hidden_by_important: 被重要項目隱藏
+      repeated: 重複顯示中
     status_description:
       error: 經過多次失敗後已停止重新整理。請開啟其設定以進行修復。
       setup: 請先完成此項目的設定，方可在裝置上顯示。
@@ -1758,8 +1827,8 @@ zh-HK:
       important_active: 目前由一個「重要」項目佔用了此時段。
       stale: 智能跳過功能已跳過此項目 — 其畫面已有一段時間未有更新。
       pending: 其首次繪製將於裝置下一次簽到時開始。
-      hidden_by_important: Important items are scheduled for every hour this device is awake, so this item never shows.
-      repeated: Repeat screen is on, so the device shows this screen again at each wake. Turn off Repeat screen at the top of the page to rotate again.
+      hidden_by_important: 重要項目已排程於裝置喚醒的每一小時顯示，所以此項目不會出現。
+      repeated: 已開啟「重複顯示畫面」，因此裝置每次喚醒都會顯示此畫面。如要恢復輪播，請於頁面頂部關閉此選項。
     schedule:
       always: 總是顯示
       important_title: 重要
@@ -1778,13 +1847,13 @@ zh-HK:
         hide: 已隱藏項目
         show: 已顯示項目
         destroy: 已從播放清單移除項目
-        refresh_interval: Refresh rate updated
+        refresh_interval: 已更新重新整理頻率
         refresh_interval_skipped:
-          one: Refresh rate updated, except for 1 item that has no refresh rate. For an Alias, set its duration in the item's schedule.
-          other: Refresh rate updated, except for %{count} items that have no refresh rate. For an Alias, set its duration in the item's schedule.
+          one: 已更新重新整理頻率，其中1個項目不支援重新整理頻率故已略過。如為別名項目，請在其排程中設定顯示時間。
+          other: 已更新重新整理頻率，其中%{count}個項目不支援重新整理頻率故已略過。如為別名項目，請在其排程中設定顯示時間。
       error: 批量操作失敗
-      refresh_rate: Refresh rate
-      selected: selected
+      refresh_rate: 重新整理頻率
+      selected: 已選擇
     smart_skip_modal:
       title: 智能跳過
       apply: 完成
@@ -1804,71 +1873,82 @@ zh-HK:
       window_option: "%{count}小時"
       render_marker: 繪製
       asleep_window: 睡眠中 %{from} → %{to} (%{duration})
-      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
+      then_switches: 其後按已儲存的播放清單切換排程，於%{day} %{time}切換至%{name}。
     action_items:
-      no_plugins_available: No plugins available
+      no_plugins_available: 沒有可用的外掛
     appearance:
       invalid:
-        font_family: Invalid font family
-        palette_id: Invalid color palette
-        text_scale: Invalid text scale
-        theme: Invalid theme
+        font_family: 無效的字體
+        palette_id: 無效的色盤
+        text_scale: 無效的文字縮放比例
+        theme: 無效的佈景主題
       updated:
-        font_family: Font family updated
-        palette_id: Color palette updated
-        text_scale: Text scale updated
-        theme: Theme updated
+        font_family: 已更新字體
+        palette_id: 已更新色盤
+        text_scale: 已更新文字縮放比例
+        theme: 已更新佈景主題
     mashup_grid_editor_modal:
-      continue: Continue
-      instructions: Click one corner of a rectangle, then the opposite corner to merge every cell inside it (e.g. top-left then bottom-right for a 2×2). Click a merged cell twice to split it.
-      reset: Reset
-      title: Compose 3×3 layout
+      continue: 繼續
+      instructions: 先按一下矩形的一個角，再按一下對角以合併範圍內的所有儲存格（例如左上角再按右下角可合併為2×2）。按兩下已合併的儲存格即可拆分。
+      reset: 重設
+      title: 組合3×3版面配置
     presentation_options:
-      device_default: Device Default
+      device_default: 裝置預設
     repeat:
-      success: Your device repeats this screen from its next refresh.
-      unavailable: This screen cannot be repeated.
+      success: 裝置將於下次重新整理起重複顯示此畫面。
+      unavailable: 此畫面無法重複顯示。
     saved_playlists:
-      button: Saved playlists
-      title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other.
-      name_label: Name
-      name_placeholder: Weekdays
-      save: Save this playlist
-      empty: No saved playlists yet.
+      button: 已儲存的播放清單
+      title: 已儲存的播放清單
+      description: 儲存此播放清單，方便日後套用至此裝置或其他裝置。
+      name_label: 名稱
+      name_placeholder: 平日
+      save: 儲存此播放清單
+      empty: 暫無已儲存的播放清單。
       item_count:
-        one: 1 item
-        other: "%{count} items"
-      restore: Restore
-      delete: Delete
-      delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
-      switches_title: Switch automatically
-      switches_description: Each switch puts a saved playlist on this device at a set time. It shows until the next switch, and changes you make in between are kept in that saved playlist.
-      on_device: This device shows %{name}.
-      switch_summary: "%{days} from %{time}"
-      switch_playlist_label: Saved playlist
-      switch_time_label: From
-      switch_days_label: Days
-      add_switch: Add switch
-      remove_switch: Remove
-      switch_yearly_summary: Each year from %{date} to %{until}, at %{time}
-      on_device_badge: On this device
-      update: Update with this playlist
-      update_confirm: Replace what %{name} holds with this playlist?
-      restore_question: What should happen to the playlist %{device} shows now?
-      keep_in_current: Save it in %{name}
-      keep_as_new: Save it as a new playlist
-      keep_as_new_name: Before %{name}
-      discard_changes: Don't save it
-      schedule_link: Switch between saved playlists at set times
-      schedule_button: Switch automatically
-      schedule_empty: Save a playlist first. Then you can switch between saved playlists at set times.
-      switch_repeats_label: Repeats
-      switch_repeats_weekly: Every week
-      switch_repeats_yearly: Every year
-      switch_date_label: Start date
-      switch_until_label: End date
-      switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+        one: 1個項目
+        other: "%{count}個項目"
+      restore: 還原
+      delete: 刪除
+      delete_confirm: 確定刪除已儲存的播放清單%{name}？裝置上現有的播放清單不會受到影響。
+      switches_title: 自動切換
+      switches_description: 每次切換會於指定時間在此裝置上載入已儲存的播放清單，並持續顯示至下次切換；期間所作的變更會保留於該已儲存的播放清單內。
+      on_device: 此裝置現正顯示%{name}。
+      switch_summary: "%{days}，%{time}起"
+      switch_playlist_label: 已儲存的播放清單
+      switch_time_label: 開始時間
+      switch_days_label: 星期
+      add_switch: 新增切換排程
+      remove_switch: 移除
+      switch_yearly_summary: 每年%{date}至%{until}，%{time}
+      on_device_badge: 現正套用
+      update: 以此播放清單更新
+      update_confirm: 確定以此播放清單取代%{name}的內容？
+      restore_question: 要如何處理%{device}現時顯示的播放清單？
+      keep_in_current: 儲存至%{name}
+      keep_as_new: 另存為新播放清單
+      keep_as_new_name: "%{name}之前"
+      discard_changes: 不儲存
+      schedule_link: 於指定時間自動切換已儲存的播放清單
+      schedule_button: 自動切換
+      schedule_empty: 請先儲存播放清單，之後便可在指定時間自動切換。
+      switch_repeats_label: 重複頻率
+      switch_repeats_weekly: 每週
+      switch_repeats_yearly: 每年
+      switch_date_label: 開始日期
+      switch_until_label: 結束日期
+      switch_yearly_hint: 每週切換會暫停至結束日期，其後會自動恢復每週播放清單。
+      next_switch: 下次切換：%{name}，%{date} %{time}。
+    restore:
+      expired: 此項目已無法還原。
+      success: 已將外掛還原至播放清單
+    upsell_trmnl_x_grid:
+      badge: TRMNL X
+      locked_layout: "%{layout}，需要TRMNL X"
+      title: 3×3格線版面需要TRMNL X
+      description: 其較大螢幕可在單一畫面容納最多九個外掛。TRMNL OG螢幕尺寸較小，不支援格線版面。
+      see_trmnl_x: 了解TRMNL X
+      close: 關閉
   plugins:
     index:
       title: 外掛功能
@@ -1884,9 +1964,11 @@ zh-HK:
       categories: 類別
       discover: 探索
       you_may_also_like: You may also like
-      browse_all_recipes: Browse all recipes
       build_for_other_users: Build for other users
       discover_picks: Not sure what to add? Get picks for %{device}
+      discover_view:
+        label: Discover view
+        gallery: View as Gallery
     search:
       placeholder: 搜尋外掛
     my:
@@ -1911,7 +1993,7 @@ zh-HK:
       refresh_every: 支援的重新整理頻率
       refresh_every_hint: 此外掛支援的最快重新整理頻率。
       description: 描述
-      description_hint: 最多50個字元
+      description_hint: 最多35個字元
       icon: 圖示
       icon_hint: 建議使用512x512像素
       installation_url: 安裝網址
@@ -2113,6 +2195,8 @@ zh-HK:
       stopped_notifications_checkbox: Email me when this plugin stops refreshing
       reconnect_account: Reconnect
       account_disconnected: No longer connected
+      lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
+      back_to_dashboard: Back to Dashboard
     import:
       archive_too_large: ZIP檔案太大（最大%{max_mb} MB）
       missing_entry: ZIP檔案未包含「%{filename}」
@@ -2134,7 +2218,6 @@ zh-HK:
         other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Added to %{device}'s playlist
-    refresh_already_in_progress: A refresh is already in progress — your screen will update shortly.
     remote_select:
       awaiting_connection: Connect your account in the OAuth section above, then reload this page.
       connection_broken: OAuth connection is broken — reconnect it in the OAuth section, then reload this page.
@@ -2191,11 +2274,11 @@ zh-HK:
       default_name: Another Google account
     preview_updated_just_now: Updated just now.
     icon_generation:
-      summary: Draw an icon with AI
       hint: Describe the icon, or keep the description we wrote from your plugin. Free, and it replaces your current icon.
       submit: Draw icon
       generating: Drawing your icon
       failed: We could not draw an icon. Try again, or change the description.
+      open: Draw with AI
     remixes:
       name: "%{name} Remix"
       create:
@@ -2256,7 +2339,6 @@ zh-HK:
       trmy: trmy
       failed: trmy couldn't review this one. You can ask again, or submit when you're ready and a person on our team will look at it.
       empty: You haven't asked trmy yet.
-      rate_limited: That's a lot of reviews for one day. Try again tomorrow.
       back: Back to your plugin
       modal_title_required: trmy reviews each recipe before you submit
       modal_intro_required: trmy, our internal review agent, runs your plugin through the trmnlp tests on TRMNL OG and TRMNL X, in landscape and portrait. Once trmy finds nothing that holds it back, you can submit, and a person on our support team takes it from there. trmy replies on a page here, and we email you the link, usually within an hour.
@@ -2269,6 +2351,7 @@ zh-HK:
       justification_submit: Save my reason
       your_reason: Your reason. You can submit now, and our team reads it with your recipe.
       failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
+      daily_limit_reached: You can ask trmy %{count} times in 24 hours. You can ask again after %{time}.
     data_flow:
       title: Data flow
       markup: Markup
@@ -2338,6 +2421,7 @@ zh-HK:
       show_password: Show password
       stored: 'Stored: %{value}'
       xhr_endpoint_oauth_gap_html: This dropdown uses <code>endpoint</code>, which runs in the browser and can't send your OAuth token. To call an authenticated API, use a <code>remote:</code> block instead.
+      optional: "(optional)"
     google_photos:
       import_session:
         no_picked_media: No picked media found for this session
@@ -2437,7 +2521,7 @@ zh-HK:
         tidbyt_canvas: Tidbyt canvas
         vestaboard_canvas: Vestaboard canvas
     wall_picture:
-      share: Share on a wall
+      share: Share
       hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
       confirm_button: Make public page
       confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
@@ -2445,6 +2529,13 @@ zh-HK:
     wall_shares:
       create:
         not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+    icon_upload:
+      open: Upload
+      empty: Upload an icon
+    upsell_color_device_nudge:
+      message: Your photos look best on a color screen.
+      frame: See TRMNL Frame
+      bwry: See TRMNL BWRY
   recipes:
     index:
       newest_to_oldest: 從新到舊
@@ -2453,6 +2544,7 @@ zh-HK:
       search_placeholder: 搜尋關鍵字 (例如：Comic)
       filtered_for_device: 正在顯示支援「%{device}」版面配置的模板。
       trending: Trending this week
+      recently_updated: Recently Updated
   schedules:
     form:
       append: 以及⋯
@@ -2490,108 +2582,108 @@ zh-HK:
       apps/room_booking/app: 預訂
       apps/fleet/app: 裝置群
       plugin_uninstall_feedback:
-        one: Feedback
-        other: Feedback
-      apps/chess/app: Chess
-      apps/preload/app: Preload
+        one: 意見回饋
+        other: 意見回饋
+      apps/chess/app: 國際象棋
+      apps/preload/app: 預載
     attributes:
       plugin_setting:
-        ai_coauthored: AI Coauthored
-        recipe_overview: Search engine index description
+        ai_coauthored: AI共同創作
+        recipe_overview: 搜尋引擎索引描述
       user:
-        anthropic_api_key: Anthropic API key
-        openrouter_api_key: OpenRouter API key
-        tavily_api_key: Tavily API key
+        anthropic_api_key: Anthropic API金鑰
+        openrouter_api_key: OpenRouter API金鑰
+        tavily_api_key: Tavily API金鑰
       artwork:
-        artist_name: Your name
-        artist_email: Email
-        image: Image
-        link_kind: Link type
-        link_url: Link
-        medium: Medium
-        region: City
-        requested_city: City
-        rights_confirmed_at: Confirmation
-        title: Title
+        artist_name: 你的姓名
+        artist_email: 電郵
+        image: 圖片
+        link_kind: 連結類型
+        link_url: 連結
+        medium: 媒介
+        region: 城市
+        requested_city: 城市
+        rights_confirmed_at: 確認
+        title: 標題
       device:
-        refresh_preference: Screen Refresh
+        refresh_preference: 畫面重新整理
     errors:
       models:
         account_membership:
           attributes:
             email:
-              owner: is the account owner's own address
+              owner: 為帳戶擁有者自身的電郵地址
             owner:
-              admin: is an admin login and cannot be shared
+              admin: 為管理員登入帳戶，無法進行共用
         github_sync:
           attributes:
             directory:
-              invalid_folder: must be a folder path like plugins/clock
-              taken_by_another_plugin: is already synced to another plugin in this repository
-              is_a_file: is a file in this repository. Pick a folder name that no file uses
+              invalid_folder: 必須為資料夾路徑，例如 plugins/clock
+              taken_by_another_plugin: 已在此儲存庫中同步至另一個外掛
+              is_a_file: 是此儲存庫中的檔案。請選擇未有檔案使用的資料夾名稱
         device:
           attributes:
             sleep_end_time:
-              same_as_start: must differ from the start time, or the device would never sleep
+              same_as_start: 必須與開始時間不同，否則裝置將永遠不會進入睡眠
             base:
-              cannot_unlink_byod: Can't unlink a BYOD device
-              cannot_unlink_virtual: Can't unlink a virtual device
-              guest_mode_item_not_owned: This item does not belong to you
-              serial_too_short: Serial should be 5+ characters
+              cannot_unlink_byod: 無法解除連結BYOD裝置
+              cannot_unlink_virtual: 無法解除連結虛擬裝置
+              guest_mode_item_not_owned: 此項目不屬於你
+              serial_too_short: 序號須為5個字元或以上
             mac_address:
-              mac_address_format: must be a valid MAC address (e.g. AA:BB:CC:DD:EE:FF)
-              not_hardware: is not the MAC address of a real device
+              mac_address_format: 必須為有效的MAC地址（例如AA:BB:CC:DD:EE:FF）
+              not_hardware: 不是真實裝置的MAC地址
         plugin_setting:
           attributes:
             recipe_overview:
-              too_few_words: needs at least %{count} words, or leave it blank
+              too_few_words: 需要至少%{count}個字，或留空
             base:
-              invalid_markup_size: 'Invalid markup size: %{file}'
-              link_account_first: Please link your account before proceeding.
-              read_only_recipe_install: This is a read-only install of a recipe; fork it to edit its settings or markup
-              recipe_has_installs: Recipe can't be deleted while installs still use it.
-              recipe_master_undeletable: Recipe can't be deleted.
-          async_polling_callback_url_missing: Async Polling needs {{ callback_url }} in the Polling URL, so your server knows where to send the data.
+              invalid_markup_size: 無效的標記大小：%{file}
+              link_account_first: 請先連結你的帳戶再繼續。
+              read_only_recipe_install: 這是模板的唯讀安裝版本；請先建立分支(fork)以編輯其設定或標記
+              recipe_has_installs: 仍有安裝項目使用此模板，無法刪除。
+              recipe_master_undeletable: 無法刪除此模板。
+          async_polling_callback_url_missing: 非同步輪詢需要在Polling URL中加入{{ callback_url }}，以便你的伺服器知道應將資料傳送至何處。
         user:
-          api_key_prefix: must start with %{prefix}. Clear the field if your browser filled it in.
-          invalid_characters: contains invalid characters
+          api_key_prefix: 必須以%{prefix}開頭。如果瀏覽器自動填寫了此欄位，請將其清除。
+          invalid_characters: 包含無效字元
           attributes:
             email:
-              no_mail_server: cannot receive mail. Check the spelling after the @.
+              no_mail_server: 無法接收電郵。請檢查@符號後的拼寫。
         artwork:
           attributes:
             image:
-              invalid: must be a JPEG or PNG image
-              too_large: must be 25 MB or smaller
-              too_small: must be at least 1440 pixels on its shortest side
+              invalid: 必須為JPEG或PNG圖片
+              too_large: 必須為25 MB或以下
+              too_small: 最短邊必須至少為1440像素
             region:
-              blank: must be chosen, or type your city
+              blank: 必須選擇或輸入你的城市
             rights_confirmed_at:
-              blank: is needed before we can show your work
+              blank: 需要先確認，我們才能展示你的作品
         playlist_item:
           attributes:
             schedule:
-              show_time_taken: already has another screen at %{time} on %{day}
+              show_time_taken: 在%{day}%{time}已有另一個畫面
         apps/fleet/membership:
           attributes:
             device:
-              legacy_mirrored: is using legacy mirroring; stop mirroring before joining a fleet
+              legacy_mirrored: 正在使用舊版鏡像；請先停止鏡像再加入裝置群
             device_id:
-              already_in_fleet: is already in a fleet
+              already_in_fleet: 已在裝置群中
             role:
-              master_taken: fleet already has a master
+              master_taken: 裝置群已有主裝置
         plus_earning:
           attributes:
             kind:
-              already_submitted: already submitted
+              already_submitted: 已經提交
             url:
-              full_http_link: must be a full http(s) link
+              full_http_link: 必須為完整的http(s)連結
       messages:
-        bmp_or_png: must be BMP or PNG
-        png_or_svg: must be PNG or SVG
-        publish_during_byod_trial: Publishing is available after you purchase a license (your BYOD free trial is active).
-        under_500_kilobytes: must be under 500 kilobytes
-        under_5_megabytes: must be under 5 megabytes
+        bmp_or_png: 必須為BMP或PNG
+        png_or_svg: 必須為PNG或SVG
+        publish_during_byod_trial: 購買授權後即可發佈（你的BYOD免費試用現已啟用）。
+        under_500_kilobytes: 必須少於500 KB
+        under_5_megabytes: 必須少於5 MB
   apps:
     core:
       public:
@@ -3081,6 +3173,7 @@ zh-HK:
         annual_html: Annual &mdash; $%{price}/resource<br>(2 months free)
         interval: Billing interval
         monthly_html: Monthly &mdash; $%{price}/resource
+        trade_in_trial_total: 'Estimated first annual charge after the trial with your trade-in credit: %{total} before taxes or other discounts.'
       tagline: Room schedules on your displays, with Booking with TRMNL via QR code.
       sync_failure_email:
         subject: Booking calendar "%{name}" could not sync
@@ -4572,9 +4665,9 @@ zh-HK:
       managing: Managing %{name}
       back_to_my_account: Back to my account
     search_bar:
-      min_characters: Type at least 3 characters to search
       sort_by: 'Sort by:'
       plugin_catalog_placeholder: Search plugins by name, description or category
+      min_two_characters: Type at least 2 characters to search
     search_summary:
       found: "%{results} found for “%{query}”"
       none: Nothing matches “%{query}”. Try a shorter word.
@@ -4650,187 +4743,6 @@ zh-HK:
       switched: You're now managing %{name}'s account
     revoked: Your access to that account was removed
     own_account_only: Switch back to your own account first
-  user_mailer:
-    account_invitation:
-      subject: "%{name} invited you to manage their TRMNL"
-      greeting: Hey there,
-      body: "%{inviter} invited you to manage their TRMNL: its devices, playlists and plugins."
-      accept: Accept the invitation
-      expiry: This link will work for %{days} days.
-    plus_trial_ending:
-      earn_body: post a photo, write a review, or film a quick video and we'll add free months.
-      earn_link: Earn free months
-      earn_title: Earn it free
-      greeting: Hey %{name},
-      greeting_without_name: Hey,
-      subject: Your TRMNL+ trial ends in a week
-      subscribe_link: Subscribe
-      subscribe_price: "$%{monthly}/device/month, or $%{annual}/device/year (2 months free)."
-      subscribe_title: Subscribe
-      trial_ends_html: 'Heads up — your TRMNL+ trial ends on <strong>%{date}</strong>. To keep your Plus perks running, you''ve got two options:'
-    recipe_review_answered:
-      subject: trmy has reviewed %{name}
-      greeting: Hi,
-      ready: trmy, our internal review agent, finished checking %{name}.
-      read: Read its notes
-      next: When you're happy, submit it, and a person on our team will review it.
-    author_digest:
-      subject_prefix: TRMNL author digest
-      greeting: Hi %{name} –
-      greeting_without_name: Hi there –
-      intro: Here's your week on TRMNL, %{from} – %{to}.
-      needs_a_fix: Needs a fix
-      failing:
-        one: "%{name} is failing on 1 screen, last on %{date}."
-        other: "%{name} is failing on %{count} screens, last on %{date}."
-      open_plugin: Open %{name}
-      others_failing:
-        one: 1 more screen shows errors from an upstream service or an installer who hasn't finished setup. You don't need to do anything about it.
-        other: "%{count} more screens show errors from an upstream service or an installer who hasn't finished setup. You don't need to do anything about those."
-      uninstalls: What people said when they uninstalled
-      reasons:
-        one: '1 uninstall this week: %{reasons}.'
-        other: "%{count} uninstalls this week: %{reasons}."
-      creator_fund: Close to the Creator Fund
-      qualified: "%{name} passed %{minimum} connections this week and joins the next Creator Fund payout."
-      near_miss_intro: 'Plugins earn from %{threshold} connections. A few people sharing these would get them there:'
-      near_miss_counts: "%{connections} connections · %{needed} to go"
-      share_text: Check out %{name} for TRMNL
-      post_on_x: Post on X
-      post_on_bluesky: Bluesky
-      post_on_reddit: Reddit
-      numbers: Your week in numbers
-      installs_line:
-        one: "+1 install · %{total} connections in total"
-        other: "+%{count} installs · %{total} connections in total"
-      top_growers: 'Grew most: %{list}'
-      top_layouts: Screens show your plugins mostly %{list}.
-      see_analytics: See full analytics
-      sign_off: Stay focused,
-      footer: You get this email once a week because you publish plugins on TRMNL. It skips any week with nothing new.
-      headlines:
-        qualified: "%{name} now qualifies for the Creator Fund"
-        nearest_goal:
-          one: "%{name} is 1 install from earning"
-          other: "%{name} is %{count} installs from earning"
-        failing:
-          one: "%{name} is failing on 1 screen"
-          other: "%{name} is failing on %{count} screens"
-        new_installs:
-          one: 1 new install
-          other: "%{count} new installs"
-        plugins_to_fix:
-          one: 1 plugin to fix
-          other: "%{count} plugins to fix"
-        uninstall_reasons:
-          one: 1 person said why they uninstalled
-          other: "%{count} people said why they uninstalled"
-    bank_payment_failed:
-      subject: Your bank payment to TRMNL did not go through
-      greeting: Hi %{name},
-      greeting_without_name: Hi,
-      byod_license: The bank payment for your BYOD license did not go through, so your device is back on its trial.
-      byod_trial: The $1 bank payment for your BYOD trial did not go through, so we ended the trial.
-      developer_edition: The bank payment for Developer Edition did not go through, so we turned it off on your device.
-      plus: The bank payment for TRMNL+ did not go through, so we turned it off.
-      pay_again: You can pay again with a card or another account here.
-      sign_off: cheers,
-      team: the TRMNL team
-    greeting_hey: hey %{name},
-    greeting_hey_without_name: hey,
-    greeting_name_dash: "%{name} –"
-    sign_off_staying_focused: to staying focused,
-    team_ryan: Ryan and the TRMNL team
-    booking_billing_starting:
-      body: Booking becomes a paid app on %{date} — %{days} from now. You have %{resources} on displays, which will be $%{total} per month (or 2 months free on annual).
-      days:
-        one: "%{count} day"
-        other: "%{count} days"
-      resources:
-        one: "%{count} resource"
-        other: "%{count} resources"
-      set_up_billing: Set up billing
-      subject:
-        one: Booking becomes a paid app in %{count} day
-        other: Booking becomes a paid app in %{count} days
-    byod_review_request:
-      ask: if you're up and running, would you mind sharing your experience with us?
-      subject: the TRMNL team would really appreciate your feedback
-      thanks: thanks for picking up a BYOD license. we hope your DIY device is coming along nicely.
-    byod_trial_expired:
-      body: Your TRMNL BYOD free trial has ended and your device is paused. Upgrade to a lifetime license to reactivate it, or delete your account and data (your $1 is refunded on deletion).
-      subject: Your TRMNL BYOD trial has ended
-      upgrade_or_delete: Upgrade or delete
-    byod_trial_reminder:
-      body: Your TRMNL BYOD free trial ends in about a day. Upgrade to a lifetime license to keep your device running — your $1 trial fee is credited toward the $%{price} license.
-      subject: Your TRMNL BYOD trial ends tomorrow
-      upgrade_now: Upgrade now
-    invite_to_creator_fund:
-      body_html: good news — your published %{noun} "%{name}" just passed the install threshold that qualifies it for a revenue share from the TRMNL %{link}.
-      creator_fund: Creator Fund
-      participate: if you'd like to participate, just reply to this email.
-      plugin: plugin
-      recipe: recipe
-      sign_off: thanks for building on TRMNL,
-      subject: congrats - you qualify for the TRMNL Creator Fund
-    invite_to_discord:
-      api_docs: 'Get started with all of the above in our API docs:'
-      discord: Also, click the link below to join our developer-only Discord server where you can swap code and ideas with other users.
-      subject: 'Invitation: Developer-only Discord server'
-      upgraded: Thanks for upgrading your TRMNL device to Developer edition. You just unlocked access to private plugins, third party plugins (install or create), your device's access token, and more.
-    low_battery_notification:
-      battery_settings: device battery settings
-      body: we just detected that your "%{name}" device has a low battery (%{voltage}V – %{percent}%), and should be charged soon.
-      subject: Your TRMNL (%{name}) needs to be charged
-      unsubscribe_html: to stop these emails, turn off "Low battery email notification" in your %{link}.
-    plus_earning_approved:
-      landed: Your submission checked out — %{reward} just landed on your account.
-      runs_until_html: TRMNL+ runs until <strong>%{date}</strong>.
-      stack_more_html: Stack more at %{link}.
-      subject: You earned %{reward}
-    plus_earning_rejected:
-      not_approved: We looked at your "%{title}" submission but couldn't approve it.
-      not_approved_with_reason: 'We looked at your "%{title}" submission but couldn''t approve it: %{reason}'
-      resubmit: resubmit
-      resubmit_html: 'The good news: the slot is open again, so you can %{link} with a different link any time.'
-      subject: About your TRMNL+ submission
-    referral_code_used:
-      counted: this redemption will be counted on trmnl.com/account once the order is fulfilled.
-      ordered: congrats. someone just ordered a TRMNL with your referral code, %{code}.
-      subject: cha-ching! your TRMNL referral code was used
-    send_content:
-      subject: "%{company_name} content you just requested (%{name})"
-    send_friendly_id:
-      device_id_html: here's your %{license_type} Device ID:<br>%{friendly_id}
-      get_started_html: get started at %{link}
-      greeting: hey there,
-      license_types:
-        byod: byod
-        native: native
-        virtual: virtual
-      subject: Your TRMNL device ID
-    health_alert:
-      error_message_label: 'error message:'
-      google_photos_body: your TRMNL lost access to your Google Photos selection — this usually means the photo selection expired. your account is still connected; you just need to pick your photos again.
-      greeting: hey %{name},
-      manage_alerts: manage these alerts in your %{noun} settings.
-      mashup: mashup
-      open_settings: open %{noun} settings
-      plugin: plugin
-      reselect_photos: reselect your photos
-      sign_off: "—Ryan and the TRMNL team"
-      states:
-        degraded: degraded
-        erroring: erroring
-      subject: your TRMNL %{noun} "%{name}" is %{state}
-      subject_google_photos: 'action needed: reselect your TRMNL photos'
-      transitioned_html: your %{noun} "<strong>%{name}</strong>" just transitioned to <strong>%{state}</strong>.
-    recipe_review_failed:
-      subject: trmy couldn't review %{name}
-      greeting: Hi,
-      failed: trmy, our internal review agent, couldn't review %{name}.
-      read: Open your review
-      next: You can still submit it when you're ready, and a person on our team will look at it.
   pages:
     flash_firmware:
       linux_warning: Flashing from Linux often fails because Chrome can't open the serial port. Add your user to the dialout group (sudo usermod -aG dialout $USER), log out and back in, then retry. If that doesn't help, use Chrome or Edge on a Mac or Windows PC.
@@ -5248,6 +5160,8 @@ zh-HK:
       please_wait: Please wait...
       submit: Get My Status
       checking: Checking your order…
+      email_label: Checkout email (optional)
+      email_hint: The email you ordered with. Add it to see your tracking link once your order ships.
     search_insights:
       meta_title: Search Insights
       page_title: Search Insights | %{company_name}
@@ -6504,6 +6418,7 @@ zh-HK:
         chips: Chips
         color_remap: Color remap
         advanced: Advanced
+        mashups: Mashups
       labels:
         advanced: Overrides as YAML
         font: Font
@@ -6557,6 +6472,7 @@ zh-HK:
         violet: Violet
         purple: Purple
         pink: Pink
+        mashup: Mashup style
       picker:
         dark_side: Dark side
         bright_side: Bright side
@@ -6571,6 +6487,7 @@ zh-HK:
         grayscale: Grayscale
       export_bundle: Download theme
       fit_to_screen: Fit to screen
+      sample_mashup: Mashup sample
   timelines:
     trace:
       outcomes:
@@ -6670,9 +6587,13 @@ zh-HK:
       nothing_served: nothing on its playlist yet
       wait_disabled: waiting for the next update is off for this device
       setup_day: set up less than a day ago
+      first_day_after_setup: set up less than a day ago
       push_driven: its plugin updates whenever data arrives
+      updates_when_data_arrives: its plugin updates whenever data arrives
       clock_driven: its screen changes with the clock, not a render
+      changes_with_the_clock: its screen changes with the clock, not a render
       renders_elsewhere: rendered by a shared master
+      rendered_by_shared_master: rendered by a shared master
       scheduled: only shows inside a schedule window
       feature_off: waiting for the next update is off for everyone
       no_render_scheduled: no render is scheduled for its plugin
@@ -6728,15 +6649,21 @@ zh-HK:
         owner_mismatch: Skipped — source belongs to another user
         unhealthy: Paused after repeated failed refreshes
         never_later: Already scheduled sooner
+        already_scheduled_sooner: Already scheduled sooner
         refresh_overdue: Waiting — a queued refresh is overdue
         not_jit_schedulable: Refreshes on its own schedule
         violates_minimum: Waiting out its minimum refresh interval
         external_image: Skipped — the image is sent to it, nothing renders it
         before_daily_slot: Waiting — the daily refresh renders before its first display after 00:15
+        waiting_for_daily_render: Waiting — the daily refresh renders before its first display after 00:15
         daily_catch_up_started: Catching up — the daily screen was rendered before today's 00:15 refresh
+        late_daily_render_waited: Catching up — the daily screen was rendered before today's 00:15 refresh
         daily_catch_up_declined: Catch-up skipped — the device got no waiting screen, so it kept its screen while the render ran
+        late_daily_render_not_waited: Catch-up skipped — the device got no waiting screen, so it kept its screen while the render ran
         daily_catch_up_fresh_screen: Caught up — the fresh daily screen arrived
+        late_daily_render_new_screen: Caught up — the fresh daily screen arrived
         daily_catch_up_kept_screen: Catch-up ended — the render did not arrive in time, so the previous screen stayed
+        late_daily_render_old_screen: Catch-up ended — the render did not arrive in time, so the previous screen stayed
         asleep_at_display: Skipped — the device is still asleep at its next check-in
       render_statuses:
         ok: Rendered
@@ -6748,6 +6675,7 @@ zh-HK:
         first_screen: first render
         forced: manual refresh
         timely: time-sensitive refresh
+        renders_every_time: time-sensitive refresh
         no_data_changed: no change in data
         all_appearances_fresh: every screen size is still up to date
         device_inactive: device offline
@@ -6780,6 +6708,8 @@ zh-HK:
         data_not_refetched: cached data reused, no fetch was due
         mirrors_master: mirrors its master's screens
         fetch_timeout: the source did not answer in time
+        markup_reads_clock: markup reads the current time
+        markup_picks_at_random: markup picks something at random
       serve_statuses:
         served: Screen sent to device
         alias: Alias image sent to device
@@ -6868,8 +6798,8 @@ zh-HK:
       one: credit left
       other: credits left
     about_plugins:
-      one: about 1 plugin
-      other: about %{count} plugins
+      one: enough to build about 1 plugin
+      other: enough to build about %{count} plugins
     left: "%{credits} left"
     left_renews: "%{credits} left · renews %{date}"
     left_expires: "%{credits} left · expires %{date}"
@@ -7283,7 +7213,7 @@ zh-HK:
       unpaid: The payment did not complete, so we added no usage credits.
       processing: Your bank payment is processing. We add the usage credits when it clears, which can take up to 4 business days.
     buy_credits: "%{credits} credits · %{price}"
-    credits_hint: A plugin takes about 5 credits. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
+    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
     credits_line_item: "%{credits} TRMNL AI credits"
   banners:
     got_it: Got it
@@ -7385,6 +7315,8 @@ zh-HK:
       hackathon_already_created: A device has already been created for this hackathon entry.
       hackathon_created: Hackathon device created! Check your email.
       virtual_created: Virtual device created!
+      hardware_order: 'This order is for a TRMNL device, so there is nothing to claim here. Connect your TRMNL to Wi-Fi: it then shows its Friendly ID on screen, and you sign up with that ID.'
+      find_your_friendly_id: Find your Friendly ID
   email_unsubscribes:
     switches:
       author_digest_enabled: the weekly author digest
@@ -7393,7 +7325,8 @@ zh-HK:
       health_notification_enabled: health alerts for %{name}
       digest_enabled: Local Art monthly digests
       offer_emails_enabled: special offers
-    footer_link: Unsubscribe from these emails
+      offline_notification_enabled: offline emails for %{name}
+      stopped_notification_enabled: stopped emails for %{name}
     show:
       title: Unsubscribe
       confirm: Stop sending %{emails}?
@@ -7403,6 +7336,7 @@ zh-HK:
     out_of_ai_credit:
       title: Out of AI credit
       message: Reload credit at trmnl.com to update %{name}
+      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
   saving: Saving…
   missing_devices:
     finish_setup: This TRMNL has not finished Wi-Fi setup. Connect it to Wi-Fi and it shows its Friendly ID on screen. If it does not connect, contact support.
@@ -7491,35 +7425,6 @@ zh-HK:
       heading: Thank you!
       body: We review every piece by hand and will email you when we have looked at yours.
       another: Submit another piece
-  artist_mailer:
-    greeting: Hi %{name},
-    approved:
-      subject: "%{title} is now in TRMNL Local Art"
-      body: Your work "%{title}" is approved. It now rotates on TRMNL screens set to %{region}, with your name beside it.
-      digest_note: On the first of each month we will email you how often it was shown.
-    rejected:
-      subject: About your Local Art submission "%{title}"
-      body: 'Thank you for sending "%{title}". We cannot add it to the gallery. The reason:'
-      resubmit: You are welcome to submit again.
-    monthly_digest:
-      subject: Your TRMNL Local Art numbers for %{month}
-      intro: Here is how your art did on TRMNL screens in %{month}.
-      headline: Your art was shown %{shows} on %{devices} in %{countries}.
-      show_count:
-        one: "%{number} time"
-        other: "%{number} times"
-      device_count:
-        one: "%{number} device"
-        other: "%{number} devices"
-      country_count:
-        one: "%{number} country"
-        other: "%{number} countries"
-      piece: Piece
-      shows: Shows
-      devices: Devices
-      countries: Countries
-      scans: QR scans
-      submit_more: Have new work? Submit it here.
   blog_posts:
     youtube_embed:
       title: YouTube video
@@ -7554,7 +7459,7 @@ zh-HK:
       author_share: Author Share
       eligibility: Eligibility
       impressions: Impressions
-      minimum_usage: "%{count} total connections"
+      minimum_usage: "%{count} connections on paid devices that checked in the last 30 days"
       payout_factors: Payout Factors
       presence: Presence
       qualifying_plugins:
@@ -7591,6 +7496,7 @@ zh-HK:
       show_again: Show again
       show_more: Show more
       title: Live Instances
+      no_instances: No live instances yet. Health and errors show here once someone puts your plugin on a playlist.
     hidden_errors:
       create:
         success: Hidden. It will not appear here or be emailed to you.
@@ -7630,6 +7536,8 @@ zh-HK:
       reset_errors: Reset Errors
       sizes_hint: Screens running it at each size. A screen showing it more than one way appears in each, so these are counted separately from installs and forks.
       sizes_html: Sizes &mdash; %{sizes}
+      never_run: Never run yet
+      no_new_data: No new data for %{time}
     plugin_installs:
       all_plugins: All Plugins
       title: Installs over Time
@@ -7663,76 +7571,76 @@ zh-HK:
     configure: Configure
   plus:
     benefits:
-      ai_tokens: free AI tokens
-      ai_tokens_note: "(topped up monthly)"
-      early_access: early access to new features
-      refresh_rate: up to 5 minute per-plugin refresh rate
-      webhook_payloads: '10kb webhook payloads (default: 5kb)'
-      webhook_rate: up to 30 webhooks /hour per private plugin
+      ai_tokens: 免費AI代幣
+      ai_tokens_note: "（每月補發）"
+      early_access: 優先體驗新功能
+      refresh_rate: 每個外掛最高5分鐘重新整理頻率
+      webhook_payloads: 10kb webhook負載（預設：5kb）
+      webhook_rate: 每個私人外掛每小時最多30次webhook
     create_earning:
-      already_submitted: Kind already submitted
-      unknown_option: Unknown earn option
+      already_submitted: 此類別已經提交
+      unknown_option: 未知的賺取選項
     earn:
-      ai_credits: AI credits
-      apply_for_code_html: Apply for %{link}.
-      copy_link: Copy link
-      credits_benefits_title: What credits get you
-      credits_lifetime: credits last 3 months from the day we approve your link
-      credits_per_plugin: a plugin takes about 5 credits to build
-      description_credits_html: Share TRMNL in public and we add usage credits for the AI Agent. %{up_to}
-      description_plus_html: Usually $%{price} per device, per month. %{or_free} if you're willing to share something in public.
-      fine_print: Fine print
+      ai_credits: AI額度
+      apply_for_code_html: 申請%{link}。
+      copy_link: 複製連結
+      credits_benefits_title: 額度的用途
+      credits_lifetime: 額度由我們批准連結當日起計有效3個月
+      credits_per_plugin: 建立一個外掛約需5個額度
+      description_credits_html: 公開分享TRMNL，我們便會為你加入AI Agent使用額度。%{up_to}
+      description_plus_html: 平常為每部裝置每月$%{price}。如果你願意公開分享，即可%{or_free}。
+      fine_print: 細則
       fine_print_credits:
-        one: 'Every submission is checked by a human within %{count} business day. Each link earns one reward, picked when you submit: all five earns you %{reward}.'
-        other: 'Every submission is checked by a human within %{count} business days. Each link earns one reward, picked when you submit: all five earns you %{reward}.'
-      fine_print_html: "%{label}: content must be public for at least 7 days. Real opinions only — glowing not required."
+        one: 每次提交均會於%{count}個工作天內由人手審核。每條連結只可獲一項獎勵，於提交時選擇：完成全部五項可獲%{reward}。
+        other: 每次提交均會於%{count}個工作天內由人手審核。每條連結只可獲一項獎勵，於提交時選擇：完成全部五項可獲%{reward}。
+      fine_print_html: "%{label}：內容必須公開至少7日。只需分享真實意見，毋須一味讚美。"
       fine_print_plus:
-        one: 'Every submission is checked by a human within %{count} business day, and months stack across your account: all five earns you 16 months of TRMNL+, without referring a single friend.'
-        other: 'Every submission is checked by a human within %{count} business days, and months stack across your account: all five earns you 16 months of TRMNL+, without referring a single friend.'
-      in_review: in review
-      meta_title_credits: Earn AI credits
-      meta_title_plus: Earn TRMNL+
-      or_free: Or free
-      plus_benefits_title: Benefits of TRMNL+
-      plus_months: TRMNL+ months
-      queued_up: "%{reward} queued up"
-      referral_badge: "+1 month each"
-      referral_description: Every friend who buys a device with your link earns you another month. No cap.
-      referral_link_hint: Your personal link. No proof needed — months appear automatically when a friend's order ships.
-      referral_title: Refer a friend
-      start_referring: Start referring (+ earn cash at the same time).
-      title_credits: AI credits, on the house
-      title_plus: TRMNL+, on the house
-      up_to_free: Up to %{reward}, free.
-      ways_to_earn_credits: Five ways to earn — stack them all
-      ways_to_earn_plus: Six ways to earn — stack them all
-      your_own_code: your own code
-      your_reward: Your reward
+        one: 每次提交均會於%{count}個工作天內由人手審核，獲獎月份可累積至你的帳戶：完成全部五項即可獲16個月TRMNL+，毋須推薦任何朋友。
+        other: 每次提交均會於%{count}個工作天內由人手審核，獲獎月份可累積至你的帳戶：完成全部五項即可獲16個月TRMNL+，毋須推薦任何朋友。
+      in_review: 審核中
+      meta_title_credits: 賺取AI額度
+      meta_title_plus: 賺取TRMNL+
+      or_free: 免費獲取
+      plus_benefits_title: TRMNL+禮遇
+      plus_months: TRMNL+月份
+      queued_up: "%{reward}已排隊處理"
+      referral_badge: 每位+1個月
+      referral_description: 每位透過你的連結購買裝置的朋友，均可為你額外賺取一個月，不設上限。
+      referral_link_hint: 你的個人連結。毋須提交證明——朋友的訂單出貨後，月份便會自動入帳。
+      referral_title: 推薦朋友
+      start_referring: 開始推薦（並可同時賺取現金）。
+      title_credits: 免費AI額度
+      title_plus: 免費TRMNL+
+      up_to_free: 最高可免費獲享%{reward}。
+      ways_to_earn_credits: 五種賺取方式——全部均可累積
+      ways_to_earn_plus: 六種賺取方式——全部均可累積
+      your_own_code: 你專屬的推薦碼
+      your_reward: 你的獎勵
     index:
-      annual_html: Annual &mdash; $%{price}/device<br>(2 months free)
-      billing_interval: Billing interval
-      description: More features for power users.
-      lifetime_html: Lifetime &mdash; $%{price} once
-      lifetime_per_device_html: Lifetime &mdash; $%{price}/device once
-      meta_title: Upgrade to TRMNL Plus
-      monthly_html: Monthly &mdash; $%{price}/device
-      title: Subscribe to TRMNL+
+      annual_html: 年繳 &mdash; 每部裝置$%{price}<br>（免費獲贈2個月）
+      billing_interval: 結帳週期
+      description: 為進階用戶提供更多功能。
+      lifetime_html: 終身 &mdash; 一次付費$%{price}
+      lifetime_per_device_html: 終身 &mdash; 每部裝置一次付費$%{price}
+      meta_title: 升級至TRMNL Plus
+      monthly_html: 月繳 &mdash; 每部裝置$%{price}
+      title: 訂閱TRMNL+
     options:
-      approved_html: Approved &mdash; %{reward} added to your account.
-      earned: "+%{reward} earned"
-      in_review: In review
-      paste_link: Paste the link here.
-      submit: Submit for review
+      approved_html: 已批准 &mdash; %{reward}已加入你的帳戶。
+      earned: 已賺取+%{reward}
+      in_review: 審核中
+      paste_link: 在此貼上連結。
+      submit: 提交審核
       submitted_credits_html:
-        one: Nice. A human is on it &mdash; your credits land within %{count} business day.
-        other: Nice. A human is on it &mdash; your credits land within %{count} business days.
+        one: 太好了！已交由專人處理 &mdash; 額度將於%{count}個工作天內入帳。
+        other: 太好了！已交由專人處理 &mdash; 額度將於%{count}個工作天內入帳。
       submitted_months_html:
-        one: Nice. A human is on it &mdash; your months land within %{count} business day.
-        other: Nice. A human is on it &mdash; your months land within %{count} business days.
+        one: 太好了！已交由專人處理 &mdash; 月份將於%{count}個工作天內入帳。
+        other: 太好了！已交由專人處理 &mdash; 月份將於%{count}個工作天內入帳。
     subscription_guard:
-      already_subscribed: You're already subscribed
-      lifetime: You already have lifetime TRMNL+
-      subscribed: You're already subscribed. To switch to lifetime, cancel your subscription first, then come back.
+      already_subscribed: 你已經訂閱
+      lifetime: 你已擁有終身版TRMNL+
+      subscribed: 你已經訂閱。如要改用終身版，請先取消訂閱，然後再返回此頁。
   plus_earnings:
     options:
       blog:
@@ -7905,13 +7813,6 @@ zh-HK:
       write_settings:
         active: Updating settings
         past: Updated settings
-  devise:
-    mailer:
-      reset_password_instructions:
-        greeting: Hello %{name}!
-        ignore: If you didn't request this, just ignore this email.
-        requested: Someone requested a link to change your password. You can do this through the link below.
-        unchanged: Your password won't change until you access the link above and create a new one.
   case_studies:
     read_case_study: Read Case Study
     back_to_all: Back to all case studies
@@ -7938,54 +7839,54 @@ zh-HK:
         download_pdf: Download PDF
   ecosystem:
     show:
-      along: Along %{line}
-      already_exists: Already exists
-      back_to_overview: Back to the overview
-      change_for: Change for %{lines}
-      community_note: Stops made by the community are maintained by people outside TRMNL. Check a repo's recent activity before you build on it.
-      developer_docs: Developer docs
-      developer_link: Are you a developer?
-      find_your_way: Find your way
-      finder_label: About to build something? Check here first.
-      finder_placeholder: my own server, a design system, a Kindle dashboard
-      heading_emphasis: on a map.
-      heading_html: Explore everything %{emphasis}
-      help_center: Help center
-      how_to_read: How to read the map
-      interchange: Interchange
-      legend_interchange_html: An <b>interchange</b> is where two ways of using TRMNL meet.
-      legend_line_html: A <b>line</b> is a way in. Pick the one that sounds like you.
-      legend_stop_html: A <b>stop</b> is something you can use today.
-      made_by_community: Made by the community
-      made_by_trmnl: Made by TRMNL
-      map_title: 'Transit-style map of the TRMNL ecosystem: one line for each way to start, with stops for products, open source projects, programs and partners.'
-      more_resources: More resources
-      network: TRMNL Network
-      network_counts: "%{lines} lines · %{stops} stops · %{interchanges} interchanges"
-      no_results_body: See what people search for and cannot find, or ask for it as a bounty.
-      no_results_label: No stop matches that
-      no_results_title: Maybe nobody built it yet
-      not_to_scale: NOT TO SCALE
-      often_built_twice: Often built twice
-      open_source: Open source
+      along: 沿%{line}
+      already_exists: 已經存在
+      back_to_overview: 返回總覽
+      change_for: 轉乘%{lines}
+      community_note: 由社群建立的站點由TRMNL以外的人士維護。基於這些項目開發前，請先檢查儲存庫近期的活動。
+      developer_docs: 開發者文件
+      developer_link: 你是開發者嗎？
+      find_your_way: 尋找方向
+      finder_label: 準備建立新項目？先在這裡看看。
+      finder_placeholder: 自建伺服器、設計系統、Kindle儀表板
+      heading_emphasis: 盡在地圖之上。
+      heading_html: 探索一切，%{emphasis}
+      help_center: 說明中心
+      how_to_read: 如何閱讀地圖
+      interchange: 轉乘站
+      legend_interchange_html: "<b>轉乘站</b>是兩種TRMNL使用方式的交會點。"
+      legend_line_html: "<b>路線</b>代表一種入門方式，選擇最適合你的一條。"
+      legend_stop_html: "<b>站點</b>是你今日即可使用的項目。"
+      made_by_community: 由社群建立
+      made_by_trmnl: 由TRMNL建立
+      map_title: TRMNL生態系統路線圖：每種入門方式各成一條路線，並以站點標示產品、開源項目、計劃與合作夥伴。
+      more_resources: 更多資源
+      network: TRMNL網絡
+      network_counts: "%{lines}條路線 · %{stops}個站點 · %{interchanges}個轉乘站"
+      no_results_body: 查看大家搜尋但找不到的內容，或以懸賞形式提出需求。
+      no_results_label: 沒有符合的站點
+      no_results_title: 或許尚未有人建立
+      not_to_scale: 非按比例繪製
+      often_built_twice: 常被重複建立
+      open_source: 開源
       options_to_consider:
-        one: "%{count} option to consider."
-        other: "%{count} options to consider."
-      overview_title: Start anywhere. No dead ends.
-      partner: Partner
-      results_title: Look here before you build
-      show_all: Show all
-      skip_building: Skip building
-      skip_building_with_text: Skip building %{text}
-      starting_points: Starting points
-      stat_devices_shipped: devices shipped
-      stat_plugins: plugins
-      stat_ways_to_start: ways to start
-      stop_meaning_line_one: 1 STOP = 1 THING YOU
-      stop_meaning_line_two: DON'T HAVE TO BUILD
-      title: TRMNL Ecosystem
-      zoom_in: Zoom in
-      og_description: 'Every way to use TRMNL on one map: devices, BYOD, self-hosted servers, plugins, the API, MCP, Framework, and the programs that pay creators.'
+        one: "%{count}個可考慮的選項。"
+        other: "%{count}個可考慮的選項。"
+      overview_title: 從任何地方開始，絕無死胡同。
+      partner: 合作夥伴
+      results_title: 動手建立前先看看這裡
+      show_all: 顯示全部
+      skip_building: 免去自行建立
+      skip_building_with_text: 免去自行建立%{text}
+      starting_points: 起點
+      stat_devices_shipped: 已出貨裝置
+      stat_plugins: 外掛
+      stat_ways_to_start: 入門方式
+      stop_meaning_line_one: 1個站點＝1件你
+      stop_meaning_line_two: 毋須自行建立的事物
+      title: TRMNL生態系統
+      zoom_in: 放大
+      og_description: 一圖看盡TRMNL的各種使用方式：裝置、BYOD、自託管伺服器、外掛、API、MCP、Framework，以及獎勵創作者的計劃。
   experts:
     expert:
       message_html: Message <strong>%{username}</strong> in TRMNL Discord
@@ -8022,10 +7923,6 @@ zh-HK:
       saved_by_trmnl: Saved by TRMNL
       setup_heading: How to set up your %{name}
       show_photo_large: Show this photo large
-      trial_note:
-        one: Try it for %{count} day, no risk
-        other: Try it for %{count} days, no risk
-      try_with_your_device: Try with your device
       wizard_link: Use our setup wizard →
       wizard_prompt_html: Want it one step at a time? %{link}
       build_your_own: Build your own
@@ -8043,8 +7940,18 @@ zh-HK:
       queue_position_html: 'You are #%{position} in a queue of %{total} orders. See the latest updates in real time %{link}.'
       shipped: Your order has been shipped! Check your email for tracking details.
       updates_link: here
+      same_device_queue_position_html: 'You are #%{position} in line for the same device from the same warehouse, out of %{total} open orders. See the latest updates in real time %{link}.'
+      shipped_tracking: Your order has shipped. Follow it with the carrier here.
+      address_check: Your order is on hold because the shipping address could not be verified. If you received an email about your address, use its link. Otherwise reply to your order confirmation with your full address, including the house or unit number and postcode.
+      order_not_found: We could not find an order with this number. Check your order confirmation email and try again.
+      queued_html:
+        zero: Your order has not shipped yet. It is next in line at the warehouse it ships from.
+        one: Your order has not shipped yet. <b>1</b> older order for the same product is ahead of it at the warehouse it ships from.
+        other: Your order has not shipped yet. <b>%{count}</b> older orders for the same product are ahead of it at the warehouse it ships from.
     status:
       checking: Checking your order…
+    create:
+      too_many: Too many lookups from your connection. Please wait a minute and try again.
   quotes:
     cancel:
       body: We will stop emailing you about this quote. You can request a new one any time.
@@ -8137,6 +8044,8 @@ zh-HK:
       no_screen: The AI wrote no screen, only reasoning or text.
       no_sources: Select at least one plugin for the AI Dashboard to read.
       write_failed: 'The AI could not write a new screen: %{reason}'
+      out_of_credit: Out of AI credit. Reload credit to make a new screen.
+      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
     asana:
       task_list_failed: Failed to fetch user task list
       task_list_replied: 'Failed to fetch user task list: %{code}'
@@ -8221,6 +8130,7 @@ zh-HK:
     screenshot:
       url_required: URL is required
       url_scheme: URL must start with http:// or https://
+      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
     shopify:
       credentials_refused: Shopify refused the store address, Client ID or Client Secret
       store_not_found: Shopify store not found, or the access token is invalid
@@ -8261,6 +8171,8 @@ zh-HK:
       replied: 'Google replied %{code}: %{message}'
       request_failed: 'Search Console request failed: %{reason}'
       select_site: Select a Search Console property in the plugin settings
+    web_page_ai:
+      unreadable: Could not read the page at %{url}. The site may block automated readers.
   assistants:
     chat_list:
       label: Chats
@@ -8493,259 +8405,12 @@ zh-HK:
       success: Saved this playlist as %{name}.
       updated: Updated %{name} with this playlist.
     restore:
-      started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+      success: Restored %{name} to %{device}.
+      running: A restore is still running on this device. Try again when it finishes.
     destroy:
       success: Deleted the saved playlist %{name}.
   advanced_section:
     title: Advanced
-  signage:
-    playlist:
-      label: Example screens
-      tabs: Screens in the playlist
-      pause: Pause the screens
-      play: Play the screens
-    pricing_calculator:
-      title: How many TVs?
-      fewer: One TV fewer
-      more: One TV more
-      monthly: Monthly
-      yearly: Yearly
-      per_month: per month
-      per_year: per year
-      unit_month: "%{price} per TV per month"
-      months_free:
-        one: 1 month free
-        other: "%{count} months free"
-      saving: You save %{amount} a year
-    show:
-      meta_title: Digital signage for any TV | TRMNL
-      og_description: Show menus, offers, class schedules and sales numbers on the TVs you already have. $%{price} per TV per month, free for %{days} days.
-      eyebrow: Digital signage for any TV
-      title_html: Turn any TV into a <em>digital sign</em>.
-      subtitle: Show menus, offers, class schedules and sales numbers on the TVs you already have. Change a screen from your phone, and every TV updates by itself.
-      start_free: Start free for %{days} days
-      add_tv: Add a TV
-      see_pricing: See pricing
-      price_line: "$%{price} per TV per month after the trial. No card needed to start."
-      platforms:
-        google_tv: Google TV
-        android_tv: Android TV
-        sticks: Streaming sticks
-      screens:
-        menu:
-          label: Café menu
-          alt: A café menu board with coffee and bakery prices and a special of the day
-        retail:
-          label: Store offer
-          alt: A store screen with a weekend sale, new products and a QR code to the online shop
-        schedule:
-          label: Class schedule
-          alt: A gym screen with the classes of the day
-        clinic:
-          alt: A pharmacy waiting room screen with flu shots, opening hours and services
-        lobby:
-          label: Office lobby
-          alt: An office lobby screen with a welcome message, the weather and the events of the day
-        dashboard:
-          alt: A sales dashboard with the revenue, the orders and the top products of the week
-        pairing:
-          alt: The TRMNL app on a TV, with a QR code and an 8-character code
-      why:
-        eyebrow: Why TRMNL
-        title: The TV is already on the wall.
-        player: Many digital signage tools need a media player, more cables and a contract. TRMNL needs one app on the TV and the phone in your pocket.
-        rest: You make the screens, connect your tools and choose the times. Each TV then shows the right screen at the right time.
-        metrics:
-          price: Per TV, per month
-          trial: Days free, no card
-          plugins: Plugins included
-          hardware: Hardware from TRMNL
-      use_cases_eyebrow: Use cases
-      use_cases_title: What will your TVs show?
-      use_cases_description: Each TV plays its own playlist. Here are six places to start.
-      works_with: Works with
-      plugins:
-        image_link: Image link
-        weather: Weather
-        rss: RSS feeds
-      use_cases:
-        restaurants:
-          tab: Restaurants and cafés
-          title: Menu boards that change with the time of day.
-          body: Show breakfast until 11 AM and lunch after. Change a price once, and every TV in the shop shows it.
-          specials:
-            title: Daily specials
-            text: Add the special of the day from your phone.
-          hours:
-            title: Menus by the hour
-            text: Give each menu its own days and hours.
-          seasons:
-            title: Seasonal menus
-            text: Set start and end dates, or repeat a menu every year.
-        retail:
-          tab: Retail stores
-          title: This week's offer, on every TV in the store.
-          body: Show sales, new products and a QR code to your online shop. Plan the next offer today, and it starts on the day you choose.
-          dates:
-            title: Start and end dates
-            text: The TV removes an offer on its end date.
-          brand:
-            title: Your brand
-            text: Use your own designs from Canva or Figma.
-          qr:
-            title: QR codes
-            text: Send shoppers to your online shop.
-        fitness:
-          tab: Gyms and studios
-          title: Today's classes, from your calendar.
-          body: Connect Google Calendar, Outlook or an iCal feed. When you change a class in the calendar, the TV shows the change.
-          calendars:
-            title: Your calendar
-            text: Google Calendar, Outlook, Apple Calendar and iCal.
-          after_hours:
-            title: After hours
-            text: Show your opening hours after the last class.
-          rooms:
-            title: Many rooms
-            text: Give each studio its own TV and its own calendar.
-        clinics:
-          tab: Clinics and waiting rooms
-          title: A calm screen for the waiting room.
-          body: Show your hours, your services and health notices. Add a notice from your phone, and the TV shows it a few minutes later.
-          holidays:
-            title: Holiday hours
-            text: Show a notice on one day only.
-          quiet:
-            title: No sound, no ads
-            text: The screen shows your content and nothing else.
-          locations:
-            title: Many locations
-            text: Manage the TVs of every location from one account.
-        offices:
-          tab: Offices and lobbies
-          title: Welcome guests, and share the plan for the day.
-          body: Show a welcome message, the local weather and the events of the day from your team calendar.
-          events:
-            title: Events of the day
-            text: From Google Calendar or Outlook.
-          weather:
-            title: Local weather
-            text: New data through the day.
-          visitors:
-            title: Visitor notes
-            text: Wi-Fi, parking and where to sign in.
-        dashboards:
-          tab: Team dashboards
-          title: Put the numbers your team watches on the wall.
-          body: Show sales, orders and goals from the tools you already use. The numbers change through the day, and nobody needs to touch the TV.
-          sales:
-            title: Sales and orders
-            text: From Shopify, Square and Etsy.
-          pipeline:
-            title: Pipeline
-            text: From HubSpot and Salesforce.
-          own_data:
-            title: Your own data
-            text: Send it with a webhook, or let TRMNL get it from your API.
-      how_eyebrow: How it works
-      how_title: On the screen in minutes. No passwords on the TV.
-      how_description: Pairing works like the YouTube app on a TV. You never type a password with a TV remote.
-      steps:
-        install:
-          title: Install TRMNL on your TV
-          description: Get the free app from the Google Play Store on your Google TV, Android TV or streaming stick.
-          link: Open Google Play
-        scan:
-          title: Scan the code on the screen
-          description: Scan the QR code with your phone, or type the 8-character code at %{url}.
-        choose:
-          title: Choose what it shows
-          description: Your TV starts with a sample menu. Add your own designs and plugins from your phone or laptop.
-      trial_starts: Your %{days}-day free trial starts when you add your first TV.
-      have_account: Already use TRMNL?
-      add_tv_link: Add a TV
-      content_eyebrow: Content
-      content_title: Three ways to fill a screen.
-      content_description: Use the tools you already know. TRMNL shows your content in full color, at 1080p.
-      content:
-        designs:
-          title: Your designs
-          description: Make a menu or a poster in Canva or Figma, and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link.
-        plugins:
-          title: "%{plugins}+ plugins"
-          description: Show calendars, the weather, sales numbers and more. Each plugin gets new data by itself.
-          link: See all plugins
-        code:
-          title: Your own HTML
-          description: Build a private plugin with HTML and Liquid. Send it data with a webhook, or let TRMNL get it from your API.
-          link: Read the plugin guide
-      features_eyebrow: Built for business
-      features_title: Set it up once. It keeps working.
-      features_description: A TV needs no attention after setup. You make every change from the dashboard.
-      features:
-        schedule:
-          title: Schedules
-          description: Show each screen on the days and at the hours you choose.
-        dates:
-          title: Start and end dates
-          description: Run a holiday menu in December, and repeat it every year.
-        offline:
-          title: Works offline
-          description: The TV keeps its playlist. If the Wi-Fi goes down, the screen does not go blank.
-        sync:
-          title: Updates by itself
-          description: The TV checks for changes every %{minutes} minutes. Nobody needs to touch the remote.
-        color:
-          title: Full HD, full color
-          description: TRMNL makes each screen at 1920 × 1080 pixels, in full color.
-        fleet:
-          title: Every TV in one account
-          description: Give each TV its own name and playlist, or show the same screens on many TVs.
-      pricing_eyebrow: Pricing
-      pricing_title: "$%{price} per TV, per month."
-      pricing_description: Try it free for %{days} days. Add as many TVs as you need, and pay only for the TVs you use.
-      pricing_hardware: Use the TV you already have. If it is not a smart TV, a streaming stick with Google TV is enough.
-      included:
-        trial: "%{days} days free. No card needed to start."
-        everything: Every plugin, on every TV.
-        change: Add or remove a TV at any time. We adjust the next bill.
-        cancel: Cancel at any time from your account.
-      many_tvs: More than %{tvs} TVs?
-      talk_to_us: Talk to us
-      faq:
-        devices:
-          question: Which TVs does TRMNL work with?
-          answer: TRMNL works with Google TV and Android TV, on smart TVs and on streaming sticks. If your TV has the Google Play Store, it works.
-        hardware:
-          question: Do I need to buy hardware from TRMNL?
-          answer: No. Use the TV you already have. If it is not a smart TV, connect a streaming stick with Google TV to an HDMI port.
-        trial:
-          question: How does the free trial work?
-          answer: Your %{trial_days}-day trial starts when you add your first TV, and you do not need a card. When the trial ends, subscribe to keep your content on the screen.
-        content:
-          question: How do I make the screens?
-          answer: Design a screen in Canva or Figma and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link. You can also use one of our %{plugins}+ plugins, or write your own in HTML.
-        schedule:
-          question: Can a TV show different content at different times?
-          answer: Yes. Each playlist item can have its own days, hours and dates. For example, show a breakfast menu until 11 AM and a lunch menu after.
-        updates:
-          question: How fast does a change get to the TV?
-          answer: The TV checks for changes every %{minutes} minutes. A new TV shows its first screen a few seconds after you add it.
-        offline:
-          question: What happens when the Wi-Fi goes down?
-          answer: The TV keeps the last playlist it downloaded and continues to show it. When the Wi-Fi comes back, the TV gets your latest changes.
-        many_tvs:
-          question: Can many TVs show the same content?
-          answer: Yes. Add the same plugin to the playlist of each TV. When you change it, every TV shows the change.
-        cancel:
-          question: What happens if I cancel?
-          answer: Your TVs keep working until the end of the period you paid for. After that, they show a notice until you subscribe again. Your playlists stay in your account.
-        plus:
-          question: Do I need TRMNL+?
-          answer: No. The TV subscription includes everything a TV needs. It costs $%{price} per TV per month, or $%{annual_price} per TV per year, after a %{trial_days}-day free trial.
-      try_title: Your first screen is a few minutes away.
-      try_description: Start free for %{days} days. You only need a TV and a phone.
-      booking_link: Need screens next to meeting rooms? See TRMNL Booking.
   tv_pairings:
     sample_menu_name: Sample menu
     show:
@@ -8794,3 +8459,51 @@ zh-HK:
     create:
       pick_days: Pick at least one day.
       pick_dates: Pick a start and an end date.
+  activemodel:
+    errors:
+      models:
+        payout_method_form:
+          shop_account_not_found: We can't find a TRMNL shop account for your email. Contact support and we'll connect it.
+          shop_unreachable: We couldn't reach the TRMNL shop. Try again in a few minutes.
+          attributes:
+            payout_choice:
+              blank: Pick how you want to be paid.
+              plus_unavailable: TRMNL+ months can't be added to this account.
+            paypal_email:
+              invalid: Enter the email address of your PayPal account. PayPal.me links and @usernames can't receive payouts.
+            venmo_username:
+              invalid: 'Venmo usernames are 5 to 30 characters: letters, numbers, - and _.'
+            payout_notes:
+              too_long: Notes can be up to %{count} characters.
+  undo: Undo
+  battery_level_unknown: Battery level unknown
+  passkeys:
+    default_name: Passkey
+    browser_failed: The passkey did not work. Try again, or use your password.
+    sign_in:
+      button: Sign in with a passkey
+      failed: We did not recognize that passkey. Try again, or sign in with your password.
+    options:
+      invalid_password: That password is not right. Enter your current password to add a passkey.
+    create:
+      success: Passkey added.
+      failed: We could not add that passkey. Try again.
+    update:
+      success: Passkey renamed.
+    destroy:
+      success: Passkey removed.
+    section:
+      title: Passkeys
+      hint: Sign in with Touch ID, Face ID, Windows Hello or a security key instead of your password. Your password still works.
+      add: Add a passkey
+      current_password: Current password
+      name: Name
+      rename: Rename
+      remove: Remove
+      remove_confirm: Remove %{name}? You can still sign in with your password.
+      last_used: Last used %{time} ago
+      never_used: Not used yet
+  github_logins:
+    create:
+      failed: GitHub did not confirm your login. Please try again.
+      verified: Verified as %{login} on GitHub.

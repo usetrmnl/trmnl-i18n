@@ -88,6 +88,14 @@ raw:
         data_retrieval_failed: renders.netatmo_weather_station.errors.data_retrieval_failed
         session_expired: renders.netatmo_weather_station.errors.session_expired
         indoor_module_missing: renders.netatmo_weather_station.errors.indoor_module_missing
+      humidity: renders.netatmo_weather_station.humidity
+      warmer_than_outdoors: renders.netatmo_weather_station.warmer_than_outdoors
+      cooler_than_outdoors: renders.netatmo_weather_station.cooler_than_outdoors
+      same_as_outdoors: renders.netatmo_weather_station.same_as_outdoors
+      air:
+        good: renders.netatmo_weather_station.air.good
+        elevated: renders.netatmo_weather_station.air.elevated
+        high: renders.netatmo_weather_station.air.high
     parcel:
       delivery_by: parcel.delivery_by
       empty: parcel.empty
@@ -306,6 +314,42 @@ raw:
         - code: renders.weather.weatherapi.conditions[47].code
           day: renders.weather.weatherapi.conditions[47].day
           night: renders.weather.weatherapi.conditions[47].night
+        - code: renders.weather.weatherapi.conditions[48].code
+          day: renders.weather.weatherapi.conditions[48].day
+          night: renders.weather.weatherapi.conditions[48].night
+        - code: renders.weather.weatherapi.conditions[49].code
+          day: renders.weather.weatherapi.conditions[49].day
+          night: renders.weather.weatherapi.conditions[49].night
+        - code: renders.weather.weatherapi.conditions[50].code
+          day: renders.weather.weatherapi.conditions[50].day
+          night: renders.weather.weatherapi.conditions[50].night
+        - code: renders.weather.weatherapi.conditions[51].code
+          day: renders.weather.weatherapi.conditions[51].day
+          night: renders.weather.weatherapi.conditions[51].night
+        - code: renders.weather.weatherapi.conditions[52].code
+          day: renders.weather.weatherapi.conditions[52].day
+          night: renders.weather.weatherapi.conditions[52].night
+        - code: renders.weather.weatherapi.conditions[53].code
+          day: renders.weather.weatherapi.conditions[53].day
+          night: renders.weather.weatherapi.conditions[53].night
+        - code: renders.weather.weatherapi.conditions[54].code
+          day: renders.weather.weatherapi.conditions[54].day
+          night: renders.weather.weatherapi.conditions[54].night
+        - code: renders.weather.weatherapi.conditions[55].code
+          day: renders.weather.weatherapi.conditions[55].day
+          night: renders.weather.weatherapi.conditions[55].night
+        - code: renders.weather.weatherapi.conditions[56].code
+          day: renders.weather.weatherapi.conditions[56].day
+          night: renders.weather.weatherapi.conditions[56].night
+        - code: renders.weather.weatherapi.conditions[57].code
+          day: renders.weather.weatherapi.conditions[57].day
+          night: renders.weather.weatherapi.conditions[57].night
+        - code: renders.weather.weatherapi.conditions[58].code
+          day: renders.weather.weatherapi.conditions[58].day
+          night: renders.weather.weatherapi.conditions[58].night
+        - code: renders.weather.weatherapi.conditions[59].code
+          day: renders.weather.weatherapi.conditions[59].day
+          night: renders.weather.weatherapi.conditions[59].night
       dew_point: renders.weather.dew_point
       dew_point_short: renders.weather.dew_point_short
       precip_chance: renders.weather.precip_chance
@@ -740,6 +784,9 @@ raw:
       due: renders.todolist.due
       no_tasks: renders.todolist.no_tasks
       tasks: renders.todolist.tasks
+      days_overdue:
+        one: renders.todolist.days_overdue.one
+        other: renders.todolist.days_overdue.other
     upcoming_movies:
       release_date: renders.upcoming_movies.release_date
       title: renders.upcoming_movies.title
@@ -841,6 +888,8 @@ raw:
         impressions: renders.google_search_console.metrics.impressions
         ctr: renders.google_search_console.metrics.ctr
         position: renders.google_search_console.metrics.position
+        change: renders.google_search_console.metrics.change
       columns:
         query: renders.google_search_console.columns.query
         page: renders.google_search_console.columns.page
+      no_rows: renders.google_search_console.no_rows

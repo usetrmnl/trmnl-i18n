@@ -88,6 +88,14 @@ pt-BR:
         data_retrieval_failed: Não foi possível obter os dados do clima. Tente de novo mais tarde.
         session_expired: Sessão expirada. Reconecte sua conta Netatmo nas configurações.
         indoor_module_missing: Módulo interno selecionado não encontrado. Ajuste nas configurações.
+      humidity: Humidity
+      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
+      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
+      same_as_outdoors: Same as outdoors
+      air:
+        good: Fresh
+        elevated: Open a window
+        high: Air it out
     parcel:
       delivery_by: Entregue por
       empty: Não há entregas
@@ -174,9 +182,45 @@ pt-BR:
         - code: 1009
           day: Encoberto
           night: Encoberto
+        - code: 1012
+          day: Haze
+          night: Haze
+        - code: 1015
+          day: Dust Haze
+          night: Dust Haze
+        - code: 1018
+          day: Blowing Dust
+          night: Blowing Dust
+        - code: 1021
+          day: Dust Storm
+          night: Dust Storm
+        - code: 1024
+          day: Sandstorm
+          night: Sandstorm
+        - code: 1027
+          day: Severe Sandstorm
+          night: Severe Sandstorm
         - code: 1030
           day: Névoa
           night: Névoa
+        - code: 1033
+          day: Smoke
+          night: Smoke
+        - code: 1036
+          day: Smoky Haze
+          night: Smoky Haze
+        - code: 1039
+          day: Smog
+          night: Smog
+        - code: 1042
+          day: Severe Smog
+          night: Severe Smog
+        - code: 1045
+          day: Saharan Dust
+          night: Saharan Dust
+        - code: 1048
+          day: Dust
+          night: Dust
         - code: 1063
           day: Chuva Leve
           night: Chuva Leve
@@ -740,6 +784,9 @@ pt-BR:
       due: até %{date}
       no_tasks: Sem tarefas para mostrar
       tasks: Tarefas
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Lançamento: %{date}'
       title: Filmes
@@ -841,6 +888,8 @@ pt-BR:
         impressions: Impressions
         ctr: CTR
         position: Avg. Position
+        change: Change
       columns:
         query: Query
         page: Page
+      no_rows: Nothing to show for this period

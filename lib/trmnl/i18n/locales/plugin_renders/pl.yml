@@ -88,6 +88,14 @@ pl:
         data_retrieval_failed: Nie można pobrać danych o pogodzie. Spróbuj ponownie później.
         session_expired: Sesja wygasła. Proszę podłączyć swoje konto Netatmo w ustawieniach.
         indoor_module_missing: Nie znaleziono wybranego modułu wewnętrznego. Zmień konfigurację w ustawieniach.
+      humidity: Humidity
+      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
+      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
+      same_as_outdoors: Same as outdoors
+      air:
+        good: Fresh
+        elevated: Open a window
+        high: Air it out
     parcel:
       delivery_by: Dostawa do
       empty: Brak dostaw
@@ -174,9 +182,45 @@ pl:
         - code: 1009
           day: Całkowite zachmurzenie
           night: Całkowite zachmurzenie
+        - code: 1012
+          day: Zamglenie
+          night: Zamglenie
+        - code: 1015
+          day: Zapylenie
+          night: Zapylenie
+        - code: 1018
+          day: Pył unoszony wiatrem
+          night: Pył unoszony wiatrem
+        - code: 1021
+          day: Burza pyłowa
+          night: Burza pyłowa
+        - code: 1024
+          day: Burza piaskowa
+          night: Burza piaskowa
+        - code: 1027
+          day: Silna burza piaskowa
+          night: Silna burza piaskowa
         - code: 1030
           day: Mgła
           night: Mgła
+        - code: 1033
+          day: Dym
+          night: Dym
+        - code: 1036
+          day: Zadymienie
+          night: Zadymienie
+        - code: 1039
+          day: Smog
+          night: Smog
+        - code: 1042
+          day: Silny smog
+          night: Silny smog
+        - code: 1045
+          day: Pył saharyjski
+          night: Pył saharyjski
+        - code: 1048
+          day: Pył
+          night: Pył
         - code: 1063
           day: Możliwe opady deszczu
           night: Możliwe opady deszczu
@@ -740,6 +784,9 @@ pl:
       due: do %{date}
       no_tasks: Brak zadań do wyświetlenia
       tasks: Zadania
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Data premiery: %{date}'
       title: Filmy
@@ -841,6 +888,8 @@ pl:
         impressions: Impresje
         ctr: CTR
         position: Średnia pozycja
+        change: Change
       columns:
         query: Zapytanie
         page: Strona
+      no_rows: Nothing to show for this period

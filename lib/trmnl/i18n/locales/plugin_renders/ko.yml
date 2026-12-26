@@ -88,6 +88,14 @@ ko:
         data_retrieval_failed: 날씨 데이터를 가져올 수 없어요. 나중에 다시 시도하세요.
         session_expired: 세션이 만료됐어요. 설정에서 Netatmo 계정을 다시 연결하세요.
         indoor_module_missing: Selected indoor module not found. Please reconfigure in settings.
+      humidity: Humidity
+      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
+      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
+      same_as_outdoors: Same as outdoors
+      air:
+        good: Fresh
+        elevated: Open a window
+        high: Air it out
     parcel:
       delivery_by: 배송 예정
       empty: 배송 내역이 없어요
@@ -174,9 +182,45 @@ ko:
         - code: 1009
           day: 흐림
           night: 흐림
+        - code: 1012
+          day: Haze
+          night: Haze
+        - code: 1015
+          day: Dust Haze
+          night: Dust Haze
+        - code: 1018
+          day: Blowing Dust
+          night: Blowing Dust
+        - code: 1021
+          day: Dust Storm
+          night: Dust Storm
+        - code: 1024
+          day: Sandstorm
+          night: Sandstorm
+        - code: 1027
+          day: Severe Sandstorm
+          night: Severe Sandstorm
         - code: 1030
           day: 박무
           night: 박무
+        - code: 1033
+          day: Smoke
+          night: Smoke
+        - code: 1036
+          day: Smoky Haze
+          night: Smoky Haze
+        - code: 1039
+          day: Smog
+          night: Smog
+        - code: 1042
+          day: Severe Smog
+          night: Severe Smog
+        - code: 1045
+          day: Saharan Dust
+          night: Saharan Dust
+        - code: 1048
+          day: Dust
+          night: Dust
         - code: 1063
           day: 약한 비
           night: 약한 비
@@ -740,6 +784,9 @@ ko:
       due: due %{date}
       no_tasks: No tasks to show
       tasks: Tasks
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 'Release Date: %{date}'
       title: Movies
@@ -841,6 +888,8 @@ ko:
         impressions: 노출수
         ctr: CTR
         position: 평균 게재순위
+        change: Change
       columns:
         query: 검색어
         page: 페이지
+      no_rows: Nothing to show for this period

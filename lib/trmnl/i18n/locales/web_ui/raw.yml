@@ -204,6 +204,11 @@ raw:
         emails:
           title: account.index.sections.emails.title
           hint: account.index.sections.emails.hint
+        payouts:
+          title: account.index.sections.payouts.title
+          hint: account.index.sections.payouts.hint
+          not_set: account.index.sections.payouts.not_set
+          needs_update: account.index.sections.payouts.needs_update
       author_digest: account.index.author_digest
       author_digest_hint: account.index.author_digest_hint
       community_emails: account.index.community_emails
@@ -220,6 +225,11 @@ raw:
       api_key_generate: account.index.api_key_generate
       offer_emails: account.index.offer_emails
       offer_emails_hint: account.index.offer_emails_hint
+      github_verify: account.index.github_verify
+      github_verified: account.index.github_verified
+      offline_emails: account.index.offline_emails
+      offline_emails_off: account.index.offline_emails_off
+      refer_and_earn_reward: account.index.refer_and_earn_reward
     update:
       success: account.update.success
     reset_api_key:
@@ -264,6 +274,8 @@ raw:
       earn_credits_title: account.ai_agent_settings.earn_credits_title
       earn_credits_hint: account.ai_agent_settings.earn_credits_hint
       earn_credits_link: account.ai_agent_settings.earn_credits_link
+      show_ai_features: account.ai_agent_settings.show_ai_features
+      show_ai_features_hint: account.ai_agent_settings.show_ai_features_hint
     shared_accounts:
       title: account.shared_accounts.title
       hint: account.shared_accounts.hint
@@ -339,6 +351,41 @@ raw:
       success: account.revoke_api_key.success
     stripe_callback:
       success: account.stripe_callback.success
+    payouts:
+      intro: account.payouts.intro
+      method_label: account.payouts.method_label
+      methods:
+        paypal: account.payouts.methods.paypal
+        venmo: account.payouts.methods.venmo
+        store_credit: account.payouts.methods.store_credit
+        plus: account.payouts.methods.plus
+        decline: account.payouts.methods.decline
+      wire_title: account.payouts.wire_title
+      wire_set_by: account.payouts.wire_set_by
+      wire_body: account.payouts.wire_body
+      paypal_email: account.payouts.paypal_email
+      paypal_email_help: account.payouts.paypal_email_help
+      paypal_username_notice: account.payouts.paypal_username_notice
+      venmo_username: account.payouts.venmo_username
+      venmo_help: account.payouts.venmo_help
+      store_credit_body: account.payouts.store_credit_body
+      shop_account: account.payouts.shop_account
+      shop_account_connected: account.payouts.shop_account_connected
+      wrong_account: account.payouts.wrong_account
+      contact_support: account.payouts.contact_support
+      shop_account_not_found_html: account.payouts.shop_account_not_found_html
+      plus_body: account.payouts.plus_body
+      plus_timing: account.payouts.plus_timing
+      plus_unavailable_lifetime: account.payouts.plus_unavailable_lifetime
+      plus_unavailable_paid: account.payouts.plus_unavailable_paid
+      notes_label: account.payouts.notes_label
+      optional: account.payouts.optional
+      notes_hint: account.payouts.notes_hint
+      notes_warning: account.payouts.notes_warning
+      email_footer: account.payouts.email_footer
+      saved: account.payouts.saved
+      saved_and_emailed: account.payouts.saved_and_emailed
+      decline_body: account.payouts.decline_body
   dashboard:
     index:
       title: dashboard.index.title
@@ -371,6 +418,9 @@ raw:
       another_trmnl: dashboard.shop.another_trmnl
       gift_card: dashboard.shop.gift_card
       gift_heading: dashboard.shop.gift_heading
+      trmnl_og: dashboard.shop.trmnl_og
+      trmnl_x: dashboard.shop.trmnl_x
+      x_heading: dashboard.shop.x_heading
     time_saved:
       title: dashboard.time_saved.title
     discover_callout:
@@ -558,9 +608,13 @@ raw:
           nothing_served: devices.edit.check_in_preview.reasons.nothing_served
           wait_disabled: devices.edit.check_in_preview.reasons.wait_disabled
           setup_day: devices.edit.check_in_preview.reasons.setup_day
+          first_day_after_setup: devices.edit.check_in_preview.reasons.first_day_after_setup
           push_driven: devices.edit.check_in_preview.reasons.push_driven
+          updates_when_data_arrives: devices.edit.check_in_preview.reasons.updates_when_data_arrives
           clock_driven: devices.edit.check_in_preview.reasons.clock_driven
+          changes_with_the_clock: devices.edit.check_in_preview.reasons.changes_with_the_clock
           renders_elsewhere: devices.edit.check_in_preview.reasons.renders_elsewhere
+          rendered_by_shared_master: devices.edit.check_in_preview.reasons.rendered_by_shared_master
           scheduled: devices.edit.check_in_preview.reasons.scheduled
           feature_off: devices.edit.check_in_preview.reasons.feature_off
           no_render_scheduled: devices.edit.check_in_preview.reasons.no_render_scheduled
@@ -651,6 +705,11 @@ raw:
       battery_full_capacity:
         one: devices.edit.battery_full_capacity.one
         other: devices.edit.battery_full_capacity.other
+      guest_mode_missing_from_saved_playlists:
+        one: devices.edit.guest_mode_missing_from_saved_playlists.one
+        other: devices.edit.guest_mode_missing_from_saved_playlists.other
+      offline_email_notification: devices.edit.offline_email_notification
+      offline_email_notification_hint: devices.edit.offline_email_notification_hint
     discover_persona:
       label: devices.discover_persona.label
       disabled_hint: devices.discover_persona.disabled_hint
@@ -669,6 +728,14 @@ raw:
       copy_playlist_from_device: devices.index.copy_playlist_from_device
       copy_playlist_to_device_label: devices.index.copy_playlist_to_device_label
       copy_playlist_non_destructive: devices.index.copy_playlist_non_destructive
+      byod: devices.index.byod
+      byod_trial: devices.index.byod_trial
+      developer_edition: devices.index.developer_edition
+      no_screen_yet: devices.index.no_screen_yet
+      view:
+        label: devices.index.view.label
+        grid: devices.index.view.grid
+        list: devices.index.view.list
     clear_playlist:
       success: devices.clear_playlist.success
     copy_playlist:
@@ -1528,6 +1595,7 @@ raw:
       history: markups.visual_editor.history
       history_and_logs: markups.visual_editor.history_and_logs
       resize_code_and_history: markups.visual_editor.resize_code_and_history
+      never_run: markups.visual_editor.never_run
     ai_assistant_inline:
       model_locked: markups.ai_assistant_inline.model_locked
       composition_prefill: markups.ai_assistant_inline.composition_prefill
@@ -1568,6 +1636,7 @@ raw:
       placeholder: markups.preview.placeholder
       the_design_system: markups.preview.the_design_system
       variables_below: markups.preview.variables_below
+      current_time_in_utc: markups.preview.current_time_in_utc
     visual_editor_shortcuts:
       keyboard_and_pointer_shortcuts: markups.visual_editor_shortcuts.keyboard_and_pointer_shortcuts
       shortcuts: markups.visual_editor_shortcuts.shortcuts
@@ -1869,6 +1938,17 @@ raw:
       switch_date_label: playlist_items.saved_playlists.switch_date_label
       switch_until_label: playlist_items.saved_playlists.switch_until_label
       switch_yearly_hint: playlist_items.saved_playlists.switch_yearly_hint
+      next_switch: playlist_items.saved_playlists.next_switch
+    restore:
+      expired: playlist_items.restore.expired
+      success: playlist_items.restore.success
+    upsell_trmnl_x_grid:
+      badge: playlist_items.upsell_trmnl_x_grid.badge
+      locked_layout: playlist_items.upsell_trmnl_x_grid.locked_layout
+      title: playlist_items.upsell_trmnl_x_grid.title
+      description: playlist_items.upsell_trmnl_x_grid.description
+      see_trmnl_x: playlist_items.upsell_trmnl_x_grid.see_trmnl_x
+      close: playlist_items.upsell_trmnl_x_grid.close
   plugins:
     index:
       title: plugins.index.title
@@ -1884,9 +1964,11 @@ raw:
       categories: plugins.index.categories
       discover: plugins.index.discover
       you_may_also_like: plugins.index.you_may_also_like
-      browse_all_recipes: plugins.index.browse_all_recipes
       build_for_other_users: plugins.index.build_for_other_users
       discover_picks: plugins.index.discover_picks
+      discover_view:
+        label: plugins.index.discover_view.label
+        gallery: plugins.index.discover_view.gallery
     search:
       placeholder: plugins.search.placeholder
     my:
@@ -2113,6 +2195,8 @@ raw:
       stopped_notifications_checkbox: plugin_settings.form.stopped_notifications_checkbox
       reconnect_account: plugin_settings.form.reconnect_account
       account_disconnected: plugin_settings.form.account_disconnected
+      lat_lon_unavailable: plugin_settings.form.lat_lon_unavailable
+      back_to_dashboard: plugin_settings.form.back_to_dashboard
     import:
       archive_too_large: plugin_settings.import.archive_too_large
       missing_entry: plugin_settings.import.missing_entry
@@ -2134,7 +2218,6 @@ raw:
         other: plugin_settings.update.removed_options_in_use.other
     add_to_playlist:
       added_to_device: plugin_settings.add_to_playlist.added_to_device
-    refresh_already_in_progress: plugin_settings.refresh_already_in_progress
     remote_select:
       awaiting_connection: plugin_settings.remote_select.awaiting_connection
       connection_broken: plugin_settings.remote_select.connection_broken
@@ -2191,11 +2274,11 @@ raw:
       default_name: plugin_settings.linked_google_account.default_name
     preview_updated_just_now: plugin_settings.preview_updated_just_now
     icon_generation:
-      summary: plugin_settings.icon_generation.summary
       hint: plugin_settings.icon_generation.hint
       submit: plugin_settings.icon_generation.submit
       generating: plugin_settings.icon_generation.generating
       failed: plugin_settings.icon_generation.failed
+      open: plugin_settings.icon_generation.open
     remixes:
       name: plugin_settings.remixes.name
       create:
@@ -2256,7 +2339,6 @@ raw:
       trmy: plugin_settings.recipe_review.trmy
       failed: plugin_settings.recipe_review.failed
       empty: plugin_settings.recipe_review.empty
-      rate_limited: plugin_settings.recipe_review.rate_limited
       back: plugin_settings.recipe_review.back
       modal_title_required: plugin_settings.recipe_review.modal_title_required
       modal_intro_required: plugin_settings.recipe_review.modal_intro_required
@@ -2269,6 +2351,7 @@ raw:
       justification_submit: plugin_settings.recipe_review.justification_submit
       your_reason: plugin_settings.recipe_review.your_reason
       failed_too_large: plugin_settings.recipe_review.failed_too_large
+      daily_limit_reached: plugin_settings.recipe_review.daily_limit_reached
     data_flow:
       title: plugin_settings.data_flow.title
       markup: plugin_settings.data_flow.markup
@@ -2338,6 +2421,7 @@ raw:
       show_password: plugin_settings.field.show_password
       stored: plugin_settings.field.stored
       xhr_endpoint_oauth_gap_html: plugin_settings.field.xhr_endpoint_oauth_gap_html
+      optional: plugin_settings.field.optional
     google_photos:
       import_session:
         no_picked_media: plugin_settings.google_photos.import_session.no_picked_media
@@ -2445,6 +2529,13 @@ raw:
     wall_shares:
       create:
         not_landscape: plugin_settings.wall_shares.create.not_landscape
+    icon_upload:
+      open: plugin_settings.icon_upload.open
+      empty: plugin_settings.icon_upload.empty
+    upsell_color_device_nudge:
+      message: plugin_settings.upsell_color_device_nudge.message
+      frame: plugin_settings.upsell_color_device_nudge.frame
+      bwry: plugin_settings.upsell_color_device_nudge.bwry
   recipes:
     index:
       newest_to_oldest: recipes.index.newest_to_oldest
@@ -2453,6 +2544,7 @@ raw:
       search_placeholder: recipes.index.search_placeholder
       filtered_for_device: recipes.index.filtered_for_device
       trending: recipes.index.trending
+      recently_updated: recipes.index.recently_updated
   schedules:
     form:
       append: schedules.form.append
@@ -3079,6 +3171,7 @@ raw:
         annual_html: apps.room_booking.billing.annual_html
         interval: apps.room_booking.billing.interval
         monthly_html: apps.room_booking.billing.monthly_html
+        trade_in_trial_total: apps.room_booking.billing.trade_in_trial_total
       tagline: apps.room_booking.tagline
       sync_failure_email:
         subject: apps.room_booking.sync_failure_email.subject
@@ -4556,9 +4649,9 @@ raw:
       managing: shared.impersonator.managing
       back_to_my_account: shared.impersonator.back_to_my_account
     search_bar:
-      min_characters: shared.search_bar.min_characters
       sort_by: shared.search_bar.sort_by
       plugin_catalog_placeholder: shared.search_bar.plugin_catalog_placeholder
+      min_two_characters: shared.search_bar.min_two_characters
     search_summary:
       found: shared.search_summary.found
       none: shared.search_summary.none
@@ -4634,187 +4727,6 @@ raw:
       switched: account_switches.create.switched
     revoked: account_switches.revoked
     own_account_only: account_switches.own_account_only
-  user_mailer:
-    account_invitation:
-      subject: user_mailer.account_invitation.subject
-      greeting: user_mailer.account_invitation.greeting
-      body: user_mailer.account_invitation.body
-      accept: user_mailer.account_invitation.accept
-      expiry: user_mailer.account_invitation.expiry
-    plus_trial_ending:
-      earn_body: user_mailer.plus_trial_ending.earn_body
-      earn_link: user_mailer.plus_trial_ending.earn_link
-      earn_title: user_mailer.plus_trial_ending.earn_title
-      greeting: user_mailer.plus_trial_ending.greeting
-      greeting_without_name: user_mailer.plus_trial_ending.greeting_without_name
-      subject: user_mailer.plus_trial_ending.subject
-      subscribe_link: user_mailer.plus_trial_ending.subscribe_link
-      subscribe_price: user_mailer.plus_trial_ending.subscribe_price
-      subscribe_title: user_mailer.plus_trial_ending.subscribe_title
-      trial_ends_html: user_mailer.plus_trial_ending.trial_ends_html
-    recipe_review_answered:
-      subject: user_mailer.recipe_review_answered.subject
-      greeting: user_mailer.recipe_review_answered.greeting
-      ready: user_mailer.recipe_review_answered.ready
-      read: user_mailer.recipe_review_answered.read
-      next: user_mailer.recipe_review_answered.next
-    author_digest:
-      subject_prefix: user_mailer.author_digest.subject_prefix
-      greeting: user_mailer.author_digest.greeting
-      greeting_without_name: user_mailer.author_digest.greeting_without_name
-      intro: user_mailer.author_digest.intro
-      needs_a_fix: user_mailer.author_digest.needs_a_fix
-      failing:
-        one: user_mailer.author_digest.failing.one
-        other: user_mailer.author_digest.failing.other
-      open_plugin: user_mailer.author_digest.open_plugin
-      others_failing:
-        one: user_mailer.author_digest.others_failing.one
-        other: user_mailer.author_digest.others_failing.other
-      uninstalls: user_mailer.author_digest.uninstalls
-      reasons:
-        one: user_mailer.author_digest.reasons.one
-        other: user_mailer.author_digest.reasons.other
-      creator_fund: user_mailer.author_digest.creator_fund
-      qualified: user_mailer.author_digest.qualified
-      near_miss_intro: user_mailer.author_digest.near_miss_intro
-      near_miss_counts: user_mailer.author_digest.near_miss_counts
-      share_text: user_mailer.author_digest.share_text
-      post_on_x: user_mailer.author_digest.post_on_x
-      post_on_bluesky: user_mailer.author_digest.post_on_bluesky
-      post_on_reddit: user_mailer.author_digest.post_on_reddit
-      numbers: user_mailer.author_digest.numbers
-      installs_line:
-        one: user_mailer.author_digest.installs_line.one
-        other: user_mailer.author_digest.installs_line.other
-      top_growers: user_mailer.author_digest.top_growers
-      top_layouts: user_mailer.author_digest.top_layouts
-      see_analytics: user_mailer.author_digest.see_analytics
-      sign_off: user_mailer.author_digest.sign_off
-      footer: user_mailer.author_digest.footer
-      headlines:
-        qualified: user_mailer.author_digest.headlines.qualified
-        nearest_goal:
-          one: user_mailer.author_digest.headlines.nearest_goal.one
-          other: user_mailer.author_digest.headlines.nearest_goal.other
-        failing:
-          one: user_mailer.author_digest.headlines.failing.one
-          other: user_mailer.author_digest.headlines.failing.other
-        new_installs:
-          one: user_mailer.author_digest.headlines.new_installs.one
-          other: user_mailer.author_digest.headlines.new_installs.other
-        plugins_to_fix:
-          one: user_mailer.author_digest.headlines.plugins_to_fix.one
-          other: user_mailer.author_digest.headlines.plugins_to_fix.other
-        uninstall_reasons:
-          one: user_mailer.author_digest.headlines.uninstall_reasons.one
-          other: user_mailer.author_digest.headlines.uninstall_reasons.other
-    bank_payment_failed:
-      subject: user_mailer.bank_payment_failed.subject
-      greeting: user_mailer.bank_payment_failed.greeting
-      greeting_without_name: user_mailer.bank_payment_failed.greeting_without_name
-      byod_license: user_mailer.bank_payment_failed.byod_license
-      byod_trial: user_mailer.bank_payment_failed.byod_trial
-      developer_edition: user_mailer.bank_payment_failed.developer_edition
-      plus: user_mailer.bank_payment_failed.plus
-      pay_again: user_mailer.bank_payment_failed.pay_again
-      sign_off: user_mailer.bank_payment_failed.sign_off
-      team: user_mailer.bank_payment_failed.team
-    greeting_hey: user_mailer.greeting_hey
-    greeting_hey_without_name: user_mailer.greeting_hey_without_name
-    greeting_name_dash: user_mailer.greeting_name_dash
-    sign_off_staying_focused: user_mailer.sign_off_staying_focused
-    team_ryan: user_mailer.team_ryan
-    booking_billing_starting:
-      body: user_mailer.booking_billing_starting.body
-      days:
-        one: user_mailer.booking_billing_starting.days.one
-        other: user_mailer.booking_billing_starting.days.other
-      resources:
-        one: user_mailer.booking_billing_starting.resources.one
-        other: user_mailer.booking_billing_starting.resources.other
-      set_up_billing: user_mailer.booking_billing_starting.set_up_billing
-      subject:
-        one: user_mailer.booking_billing_starting.subject.one
-        other: user_mailer.booking_billing_starting.subject.other
-    byod_review_request:
-      ask: user_mailer.byod_review_request.ask
-      subject: user_mailer.byod_review_request.subject
-      thanks: user_mailer.byod_review_request.thanks
-    byod_trial_expired:
-      body: user_mailer.byod_trial_expired.body
-      subject: user_mailer.byod_trial_expired.subject
-      upgrade_or_delete: user_mailer.byod_trial_expired.upgrade_or_delete
-    byod_trial_reminder:
-      body: user_mailer.byod_trial_reminder.body
-      subject: user_mailer.byod_trial_reminder.subject
-      upgrade_now: user_mailer.byod_trial_reminder.upgrade_now
-    invite_to_creator_fund:
-      body_html: user_mailer.invite_to_creator_fund.body_html
-      creator_fund: user_mailer.invite_to_creator_fund.creator_fund
-      participate: user_mailer.invite_to_creator_fund.participate
-      plugin: user_mailer.invite_to_creator_fund.plugin
-      recipe: user_mailer.invite_to_creator_fund.recipe
-      sign_off: user_mailer.invite_to_creator_fund.sign_off
-      subject: user_mailer.invite_to_creator_fund.subject
-    invite_to_discord:
-      api_docs: user_mailer.invite_to_discord.api_docs
-      discord: user_mailer.invite_to_discord.discord
-      subject: user_mailer.invite_to_discord.subject
-      upgraded: user_mailer.invite_to_discord.upgraded
-    low_battery_notification:
-      battery_settings: user_mailer.low_battery_notification.battery_settings
-      body: user_mailer.low_battery_notification.body
-      subject: user_mailer.low_battery_notification.subject
-      unsubscribe_html: user_mailer.low_battery_notification.unsubscribe_html
-    plus_earning_approved:
-      landed: user_mailer.plus_earning_approved.landed
-      runs_until_html: user_mailer.plus_earning_approved.runs_until_html
-      stack_more_html: user_mailer.plus_earning_approved.stack_more_html
-      subject: user_mailer.plus_earning_approved.subject
-    plus_earning_rejected:
-      not_approved: user_mailer.plus_earning_rejected.not_approved
-      not_approved_with_reason: user_mailer.plus_earning_rejected.not_approved_with_reason
-      resubmit: user_mailer.plus_earning_rejected.resubmit
-      resubmit_html: user_mailer.plus_earning_rejected.resubmit_html
-      subject: user_mailer.plus_earning_rejected.subject
-    referral_code_used:
-      counted: user_mailer.referral_code_used.counted
-      ordered: user_mailer.referral_code_used.ordered
-      subject: user_mailer.referral_code_used.subject
-    send_content:
-      subject: user_mailer.send_content.subject
-    send_friendly_id:
-      device_id_html: user_mailer.send_friendly_id.device_id_html
-      get_started_html: user_mailer.send_friendly_id.get_started_html
-      greeting: user_mailer.send_friendly_id.greeting
-      license_types:
-        byod: user_mailer.send_friendly_id.license_types.byod
-        native: user_mailer.send_friendly_id.license_types.native
-        virtual: user_mailer.send_friendly_id.license_types.virtual
-      subject: user_mailer.send_friendly_id.subject
-    health_alert:
-      error_message_label: user_mailer.health_alert.error_message_label
-      google_photos_body: user_mailer.health_alert.google_photos_body
-      greeting: user_mailer.health_alert.greeting
-      manage_alerts: user_mailer.health_alert.manage_alerts
-      mashup: user_mailer.health_alert.mashup
-      open_settings: user_mailer.health_alert.open_settings
-      plugin: user_mailer.health_alert.plugin
-      reselect_photos: user_mailer.health_alert.reselect_photos
-      sign_off: user_mailer.health_alert.sign_off
-      states:
-        degraded: user_mailer.health_alert.states.degraded
-        erroring: user_mailer.health_alert.states.erroring
-      subject: user_mailer.health_alert.subject
-      subject_google_photos: user_mailer.health_alert.subject_google_photos
-      transitioned_html: user_mailer.health_alert.transitioned_html
-    recipe_review_failed:
-      subject: user_mailer.recipe_review_failed.subject
-      greeting: user_mailer.recipe_review_failed.greeting
-      failed: user_mailer.recipe_review_failed.failed
-      read: user_mailer.recipe_review_failed.read
-      next: user_mailer.recipe_review_failed.next
   pages:
     flash_firmware:
       linux_warning: pages.flash_firmware.linux_warning
@@ -5232,6 +5144,8 @@ raw:
       please_wait: pages.order_tracker.please_wait
       submit: pages.order_tracker.submit
       checking: pages.order_tracker.checking
+      email_label: pages.order_tracker.email_label
+      email_hint: pages.order_tracker.email_hint
     search_insights:
       meta_title: pages.search_insights.meta_title
       page_title: pages.search_insights.page_title
@@ -6483,6 +6397,7 @@ raw:
         chips: user_themes.form.sections.chips
         color_remap: user_themes.form.sections.color_remap
         advanced: user_themes.form.sections.advanced
+        mashups: user_themes.form.sections.mashups
       labels:
         advanced: user_themes.form.labels.advanced
         font: user_themes.form.labels.font
@@ -6536,6 +6451,7 @@ raw:
         violet: user_themes.form.labels.violet
         purple: user_themes.form.labels.purple
         pink: user_themes.form.labels.pink
+        mashup: user_themes.form.labels.mashup
       picker:
         dark_side: user_themes.form.picker.dark_side
         bright_side: user_themes.form.picker.bright_side
@@ -6550,6 +6466,7 @@ raw:
         grayscale: user_themes.form.picker.grayscale
       export_bundle: user_themes.form.export_bundle
       fit_to_screen: user_themes.form.fit_to_screen
+      sample_mashup: user_themes.form.sample_mashup
   timelines:
     trace:
       outcomes:
@@ -6649,9 +6566,13 @@ raw:
       nothing_served: timelines.reasons.nothing_served
       wait_disabled: timelines.reasons.wait_disabled
       setup_day: timelines.reasons.setup_day
+      first_day_after_setup: timelines.reasons.first_day_after_setup
       push_driven: timelines.reasons.push_driven
+      updates_when_data_arrives: timelines.reasons.updates_when_data_arrives
       clock_driven: timelines.reasons.clock_driven
+      changes_with_the_clock: timelines.reasons.changes_with_the_clock
       renders_elsewhere: timelines.reasons.renders_elsewhere
+      rendered_by_shared_master: timelines.reasons.rendered_by_shared_master
       scheduled: timelines.reasons.scheduled
       feature_off: timelines.reasons.feature_off
       no_render_scheduled: timelines.reasons.no_render_scheduled
@@ -6707,15 +6628,21 @@ raw:
         owner_mismatch: timelines.activity.schedule_reasons.owner_mismatch
         unhealthy: timelines.activity.schedule_reasons.unhealthy
         never_later: timelines.activity.schedule_reasons.never_later
+        already_scheduled_sooner: timelines.activity.schedule_reasons.already_scheduled_sooner
         refresh_overdue: timelines.activity.schedule_reasons.refresh_overdue
         not_jit_schedulable: timelines.activity.schedule_reasons.not_jit_schedulable
         violates_minimum: timelines.activity.schedule_reasons.violates_minimum
         external_image: timelines.activity.schedule_reasons.external_image
         before_daily_slot: timelines.activity.schedule_reasons.before_daily_slot
+        waiting_for_daily_render: timelines.activity.schedule_reasons.waiting_for_daily_render
         daily_catch_up_started: timelines.activity.schedule_reasons.daily_catch_up_started
+        late_daily_render_waited: timelines.activity.schedule_reasons.late_daily_render_waited
         daily_catch_up_declined: timelines.activity.schedule_reasons.daily_catch_up_declined
+        late_daily_render_not_waited: timelines.activity.schedule_reasons.late_daily_render_not_waited
         daily_catch_up_fresh_screen: timelines.activity.schedule_reasons.daily_catch_up_fresh_screen
+        late_daily_render_new_screen: timelines.activity.schedule_reasons.late_daily_render_new_screen
         daily_catch_up_kept_screen: timelines.activity.schedule_reasons.daily_catch_up_kept_screen
+        late_daily_render_old_screen: timelines.activity.schedule_reasons.late_daily_render_old_screen
         asleep_at_display: timelines.activity.schedule_reasons.asleep_at_display
       render_statuses:
         ok: timelines.activity.render_statuses.ok
@@ -6727,6 +6654,7 @@ raw:
         first_screen: timelines.activity.render_reasons.first_screen
         forced: timelines.activity.render_reasons.forced
         timely: timelines.activity.render_reasons.timely
+        renders_every_time: timelines.activity.render_reasons.renders_every_time
         no_data_changed: timelines.activity.render_reasons.no_data_changed
         all_appearances_fresh: timelines.activity.render_reasons.all_appearances_fresh
         device_inactive: timelines.activity.render_reasons.device_inactive
@@ -6759,6 +6687,8 @@ raw:
         data_not_refetched: timelines.activity.render_reasons.data_not_refetched
         mirrors_master: timelines.activity.render_reasons.mirrors_master
         fetch_timeout: timelines.activity.render_reasons.fetch_timeout
+        markup_reads_clock: timelines.activity.render_reasons.markup_reads_clock
+        markup_picks_at_random: timelines.activity.render_reasons.markup_picks_at_random
       serve_statuses:
         served: timelines.activity.serve_statuses.served
         alias: timelines.activity.serve_statuses.alias
@@ -7063,6 +6993,8 @@ raw:
       hackathon_already_created: virtual_devices.create.hackathon_already_created
       hackathon_created: virtual_devices.create.hackathon_created
       virtual_created: virtual_devices.create.virtual_created
+      hardware_order: virtual_devices.create.hardware_order
+      find_your_friendly_id: virtual_devices.create.find_your_friendly_id
   email_unsubscribes:
     switches:
       author_digest_enabled: email_unsubscribes.switches.author_digest_enabled
@@ -7071,7 +7003,8 @@ raw:
       health_notification_enabled: email_unsubscribes.switches.health_notification_enabled
       digest_enabled: email_unsubscribes.switches.digest_enabled
       offer_emails_enabled: email_unsubscribes.switches.offer_emails_enabled
-    footer_link: email_unsubscribes.footer_link
+      offline_notification_enabled: email_unsubscribes.switches.offline_notification_enabled
+      stopped_notification_enabled: email_unsubscribes.switches.stopped_notification_enabled
     show:
       title: email_unsubscribes.show.title
       confirm: email_unsubscribes.show.confirm
@@ -7081,6 +7014,7 @@ raw:
     out_of_ai_credit:
       title: system_screens.out_of_ai_credit.title
       message: system_screens.out_of_ai_credit.message
+      message_without_plus: system_screens.out_of_ai_credit.message_without_plus
   saving: saving
   missing_devices:
     finish_setup: missing_devices.finish_setup
@@ -7169,35 +7103,6 @@ raw:
       heading: local_art_submissions.thanks.heading
       body: local_art_submissions.thanks.body
       another: local_art_submissions.thanks.another
-  artist_mailer:
-    greeting: artist_mailer.greeting
-    approved:
-      subject: artist_mailer.approved.subject
-      body: artist_mailer.approved.body
-      digest_note: artist_mailer.approved.digest_note
-    rejected:
-      subject: artist_mailer.rejected.subject
-      body: artist_mailer.rejected.body
-      resubmit: artist_mailer.rejected.resubmit
-    monthly_digest:
-      subject: artist_mailer.monthly_digest.subject
-      intro: artist_mailer.monthly_digest.intro
-      headline: artist_mailer.monthly_digest.headline
-      show_count:
-        one: artist_mailer.monthly_digest.show_count.one
-        other: artist_mailer.monthly_digest.show_count.other
-      device_count:
-        one: artist_mailer.monthly_digest.device_count.one
-        other: artist_mailer.monthly_digest.device_count.other
-      country_count:
-        one: artist_mailer.monthly_digest.country_count.one
-        other: artist_mailer.monthly_digest.country_count.other
-      piece: artist_mailer.monthly_digest.piece
-      shows: artist_mailer.monthly_digest.shows
-      devices: artist_mailer.monthly_digest.devices
-      countries: artist_mailer.monthly_digest.countries
-      scans: artist_mailer.monthly_digest.scans
-      submit_more: artist_mailer.monthly_digest.submit_more
   blog_posts:
     youtube_embed:
       title: blog_posts.youtube_embed.title
@@ -7269,6 +7174,7 @@ raw:
       show_again: analytics.health.show_again
       show_more: analytics.health.show_more
       title: analytics.health.title
+      no_instances: analytics.health.no_instances
     hidden_errors:
       create:
         success: analytics.hidden_errors.create.success
@@ -7308,6 +7214,8 @@ raw:
       reset_errors: analytics.plugin_entry.reset_errors
       sizes_hint: analytics.plugin_entry.sizes_hint
       sizes_html: analytics.plugin_entry.sizes_html
+      never_run: analytics.plugin_entry.never_run
+      no_new_data: analytics.plugin_entry.no_new_data
     plugin_installs:
       all_plugins: analytics.plugin_installs.all_plugins
       title: analytics.plugin_installs.title
@@ -7583,13 +7491,6 @@ raw:
       write_settings:
         active: ai_assistant.tools.write_settings.active
         past: ai_assistant.tools.write_settings.past
-  devise:
-    mailer:
-      reset_password_instructions:
-        greeting: devise.mailer.reset_password_instructions.greeting
-        ignore: devise.mailer.reset_password_instructions.ignore
-        requested: devise.mailer.reset_password_instructions.requested
-        unchanged: devise.mailer.reset_password_instructions.unchanged
   case_studies:
     read_case_study: case_studies.read_case_study
     back_to_all: case_studies.back_to_all
@@ -7700,10 +7601,6 @@ raw:
       saved_by_trmnl: byod_devices.show.saved_by_trmnl
       setup_heading: byod_devices.show.setup_heading
       show_photo_large: byod_devices.show.show_photo_large
-      trial_note:
-        one: byod_devices.show.trial_note.one
-        other: byod_devices.show.trial_note.other
-      try_with_your_device: byod_devices.show.try_with_your_device
       wizard_link: byod_devices.show.wizard_link
       wizard_prompt_html: byod_devices.show.wizard_prompt_html
       build_your_own: byod_devices.show.build_your_own
@@ -7721,8 +7618,18 @@ raw:
       queue_position_html: order_trackers.result.queue_position_html
       shipped: order_trackers.result.shipped
       updates_link: order_trackers.result.updates_link
+      same_device_queue_position_html: order_trackers.result.same_device_queue_position_html
+      shipped_tracking: order_trackers.result.shipped_tracking
+      address_check: order_trackers.result.address_check
+      order_not_found: order_trackers.result.order_not_found
+      queued_html:
+        zero: order_trackers.result.queued_html.zero
+        one: order_trackers.result.queued_html.one
+        other: order_trackers.result.queued_html.other
     status:
       checking: order_trackers.status.checking
+    create:
+      too_many: order_trackers.create.too_many
   quotes:
     cancel:
       body: quotes.cancel.body
@@ -7815,6 +7722,8 @@ raw:
       no_screen: plugin_errors.ai_dashboard.no_screen
       no_sources: plugin_errors.ai_dashboard.no_sources
       write_failed: plugin_errors.ai_dashboard.write_failed
+      out_of_credit: plugin_errors.ai_dashboard.out_of_credit
+      out_of_credit_own_api_key_off: plugin_errors.ai_dashboard.out_of_credit_own_api_key_off
     asana:
       task_list_failed: plugin_errors.asana.task_list_failed
       task_list_replied: plugin_errors.asana.task_list_replied
@@ -7899,6 +7808,7 @@ raw:
     screenshot:
       url_required: plugin_errors.screenshot.url_required
       url_scheme: plugin_errors.screenshot.url_scheme
+      url_userinfo: plugin_errors.screenshot.url_userinfo
     shopify:
       credentials_refused: plugin_errors.shopify.credentials_refused
       store_not_found: plugin_errors.shopify.store_not_found
@@ -7939,6 +7849,8 @@ raw:
       replied: plugin_errors.google_search_console.replied
       request_failed: plugin_errors.google_search_console.request_failed
       select_site: plugin_errors.google_search_console.select_site
+    web_page_ai:
+      unreadable: plugin_errors.web_page_ai.unreadable
   assistants:
     chat_list:
       label: assistants.chat_list.label
@@ -8171,259 +8083,12 @@ raw:
       success: saved_playlists.create.success
       updated: saved_playlists.create.updated
     restore:
-      started: saved_playlists.restore.started
+      success: saved_playlists.restore.success
+      running: saved_playlists.restore.running
     destroy:
       success: saved_playlists.destroy.success
   advanced_section:
     title: advanced_section.title
-  signage:
-    playlist:
-      label: signage.playlist.label
-      tabs: signage.playlist.tabs
-      pause: signage.playlist.pause
-      play: signage.playlist.play
-    pricing_calculator:
-      title: signage.pricing_calculator.title
-      fewer: signage.pricing_calculator.fewer
-      more: signage.pricing_calculator.more
-      monthly: signage.pricing_calculator.monthly
-      yearly: signage.pricing_calculator.yearly
-      per_month: signage.pricing_calculator.per_month
-      per_year: signage.pricing_calculator.per_year
-      unit_month: signage.pricing_calculator.unit_month
-      months_free:
-        one: signage.pricing_calculator.months_free.one
-        other: signage.pricing_calculator.months_free.other
-      saving: signage.pricing_calculator.saving
-    show:
-      meta_title: signage.show.meta_title
-      og_description: signage.show.og_description
-      eyebrow: signage.show.eyebrow
-      title_html: signage.show.title_html
-      subtitle: signage.show.subtitle
-      start_free: signage.show.start_free
-      add_tv: signage.show.add_tv
-      see_pricing: signage.show.see_pricing
-      price_line: signage.show.price_line
-      platforms:
-        google_tv: signage.show.platforms.google_tv
-        android_tv: signage.show.platforms.android_tv
-        sticks: signage.show.platforms.sticks
-      screens:
-        menu:
-          label: signage.show.screens.menu.label
-          alt: signage.show.screens.menu.alt
-        retail:
-          label: signage.show.screens.retail.label
-          alt: signage.show.screens.retail.alt
-        schedule:
-          label: signage.show.screens.schedule.label
-          alt: signage.show.screens.schedule.alt
-        clinic:
-          alt: signage.show.screens.clinic.alt
-        lobby:
-          label: signage.show.screens.lobby.label
-          alt: signage.show.screens.lobby.alt
-        dashboard:
-          alt: signage.show.screens.dashboard.alt
-        pairing:
-          alt: signage.show.screens.pairing.alt
-      why:
-        eyebrow: signage.show.why.eyebrow
-        title: signage.show.why.title
-        player: signage.show.why.player
-        rest: signage.show.why.rest
-        metrics:
-          price: signage.show.why.metrics.price
-          trial: signage.show.why.metrics.trial
-          plugins: signage.show.why.metrics.plugins
-          hardware: signage.show.why.metrics.hardware
-      use_cases_eyebrow: signage.show.use_cases_eyebrow
-      use_cases_title: signage.show.use_cases_title
-      use_cases_description: signage.show.use_cases_description
-      works_with: signage.show.works_with
-      plugins:
-        image_link: signage.show.plugins.image_link
-        weather: signage.show.plugins.weather
-        rss: signage.show.plugins.rss
-      use_cases:
-        restaurants:
-          tab: signage.show.use_cases.restaurants.tab
-          title: signage.show.use_cases.restaurants.title
-          body: signage.show.use_cases.restaurants.body
-          specials:
-            title: signage.show.use_cases.restaurants.specials.title
-            text: signage.show.use_cases.restaurants.specials.text
-          hours:
-            title: signage.show.use_cases.restaurants.hours.title
-            text: signage.show.use_cases.restaurants.hours.text
-          seasons:
-            title: signage.show.use_cases.restaurants.seasons.title
-            text: signage.show.use_cases.restaurants.seasons.text
-        retail:
-          tab: signage.show.use_cases.retail.tab
-          title: signage.show.use_cases.retail.title
-          body: signage.show.use_cases.retail.body
-          dates:
-            title: signage.show.use_cases.retail.dates.title
-            text: signage.show.use_cases.retail.dates.text
-          brand:
-            title: signage.show.use_cases.retail.brand.title
-            text: signage.show.use_cases.retail.brand.text
-          qr:
-            title: signage.show.use_cases.retail.qr.title
-            text: signage.show.use_cases.retail.qr.text
-        fitness:
-          tab: signage.show.use_cases.fitness.tab
-          title: signage.show.use_cases.fitness.title
-          body: signage.show.use_cases.fitness.body
-          calendars:
-            title: signage.show.use_cases.fitness.calendars.title
-            text: signage.show.use_cases.fitness.calendars.text
-          after_hours:
-            title: signage.show.use_cases.fitness.after_hours.title
-            text: signage.show.use_cases.fitness.after_hours.text
-          rooms:
-            title: signage.show.use_cases.fitness.rooms.title
-            text: signage.show.use_cases.fitness.rooms.text
-        clinics:
-          tab: signage.show.use_cases.clinics.tab
-          title: signage.show.use_cases.clinics.title
-          body: signage.show.use_cases.clinics.body
-          holidays:
-            title: signage.show.use_cases.clinics.holidays.title
-            text: signage.show.use_cases.clinics.holidays.text
-          quiet:
-            title: signage.show.use_cases.clinics.quiet.title
-            text: signage.show.use_cases.clinics.quiet.text
-          locations:
-            title: signage.show.use_cases.clinics.locations.title
-            text: signage.show.use_cases.clinics.locations.text
-        offices:
-          tab: signage.show.use_cases.offices.tab
-          title: signage.show.use_cases.offices.title
-          body: signage.show.use_cases.offices.body
-          events:
-            title: signage.show.use_cases.offices.events.title
-            text: signage.show.use_cases.offices.events.text
-          weather:
-            title: signage.show.use_cases.offices.weather.title
-            text: signage.show.use_cases.offices.weather.text
-          visitors:
-            title: signage.show.use_cases.offices.visitors.title
-            text: signage.show.use_cases.offices.visitors.text
-        dashboards:
-          tab: signage.show.use_cases.dashboards.tab
-          title: signage.show.use_cases.dashboards.title
-          body: signage.show.use_cases.dashboards.body
-          sales:
-            title: signage.show.use_cases.dashboards.sales.title
-            text: signage.show.use_cases.dashboards.sales.text
-          pipeline:
-            title: signage.show.use_cases.dashboards.pipeline.title
-            text: signage.show.use_cases.dashboards.pipeline.text
-          own_data:
-            title: signage.show.use_cases.dashboards.own_data.title
-            text: signage.show.use_cases.dashboards.own_data.text
-      how_eyebrow: signage.show.how_eyebrow
-      how_title: signage.show.how_title
-      how_description: signage.show.how_description
-      steps:
-        install:
-          title: signage.show.steps.install.title
-          description: signage.show.steps.install.description
-          link: signage.show.steps.install.link
-        scan:
-          title: signage.show.steps.scan.title
-          description: signage.show.steps.scan.description
-        choose:
-          title: signage.show.steps.choose.title
-          description: signage.show.steps.choose.description
-      trial_starts: signage.show.trial_starts
-      have_account: signage.show.have_account
-      add_tv_link: signage.show.add_tv_link
-      content_eyebrow: signage.show.content_eyebrow
-      content_title: signage.show.content_title
-      content_description: signage.show.content_description
-      content:
-        designs:
-          title: signage.show.content.designs.title
-          description: signage.show.content.designs.description
-        plugins:
-          title: signage.show.content.plugins.title
-          description: signage.show.content.plugins.description
-          link: signage.show.content.plugins.link
-        code:
-          title: signage.show.content.code.title
-          description: signage.show.content.code.description
-          link: signage.show.content.code.link
-      features_eyebrow: signage.show.features_eyebrow
-      features_title: signage.show.features_title
-      features_description: signage.show.features_description
-      features:
-        schedule:
-          title: signage.show.features.schedule.title
-          description: signage.show.features.schedule.description
-        dates:
-          title: signage.show.features.dates.title
-          description: signage.show.features.dates.description
-        offline:
-          title: signage.show.features.offline.title
-          description: signage.show.features.offline.description
-        sync:
-          title: signage.show.features.sync.title
-          description: signage.show.features.sync.description
-        color:
-          title: signage.show.features.color.title
-          description: signage.show.features.color.description
-        fleet:
-          title: signage.show.features.fleet.title
-          description: signage.show.features.fleet.description
-      pricing_eyebrow: signage.show.pricing_eyebrow
-      pricing_title: signage.show.pricing_title
-      pricing_description: signage.show.pricing_description
-      pricing_hardware: signage.show.pricing_hardware
-      included:
-        trial: signage.show.included.trial
-        everything: signage.show.included.everything
-        change: signage.show.included.change
-        cancel: signage.show.included.cancel
-      many_tvs: signage.show.many_tvs
-      talk_to_us: signage.show.talk_to_us
-      faq:
-        devices:
-          question: signage.show.faq.devices.question
-          answer: signage.show.faq.devices.answer
-        hardware:
-          question: signage.show.faq.hardware.question
-          answer: signage.show.faq.hardware.answer
-        trial:
-          question: signage.show.faq.trial.question
-          answer: signage.show.faq.trial.answer
-        content:
-          question: signage.show.faq.content.question
-          answer: signage.show.faq.content.answer
-        schedule:
-          question: signage.show.faq.schedule.question
-          answer: signage.show.faq.schedule.answer
-        updates:
-          question: signage.show.faq.updates.question
-          answer: signage.show.faq.updates.answer
-        offline:
-          question: signage.show.faq.offline.question
-          answer: signage.show.faq.offline.answer
-        many_tvs:
-          question: signage.show.faq.many_tvs.question
-          answer: signage.show.faq.many_tvs.answer
-        cancel:
-          question: signage.show.faq.cancel.question
-          answer: signage.show.faq.cancel.answer
-        plus:
-          question: signage.show.faq.plus.question
-          answer: signage.show.faq.plus.answer
-      try_title: signage.show.try_title
-      try_description: signage.show.try_description
-      booking_link: signage.show.booking_link
   tv_pairings:
     sample_menu_name: tv_pairings.sample_menu_name
     show:
@@ -8472,3 +8137,51 @@ raw:
     create:
       pick_days: saved_playlist_switches.create.pick_days
       pick_dates: saved_playlist_switches.create.pick_dates
+  activemodel:
+    errors:
+      models:
+        payout_method_form:
+          shop_account_not_found: activemodel.errors.models.payout_method_form.shop_account_not_found
+          shop_unreachable: activemodel.errors.models.payout_method_form.shop_unreachable
+          attributes:
+            payout_choice:
+              blank: activemodel.errors.models.payout_method_form.attributes.payout_choice.blank
+              plus_unavailable: activemodel.errors.models.payout_method_form.attributes.payout_choice.plus_unavailable
+            paypal_email:
+              invalid: activemodel.errors.models.payout_method_form.attributes.paypal_email.invalid
+            venmo_username:
+              invalid: activemodel.errors.models.payout_method_form.attributes.venmo_username.invalid
+            payout_notes:
+              too_long: activemodel.errors.models.payout_method_form.attributes.payout_notes.too_long
+  undo: undo
+  battery_level_unknown: battery_level_unknown
+  passkeys:
+    default_name: passkeys.default_name
+    browser_failed: passkeys.browser_failed
+    sign_in:
+      button: passkeys.sign_in.button
+      failed: passkeys.sign_in.failed
+    options:
+      invalid_password: passkeys.options.invalid_password
+    create:
+      success: passkeys.create.success
+      failed: passkeys.create.failed
+    update:
+      success: passkeys.update.success
+    destroy:
+      success: passkeys.destroy.success
+    section:
+      title: passkeys.section.title
+      hint: passkeys.section.hint
+      add: passkeys.section.add
+      current_password: passkeys.section.current_password
+      name: passkeys.section.name
+      rename: passkeys.section.rename
+      remove: passkeys.section.remove
+      remove_confirm: passkeys.section.remove_confirm
+      last_used: passkeys.section.last_used
+      never_used: passkeys.section.never_used
+  github_logins:
+    create:
+      failed: github_logins.create.failed
+      verified: github_logins.create.verified

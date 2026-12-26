@@ -204,6 +204,11 @@ cs:
         emails:
           title: Emails
           hint: Choose which optional emails TRMNL sends you
+        payouts:
+          title: Payouts
+          hint: How we pay your Creator Fund and referral earnings
+          not_set: Not set
+          needs_update: Needs update
       author_digest: Author digest
       author_digest_hint: A weekly email about your published plugins, sent only when there is something new.
       community_emails: Community emails
@@ -220,6 +225,11 @@ cs:
       api_key_generate: Generate
       offer_emails: Special offers
       offer_emails_hint: Learn more about TRMNL hardware and services.
+      github_verify: Verify with GitHub
+      github_verified: Verified with GitHub
+      offline_emails: Device offline emails
+      offline_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
+      refer_and_earn_reward: You earn %{amount} for each order with your code that ships.
     update:
       success: Profil byl úspěšně aktualizován
     reset_api_key:
@@ -264,6 +274,8 @@ cs:
       earn_credits_title: Earn up to %{credits} credits, free
       earn_credits_hint: Share a photo, a review or a video of your TRMNL. We check it and add the credits.
       earn_credits_link: Ways to earn
+      show_ai_features: Show AI features
+      show_ai_features_hint: Turn this off to hide trmy and the code agent everywhere in TRMNL.
     shared_accounts:
       title: Accounts shared with you
       hint: Pick an account to manage its devices, playlists and plugins, or leave it.
@@ -339,6 +351,41 @@ cs:
       success: API key was revoked
     stripe_callback:
       success: Subscription updated successfully
+    payouts:
+      intro: How we pay your Creator Fund and Refer and Earn earnings. We pay early each month for the month before, with what is saved here.
+      method_label: Payout method
+      methods:
+        paypal: PayPal
+        venmo: Venmo
+        store_credit: Store credit
+        plus: TRMNL+
+        decline: Decline earnings
+      wire_title: 'Current method: Wire transfer'
+      wire_set_by: Set up by TRMNL
+      wire_body: We keep paying you by wire. To switch, pick a method below and save. Only TRMNL can set up a wire.
+      paypal_email: PayPal email
+      paypal_email_help: The email you sign in to PayPal with. It can differ from your TRMNL email.
+      paypal_username_notice: PayPal payouts now need the email address of your PayPal account. Until you change this, we keep paying your @username by hand.
+      venmo_username: Venmo username
+      venmo_help: Venmo works with US accounts only.
+      store_credit_body: We add %{multiplier}× your earnings as credit in the TRMNL shop. Spend it on anything there. It never expires.
+      shop_account: 'Shop account: %{email}'
+      shop_account_connected: 'Shop account: connected.'
+      wrong_account: Wrong account?
+      contact_support: Contact support
+      shop_account_not_found_html: We can't find a TRMNL shop account for %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Contact support</a> and we'll connect it.
+      plus_body: Each %{amount} you earn adds 1 month of TRMNL+ to this account, so %{example_amount} adds %{example_months} months. If TRMNL+ is already on, we extend it.
+      plus_timing: We add the months when we send each payout.
+      plus_unavailable_lifetime: 'Not available: you have lifetime TRMNL+.'
+      plus_unavailable_paid: 'Not available: you already pay for TRMNL+.'
+      notes_label: Notes for TRMNL
+      optional: "(optional)"
+      notes_hint: Anything we should know when we pay you, like “hold until I reach $200”.
+      notes_warning: Never paste bank account numbers here.
+      email_footer: We email %{email} each time this changes.
+      saved: Payouts saved.
+      saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
+      decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
   dashboard:
     index:
       title: Nástěnka
@@ -371,6 +418,9 @@ cs:
       another_trmnl: Need another TRMNL?
       gift_card: TRMNL gift card
       gift_heading: Know anyone who'd love a TRMNL?
+      trmnl_og: TRMNL OG
+      trmnl_x: TRMNL X
+      x_heading: Meet TRMNL X
     time_saved:
       title: Ušetřený čas
     discover_callout:
@@ -558,9 +608,13 @@ cs:
           nothing_served: because its playlist is empty
           wait_disabled: because waiting for updates is off for this device
           setup_day: during its first day
+          first_day_after_setup: during its first day
           push_driven: because its plugin updates when data arrives
+          updates_when_data_arrives: because its plugin updates when data arrives
           clock_driven: because its screen changes with the clock
+          changes_with_the_clock: because its screen changes with the clock
           renders_elsewhere: because a shared master renders its plugin
+          rendered_by_shared_master: because a shared master renders its plugin
           scheduled: because it only shows inside a schedule window
           feature_off: because waiting for updates is off for everyone
           no_render_scheduled: because no render is scheduled for its plugin
@@ -651,6 +705,11 @@ cs:
       battery_full_capacity:
         one: "%{count} battery, %{mah} mAh in total"
         other: "%{count} batteries, %{mah} mAh in total"
+      guest_mode_missing_from_saved_playlists:
+        one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
+        other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
+      offline_email_notification: Offline Email Notification
+      offline_email_notification_hint: Get an email when your device stops checking in, 12 hours after it was due.
     discover_persona:
       label: Persona & Objevovat
       disabled_hint: Zakázáno pro zrcadlené TRMNL. Doporučení spravujte na hlavním zařízení.
@@ -669,6 +728,14 @@ cs:
       copy_playlist_from_device: Z
       copy_playlist_to_device_label: Do
       copy_playlist_non_destructive: Žádné stávající položky playlistu nebudou smazány.
+      byod: BYOD
+      byod_trial: BYOD trial
+      developer_edition: Developer Edition
+      no_screen_yet: No screen yet
+      view:
+        label: Devices view
+        grid: View as Grid
+        list: View as List
     clear_playlist:
       success: Playlist zařízení %{device} byl vyprázdněn.
     copy_playlist:
@@ -1528,6 +1595,7 @@ cs:
       history: History
       history_and_logs: History and JS logs
       resize_code_and_history: Resize code, History and JS Logs
+      never_run: Never run yet
     ai_assistant_inline:
       model_locked: Your AI model is set by TRMNL
       composition_prefill: Make this plugin Vestaboard friendly
@@ -1568,6 +1636,7 @@ cs:
       placeholder: Your live preview will appear here.
       the_design_system: the design system
       variables_below: The template variables can be found below.
+      current_time_in_utc: 'The time from "now" shows in UTC, not your time zone. To show local time, add your offset: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
     visual_editor_shortcuts:
       keyboard_and_pointer_shortcuts: Keyboard and pointer shortcuts
       shortcuts: Shortcuts
@@ -1869,6 +1938,17 @@ cs:
       switch_date_label: Start date
       switch_until_label: End date
       switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
+      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
+    restore:
+      expired: This item can no longer be restored.
+      success: Plugin restored to playlist
+    upsell_trmnl_x_grid:
+      badge: TRMNL X
+      locked_layout: "%{layout}, needs TRMNL X"
+      title: The 3x3 grid needs a TRMNL X
+      description: Its larger screen fits up to nine plugins on one screen. TRMNL OG screens are too small for the grid.
+      see_trmnl_x: See TRMNL X
+      close: Close
   plugins:
     index:
       title: Pluginy
@@ -1884,9 +1964,11 @@ cs:
       categories: Categories
       discover: Discover
       you_may_also_like: You may also like
-      browse_all_recipes: Browse all recipes
       build_for_other_users: Build for other users
       discover_picks: Not sure what to add? Get picks for %{device}
+      discover_view:
+        label: Discover view
+        gallery: View as Gallery
     search:
       placeholder: Hledat pluginy
     my:
@@ -1911,7 +1993,7 @@ cs:
       refresh_every: Podporovaný interval obnovení
       refresh_every_hint: Nejrychlejší interval obnovení, který váš plugin podporuje.
       description: Popis
-      description_hint: Maximálně 50 znaků
+      description_hint: Maximálně 35 znaků
       icon: Ikona
       icon_hint: Doporučeno 512x512px
       installation_url: Instalační URL
@@ -2113,6 +2195,8 @@ cs:
       stopped_notifications_checkbox: Email me when this plugin stops refreshing
       reconnect_account: Reconnect
       account_disconnected: No longer connected
+      lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
+      back_to_dashboard: Back to Dashboard
     import:
       archive_too_large: Soubor ZIP je příliš velký (maximálně %{max_mb} MB)
       missing_entry: Soubor ZIP neobsahuje %{filename}
@@ -2134,7 +2218,6 @@ cs:
         other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
     add_to_playlist:
       added_to_device: Added to %{device}'s playlist
-    refresh_already_in_progress: A refresh is already in progress — your screen will update shortly.
     remote_select:
       awaiting_connection: Connect your account in the OAuth section above, then reload this page.
       connection_broken: OAuth connection is broken — reconnect it in the OAuth section, then reload this page.
@@ -2191,11 +2274,11 @@ cs:
       default_name: Another Google account
     preview_updated_just_now: Updated just now.
     icon_generation:
-      summary: Draw an icon with AI
       hint: Describe the icon, or keep the description we wrote from your plugin. Free, and it replaces your current icon.
       submit: Draw icon
       generating: Drawing your icon
       failed: We could not draw an icon. Try again, or change the description.
+      open: Draw with AI
     remixes:
       name: "%{name} Remix"
       create:
@@ -2256,7 +2339,6 @@ cs:
       trmy: trmy
       failed: trmy couldn't review this one. You can ask again, or submit when you're ready and a person on our team will look at it.
       empty: You haven't asked trmy yet.
-      rate_limited: That's a lot of reviews for one day. Try again tomorrow.
       back: Back to your plugin
       modal_title_required: trmy reviews each recipe before you submit
       modal_intro_required: trmy, our internal review agent, runs your plugin through the trmnlp tests on TRMNL OG and TRMNL X, in landscape and portrait. Once trmy finds nothing that holds it back, you can submit, and a person on our support team takes it from there. trmy replies on a page here, and we email you the link, usually within an hour.
@@ -2269,6 +2351,7 @@ cs:
       justification_submit: Save my reason
       your_reason: Your reason. You can submit now, and our team reads it with your recipe.
       failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
+      daily_limit_reached: You can ask trmy %{count} times in 24 hours. You can ask again after %{time}.
     data_flow:
       title: Data flow
       markup: Markup
@@ -2338,6 +2421,7 @@ cs:
       show_password: Show password
       stored: 'Stored: %{value}'
       xhr_endpoint_oauth_gap_html: This dropdown uses <code>endpoint</code>, which runs in the browser and can't send your OAuth token. To call an authenticated API, use a <code>remote:</code> block instead.
+      optional: "(optional)"
     google_photos:
       import_session:
         no_picked_media: No picked media found for this session
@@ -2437,7 +2521,7 @@ cs:
         tidbyt_canvas: Tidbyt canvas
         vestaboard_canvas: Vestaboard canvas
     wall_picture:
-      share: Share on a wall
+      share: Share
       hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
       confirm_button: Make public page
       confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
@@ -2445,6 +2529,13 @@ cs:
     wall_shares:
       create:
         not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+    icon_upload:
+      open: Upload
+      empty: Upload an icon
+    upsell_color_device_nudge:
+      message: Your photos look best on a color screen.
+      frame: See TRMNL Frame
+      bwry: See TRMNL BWRY
   recipes:
     index:
       newest_to_oldest: Od nejnovějších po nejstarší
@@ -2453,6 +2544,7 @@ cs:
       search_placeholder: 'Search eg: Comic'
       filtered_for_device: Showing recipes with a %{device} layout.
       trending: Trending this week
+      recently_updated: Recently Updated
   schedules:
     form:
       append: A během…
@@ -3081,6 +3173,7 @@ cs:
         annual_html: Annual &mdash; $%{price}/resource<br>(2 months free)
         interval: Billing interval
         monthly_html: Monthly &mdash; $%{price}/resource
+        trade_in_trial_total: 'Estimated first annual charge after the trial with your trade-in credit: %{total} before taxes or other discounts.'
       tagline: Room schedules on your displays, with Booking with TRMNL via QR code.
       sync_failure_email:
         subject: Booking calendar "%{name}" could not sync
@@ -4572,9 +4665,9 @@ cs:
       managing: Managing %{name}
       back_to_my_account: Back to my account
     search_bar:
-      min_characters: Type at least 3 characters to search
       sort_by: 'Sort by:'
       plugin_catalog_placeholder: Search plugins by name, description or category
+      min_two_characters: Type at least 2 characters to search
     search_summary:
       found: "%{results} found for “%{query}”"
       none: Nothing matches “%{query}”. Try a shorter word.
@@ -4650,187 +4743,6 @@ cs:
       switched: You're now managing %{name}'s account
     revoked: Your access to that account was removed
     own_account_only: Switch back to your own account first
-  user_mailer:
-    account_invitation:
-      subject: "%{name} invited you to manage their TRMNL"
-      greeting: Hey there,
-      body: "%{inviter} invited you to manage their TRMNL: its devices, playlists and plugins."
-      accept: Accept the invitation
-      expiry: This link will work for %{days} days.
-    plus_trial_ending:
-      earn_body: post a photo, write a review, or film a quick video and we'll add free months.
-      earn_link: Earn free months
-      earn_title: Earn it free
-      greeting: Hey %{name},
-      greeting_without_name: Hey,
-      subject: Your TRMNL+ trial ends in a week
-      subscribe_link: Subscribe
-      subscribe_price: "$%{monthly}/device/month, or $%{annual}/device/year (2 months free)."
-      subscribe_title: Subscribe
-      trial_ends_html: 'Heads up — your TRMNL+ trial ends on <strong>%{date}</strong>. To keep your Plus perks running, you''ve got two options:'
-    recipe_review_answered:
-      subject: trmy has reviewed %{name}
-      greeting: Hi,
-      ready: trmy, our internal review agent, finished checking %{name}.
-      read: Read its notes
-      next: When you're happy, submit it, and a person on our team will review it.
-    author_digest:
-      subject_prefix: TRMNL author digest
-      greeting: Hi %{name} –
-      greeting_without_name: Hi there –
-      intro: Here's your week on TRMNL, %{from} – %{to}.
-      needs_a_fix: Needs a fix
-      failing:
-        one: "%{name} is failing on 1 screen, last on %{date}."
-        other: "%{name} is failing on %{count} screens, last on %{date}."
-      open_plugin: Open %{name}
-      others_failing:
-        one: 1 more screen shows errors from an upstream service or an installer who hasn't finished setup. You don't need to do anything about it.
-        other: "%{count} more screens show errors from an upstream service or an installer who hasn't finished setup. You don't need to do anything about those."
-      uninstalls: What people said when they uninstalled
-      reasons:
-        one: '1 uninstall this week: %{reasons}.'
-        other: "%{count} uninstalls this week: %{reasons}."
-      creator_fund: Close to the Creator Fund
-      qualified: "%{name} passed %{minimum} connections this week and joins the next Creator Fund payout."
-      near_miss_intro: 'Plugins earn from %{threshold} connections. A few people sharing these would get them there:'
-      near_miss_counts: "%{connections} connections · %{needed} to go"
-      share_text: Check out %{name} for TRMNL
-      post_on_x: Post on X
-      post_on_bluesky: Bluesky
-      post_on_reddit: Reddit
-      numbers: Your week in numbers
-      installs_line:
-        one: "+1 install · %{total} connections in total"
-        other: "+%{count} installs · %{total} connections in total"
-      top_growers: 'Grew most: %{list}'
-      top_layouts: Screens show your plugins mostly %{list}.
-      see_analytics: See full analytics
-      sign_off: Stay focused,
-      footer: You get this email once a week because you publish plugins on TRMNL. It skips any week with nothing new.
-      headlines:
-        qualified: "%{name} now qualifies for the Creator Fund"
-        nearest_goal:
-          one: "%{name} is 1 install from earning"
-          other: "%{name} is %{count} installs from earning"
-        failing:
-          one: "%{name} is failing on 1 screen"
-          other: "%{name} is failing on %{count} screens"
-        new_installs:
-          one: 1 new install
-          other: "%{count} new installs"
-        plugins_to_fix:
-          one: 1 plugin to fix
-          other: "%{count} plugins to fix"
-        uninstall_reasons:
-          one: 1 person said why they uninstalled
-          other: "%{count} people said why they uninstalled"
-    bank_payment_failed:
-      subject: Your bank payment to TRMNL did not go through
-      greeting: Hi %{name},
-      greeting_without_name: Hi,
-      byod_license: The bank payment for your BYOD license did not go through, so your device is back on its trial.
-      byod_trial: The $1 bank payment for your BYOD trial did not go through, so we ended the trial.
-      developer_edition: The bank payment for Developer Edition did not go through, so we turned it off on your device.
-      plus: The bank payment for TRMNL+ did not go through, so we turned it off.
-      pay_again: You can pay again with a card or another account here.
-      sign_off: cheers,
-      team: the TRMNL team
-    greeting_hey: hey %{name},
-    greeting_hey_without_name: hey,
-    greeting_name_dash: "%{name} –"
-    sign_off_staying_focused: to staying focused,
-    team_ryan: Ryan and the TRMNL team
-    booking_billing_starting:
-      body: Booking becomes a paid app on %{date} — %{days} from now. You have %{resources} on displays, which will be $%{total} per month (or 2 months free on annual).
-      days:
-        one: "%{count} day"
-        other: "%{count} days"
-      resources:
-        one: "%{count} resource"
-        other: "%{count} resources"
-      set_up_billing: Set up billing
-      subject:
-        one: Booking becomes a paid app in %{count} day
-        other: Booking becomes a paid app in %{count} days
-    byod_review_request:
-      ask: if you're up and running, would you mind sharing your experience with us?
-      subject: the TRMNL team would really appreciate your feedback
-      thanks: thanks for picking up a BYOD license. we hope your DIY device is coming along nicely.
-    byod_trial_expired:
-      body: Your TRMNL BYOD free trial has ended and your device is paused. Upgrade to a lifetime license to reactivate it, or delete your account and data (your $1 is refunded on deletion).
-      subject: Your TRMNL BYOD trial has ended
-      upgrade_or_delete: Upgrade or delete
-    byod_trial_reminder:
-      body: Your TRMNL BYOD free trial ends in about a day. Upgrade to a lifetime license to keep your device running — your $1 trial fee is credited toward the $%{price} license.
-      subject: Your TRMNL BYOD trial ends tomorrow
-      upgrade_now: Upgrade now
-    invite_to_creator_fund:
-      body_html: good news — your published %{noun} "%{name}" just passed the install threshold that qualifies it for a revenue share from the TRMNL %{link}.
-      creator_fund: Creator Fund
-      participate: if you'd like to participate, just reply to this email.
-      plugin: plugin
-      recipe: recipe
-      sign_off: thanks for building on TRMNL,
-      subject: congrats - you qualify for the TRMNL Creator Fund
-    invite_to_discord:
-      api_docs: 'Get started with all of the above in our API docs:'
-      discord: Also, click the link below to join our developer-only Discord server where you can swap code and ideas with other users.
-      subject: 'Invitation: Developer-only Discord server'
-      upgraded: Thanks for upgrading your TRMNL device to Developer edition. You just unlocked access to private plugins, third party plugins (install or create), your device's access token, and more.
-    low_battery_notification:
-      battery_settings: device battery settings
-      body: we just detected that your "%{name}" device has a low battery (%{voltage}V – %{percent}%), and should be charged soon.
-      subject: Your TRMNL (%{name}) needs to be charged
-      unsubscribe_html: to stop these emails, turn off "Low battery email notification" in your %{link}.
-    plus_earning_approved:
-      landed: Your submission checked out — %{reward} just landed on your account.
-      runs_until_html: TRMNL+ runs until <strong>%{date}</strong>.
-      stack_more_html: Stack more at %{link}.
-      subject: You earned %{reward}
-    plus_earning_rejected:
-      not_approved: We looked at your "%{title}" submission but couldn't approve it.
-      not_approved_with_reason: 'We looked at your "%{title}" submission but couldn''t approve it: %{reason}'
-      resubmit: resubmit
-      resubmit_html: 'The good news: the slot is open again, so you can %{link} with a different link any time.'
-      subject: About your TRMNL+ submission
-    referral_code_used:
-      counted: this redemption will be counted on trmnl.com/account once the order is fulfilled.
-      ordered: congrats. someone just ordered a TRMNL with your referral code, %{code}.
-      subject: cha-ching! your TRMNL referral code was used
-    send_content:
-      subject: "%{company_name} content you just requested (%{name})"
-    send_friendly_id:
-      device_id_html: here's your %{license_type} Device ID:<br>%{friendly_id}
-      get_started_html: get started at %{link}
-      greeting: hey there,
-      license_types:
-        byod: byod
-        native: native
-        virtual: virtual
-      subject: Your TRMNL device ID
-    health_alert:
-      error_message_label: 'error message:'
-      google_photos_body: your TRMNL lost access to your Google Photos selection — this usually means the photo selection expired. your account is still connected; you just need to pick your photos again.
-      greeting: hey %{name},
-      manage_alerts: manage these alerts in your %{noun} settings.
-      mashup: mashup
-      open_settings: open %{noun} settings
-      plugin: plugin
-      reselect_photos: reselect your photos
-      sign_off: "—Ryan and the TRMNL team"
-      states:
-        degraded: degraded
-        erroring: erroring
-      subject: your TRMNL %{noun} "%{name}" is %{state}
-      subject_google_photos: 'action needed: reselect your TRMNL photos'
-      transitioned_html: your %{noun} "<strong>%{name}</strong>" just transitioned to <strong>%{state}</strong>.
-    recipe_review_failed:
-      subject: trmy couldn't review %{name}
-      greeting: Hi,
-      failed: trmy, our internal review agent, couldn't review %{name}.
-      read: Open your review
-      next: You can still submit it when you're ready, and a person on our team will look at it.
   pages:
     flash_firmware:
       linux_warning: Flashing from Linux often fails because Chrome can't open the serial port. Add your user to the dialout group (sudo usermod -aG dialout $USER), log out and back in, then retry. If that doesn't help, use Chrome or Edge on a Mac or Windows PC.
@@ -5248,6 +5160,8 @@ cs:
       please_wait: Please wait...
       submit: Get My Status
       checking: Checking your order…
+      email_label: Checkout email (optional)
+      email_hint: The email you ordered with. Add it to see your tracking link once your order ships.
     search_insights:
       meta_title: Search Insights
       page_title: Search Insights | %{company_name}
@@ -6504,6 +6418,7 @@ cs:
         chips: Chips
         color_remap: Color remap
         advanced: Advanced
+        mashups: Mashups
       labels:
         advanced: Overrides as YAML
         font: Font
@@ -6557,6 +6472,7 @@ cs:
         violet: Violet
         purple: Purple
         pink: Pink
+        mashup: Mashup style
       picker:
         dark_side: Dark side
         bright_side: Bright side
@@ -6571,6 +6487,7 @@ cs:
         grayscale: Grayscale
       export_bundle: Download theme
       fit_to_screen: Fit to screen
+      sample_mashup: Mashup sample
   timelines:
     trace:
       outcomes:
@@ -6670,9 +6587,13 @@ cs:
       nothing_served: nothing on its playlist yet
       wait_disabled: waiting for the next update is off for this device
       setup_day: set up less than a day ago
+      first_day_after_setup: set up less than a day ago
       push_driven: its plugin updates whenever data arrives
+      updates_when_data_arrives: its plugin updates whenever data arrives
       clock_driven: its screen changes with the clock, not a render
+      changes_with_the_clock: its screen changes with the clock, not a render
       renders_elsewhere: rendered by a shared master
+      rendered_by_shared_master: rendered by a shared master
       scheduled: only shows inside a schedule window
       feature_off: waiting for the next update is off for everyone
       no_render_scheduled: no render is scheduled for its plugin
@@ -6728,15 +6649,21 @@ cs:
         owner_mismatch: Skipped — source belongs to another user
         unhealthy: Paused after repeated failed refreshes
         never_later: Already scheduled sooner
+        already_scheduled_sooner: Already scheduled sooner
         refresh_overdue: Waiting — a queued refresh is overdue
         not_jit_schedulable: Refreshes on its own schedule
         violates_minimum: Waiting out its minimum refresh interval
         external_image: Skipped — the image is sent to it, nothing renders it
         before_daily_slot: Waiting — the daily refresh renders before its first display after 00:15
+        waiting_for_daily_render: Waiting — the daily refresh renders before its first display after 00:15
         daily_catch_up_started: Catching up — the daily screen was rendered before today's 00:15 refresh
+        late_daily_render_waited: Catching up — the daily screen was rendered before today's 00:15 refresh
         daily_catch_up_declined: Catch-up skipped — the device got no waiting screen, so it kept its screen while the render ran
+        late_daily_render_not_waited: Catch-up skipped — the device got no waiting screen, so it kept its screen while the render ran
         daily_catch_up_fresh_screen: Caught up — the fresh daily screen arrived
+        late_daily_render_new_screen: Caught up — the fresh daily screen arrived
         daily_catch_up_kept_screen: Catch-up ended — the render did not arrive in time, so the previous screen stayed
+        late_daily_render_old_screen: Catch-up ended — the render did not arrive in time, so the previous screen stayed
         asleep_at_display: Skipped — the device is still asleep at its next check-in
       render_statuses:
         ok: Rendered
@@ -6748,6 +6675,7 @@ cs:
         first_screen: first render
         forced: manual refresh
         timely: time-sensitive refresh
+        renders_every_time: time-sensitive refresh
         no_data_changed: no change in data
         all_appearances_fresh: every screen size is still up to date
         device_inactive: device offline
@@ -6780,6 +6708,8 @@ cs:
         data_not_refetched: cached data reused, no fetch was due
         mirrors_master: mirrors its master's screens
         fetch_timeout: the source did not answer in time
+        markup_reads_clock: markup reads the current time
+        markup_picks_at_random: markup picks something at random
       serve_statuses:
         served: Screen sent to device
         alias: Alias image sent to device
@@ -6868,8 +6798,8 @@ cs:
       one: credit left
       other: credits left
     about_plugins:
-      one: about 1 plugin
-      other: about %{count} plugins
+      one: enough to build about 1 plugin
+      other: enough to build about %{count} plugins
     left: "%{credits} left"
     left_renews: "%{credits} left · renews %{date}"
     left_expires: "%{credits} left · expires %{date}"
@@ -7283,7 +7213,7 @@ cs:
       unpaid: The payment did not complete, so we added no usage credits.
       processing: Your bank payment is processing. We add the usage credits when it clears, which can take up to 4 business days.
     buy_credits: "%{credits} credits · %{price}"
-    credits_hint: A plugin takes about 5 credits. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
+    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
     credits_line_item: "%{credits} TRMNL AI credits"
   banners:
     got_it: Got it
@@ -7385,6 +7315,8 @@ cs:
       hackathon_already_created: A device has already been created for this hackathon entry.
       hackathon_created: Hackathon device created! Check your email.
       virtual_created: Virtual device created!
+      hardware_order: 'This order is for a TRMNL device, so there is nothing to claim here. Connect your TRMNL to Wi-Fi: it then shows its Friendly ID on screen, and you sign up with that ID.'
+      find_your_friendly_id: Find your Friendly ID
   email_unsubscribes:
     switches:
       author_digest_enabled: the weekly author digest
@@ -7393,7 +7325,8 @@ cs:
       health_notification_enabled: health alerts for %{name}
       digest_enabled: Local Art monthly digests
       offer_emails_enabled: special offers
-    footer_link: Unsubscribe from these emails
+      offline_notification_enabled: offline emails for %{name}
+      stopped_notification_enabled: stopped emails for %{name}
     show:
       title: Unsubscribe
       confirm: Stop sending %{emails}?
@@ -7403,6 +7336,7 @@ cs:
     out_of_ai_credit:
       title: Out of AI credit
       message: Reload credit at trmnl.com to update %{name}
+      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
   saving: Saving…
   missing_devices:
     finish_setup: This TRMNL has not finished Wi-Fi setup. Connect it to Wi-Fi and it shows its Friendly ID on screen. If it does not connect, contact support.
@@ -7491,35 +7425,6 @@ cs:
       heading: Thank you!
       body: We review every piece by hand and will email you when we have looked at yours.
       another: Submit another piece
-  artist_mailer:
-    greeting: Hi %{name},
-    approved:
-      subject: "%{title} is now in TRMNL Local Art"
-      body: Your work "%{title}" is approved. It now rotates on TRMNL screens set to %{region}, with your name beside it.
-      digest_note: On the first of each month we will email you how often it was shown.
-    rejected:
-      subject: About your Local Art submission "%{title}"
-      body: 'Thank you for sending "%{title}". We cannot add it to the gallery. The reason:'
-      resubmit: You are welcome to submit again.
-    monthly_digest:
-      subject: Your TRMNL Local Art numbers for %{month}
-      intro: Here is how your art did on TRMNL screens in %{month}.
-      headline: Your art was shown %{shows} on %{devices} in %{countries}.
-      show_count:
-        one: "%{number} time"
-        other: "%{number} times"
-      device_count:
-        one: "%{number} device"
-        other: "%{number} devices"
-      country_count:
-        one: "%{number} country"
-        other: "%{number} countries"
-      piece: Piece
-      shows: Shows
-      devices: Devices
-      countries: Countries
-      scans: QR scans
-      submit_more: Have new work? Submit it here.
   blog_posts:
     youtube_embed:
       title: YouTube video
@@ -7554,7 +7459,7 @@ cs:
       author_share: Author Share
       eligibility: Eligibility
       impressions: Impressions
-      minimum_usage: "%{count} total connections"
+      minimum_usage: "%{count} connections on paid devices that checked in the last 30 days"
       payout_factors: Payout Factors
       presence: Presence
       qualifying_plugins:
@@ -7591,6 +7496,7 @@ cs:
       show_again: Show again
       show_more: Show more
       title: Live Instances
+      no_instances: No live instances yet. Health and errors show here once someone puts your plugin on a playlist.
     hidden_errors:
       create:
         success: Hidden. It will not appear here or be emailed to you.
@@ -7630,6 +7536,8 @@ cs:
       reset_errors: Reset Errors
       sizes_hint: Screens running it at each size. A screen showing it more than one way appears in each, so these are counted separately from installs and forks.
       sizes_html: Sizes &mdash; %{sizes}
+      never_run: Never run yet
+      no_new_data: No new data for %{time}
     plugin_installs:
       all_plugins: All Plugins
       title: Installs over Time
@@ -7905,13 +7813,6 @@ cs:
       write_settings:
         active: Updating settings
         past: Updated settings
-  devise:
-    mailer:
-      reset_password_instructions:
-        greeting: Hello %{name}!
-        ignore: If you didn't request this, just ignore this email.
-        requested: Someone requested a link to change your password. You can do this through the link below.
-        unchanged: Your password won't change until you access the link above and create a new one.
   case_studies:
     read_case_study: Read Case Study
     back_to_all: Back to all case studies
@@ -8022,10 +7923,6 @@ cs:
       saved_by_trmnl: Saved by TRMNL
       setup_heading: How to set up your %{name}
       show_photo_large: Show this photo large
-      trial_note:
-        one: Try it for %{count} day, no risk
-        other: Try it for %{count} days, no risk
-      try_with_your_device: Try with your device
       wizard_link: Use our setup wizard →
       wizard_prompt_html: Want it one step at a time? %{link}
       build_your_own: Build your own
@@ -8043,8 +7940,18 @@ cs:
       queue_position_html: 'You are #%{position} in a queue of %{total} orders. See the latest updates in real time %{link}.'
       shipped: Your order has been shipped! Check your email for tracking details.
       updates_link: here
+      same_device_queue_position_html: 'You are #%{position} in line for the same device from the same warehouse, out of %{total} open orders. See the latest updates in real time %{link}.'
+      shipped_tracking: Your order has shipped. Follow it with the carrier here.
+      address_check: Your order is on hold because the shipping address could not be verified. If you received an email about your address, use its link. Otherwise reply to your order confirmation with your full address, including the house or unit number and postcode.
+      order_not_found: We could not find an order with this number. Check your order confirmation email and try again.
+      queued_html:
+        zero: Your order has not shipped yet. It is next in line at the warehouse it ships from.
+        one: Your order has not shipped yet. <b>1</b> older order for the same product is ahead of it at the warehouse it ships from.
+        other: Your order has not shipped yet. <b>%{count}</b> older orders for the same product are ahead of it at the warehouse it ships from.
     status:
       checking: Checking your order…
+    create:
+      too_many: Too many lookups from your connection. Please wait a minute and try again.
   quotes:
     cancel:
       body: We will stop emailing you about this quote. You can request a new one any time.
@@ -8137,6 +8044,8 @@ cs:
       no_screen: The AI wrote no screen, only reasoning or text.
       no_sources: Select at least one plugin for the AI Dashboard to read.
       write_failed: 'The AI could not write a new screen: %{reason}'
+      out_of_credit: Out of AI credit. Reload credit to make a new screen.
+      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
     asana:
       task_list_failed: Failed to fetch user task list
       task_list_replied: 'Failed to fetch user task list: %{code}'
@@ -8221,6 +8130,7 @@ cs:
     screenshot:
       url_required: URL is required
       url_scheme: URL must start with http:// or https://
+      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
     shopify:
       credentials_refused: Shopify refused the store address, Client ID or Client Secret
       store_not_found: Shopify store not found, or the access token is invalid
@@ -8261,6 +8171,8 @@ cs:
       replied: 'Google replied %{code}: %{message}'
       request_failed: 'Search Console request failed: %{reason}'
       select_site: Select a Search Console property in the plugin settings
+    web_page_ai:
+      unreadable: Could not read the page at %{url}. The site may block automated readers.
   assistants:
     chat_list:
       label: Chats
@@ -8493,259 +8405,12 @@ cs:
       success: Saved this playlist as %{name}.
       updated: Updated %{name} with this playlist.
     restore:
-      started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+      success: Restored %{name} to %{device}.
+      running: A restore is still running on this device. Try again when it finishes.
     destroy:
       success: Deleted the saved playlist %{name}.
   advanced_section:
     title: Advanced
-  signage:
-    playlist:
-      label: Example screens
-      tabs: Screens in the playlist
-      pause: Pause the screens
-      play: Play the screens
-    pricing_calculator:
-      title: How many TVs?
-      fewer: One TV fewer
-      more: One TV more
-      monthly: Monthly
-      yearly: Yearly
-      per_month: per month
-      per_year: per year
-      unit_month: "%{price} per TV per month"
-      months_free:
-        one: 1 month free
-        other: "%{count} months free"
-      saving: You save %{amount} a year
-    show:
-      meta_title: Digital signage for any TV | TRMNL
-      og_description: Show menus, offers, class schedules and sales numbers on the TVs you already have. $%{price} per TV per month, free for %{days} days.
-      eyebrow: Digital signage for any TV
-      title_html: Turn any TV into a <em>digital sign</em>.
-      subtitle: Show menus, offers, class schedules and sales numbers on the TVs you already have. Change a screen from your phone, and every TV updates by itself.
-      start_free: Start free for %{days} days
-      add_tv: Add a TV
-      see_pricing: See pricing
-      price_line: "$%{price} per TV per month after the trial. No card needed to start."
-      platforms:
-        google_tv: Google TV
-        android_tv: Android TV
-        sticks: Streaming sticks
-      screens:
-        menu:
-          label: Café menu
-          alt: A café menu board with coffee and bakery prices and a special of the day
-        retail:
-          label: Store offer
-          alt: A store screen with a weekend sale, new products and a QR code to the online shop
-        schedule:
-          label: Class schedule
-          alt: A gym screen with the classes of the day
-        clinic:
-          alt: A pharmacy waiting room screen with flu shots, opening hours and services
-        lobby:
-          label: Office lobby
-          alt: An office lobby screen with a welcome message, the weather and the events of the day
-        dashboard:
-          alt: A sales dashboard with the revenue, the orders and the top products of the week
-        pairing:
-          alt: The TRMNL app on a TV, with a QR code and an 8-character code
-      why:
-        eyebrow: Why TRMNL
-        title: The TV is already on the wall.
-        player: Many digital signage tools need a media player, more cables and a contract. TRMNL needs one app on the TV and the phone in your pocket.
-        rest: You make the screens, connect your tools and choose the times. Each TV then shows the right screen at the right time.
-        metrics:
-          price: Per TV, per month
-          trial: Days free, no card
-          plugins: Plugins included
-          hardware: Hardware from TRMNL
-      use_cases_eyebrow: Use cases
-      use_cases_title: What will your TVs show?
-      use_cases_description: Each TV plays its own playlist. Here are six places to start.
-      works_with: Works with
-      plugins:
-        image_link: Image link
-        weather: Weather
-        rss: RSS feeds
-      use_cases:
-        restaurants:
-          tab: Restaurants and cafés
-          title: Menu boards that change with the time of day.
-          body: Show breakfast until 11 AM and lunch after. Change a price once, and every TV in the shop shows it.
-          specials:
-            title: Daily specials
-            text: Add the special of the day from your phone.
-          hours:
-            title: Menus by the hour
-            text: Give each menu its own days and hours.
-          seasons:
-            title: Seasonal menus
-            text: Set start and end dates, or repeat a menu every year.
-        retail:
-          tab: Retail stores
-          title: This week's offer, on every TV in the store.
-          body: Show sales, new products and a QR code to your online shop. Plan the next offer today, and it starts on the day you choose.
-          dates:
-            title: Start and end dates
-            text: The TV removes an offer on its end date.
-          brand:
-            title: Your brand
-            text: Use your own designs from Canva or Figma.
-          qr:
-            title: QR codes
-            text: Send shoppers to your online shop.
-        fitness:
-          tab: Gyms and studios
-          title: Today's classes, from your calendar.
-          body: Connect Google Calendar, Outlook or an iCal feed. When you change a class in the calendar, the TV shows the change.
-          calendars:
-            title: Your calendar
-            text: Google Calendar, Outlook, Apple Calendar and iCal.
-          after_hours:
-            title: After hours
-            text: Show your opening hours after the last class.
-          rooms:
-            title: Many rooms
-            text: Give each studio its own TV and its own calendar.
-        clinics:
-          tab: Clinics and waiting rooms
-          title: A calm screen for the waiting room.
-          body: Show your hours, your services and health notices. Add a notice from your phone, and the TV shows it a few minutes later.
-          holidays:
-            title: Holiday hours
-            text: Show a notice on one day only.
-          quiet:
-            title: No sound, no ads
-            text: The screen shows your content and nothing else.
-          locations:
-            title: Many locations
-            text: Manage the TVs of every location from one account.
-        offices:
-          tab: Offices and lobbies
-          title: Welcome guests, and share the plan for the day.
-          body: Show a welcome message, the local weather and the events of the day from your team calendar.
-          events:
-            title: Events of the day
-            text: From Google Calendar or Outlook.
-          weather:
-            title: Local weather
-            text: New data through the day.
-          visitors:
-            title: Visitor notes
-            text: Wi-Fi, parking and where to sign in.
-        dashboards:
-          tab: Team dashboards
-          title: Put the numbers your team watches on the wall.
-          body: Show sales, orders and goals from the tools you already use. The numbers change through the day, and nobody needs to touch the TV.
-          sales:
-            title: Sales and orders
-            text: From Shopify, Square and Etsy.
-          pipeline:
-            title: Pipeline
-            text: From HubSpot and Salesforce.
-          own_data:
-            title: Your own data
-            text: Send it with a webhook, or let TRMNL get it from your API.
-      how_eyebrow: How it works
-      how_title: On the screen in minutes. No passwords on the TV.
-      how_description: Pairing works like the YouTube app on a TV. You never type a password with a TV remote.
-      steps:
-        install:
-          title: Install TRMNL on your TV
-          description: Get the free app from the Google Play Store on your Google TV, Android TV or streaming stick.
-          link: Open Google Play
-        scan:
-          title: Scan the code on the screen
-          description: Scan the QR code with your phone, or type the 8-character code at %{url}.
-        choose:
-          title: Choose what it shows
-          description: Your TV starts with a sample menu. Add your own designs and plugins from your phone or laptop.
-      trial_starts: Your %{days}-day free trial starts when you add your first TV.
-      have_account: Already use TRMNL?
-      add_tv_link: Add a TV
-      content_eyebrow: Content
-      content_title: Three ways to fill a screen.
-      content_description: Use the tools you already know. TRMNL shows your content in full color, at 1080p.
-      content:
-        designs:
-          title: Your designs
-          description: Make a menu or a poster in Canva or Figma, and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link.
-        plugins:
-          title: "%{plugins}+ plugins"
-          description: Show calendars, the weather, sales numbers and more. Each plugin gets new data by itself.
-          link: See all plugins
-        code:
-          title: Your own HTML
-          description: Build a private plugin with HTML and Liquid. Send it data with a webhook, or let TRMNL get it from your API.
-          link: Read the plugin guide
-      features_eyebrow: Built for business
-      features_title: Set it up once. It keeps working.
-      features_description: A TV needs no attention after setup. You make every change from the dashboard.
-      features:
-        schedule:
-          title: Schedules
-          description: Show each screen on the days and at the hours you choose.
-        dates:
-          title: Start and end dates
-          description: Run a holiday menu in December, and repeat it every year.
-        offline:
-          title: Works offline
-          description: The TV keeps its playlist. If the Wi-Fi goes down, the screen does not go blank.
-        sync:
-          title: Updates by itself
-          description: The TV checks for changes every %{minutes} minutes. Nobody needs to touch the remote.
-        color:
-          title: Full HD, full color
-          description: TRMNL makes each screen at 1920 × 1080 pixels, in full color.
-        fleet:
-          title: Every TV in one account
-          description: Give each TV its own name and playlist, or show the same screens on many TVs.
-      pricing_eyebrow: Pricing
-      pricing_title: "$%{price} per TV, per month."
-      pricing_description: Try it free for %{days} days. Add as many TVs as you need, and pay only for the TVs you use.
-      pricing_hardware: Use the TV you already have. If it is not a smart TV, a streaming stick with Google TV is enough.
-      included:
-        trial: "%{days} days free. No card needed to start."
-        everything: Every plugin, on every TV.
-        change: Add or remove a TV at any time. We adjust the next bill.
-        cancel: Cancel at any time from your account.
-      many_tvs: More than %{tvs} TVs?
-      talk_to_us: Talk to us
-      faq:
-        devices:
-          question: Which TVs does TRMNL work with?
-          answer: TRMNL works with Google TV and Android TV, on smart TVs and on streaming sticks. If your TV has the Google Play Store, it works.
-        hardware:
-          question: Do I need to buy hardware from TRMNL?
-          answer: No. Use the TV you already have. If it is not a smart TV, connect a streaming stick with Google TV to an HDMI port.
-        trial:
-          question: How does the free trial work?
-          answer: Your %{trial_days}-day trial starts when you add your first TV, and you do not need a card. When the trial ends, subscribe to keep your content on the screen.
-        content:
-          question: How do I make the screens?
-          answer: Design a screen in Canva or Figma and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link. You can also use one of our %{plugins}+ plugins, or write your own in HTML.
-        schedule:
-          question: Can a TV show different content at different times?
-          answer: Yes. Each playlist item can have its own days, hours and dates. For example, show a breakfast menu until 11 AM and a lunch menu after.
-        updates:
-          question: How fast does a change get to the TV?
-          answer: The TV checks for changes every %{minutes} minutes. A new TV shows its first screen a few seconds after you add it.
-        offline:
-          question: What happens when the Wi-Fi goes down?
-          answer: The TV keeps the last playlist it downloaded and continues to show it. When the Wi-Fi comes back, the TV gets your latest changes.
-        many_tvs:
-          question: Can many TVs show the same content?
-          answer: Yes. Add the same plugin to the playlist of each TV. When you change it, every TV shows the change.
-        cancel:
-          question: What happens if I cancel?
-          answer: Your TVs keep working until the end of the period you paid for. After that, they show a notice until you subscribe again. Your playlists stay in your account.
-        plus:
-          question: Do I need TRMNL+?
-          answer: No. The TV subscription includes everything a TV needs. It costs $%{price} per TV per month, or $%{annual_price} per TV per year, after a %{trial_days}-day free trial.
-      try_title: Your first screen is a few minutes away.
-      try_description: Start free for %{days} days. You only need a TV and a phone.
-      booking_link: Need screens next to meeting rooms? See TRMNL Booking.
   tv_pairings:
     sample_menu_name: Sample menu
     show:
@@ -8794,3 +8459,51 @@ cs:
     create:
       pick_days: Pick at least one day.
       pick_dates: Pick a start and an end date.
+  activemodel:
+    errors:
+      models:
+        payout_method_form:
+          shop_account_not_found: We can't find a TRMNL shop account for your email. Contact support and we'll connect it.
+          shop_unreachable: We couldn't reach the TRMNL shop. Try again in a few minutes.
+          attributes:
+            payout_choice:
+              blank: Pick how you want to be paid.
+              plus_unavailable: TRMNL+ months can't be added to this account.
+            paypal_email:
+              invalid: Enter the email address of your PayPal account. PayPal.me links and @usernames can't receive payouts.
+            venmo_username:
+              invalid: 'Venmo usernames are 5 to 30 characters: letters, numbers, - and _.'
+            payout_notes:
+              too_long: Notes can be up to %{count} characters.
+  undo: Undo
+  battery_level_unknown: Battery level unknown
+  passkeys:
+    default_name: Passkey
+    browser_failed: The passkey did not work. Try again, or use your password.
+    sign_in:
+      button: Sign in with a passkey
+      failed: We did not recognize that passkey. Try again, or sign in with your password.
+    options:
+      invalid_password: That password is not right. Enter your current password to add a passkey.
+    create:
+      success: Passkey added.
+      failed: We could not add that passkey. Try again.
+    update:
+      success: Passkey renamed.
+    destroy:
+      success: Passkey removed.
+    section:
+      title: Passkeys
+      hint: Sign in with Touch ID, Face ID, Windows Hello or a security key instead of your password. Your password still works.
+      add: Add a passkey
+      current_password: Current password
+      name: Name
+      rename: Rename
+      remove: Remove
+      remove_confirm: Remove %{name}? You can still sign in with your password.
+      last_used: Last used %{time} ago
+      never_used: Not used yet
+  github_logins:
+    create:
+      failed: GitHub did not confirm your login. Please try again.
+      verified: Verified as %{login} on GitHub.

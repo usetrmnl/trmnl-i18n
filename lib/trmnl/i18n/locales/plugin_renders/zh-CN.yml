@@ -88,6 +88,14 @@ zh-CN:
         data_retrieval_failed: 无法获取天气数据。请稍后再试。
         session_expired: 会话已过期。请在设置中重新连接您的 Netatmo 账户。
         indoor_module_missing: 未找到所选的室内模块。请在设置中重新配置。
+      humidity: Humidity
+      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
+      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
+      same_as_outdoors: Same as outdoors
+      air:
+        good: Fresh
+        elevated: Open a window
+        high: Air it out
     parcel:
       delivery_by: 送达日期
       empty: 暂时没有快递
@@ -174,9 +182,45 @@ zh-CN:
         - code: 1009
           day: 阴天
           night: 阴天
+        - code: 1012
+          day: Haze
+          night: Haze
+        - code: 1015
+          day: Dust Haze
+          night: Dust Haze
+        - code: 1018
+          day: Blowing Dust
+          night: Blowing Dust
+        - code: 1021
+          day: Dust Storm
+          night: Dust Storm
+        - code: 1024
+          day: Sandstorm
+          night: Sandstorm
+        - code: 1027
+          day: Severe Sandstorm
+          night: Severe Sandstorm
         - code: 1030
           day: 雾
           night: 雾
+        - code: 1033
+          day: Smoke
+          night: Smoke
+        - code: 1036
+          day: Smoky Haze
+          night: Smoky Haze
+        - code: 1039
+          day: Smog
+          night: Smog
+        - code: 1042
+          day: Severe Smog
+          night: Severe Smog
+        - code: 1045
+          day: Saharan Dust
+          night: Saharan Dust
+        - code: 1048
+          day: Dust
+          night: Dust
         - code: 1063
           day: 小雨
           night: 小雨
@@ -740,6 +784,9 @@ zh-CN:
       due: "%{date} 到期"
       no_tasks: 没有要显示的任务
       tasks: 任务
+      days_overdue:
+        one: "%{count} day ago"
+        other: "%{count} days ago"
     upcoming_movies:
       release_date: 上映日期：%{date}
       title: 电影
@@ -841,6 +888,8 @@ zh-CN:
         impressions: 展示次数
         ctr: 点击率
         position: 平均排名
+        change: Change
       columns:
         query: 查询
         page: 网页
+      no_rows: Nothing to show for this period
