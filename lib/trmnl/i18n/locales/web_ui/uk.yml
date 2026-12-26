@@ -233,10 +233,10 @@ uk:
           title: Електронні листи
           hint: Виберіть, які необов’язкові листи надсилатиме вам TRMNL
         payouts:
-          title: Payouts
-          hint: How we pay your Creator Fund and referral earnings
-          not_set: Not set
-          needs_update: Needs update
+          title: Виплати
+          hint: Як ми виплачуємо винагороди з Creator Fund і за рекомендації
+          not_set: Не налаштовано
+          needs_update: Потрібно оновити
       author_digest: Дайджест для авторів
       author_digest_hint: Щотижневий лист про ваші опубліковані плагіни — лише коли є новини.
       community_emails: Листи спільноти
@@ -249,20 +249,20 @@ uk:
       stopped_emails: Листи про зупинку плагінів
       stopped_emails_on: Увімкнено для всіх плагінів і міксів. Кожен лист містить посилання, щоб вимкнути їх для відповідного плагіна чи міксу.
       stopped_emails_off_for: 'Увімкнено для всіх плагінів і міксів, окрім:'
-      api_key_revoke_confirm: Revoke this key? Anything that uses it stops working.
-      api_key_generate: Generate
-      offer_emails: Special offers
-      offer_emails_hint: Learn more about TRMNL hardware and services.
-      github_verify: Verify with GitHub
-      github_verified: Verified with GitHub
-      offline_emails: Device offline emails
-      offline_emails_off: Off for every device. Turn them on in a device's battery settings under __Devices__.
-      refer_and_earn_reward: You earn %{amount} for each order with your code that ships.
+      api_key_revoke_confirm: Відкликати цей ключ? Усе, що його використовує, припинить працювати.
+      api_key_generate: Створити
+      offer_emails: Спеціальні пропозиції
+      offer_emails_hint: Дізнавайтеся більше про пристрої та послуги TRMNL.
+      github_verify: Підтвердити через GitHub
+      github_verified: Підтверджено через GitHub
+      offline_emails: Листи про втрату зв’язку з пристроєм
+      offline_emails_off: Вимкнено для всіх пристроїв. Увімкніть у налаштуваннях батареї потрібного пристрою в розділі __Пристрої__.
+      refer_and_earn_reward: Ви отримуєте %{amount} за кожне відправлене замовлення з вашим кодом.
     update:
       success: Профіль успішно оновлено
     reset_api_key:
       success: Новий ключ API успішно створено
-      generated: API key was generated successfully
+      generated: Ключ API успішно створено
     ai_agent_settings:
       title: ШІ-агент
       tagline: Налаштуйте свого ШІ-агента. Створено для Claude Sonnet 5.5, але інші моделі теж працюють добре.
@@ -299,11 +299,11 @@ uk:
       byok_title: Використовуйте власний ключ
       byok_hint: Додайте власний ключ, щоб обрати будь-яку модель. Агент використовуватиме ваш ключ замість кредитів використання.
       model_hosted: Додайте вище ключ OpenRouter або Anthropic, щоб вибрати іншу модель.
-      earn_credits_title: Earn up to %{credits} credits, free
-      earn_credits_hint: Share a photo, a review or a video of your TRMNL. We check it and add the credits.
-      earn_credits_link: Ways to earn
-      show_ai_features: Show AI features
-      show_ai_features_hint: Turn this off to hide trmy and the code agent everywhere in TRMNL.
+      earn_credits_title: Безкоштовні кредити — до %{credits}
+      earn_credits_hint: Поділіться фотографією, відгуком або відео про свій TRMNL. Ми перевіримо матеріал і нарахуємо кредити.
+      earn_credits_link: Як отримати кредити
+      show_ai_features: Показувати функції ШІ
+      show_ai_features_hint: Вимкніть цю опцію, щоб приховати trmy й агента коду в усіх розділах TRMNL.
     shared_accounts:
       title: Акаунти, до яких вам надали доступ
       hint: Виберіть акаунт, щоб керувати його пристроями, списками відтворення та плагінами або вийти з нього.
@@ -367,11 +367,11 @@ uk:
       name: Назва
       create: Створити ключ API акаунта
       legacy_hint: Застарілий ключ. Має доступ лише до початкових кінцевих точок. Для нових можливостей створіть вище ключ API акаунта.
-      older_key: Older key, used by the Home Assistant integration
-      device_key_hint: 'BYOD devices and mirror apps use the device API key, not an account key. Each device shows its own under Developer Perks:'
-      developer_edition_needed: API keys, also the one the Home Assistant integration needs, come with __Developer Edition__.
-      upgrade: Upgrade
-      home_assistant_hint: A Home Assistant dashboard needs no key. Use the Webhook URL from the __Home Assistant Screenshot__ plugin.
+      older_key: Старий ключ, який використовує інтеграція з Home Assistant
+      device_key_hint: 'Пристрої BYOD і застосунки для дзеркального відображення використовують ключ API пристрою, а не акаунта. Ключ кожного пристрою наведено в розділі «Можливості для розробників»:'
+      developer_edition_needed: Ключі API, зокрема й для інтеграції з Home Assistant, доступні в __Developer Edition__.
+      upgrade: Перейти на розширену версію
+      home_assistant_hint: Для панелі Home Assistant ключ не потрібен. Скористайтеся URL-адресою вебхука з плагіна __Home Assistant Screenshot__.
     destroy:
       account_deleted: Ваш акаунт і всі дані видалено.
       account_deleted_refunded: Ваш акаунт і всі дані видалено. Ваш $1 повернуто.
@@ -380,44 +380,44 @@ uk:
       trial_device_deleted_refunded: Пробний пристрій видалено. Ваш $1 повернуто.
     cli_hint: Працюйте з термінала за допомогою __TRMNL CLI__.
     revoke_api_key:
-      success: API key was revoked
+      success: Ключ API відкликано
     stripe_callback:
-      success: Subscription updated successfully
+      success: Підписку успішно оновлено
     payouts:
-      intro: How we pay your Creator Fund and Refer and Earn earnings. We pay early each month for the month before, with what is saved here.
-      method_label: Payout method
+      intro: Тут можна вибрати, як отримувати винагороди з Creator Fund і програми «Запрошуйте й заробляйте». На початку кожного місяця ми виплачуємо винагороди за попередній місяць за збереженими тут реквізитами.
+      method_label: Спосіб виплати
       methods:
         paypal: PayPal
         venmo: Venmo
-        store_credit: Store credit
+        store_credit: Кошти на рахунку магазину
         plus: TRMNL+
-        decline: Decline earnings
-      wire_title: 'Current method: Wire transfer'
-      wire_set_by: Set up by TRMNL
-      wire_body: We keep paying you by wire. To switch, pick a method below and save. Only TRMNL can set up a wire.
-      paypal_email: PayPal email
-      paypal_email_help: The email you sign in to PayPal with. It can differ from your TRMNL email.
-      paypal_username_notice: PayPal payouts now need the email address of your PayPal account. Until you change this, we keep paying your @username by hand.
-      venmo_username: Venmo username
-      venmo_help: Venmo works with US accounts only.
-      store_credit_body: We add %{multiplier}× your earnings as credit in the TRMNL shop. Spend it on anything there. It never expires.
-      shop_account: 'Shop account: %{email}'
-      shop_account_connected: 'Shop account: connected.'
-      wrong_account: Wrong account?
-      contact_support: Contact support
-      shop_account_not_found_html: We can't find a TRMNL shop account for %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Contact support</a> and we'll connect it.
-      plus_body: Each %{amount} you earn adds 1 month of TRMNL+ to this account, so %{example_amount} adds %{example_months} months. If TRMNL+ is already on, we extend it.
-      plus_timing: We add the months when we send each payout.
-      plus_unavailable_lifetime: 'Not available: you have lifetime TRMNL+.'
-      plus_unavailable_paid: 'Not available: you already pay for TRMNL+.'
-      notes_label: Notes for TRMNL
-      optional: "(optional)"
-      notes_hint: Anything we should know when we pay you, like “hold until I reach $200”.
-      notes_warning: Never paste bank account numbers here.
-      email_footer: We email %{email} each time this changes.
-      saved: Payouts saved.
-      saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
-      decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
+        decline: Відмовитися від виплат
+      wire_title: 'Поточний спосіб: банківський переказ'
+      wire_set_by: Налаштовано командою TRMNL
+      wire_body: Ми й надалі переказуватимемо гроші на банківський рахунок. Щоб змінити спосіб виплати, виберіть інший нижче й збережіть зміни. Налаштувати банківський переказ може лише команда TRMNL.
+      paypal_email: Електронна адреса PayPal
+      paypal_email_help: Адреса, за якою ви входите в PayPal. Вона може відрізнятися від адреси в TRMNL.
+      paypal_username_notice: Для виплат через PayPal тепер потрібна електронна адреса вашого акаунта PayPal. Доки ви не оновите дані, ми й далі надсилатимемо виплати вручну за вашим @username.
+      venmo_username: Ім’я користувача Venmo
+      venmo_help: Venmo працює лише з акаунтами США.
+      store_credit_body: На ваш рахунок у магазині TRMNL зарахуємо суму винагороди, помножену на %{multiplier}. Цими коштами можна оплатити будь-яку покупку в магазині. Термін дії необмежений.
+      shop_account: 'Акаунт магазину: %{email}'
+      shop_account_connected: 'Акаунт магазину підключено.'
+      wrong_account: Не той акаунт?
+      contact_support: Звернутися до служби підтримки
+      shop_account_not_found_html: Не вдалося знайти акаунт магазину TRMNL з адресою %{email}. <a href="%{support_url}" target="_blank" rel="noopener" class="underline">Зверніться до служби підтримки</a>, і ми підключимо його.
+      plus_body: За кожні %{amount} винагороди ми додаємо до цього акаунта 1 місяць TRMNL+. Наприклад, за %{example_amount} ви отримаєте %{example_months} міс. Якщо TRMNL+ уже діє, ми продовжимо підписку.
+      plus_timing: Ми додаємо місяці під час кожної виплати.
+      plus_unavailable_lifetime: 'Недоступно: у вас довічна підписка на TRMNL+.'
+      plus_unavailable_paid: 'Недоступно: ви вже оплачуєте TRMNL+.'
+      notes_label: Примітки для команди TRMNL
+      optional: "(необов’язково)"
+      notes_hint: Що нам слід врахувати під час виплати? Наприклад, «Зачекайте, поки накопичиться $200».
+      notes_warning: Ніколи не вказуйте тут номери банківських рахунків.
+      email_footer: Щоразу, коли ці дані змінюються, ми надсилаємо лист на %{email}.
+      saved: Налаштування виплат збережено.
+      saved_and_emailed: Налаштування виплат збережено. Підтвердження надіслано на %{email}.
+      decline_body: Поки цей параметр увімкнено, ми не виплачуємо й не накопичуємо ваші винагороди. Вашу частку з Creator Fund отримують інші автори.
   dashboard:
     index:
       title: Панель управління
@@ -427,32 +427,34 @@ uk:
     news:
       title: Новини
       cta: Переглянути все
-      feed_link: RSS feed for TRMNL news
+      feed_link: RSS-стрічка новин TRMNL
     playlist_items:
       title: Плейлисти
       cta: Перейти до плейлистів
       pieces_of_content_displayed: Кількість відображуваних елементів
-      needs_configuration: Needs configuration
+      needs_configuration: Потрібне налаштування
       waiting_on_you:
-        one: 1 waiting on you
-        other: "%{count} waiting on you"
-      more_waiting: "+%{count} more"
+        one: На вас чекає %{count} елемент
+        other: "На вас чекає %{count} елемента"
+        few: "На вас чекають %{count} елементи"
+        many: "На вас чекає %{count} елементів"
+      more_waiting: "Ще %{count}"
     plugins:
       title: Плагіни
       cta: Перейти до плагінів
-      recently_published: Recently Published
-      connected_count: "%{count} connected"
-      feed_link: RSS feed for new plugins
-      ask_trmy: Not sure where to start? Let trmy help.
-      something_else: Something else…
+      recently_published: Нещодавно опубліковані
+      connected_count: "Підключено: %{count}"
+      feed_link: RSS-стрічка нових плагінів
+      ask_trmy: Не знаєте, з чого почати? Запитайте trmy.
+      something_else: Щось інше…
     shop:
       title: Магазин
-      another_trmnl: Need another TRMNL?
-      gift_card: TRMNL gift card
-      gift_heading: Know anyone who'd love a TRMNL?
+      another_trmnl: Потрібен ще один TRMNL?
+      gift_card: Подарункова картка TRMNL
+      gift_heading: Знаєте, хто зрадів би TRMNL?
       trmnl_og: TRMNL OG
       trmnl_x: TRMNL X
-      x_heading: Meet TRMNL X
+      x_heading: Знайомтеся з TRMNL X
     time_saved:
       title: Зекономлений час
     discover_callout:
@@ -462,8 +464,8 @@ uk:
       afternoon_salutation: Добрий день
       evening_salutation: Добрий вечір
     playlist_setup_progress:
-      configure: Configure
-      needs_values: Needs values for %{fields}
+      configure: Налаштувати
+      needs_values: 'Заповніть поля: %{fields}'
   date:
     formats:
       day_month_long: "%A, %-d %B"
@@ -688,70 +690,74 @@ uk:
           few: Потрібно зарядити приблизно через %{count} тижні.
           many: Потрібно зарядити приблизно через %{count} тижнів.
         month: 'Орієнтовний місяць наступного заряджання: %{month}.'
-      auto_orientation: Follow device orientation
-      auto_orientation_hint: The device sets portrait or landscape when you turn it.
-      change_firmware_settings: Change firmware settings
-      firmware_channel: Firmware Channel
-      firmware_channel_pinned: This device is pinned to a firmware channel by an administrator.
-      firmware_update_stalled: "⚠ Firmware update stalled after repeated failed attempts."
+      auto_orientation: Враховувати орієнтацію пристрою
+      auto_orientation_hint: Коли ви повертаєте пристрій, він автоматично вибирає книжкову або альбомну орієнтацію.
+      change_firmware_settings: Змінити налаштування прошивки
+      firmware_channel: Канал оновлення прошивки
+      firmware_channel_pinned: Адміністратор закріпив цей пристрій за певним каналом оновлення прошивки.
+      firmware_update_stalled: "⚠ Оновлення прошивки зупинилося після кількох невдалих спроб."
       firmware_versions:
-        current: Current
-        none: none
-        stable: Stable
-        staging: Staging
-      guest_mode_for: for
-      mac_address_format: Must be a 12-digit hexadecimal value (0-9 and A-F), separated by colons.
-      palette_needs_firmware: You must update to firmware v1.6.0 or later to change the palette.
-      pinned_firmware_hint: Support has pinned this device to this firmware build for troubleshooting. While OTA updates are on, the device installs this build again at its next check-in, even after you flash other firmware over USB. To keep your own firmware, turn off OTA updates first.
-      refresh_rate: Refresh Rate
-      rotate_default: 'Default: %{degrees}°'
-      set_time_zone: Set your time zone __here__ to enable this feature.
-      still_stuck: Still stuck? __Manually flash the firmware__ or contact support.
-      upgrade_to_2bit_confirm: Are you absolutely sure you want to upgrade your device? This action cannot be undone and will permanently change your device to 2-bit display mode.
-      refresh_interval_seconds: seconds (admin only)
-      spike_firmware: Spike firmware
-      spike_firmware_hint: The TRMNL team put this device on spike firmware. Contact support to return it to normal updates.
-      screen_transitions: Screen Transitions
-      reveal_transition: Transition
-      reveal_transition_hint: After a new screen appears, its rows, tiles and charts fill in one by one. Works on native plugins.
+        current: Поточний
+        none: немає
+        stable: Стабільний
+        staging: Тестовий
+      guest_mode_for: на
+      mac_address_format: Введіть 12 шістнадцяткових цифр (0–9 та A–F), розділяючи пари двокрапками.
+      palette_needs_firmware: Щоб змінити палітру, оновіть прошивку до версії v1.6.0 або новішої.
+      pinned_firmware_hint: Служба підтримки закріпила за цим пристроєм певну збірку прошивки для діагностики. Якщо ввімкнено оновлення OTA, під час наступного виходу на зв’язок пристрій знову встановить цю збірку, навіть якщо ви прошили його через USB. Щоб зберегти власну прошивку, спершу вимкніть оновлення OTA.
+      refresh_rate: Частота оновлення
+      rotate_default: 'Типово: %{degrees}°'
+      set_time_zone: Щоб увімкнути цю функцію, укажіть свій часовий пояс __тут__.
+      still_stuck: Не допомогло? __Установіть прошивку вручну__ або зверніться до служби підтримки.
+      upgrade_to_2bit_confirm: Ви точно хочете оновити пристрій? Цю дію неможливо скасувати. Пристрій назавжди перейде в 2-бітний режим відображення.
+      refresh_interval_seconds: секунд (лише для адміністраторів)
+      spike_firmware: Експериментальна прошивка Spike
+      spike_firmware_hint: Команда TRMNL установила на цей пристрій експериментальну прошивку Spike. Щоб повернутися до звичайних оновлень, зверніться до служби підтримки.
+      screen_transitions: Переходи між екранами
+      reveal_transition: Перехід
+      reveal_transition_hint: Коли з’являється новий екран, рядки, плитки й діаграми заповнюються по черзі. Працює у вбудованих плагінах.
       reveal_transitions:
-        'off': 'Off'
-        gentle: Gentle
-        lively: Lively
-      reveal_refresh: Refresh
-      reveal_refresh_hint: Smooth draws the transition in black and white, then refreshes once to bring back the grays. Per region keeps the grays and flashes each part as it appears.
+        'off': 'Вимкнено'
+        gentle: М’який
+        lively: Динамічний
+      reveal_refresh: Оновлення
+      reveal_refresh_hint: У режимі «Плавно» перехід відображається в чорно-білих тонах, а після одного оновлення повертаються відтінки сірого. У режимі «За ділянками» відтінки сірого зберігаються, а під час появи кожної ділянки вона блимає.
       reveal_refreshes:
-        smooth: Smooth
-        per_region: Per region
-      reveal_preview: Preview
-      reveal_preview_hint: A screen this device showed recently, played with the transition picked above.
-      reveal_preview_replay: Replay
-      reveal_preview_image_alt: A recent screen on this device
-      reveal_preview_empty: None of this device's recent screens has rows, tiles or charts to fill in yet.
-      refresh_preference: Screen Refresh
-      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
-      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+        smooth: Плавно
+        per_region: За ділянками
+      reveal_preview: Попередній перегляд
+      reveal_preview_hint: Так виглядатиме нещодавно показаний на пристрої екран із вибраним вище переходом.
+      reveal_preview_replay: Повторити
+      reveal_preview_image_alt: Екран, який нещодавно відображався на пристрої
+      reveal_preview_empty: На останніх екранах пристрою ще немає рядків, плиток або діаграм для поступового заповнення.
+      refresh_preference: Оновлення екрана
+      refresh_preference_hint: Як збалансувати якість зображення та блимання під час зміни екрана.
+      choose_custom_for_item_palette: Щоб задати окрему палітру для елемента плейлиста, у полі «Оновлення екрана» виберіть «Власні налаштування».
       refresh_preferences:
         best_quality:
-          name: Best Quality
-          hint: No ghosting, but always flashes on refresh
+          name: Найкраща якість
+          hint: Без залишкових зображень, але екран блимає під час кожного оновлення
         balanced:
-          name: Balanced
-          hint: Faster refresh with less flashing, but occasional ghosting
+          name: Збалансований режим
+          hint: Швидше оновлення з меншим блиманням, але іноді видно сліди попереднього зображення
         fastest:
-          name: Fastest
-          hint: Fastest refresh with minimal flashing, but black and white
+          name: Найшвидший режим
+          hint: Найшвидше оновлення з мінімальним блиманням, але лише в чорно-білому режимі
         custom:
-          name: Custom
-          hint: Fine-grained control over bit depth and individual screens
+          name: Власні налаштування
+          hint: Точне налаштування глибини кольору й окремих екранів
       battery_full_capacity:
-        one: "%{count} battery, %{mah} mAh in total"
-        other: "%{count} batteries, %{mah} mAh in total"
+        one: "%{count} батарея, загальна ємність %{mah} мА·год"
+        other: "%{count} батареї, загальна ємність %{mah} мА·год"
+        few: "%{count} батареї, загальна ємність %{mah} мА·год"
+        many: "%{count} батарей, загальна ємність %{mah} мА·год"
       guest_mode_missing_from_saved_playlists:
-        one: "%{playlists} doesn't have this screen. Guest Mode resets when this device switches to it."
-        other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
-      offline_email_notification: Offline Email Notification
-      offline_email_notification_hint: Get an email when your device stops checking in, 12 hours after it was due.
+        one: "У плейлисті %{playlists} немає цього екрана. Після переходу на цей плейлист гостьовий режим скинеться."
+        other: "У плейлистах %{playlists} немає цього екрана. Після переходу на будь-який із них гостьовий режим скинеться."
+        few: "У плейлистах %{playlists} немає цього екрана. Після переходу на будь-який із них гостьовий режим скинеться."
+        many: "У плейлистах %{playlists} немає цього екрана. Після переходу на будь-який із них гостьовий режим скинеться."
+      offline_email_notification: Сповіщати електронною поштою про втрату зв’язку з пристроєм
+      offline_email_notification_hint: Якщо пристрій не вийде на зв’язок у запланований час, через 12 годин ви отримаєте лист.
     discover_persona:
       label: Персона й рекомендації
       disabled_hint: Вимкнено для TRMNL із дублюванням. Керуйте рекомендаціями на головному пристрої.
@@ -771,13 +777,13 @@ uk:
       copy_playlist_to_device_label: До
       copy_playlist_non_destructive: Наявні елементи списку відтворення не буде видалено.
       byod: BYOD
-      byod_trial: BYOD trial
+      byod_trial: Пробна версія BYOD
       developer_edition: Developer Edition
-      no_screen_yet: No screen yet
+      no_screen_yet: Екрана ще немає
       view:
-        label: Devices view
-        grid: View as Grid
-        list: View as List
+        label: Вигляд списку пристроїв
+        grid: Показати сіткою
+        list: Показати списком
     clear_playlist:
       success: Список відтворення пристрою %{device} очищено.
     copy_playlist:
@@ -791,11 +797,11 @@ uk:
     associate:
       error: Помилка підключення пристрою
       success: Пристрій успішно підключено
-      virtual_after_physical: Can't add a virtual device if physical one already exists
-      already_on_account: That device is already on your account.
-      too_many_failures: Too many tries. Wait an hour, then try again.
-      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
-      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
+      virtual_after_physical: Неможливо додати віртуальний пристрій, якщо вже є фізичний
+      already_on_account: Цей пристрій уже додано до вашого акаунта.
+      too_many_failures: Забагато спроб. Зачекайте годину й спробуйте ще раз.
+      unknown_device: Пристрою з таким зручним ID не знайдено. Це 6 символів, які TRMNL показує на екрані під час налаштування.
+      unknown_device_byod: Пристрою з таким зручним ID не знайдено. Щоб підключити власну плату, введіть її MAC-адресу в розділі «Можливості для розробників» вашого пристрою BYOD.
     dissociate:
       error: Помилка видалення пристрою
       success: Пристрій успішно видалено
@@ -830,22 +836,22 @@ uk:
       started: Миттєве оновлення почнеться під час наступного зв’язку із сервером.
       ended: Миттєве оновлення завершено.
     clock_sync:
-      title: Clock Sync
-      hint: Change the picture only at the times set in the Scheduler. Your Frame sleeps between them to save battery. Press Skip on your Frame to see a change right away.
-      changes_at: Your Frame changes at
-      every_day: Every day
-      no_changes: No times are set in the Scheduler, so your Frame changes only when you press Skip.
-      edit_schedule: Edit times in the Scheduler
+      title: Синхронізація з годинником
+      hint: Зображення змінюється лише в час, указаний у розкладі. Між змінами Frame переходить у режим сну, щоб заощадити заряд. Щоб одразу змінити зображення, натисніть Skip на Frame.
+      changes_at: Час зміни зображення на Frame
+      every_day: Щодня
+      no_changes: У розкладі немає жодної позначки часу, тож зображення на Frame змінюється лише після натискання кнопки Skip.
+      edit_schedule: Змінити час у розкладі
     kindle:
-      forbidden: You don't have permission to access this device.
+      forbidden: Ви не маєте доступу до цього пристрою.
       generate_zip:
-        error: Failed to generate Kindle package. Please try again.
+        error: Не вдалося створити пакет для Kindle. Спробуйте ще раз.
     update_persona:
-      mirrored: Persona management is disabled for mirrored TRMNLs.
-      success: Persona saved. Recommendations were refreshed.
+      mirrored: Для дзеркальних пристроїв TRMNL керування персоною вимкнено.
+      success: Персону збережено. Рекомендації оновлено.
     upgrade_to_og_2bit:
-      error: Error upgrading your device
-      success: Device upgraded successfully.
+      error: Помилка оновлення пристрою
+      success: Пристрій успішно оновлено.
   discovery:
     dashboard_action:
       saved:
@@ -1637,7 +1643,7 @@ uk:
       history: History
       history_and_logs: History and JS logs
       resize_code_and_history: Resize code, History and JS Logs
-      never_run: Never run yet
+      never_run: Запусків ще не було
     ai_assistant_inline:
       model_locked: Вашу модель ШІ встановлено TRMNL
       composition_prefill: Адаптуй цей плагін для Vestaboard
@@ -1678,7 +1684,7 @@ uk:
       placeholder: Your live preview will appear here.
       the_design_system: the design system
       variables_below: The template variables can be found below.
-      current_time_in_utc: 'The time from "now" shows in UTC, not your time zone. To show local time, add your offset: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
+      current_time_in_utc: 'Час зі значення «now» відображається в UTC, а не у вашому часовому поясі. Щоб показати місцевий час, додайте зміщення: {{ "now" | date: "%s" | plus: trmnl.user.utc_offset | date: "%H:%M" }}'
     visual_editor_shortcuts:
       keyboard_and_pointer_shortcuts: Keyboard and pointer shortcuts
       shortcuts: Shortcuts
@@ -1795,14 +1801,14 @@ uk:
           heading: Цей список відтворення порожній
           description: Натисніть «Додати плагін» вище, щоб додати один зі своїх плагінів.
           cta: Шукаєте щось нове? Перегляньте плагіни
-        ask_trmy: or set up with trmy
-        ask_trmy_message: Help me set up the playlist for %{device}
+        ask_trmy: або налаштуйте за допомогою trmy
+        ask_trmy_message: Допоможи мені налаштувати плейлист для %{device}
       unused_plugin_setting:
-        message: "%{name} is not on any playlist now. Delete the plugin too?"
-        delete: Delete plugin
-        keep: Keep plugin
-      repeat_screen: Repeat screen
-      repeat_screen_hint: Show the current screen again at each wake, with fresh data, until you press the button.
+        message: "Плагіна %{name} більше немає в жодному плейлисті. Видалити й сам плагін?"
+        delete: Видалити плагін
+        keep: Залишити плагін
+      repeat_screen: Повторювати екран
+      repeat_screen_hint: Після кожного пробудження показувати цей екран з оновленими даними, доки ви не натиснете кнопку.
     playlist_item:
       adjust_schedule: Змінити розклад
       delete: Ви впевнені, що хочете видалити цей елемент? Плагін залишиться підключеним, але не відображатиметься на вашому пристрої.
@@ -1824,15 +1830,15 @@ uk:
       next_render: Наступний рендеринг %{time}
       render_overdue: Рендеринг прострочено з %{time}
       no_next_render: До того часу рендерингу не буде, %{reason}
-      configure: Configure
-      more_options: More options
-      select_item: Select %{title}
-      preview_item: Preview %{name}
-      repeat_screen: Repeat this screen
+      configure: Налаштувати
+      more_options: Інші дії
+      select_item: Вибрати %{title}
+      preview_item: 'Попередній перегляд: %{name}'
+      repeat_screen: Повторювати цей екран
     create:
       success: Плейлист оновлено
       error: Не вдалося оновити плейлист
-      error_adding: Error adding to playlist
+      error_adding: Не вдалося додати до плейлиста
     destroy:
       error: Помилка видалення елементу з плейлиста
       success: Плагін видалено з плейлиста
@@ -1859,8 +1865,8 @@ uk:
       important_active: Активний важливий елемент
       stale: Застаріло
       pending: Ще не відрендерено
-      hidden_by_important: Hidden by Important
-      repeated: Repeated
+      hidden_by_important: Приховано через важливі елементи
+      repeated: Повторюється
     status_description:
       error: Оновлення припинено після повторних помилок. Відкрийте налаштування, щоб виправити проблему.
       setup: Завершіть налаштування елемента, щоб він міг з’явитися на пристрої.
@@ -1871,8 +1877,8 @@ uk:
       important_active: Зараз це місце займає важливий елемент.
       stale: Розумний пропуск пропускає цей елемент — його екран давно не оновлювався.
       pending: Перший рендеринг почнеться під час наступного виходу пристрою на зв’язок.
-      hidden_by_important: Important items are scheduled for every hour this device is awake, so this item never shows.
-      repeated: Repeat screen is on, so the device shows this screen again at each wake. Turn off Repeat screen at the top of the page to rotate again.
+      hidden_by_important: Важливі елементи займають увесь час роботи пристрою за розкладом, тому цей елемент ніколи не показується.
+      repeated: Увімкнено «Повторювати екран», тож пристрій показує цей екран після кожного пробудження. Щоб екрани знову чергувалися, вимкніть цю опцію вгорі сторінки.
     schedule:
       always: Завжди
       important_title: Важливе
@@ -1891,13 +1897,15 @@ uk:
         hide: Елементи приховано
         show: Елементи показано
         destroy: Елементи видалено зі списку відтворення
-        refresh_interval: Refresh rate updated
+        refresh_interval: Частоту оновлення змінено
         refresh_interval_skipped:
-          one: Refresh rate updated, except for 1 item that has no refresh rate. For an Alias, set its duration in the item's schedule.
-          other: Refresh rate updated, except for %{count} items that have no refresh rate. For an Alias, set its duration in the item's schedule.
+          one: 'Частоту оновлення змінено. Пропущено елементів без цієї опції: %{count}. Для Alias задайте тривалість показу в розкладі елемента.'
+          other: 'Частоту оновлення змінено. Пропущено елементів без цієї опції: %{count}. Для Alias задайте тривалість показу в розкладі елемента.'
+          few: 'Частоту оновлення змінено. Пропущено елементів без цієї опції: %{count}. Для Alias задайте тривалість показу в розкладі елемента.'
+          many: 'Частоту оновлення змінено. Пропущено елементів без цієї опції: %{count}. Для Alias задайте тривалість показу в розкладі елемента.'
       error: Масова дія не вдалася
-      refresh_rate: Refresh rate
-      selected: selected
+      refresh_rate: Частота оновлення
+      selected: вибрано
     smart_skip_modal:
       title: Розумний пропуск
       apply: Готово
@@ -1919,82 +1927,84 @@ uk:
       window_option: "%{count} год"
       render_marker: Рендеринг
       asleep_window: Сон %{from} → %{to} (%{duration})
-      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
+      then_switches: Наступне автоматичне перемикання на збережений плейлист «%{name}» — %{day} о %{time}.
     action_items:
-      no_plugins_available: No plugins available
+      no_plugins_available: Немає доступних плагінів
     appearance:
       invalid:
-        font_family: Invalid font family
-        palette_id: Invalid color palette
-        text_scale: Invalid text scale
-        theme: Invalid theme
+        font_family: Некоректна гарнітура шрифту
+        palette_id: Некоректна палітра кольорів
+        text_scale: Некоректний масштаб тексту
+        theme: Некоректна тема
       updated:
-        font_family: Font family updated
-        palette_id: Color palette updated
-        text_scale: Text scale updated
-        theme: Theme updated
+        font_family: Гарнітуру шрифту оновлено
+        palette_id: Палітру кольорів оновлено
+        text_scale: Масштаб тексту оновлено
+        theme: Тему оновлено
     mashup_grid_editor_modal:
-      continue: Continue
-      instructions: Click one corner of a rectangle, then the opposite corner to merge every cell inside it (e.g. top-left then bottom-right for a 2×2). Click a merged cell twice to split it.
-      reset: Reset
-      title: Compose 3×3 layout
+      continue: Продовжити
+      instructions: Натисніть один кут прямокутника, а потім протилежний, щоб об’єднати всі клітинки всередині. Наприклад, для блока 2×2 виберіть верхню ліву й нижню праву клітинки. Щоб розділити об’єднану клітинку, натисніть її двічі.
+      reset: Скинути
+      title: Створити макет 3×3
     presentation_options:
-      device_default: Device Default
+      device_default: Типові налаштування пристрою
     repeat:
-      success: Your device repeats this screen from its next refresh.
-      unavailable: This screen cannot be repeated.
+      success: З наступного оновлення пристрій повторюватиме цей екран.
+      unavailable: Цей екран не можна повторювати.
     saved_playlists:
-      button: Saved playlists
-      title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other.
-      name_label: Name
-      name_placeholder: Weekdays
-      save: Save this playlist
-      empty: No saved playlists yet.
+      button: Збережені плейлисти
+      title: Збережені плейлисти
+      description: Збережіть плейлист, щоб згодом відновити його на цьому чи іншому пристрої.
+      name_label: Назва
+      name_placeholder: Будні
+      save: Зберегти цей плейлист
+      empty: Збережених плейлистів ще немає.
       item_count:
-        one: 1 item
-        other: "%{count} items"
-      restore: Restore
-      delete: Delete
-      delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
-      switches_title: Switch automatically
-      switches_description: Each switch puts a saved playlist on this device at a set time. It shows until the next switch, and changes you make in between are kept in that saved playlist.
-      on_device: This device shows %{name}.
-      switch_summary: "%{days} from %{time}"
-      switch_playlist_label: Saved playlist
-      switch_time_label: From
-      switch_days_label: Days
-      add_switch: Add switch
-      remove_switch: Remove
-      switch_yearly_summary: Each year from %{date} to %{until}, at %{time}
-      on_device_badge: On this device
-      update: Update with this playlist
-      update_confirm: Replace what %{name} holds with this playlist?
-      restore_question: What should happen to the playlist %{device} shows now?
-      keep_in_current: Save it in %{name}
-      keep_as_new: Save it as a new playlist
-      keep_as_new_name: Before %{name}
-      discard_changes: Don't save it
-      schedule_link: Switch between saved playlists at set times
-      schedule_button: Switch automatically
-      schedule_empty: Save a playlist first. Then you can switch between saved playlists at set times.
-      switch_repeats_label: Repeats
-      switch_repeats_weekly: Every week
-      switch_repeats_yearly: Every year
-      switch_date_label: Start date
-      switch_until_label: End date
-      switch_yearly_hint: Weekly switches wait until the end date, then the weekly playlist comes back.
-      next_switch: 'Next switch: %{name}, %{date} at %{time}.'
+        one: '%{count} елемент'
+        other: "%{count} елемента"
+        few: "%{count} елементи"
+        many: "%{count} елементів"
+      restore: Відновити
+      delete: Видалити
+      delete_confirm: Видалити збережений плейлист «%{name}»? Плейлист на ваших пристроях не зміниться.
+      switches_title: Перемикати автоматично
+      switches_description: У заданий час пристрій переходить на збережений плейлист і показує його до наступного перемикання. Усі зміни за цей час зберігаються в цьому плейлисті.
+      on_device: На цьому пристрої зараз відображається «%{name}».
+      switch_summary: "%{days} з %{time}"
+      switch_playlist_label: Збережений плейлист
+      switch_time_label: З
+      switch_days_label: Дні
+      add_switch: Додати перемикання
+      remove_switch: Видалити
+      switch_yearly_summary: Щороку з %{date} до %{until} о %{time}
+      on_device_badge: На цьому пристрої
+      update: Оновити вмістом цього плейлиста
+      update_confirm: Замінити вміст «%{name}» цим плейлистом?
+      restore_question: Що зробити з плейлистом, який зараз показує пристрій %{device}?
+      keep_in_current: Зберегти в «%{name}»
+      keep_as_new: Зберегти як новий плейлист
+      keep_as_new_name: До перемикання на «%{name}»
+      discard_changes: Не зберігати
+      schedule_link: Перемикатися між збереженими плейлистами в заданий час
+      schedule_button: Перемикати автоматично
+      schedule_empty: Спочатку збережіть плейлист. Потім можна буде перемикатися між збереженими плейлистами в заданий час.
+      switch_repeats_label: Повторення
+      switch_repeats_weekly: Щотижня
+      switch_repeats_yearly: Щороку
+      switch_date_label: Дата початку
+      switch_until_label: Дата завершення
+      switch_yearly_hint: Щотижневі перемикання призупиняються до дати завершення. Потім знову вмикається щотижневий плейлист.
+      next_switch: 'Наступне перемикання: «%{name}», %{date} о %{time}.'
     restore:
-      expired: This item can no longer be restored.
-      success: Plugin restored to playlist
+      expired: Цей елемент більше не можна відновити.
+      success: Плагін повернуто до плейлиста
     upsell_trmnl_x_grid:
       badge: TRMNL X
-      locked_layout: "%{layout}, needs TRMNL X"
-      title: The 3x3 grid needs a TRMNL X
-      description: Its larger screen fits up to nine plugins on one screen. TRMNL OG screens are too small for the grid.
-      see_trmnl_x: See TRMNL X
-      close: Close
+      locked_layout: "%{layout} — потрібен TRMNL X"
+      title: Для сітки 3×3 потрібен TRMNL X
+      description: На більшому екрані цієї моделі вміщується до дев’яти плагінів одночасно. Екрани TRMNL OG замалі для такої сітки.
+      see_trmnl_x: Переглянути TRMNL X
+      close: Закрити
   plugins:
     index:
       title: Плагіни
@@ -2009,12 +2019,12 @@ uk:
       collapse: Згорнути
       categories: Категорії
       discover: Рекомендації
-      you_may_also_like: You may also like
-      build_for_other_users: Build for other users
-      discover_picks: Not sure what to add? Get picks for %{device}
+      you_may_also_like: Вам також може сподобатися
+      build_for_other_users: Створюйте для інших користувачів
+      discover_picks: Не знаєте, що додати? Перегляньте добірку для %{device}
       discover_view:
-        label: Discover view
-        gallery: View as Gallery
+        label: Вигляд рекомендацій
+        gallery: Показати галереєю
     search:
       placeholder: Знайти плагіни
     my:
@@ -2025,11 +2035,11 @@ uk:
         install: Установити
         review_are_you_sure: Ви впевнені? Команда TRMNL перевірить плагін і надішле запитання електронною поштою.
         submit_for_review: Надіслати на перевірку
-        client_secret: Client Secret
+        client_secret: Секретний ключ клієнта
       form:
-        featured_image: Featured Image
-        featured_image_hint: Install this plugin, then set your current screen as the featured image from the plugin settings page.
-        name_placeholder: Metro Schedule
+        featured_image: Головне зображення
+        featured_image_hint: Установіть плагін, а потім на сторінці його налаштувань виберіть поточний екран як головне зображення.
+        name_placeholder: Розклад метро
     new:
       title: Створити новий плагін
       tagline: Дозвольте іншим користувачам установлювати ваш плагін.
@@ -2059,34 +2069,34 @@ uk:
     settings_preview:
       show_all: Показати всі варіанти (%{count})
     local_art:
-      empty: No art matches these settings yet. Try more cities or mediums.
+      empty: За цими параметрами робіт поки немає. Виберіть більше міст або технік.
     plugin:
-      preview: preview
+      preview: попередній перегляд
     recipes:
       chef_suggestions:
-        title: Chef says...
+        title: Шеф-кухар радить…
       install_oauth_choice:
-        back_to_recipe: Back to Recipe
-        description: This recipe uses OAuth authentication. Choose how you'd like to set it up.
-        inherit_oauth: Use recipe's OAuth app
-        inherit_oauth_hint: Easiest option. The recipe author has configured an OAuth app for you. You'll just need to authorize access with your account.
-        install: Install Recipe
-        meta_title: Install %{name} - OAuth Configuration
-        own_oauth: Use my own OAuth app
-        own_oauth_hint: More control. You'll need to create your own OAuth app and enter the client credentials yourself.
-        title: OAuth Configuration
+        back_to_recipe: Повернутися до рецепта
+        description: У цьому рецепті використовується автентифікація OAuth. Виберіть спосіб налаштування.
+        inherit_oauth: Використати застосунок OAuth із рецепта
+        inherit_oauth_hint: Найпростіший варіант. Автор рецепта вже налаштував застосунок OAuth. Залишається лише надати доступ через свій акаунт.
+        install: Установити рецепт
+        meta_title: Установлення %{name} — налаштування OAuth
+        own_oauth: Використати власний застосунок OAuth
+        own_oauth_hint: Більше контролю. Вам потрібно буде створити власний застосунок OAuth і самостійно ввести облікові дані клієнта.
+        title: Налаштування OAuth
       lint_warnings:
-        continue: Continue
-        description: "⚠️ Automated hints — they may be wrong, and a human will still thoughtfully review everything:"
-        title: Heads up — review before publishing
+        continue: Продовжити
+        description: "⚠️ Ці підказки створено автоматично, тому в них можливі помилки. Усі матеріали також уважно перевірить людина:"
+        title: Зверніть увагу — перевірте перед публікацією
       recipe_lander:
-        available_settings: Available settings
-        fork_warning: 'Forking makes a copy of this recipe that you can edit. The author''s updates no longer reach your copy on their own: your plugin''s settings show when the recipe changes, and you can take the changes from there.'
+        available_settings: Доступні налаштування
+        fork_warning: 'Ви створите копію рецепта, яку зможете редагувати. Оновлення автора не застосовуватимуться автоматично. Коли рецепт зміниться, ви побачите це в налаштуваннях плагіна й зможете застосувати зміни.'
     show:
-      full_view_not_available: Full view not available
-      half_horizontal_view_not_available: Half horizontal view not available
-      half_vertical_view_not_available: Half vertical view not available
-      quadrant_view_not_available: Quadrant view not available
+      full_view_not_available: Повноекранний режим недоступний
+      half_horizontal_view_not_available: Режим горизонтальної половини екрана недоступний
+      half_vertical_view_not_available: Режим вертикальної половини екрана недоступний
+      quadrant_view_not_available: Режим чверті екрана недоступний
   plugin_recipes:
     connected: Рецепт підключено
     connections:
@@ -2240,11 +2250,11 @@ uk:
       remove_account: Remove
       remove_account_confirm: Remove %{account} from this plugin?
       account_removed: Account removed.
-      stopped_notifications_checkbox: Email me when this plugin stops refreshing
-      reconnect_account: Reconnect
-      account_disconnected: No longer connected
-      lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
-      back_to_dashboard: Back to Dashboard
+      stopped_notifications_checkbox: Надсилати лист, коли цей плагін перестане оновлюватися
+      reconnect_account: Підключити повторно
+      account_disconnected: З’єднання розірвано
+      lat_lon_unavailable: Зараз пошук місця не працює. Натомість вставте координати, наприклад 33.74,-84.38.
+      back_to_dashboard: Повернутися до панелі управління
     import:
       archive_too_large: ZIP-файл завеликий (максимум %{max_mb} МБ)
       missing_entry: ZIP-файл не містить %{filename}
@@ -2328,7 +2338,7 @@ uk:
       submit: Намалювати піктограму
       generating: Малюємо піктограму
       failed: Не вдалося намалювати піктограму. Спробуйте ще раз або змініть опис.
-      open: Draw with AI
+      open: Намалювати за допомогою ШІ
     remixes:
       name: Ремікс %{name}
       create:
@@ -2401,7 +2411,7 @@ uk:
       justification_submit: Save my reason
       your_reason: Your reason. You can submit now, and our team reads it with your recipe.
       failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
-      daily_limit_reached: You can ask trmy %{count} times in 24 hours. You can ask again after %{time}.
+      daily_limit_reached: 'Кількість запитів до trmy за 24 години обмежена: %{count}. Наступний запит можна надіслати після %{time}.'
     data_flow:
       title: Data flow
       markup: Markup
@@ -2471,7 +2481,7 @@ uk:
       show_password: Show password
       stored: 'Stored: %{value}'
       xhr_endpoint_oauth_gap_html: This dropdown uses <code>endpoint</code>, which runs in the browser and can't send your OAuth token. To call an authenticated API, use a <code>remote:</code> block instead.
-      optional: "(optional)"
+      optional: "(необов’язково)"
     google_photos:
       import_session:
         no_picked_media: No picked media found for this session
@@ -2571,21 +2581,21 @@ uk:
         tidbyt_canvas: Tidbyt canvas
         vestaboard_canvas: Vestaboard canvas
     wall_picture:
-      share: Share
-      hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
-      confirm_button: Make public page
-      confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
-      making: Making picture…
+      share: Поділитися
+      hint: Створіть загальнодоступну сторінку із зображенням цього екрана на пристрої TRMNL на стіні й поділіться посиланням.
+      confirm_button: Створити загальнодоступну сторінку
+      confirm: Ви створите загальнодоступну сторінку з цим екраном. Її зможе переглянути кожен, хто має посилання. Пошукові системи можуть її проіндексувати.
+      making: Створюємо зображення…
     wall_shares:
       create:
-        not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+        not_landscape: Цей екран має книжкову орієнтацію або повернутий на бік, тому його поки не можна додати на фото стіни.
     icon_upload:
-      open: Upload
-      empty: Upload an icon
+      open: Завантажити
+      empty: Завантажте піктограму
     upsell_color_device_nudge:
-      message: Your photos look best on a color screen.
-      frame: See TRMNL Frame
-      bwry: See TRMNL BWRY
+      message: Ваші фото найкраще виглядають на кольоровому екрані.
+      frame: Переглянути TRMNL Frame
+      bwry: Переглянути TRMNL BWRY
   recipes:
     index:
       newest_to_oldest: Спочатку найновіші
@@ -2593,8 +2603,8 @@ uk:
       most_popular: Найпопулярніші
       search_placeholder: 'Пошук, наприклад: комікс'
       filtered_for_device: Показано рецепти з макетом для %{device}.
-      trending: Trending this week
-      recently_updated: Recently Updated
+      trending: Популярні цього тижня
+      recently_updated: Нещодавно оновлені
   schedules:
     form:
       append: А також під час…
@@ -2607,18 +2617,18 @@ uk:
       repeats_yearly: Щороку
       add: Задати власний розклад
       some_schedule: Показувати цей екран під час…
-      alias_one_minute_needs_cache_off: To show this for 1 minute, set "Enable cache?" to No in this Alias's settings. With the cache on, the image only changes once a day.
-      duration: Duration
-      duration_description: How long this screen should appear before progressing playlist
-      important_description: Only show this screen and other important screens during this schedule
+      alias_one_minute_needs_cache_off: Щоб показувати цей екран 1 хвилину, у налаштуваннях Alias виберіть «Ні» для параметра «Увімкнути кеш?». Коли кеш увімкнено, зображення змінюється лише раз на день.
+      duration: Тривалість
+      duration_description: Тривалість показу цього екрана до переходу до наступного елемента плейлиста
+      important_description: У цей час показувати лише цей екран та інші важливі екрани
     show_at:
-      title: Schedule
-      clock_sync_on: Clock Sync is on for %{device}. It changes only at the times you set here, or when you press Skip.
-      label: Show at
-      hint: This screen stays up until another screen's time comes.
-      add: Add a time
-      append: And at…
-      remove: Remove this time
+      title: Розклад
+      clock_sync_on: На пристрої %{device} увімкнено синхронізацію з годинником. Екран змінюється лише в зазначений тут час або після натискання кнопки Skip.
+      label: Показувати о
+      hint: Цей екран залишається на пристрої, доки не настане час наступного.
+      add: Додати час
+      append: А також о…
+      remove: Видалити цей час
   upgrade:
     index:
       title: 'Оновлення пристрою:'
@@ -3247,7 +3257,7 @@ uk:
         annual_html: Annual &mdash; $%{price}/resource<br>(2 months free)
         interval: Billing interval
         monthly_html: Monthly &mdash; $%{price}/resource
-        trade_in_trial_total: 'Estimated first annual charge after the trial with your trade-in credit: %{total} before taxes or other discounts.'
+        trade_in_trial_total: 'Орієнтовна сума першої річної оплати після пробного періоду з урахуванням знижки за обмін пристрою: %{total} без податків та інших знижок.'
       tagline: Розклади кімнат на ваших дисплеях із бронюванням через QR-код за допомогою TRMNL.
       sync_failure_email:
         subject: Не вдалося синхронізувати календар бронювання «%{name}»
@@ -4605,12 +4615,12 @@ uk:
       title: Налаштувати комбінацію %{name}
       back_to_playlist: До списку відтворення
       description: Комбінація %{layout}
-      health_notifications_hint: Get an email when this mashup stops refreshing after repeated failures, or as soon as it starts failing. At most one email per state per incident.
-      health_notifications_checkbox: Email me when this mashup starts failing
+      health_notifications_hint: Отримуйте лист, коли комбінація перестане оновлюватися через повторні збої або щойно виникнуть перші помилки. Для кожного стану надсилається щонайбільше один лист за інцидент.
+      health_notifications_checkbox: Надсилати лист, щойно в цій комбінації виникнуть помилки
       refresh_rate_hint: 'Рендеринг: %{refresh_rate}, відповідно до найчастішого оновлення серед її плагінів.'
       remove: Видалити комбінацію
       name_hint: Задайте зручну назву або залиште порожнім, щоб показувати назви плагінів.
-      stopped_notifications_checkbox: Email me when this mashup stops refreshing
+      stopped_notifications_checkbox: Надсилати лист, коли ця комбінація перестане оновлюватися
     new:
       playlist_item_title: Новий елемент списку відтворення
     create:
@@ -4626,7 +4636,7 @@ uk:
       2x2: Чотири секції
       3x3: Власна сітка
     sections:
-      default_text_scale: Default (%{text_scale})
+      default_text_scale: Типовий (%{text_scale})
   playlist_coverage:
     title: Покриття списку відтворення
     your_timezone: ваш часовий пояс
@@ -4753,7 +4763,7 @@ uk:
     search_bar:
       sort_by: 'Сортувати за:'
       plugin_catalog_placeholder: Пошук плагінів за назвою, описом або категорією
-      min_two_characters: Type at least 2 characters to search
+      min_two_characters: Для пошуку введіть щонайменше 2 символи
     search_summary:
       found: 'За запитом «%{query}» знайдено: %{results}'
       none: Немає збігів для «%{query}». Спробуйте коротше слово.
@@ -5246,8 +5256,8 @@ uk:
       please_wait: Please wait...
       submit: Get My Status
       checking: Checking your order…
-      email_label: Checkout email (optional)
-      email_hint: The email you ordered with. Add it to see your tracking link once your order ships.
+      email_label: Електронна адреса під час оформлення замовлення (необов’язково)
+      email_hint: Вкажіть адресу, з якою ви оформили замовлення. Після відправлення тут з’явиться посилання для відстеження.
     search_insights:
       meta_title: Search Insights
       page_title: Search Insights | %{company_name}
@@ -6504,7 +6514,7 @@ uk:
         chips: Мітки
         color_remap: Перепризначення кольорів
         advanced: Розширені
-        mashups: Mashups
+        mashups: Комбінації
       labels:
         advanced: Перевизначення у YAML
         font: Шрифт
@@ -6558,7 +6568,7 @@ uk:
         violet: Фіолетовий
         purple: Пурпуровий
         pink: Рожевий
-        mashup: Mashup style
+        mashup: Стиль комбінації
       picker:
         dark_side: Темна частина
         bright_side: Світла частина
@@ -6573,7 +6583,7 @@ uk:
         grayscale: Відтінки сірого
       export_bundle: Завантажити тему
       fit_to_screen: Умістити на екрані
-      sample_mashup: Mashup sample
+      sample_mashup: Зразок комбінації
   timelines:
     trace:
       outcomes:
@@ -6752,7 +6762,7 @@ uk:
         late_daily_render_new_screen: Надолужено — отримано свіжий щоденний екран
         daily_catch_up_kept_screen: Надолуження завершено — рендеринг не надійшов вчасно, тому залишився попередній екран
         late_daily_render_old_screen: Надолуження завершено — рендеринг не надійшов вчасно, тому залишився попередній екран
-        asleep_at_display: Skipped — the device is still asleep at its next check-in
+        asleep_at_display: Пропущено — на час наступного виходу на зв’язок пристрій усе ще перебуває в режимі сну
       render_statuses:
         ok: Відрендерено
         error: Рендеринг не вдався
@@ -6796,8 +6806,8 @@ uk:
         data_not_refetched: повторно використано кешовані дані — час нового отримання ще не настав
         mirrors_master: дублює екрани головного пристрою
         fetch_timeout: джерело не відповіло вчасно
-        markup_reads_clock: markup reads the current time
-        markup_picks_at_random: markup picks something at random
+        markup_reads_clock: розмітка зчитує поточний час
+        markup_picks_at_random: розмітка вибирає щось навмання
       serve_statuses:
         served: Екран надіслано на пристрій
         alias: Зображення Alias надіслано на пристрій
@@ -6873,7 +6883,7 @@ uk:
     plugin_settings_added_today: Акаунт може додавати щонайбільше %{count} плагінів на день. Спробуйте завтра.
     mashups_held: Акаунт може містити щонайбільше %{count} комбінацій. Видаліть одну, перш ніж додавати іншу.
     playlist_items_held: Пристрій може містити щонайбільше %{count} елементів списку відтворення. Видаліть один, перш ніж додавати інший.
-    saved_playlists_held: An account can hold at most %{count} saved playlists. Remove one before adding another.
+    saved_playlists_held: Ліміт збережених плейлистів для акаунта — %{count}. Перш ніж додати новий, видаліть один зі збережених.
   catalog_installations:
     choices:
       install: Установити
@@ -6885,22 +6895,26 @@ uk:
   ai_allowance:
     used_up: Ви використали всі кредити. __Поповніть баланс або додайте ключ__, щоб продовжити.
     balance_unit:
-      one: credit left
-      other: credits left
+      one: кредит на балансі
+      other: кредиту на балансі
+      few: кредити на балансі
+      many: кредитів на балансі
     about_plugins:
-      one: enough to build about 1 plugin
-      other: enough to build about %{count} plugins
-    left: "%{credits} left"
-    left_renews: "%{credits} left · renews %{date}"
-    left_expires: "%{credits} left · expires %{date}"
-    left_some_expire: "%{credits} left · %{expiring} expire %{date}"
+      one: можна створити приблизно %{count} плагін
+      other: можна створити приблизно %{count} плагіна
+      few: можна створити приблизно %{count} плагіни
+      many: можна створити приблизно %{count} плагінів
+    left: "Залишок: %{credits}"
+    left_renews: "Залишок: %{credits} · поновлення %{date}"
+    left_expires: "Залишок: %{credits} · діє до %{date}"
+    left_some_expire: "Залишок: %{credits} · термін дії %{expiring} спливає %{date}"
     sources:
-      plus: TRMNL+ · %{credits} every month
-      signup: Welcome credits
-      earned: Earned for sharing
+      plus: TRMNL+ · %{credits} щомісяця
+      signup: Вітальні кредити
+      earned: За поширення матеріалів
       coral_edition: Coral Edition
-      admin: From the TRMNL team
-      topup: Bought
+      admin: Від команди TRMNL
+      topup: Придбані
   integration_overviews:
     alias: |-
       Власне зображення на дисплеї TRMNL ePaper. Alias призначено для тих, хто вже створює екрани деінде, наприклад скриптом на домашньому сервері. Вставте повну URL-адресу зображення, і пристрій завантажить його безпосередньо звідти. Локальна адреса на кшталт http://localhost:4567/image.png теж працює.
@@ -7283,17 +7297,17 @@ uk:
 
       Для підключення вставте токен API Workflowy. За замовчуванням показується головний список. Потрібен лише один проєкт? Додайте ідентифікатор його пункту, і плагін використовуватиме цей пункт як верхній рівень. Можна показувати до 25 пунктів і вибрати, чи відображати завершені — вони будуть позначені галочкою та перекреслені.
     youtube_analytics: |-
-      Your YouTube channel stats, on a TRMNL ePaper display. Views and hours watched lead the screen, followed by average view duration, subscribers gained, view through rate, likes, comments and shares.
+      Статистика вашого каналу YouTube на дисплеї TRMNL ePaper. Угорі екрана показано кількість переглядів і години перегляду. Нижче — середня тривалість перегляду, кількість нових підписників, частка переглядів, кількість уподобань, коментарів і поширень.
 
-      Connect with the Google account that owns your channel (managers of a shared channel can't connect it), then choose a lookback of 7, 28, 90 or 365 days, or Lifetime for totals since the channel started. Run more than 1 channel? Add the plugin once per channel and name each one so you can tell them apart.
+      Підключіть акаунт Google, якому належить канал. Менеджери спільного каналу не можуть його підключити. Виберіть період у 7, 28, 90 або 365 днів чи «За весь час», щоб побачити підсумки від дня створення каналу. Маєте кілька каналів? Додайте плагін окремо для кожного й дайте їм різні назви.
     linkedin_page: |-
-      Your LinkedIn Company Page stats, on a TRMNL ePaper display. See followers, new followers, impressions, clicks, engagement rate, reactions, comments and shares, with a daily chart of the metric you choose.
+      Статистика сторінки вашої компанії в LinkedIn на дисплеї TRMNL ePaper. Переглядайте загальну кількість підписників, кількість нових підписників, показів і кліків, рівень залученості, реакції, коментарі й поширення. Для вибраного показника доступний графік за днями.
 
-      Connect the LinkedIn account that is an admin of your Page, pick the Page, then choose a lookback of 7, 30 or 90 days. LinkedIn reports these numbers with a 2 day delay, so the screen ends 2 days ago. Run more than 1 Page? Add the plugin once per Page.
+      Підключіть акаунт адміністратора сторінки в LinkedIn, виберіть сторінку та період у 7, 30 або 90 днів. LinkedIn надає дані із затримкою у 2 дні, тому остання дата на екрані — 2 дні тому. Маєте кілька сторінок? Додайте плагін окремо для кожної.
     google_search_console: |-
-      Your Google Search Console stats, on a TRMNL ePaper display. See clicks, impressions, click-through rate and average position, with a daily chart of the metric you choose or your top queries or pages.
+      Статистика з Google Search Console на дисплеї TRMNL ePaper. Переглядайте кліки, покази, показник клікабельності та середню позицію. Виведіть графік вибраного показника за днями або список найпопулярніших запитів чи сторінок.
 
-      Connect the Google account that can see your site in Search Console, pick the property, then choose a lookback of 7, 28 or 90 days. Search Console reports these numbers with a 3 day delay, so the screen ends 3 days ago. Run more than 1 site? Add the plugin once per site.
+      Підключіть акаунт Google із доступом до вашого сайту в Search Console, виберіть ресурс і період у 7, 28 або 90 днів. Search Console надає дані із затримкою у 3 дні, тому остання дата на екрані — 3 дні тому. Маєте кілька сайтів? Додайте плагін окремо для кожного.
   ai_credit_topups:
     fee_line_item: Сервісна комісія
     create:
@@ -7301,10 +7315,10 @@ uk:
     new:
       success: Кредити використання додано до вашого акаунта.
       unpaid: Платіж не завершено, тому кредити не додано.
-      processing: Your bank payment is processing. We add the usage credits when it clears, which can take up to 4 business days.
-    buy_credits: "%{credits} credits · %{price}"
-    credits_hint: Building a plugin takes about 5 credits. AI Dashboard and Web Page AI use under 1 credit for each new screen. Bought credits last 3 months. Checkout adds a service fee for card and provider costs.
-    credits_line_item: "%{credits} TRMNL AI credits"
+      processing: Банк обробляє ваш платіж. Ми додамо кредити після його підтвердження. Це може тривати до 4 робочих днів.
+    buy_credits: "Кредити: %{credits} · %{price}"
+    credits_hint: На створення плагіна потрібно близько 5 кредитів. AI Dashboard і Web Page AI витрачають менш як 1 кредит на кожен новий екран. Придбані кредити діють 3 місяці. Під час оплати додається сервісна комісія, що покриває витрати на обробку карткових платежів і послуги постачальника.
+    credits_line_item: "Кредити TRMNL AI: %{credits}"
   banners:
     got_it: Зрозуміло
   byod_mac_address_banner_component:
@@ -7397,41 +7411,41 @@ uk:
       action_label: "%{title}"
   virtual_devices:
     create:
-      byod_trial_converted: Your BYOD license is now on your trial device. It keeps its playlist and settings.
-      byod_created: BYOD device created!
-      byod_fully_claimed: All BYOD devices for this order have already been claimed.
-      developer_edition_fully_claimed: All developer edition devices for this order have already been claimed.
-      error: Virtual device could not be created - try again or email support@trmnl.com
-      hackathon_already_created: A device has already been created for this hackathon entry.
-      hackathon_created: Hackathon device created! Check your email.
-      virtual_created: Virtual device created!
-      hardware_order: 'This order is for a TRMNL device, so there is nothing to claim here. Connect your TRMNL to Wi-Fi: it then shows its Friendly ID on screen, and you sign up with that ID.'
-      find_your_friendly_id: Find your Friendly ID
+      byod_trial_converted: Ліцензію BYOD перенесено на ваш пробний пристрій. Плейлист і налаштування збережено.
+      byod_created: Пристрій BYOD створено!
+      byod_fully_claimed: Усі пристрої BYOD із цього замовлення вже додано до акаунтів.
+      developer_edition_fully_claimed: Усі пристрої Developer Edition із цього замовлення вже додано до акаунтів.
+      error: Не вдалося створити віртуальний пристрій. Спробуйте ще раз або напишіть на support@trmnl.com
+      hackathon_already_created: Для цієї заявки на хакатон уже створено пристрій.
+      hackathon_created: Пристрій для хакатону створено! Перевірте пошту.
+      virtual_created: Віртуальний пристрій створено!
+      hardware_order: 'Ви замовили фізичний пристрій TRMNL, тож тут нічого додавати не потрібно. Підключіть TRMNL до Wi-Fi. На екрані з’явиться зручний ID, за яким ви зможете зареєструватися.'
+      find_your_friendly_id: Де знайти зручний ID
   email_unsubscribes:
     switches:
-      author_digest_enabled: the weekly author digest
-      community_emails_enabled: community emails
-      low_battery_notification_enabled: low battery emails for %{name}
-      health_notification_enabled: health alerts for %{name}
-      digest_enabled: Local Art monthly digests
-      offer_emails_enabled: special offers
-      offline_notification_enabled: offline emails for %{name}
-      stopped_notification_enabled: stopped emails for %{name}
+      author_digest_enabled: щотижневий дайджест для авторів
+      community_emails_enabled: листи спільноти
+      low_battery_notification_enabled: листи про низький заряд батареї пристрою %{name}
+      health_notification_enabled: сповіщення про стан %{name}
+      digest_enabled: щомісячні дайджести Local Art
+      offer_emails_enabled: спеціальні пропозиції
+      offline_notification_enabled: листи про втрату зв’язку з пристроєм %{name}
+      stopped_notification_enabled: листи про зупинення оновлень %{name}
     show:
-      title: Unsubscribe
-      confirm: Stop sending %{emails}?
-      unsubscribe: Unsubscribe
-      done: Done. We will no longer send %{emails}.
+      title: Відписатися
+      confirm: Припинити надсилати вам %{emails}?
+      unsubscribe: Відписатися
+      done: Готово. Ми більше не надсилатимемо вам %{emails}.
   system_screens:
     out_of_ai_credit:
-      title: Out of AI credit
-      message: Reload credit at trmnl.com to update %{name}
-      message_without_plus: Get TRMNL+ or reload credit at trmnl.com to update %{name}
-  saving: Saving…
+      title: Закінчилися кредити ШІ
+      message: Щоб оновити %{name}, поповніть баланс на trmnl.com
+      message_without_plus: Щоб оновити %{name}, оформте TRMNL+ або поповніть баланс на trmnl.com
+  saving: Зберігаємо…
   missing_devices:
-    finish_setup: This TRMNL has not finished Wi-Fi setup. Connect it to Wi-Fi and it shows its Friendly ID on screen. If it does not connect, contact support.
-    byod_license_html: A DIY kit or another BYOD device needs a %{link} before it can be found.
-    byod_license_link: BYOD license
+    finish_setup: Налаштування Wi-Fi на цьому TRMNL ще не завершено. Підключіть його до Wi-Fi, і на екрані з’явиться зручний ID. Якщо підключитися не вдається, зверніться до служби підтримки.
+    byod_license_html: Щоб знайти набір для самостійного збирання або інший пристрій BYOD, спочатку потрібна %{link}.
+    byod_license_link: ліцензія BYOD
   appearance:
     default_theme: Типова
     orientations:
@@ -7465,12 +7479,12 @@ uk:
       dead_link: Посилання на джерело даних більше не працює. Вставте актуальне посилання в налаштуваннях.
       unreachable: Не вдалося зв’язатися із сервісом — джерелом даних. Ми повторюємо спробу раз на день. Коли сервіс відповість, оновлення відновляться автоматично.
       reselect: Термін дії вибору фотографій минув. Знову виберіть фотографії в налаштуваннях.
-      workspace_blocked: Your Google Workspace admin has not allowed TRMNL. Ask them to allow it, then reconnect your account in its settings.
-    ask_support: ask support
-    error_label: Error
-    retry_count: 'Retry Count: %{count}'
-    ask_trmy: Ask trmy why
-    ask_trmy_message: Why does %{name} keep failing?
+      workspace_blocked: Адміністратор Google Workspace не надав дозволу на використання TRMNL. Попросіть надати дозвіл, а потім повторно підключіть акаунт у налаштуваннях.
+    ask_support: звернутися до служби підтримки
+    error_label: Помилка
+    retry_count: 'Кількість повторних спроб: %{count}'
+    ask_trmy: Запитати в trmy про причину
+    ask_trmy_message: Чому в роботі %{name} постійно виникають помилки?
   local_art:
     mediums:
       drawing: Drawing
@@ -7544,119 +7558,131 @@ uk:
       too_many_combinations: Too many combinations (%{count}). Max %{max} — pick fewer views or devices.
   analytics:
     creator_fund:
-      age: Age
-      author_pool: Plugin Author Pool
-      author_share: Author Share
-      eligibility: Eligibility
-      impressions: Impressions
-      minimum_usage: "%{count} connections on paid devices that checked in the last 30 days"
-      payout_factors: Payout Factors
-      presence: Presence
+      age: Вік
+      author_pool: Фонд винагород для авторів плагінів
+      author_share: Частка автора
+      eligibility: Відповідність умовам
+      impressions: Покази
+      minimum_usage: "Потрібно підключень: %{count}. Враховуються оплачені пристрої, які виходили на зв’язок за останні 30 днів"
+      payout_factors: Чинники, що впливають на виплату
+      presence: Присутність
       qualifying_plugins:
-        one: "%{count} qualifying plugin"
-        other: "%{count} qualifying plugins"
-      total_allocation: Total Allocation
-      what_is_this: What is this?
+        one: "%{count} плагін відповідає умовам"
+        other: "Умовам відповідає %{count} плагіна"
+        few: "%{count} плагіни відповідають умовам"
+        many: "%{count} плагінів відповідають умовам"
+      total_allocation: Загальна виділена сума
+      what_is_this: Що це?
     feedback_body:
-      empty: No uninstall feedback yet.
-      recent_comments: Recent comments
+      empty: Відгуків про причини видалення ще немає.
+      recent_comments: Останні коментарі
       removed_after:
-        one: typically removed after ~%{count} day
-        other: typically removed after ~%{count} days
-      removed_within_a_day: typically removed after less than a day
+        one: зазвичай видаляють приблизно через %{count} день
+        other: зазвичай видаляють приблизно через %{count} дня
+        few: зазвичай видаляють приблизно через %{count} дні
+        many: зазвичай видаляють приблизно через %{count} днів
+      removed_within_a_day: зазвичай видаляють менш ніж за добу
       uninstalls:
-        one: "%{count} uninstall"
-        other: "%{count} uninstalls"
+        one: "%{count} видалення"
+        other: "%{count} видалення"
+        few: "%{count} видалення"
+        many: "%{count} видалень"
     health:
-      affected_html: "%{number} affected"
-      error_detail: Error detail
-      error_messages: Error Messages
-      hidden: Hidden (%{count})
-      hide: Hide this message
+      affected_html: "Кількість зачеплених екземплярів: %{number}"
+      error_detail: Подробиці помилки
+      error_messages: Повідомлення про помилки
+      hidden: Приховані (%{count})
+      hide: Приховати це повідомлення
       instances:
-        one: "%{count} instance"
-        other: "%{count} instances"
+        one: "%{count} екземпляр"
+        other: "%{count} екземпляра"
+        few: "%{count} екземпляри"
+        many: "%{count} екземплярів"
       issues:
-        one: "%{count} issue"
-        other: "%{count} issues"
-      issues_across: "%{issues} across %{instances}"
-      last_seen_html: last %{time}
-      no_errors: No active error messages, you're a legend.
-      reset_confirm: Are you sure? This will reset the parent and child instances to a 'healthy' state and remove all error messages.
-      show_again: Show again
-      show_more: Show more
-      title: Live Instances
-      no_instances: No live instances yet. Health and errors show here once someone puts your plugin on a playlist.
+        one: "%{count} проблема"
+        other: "%{count} проблеми"
+        few: "%{count} проблеми"
+        many: "%{count} проблем"
+      issues_across: "%{issues} · %{instances}"
+      last_seen_html: востаннє — %{time}
+      no_errors: Активних повідомлень про помилки немає. Ви на висоті!
+      reset_confirm: Ви впевнені? Це поверне батьківські та дочірні екземпляри до стану «Справний» і видалить усі повідомлення про помилки.
+      show_again: Показати знову
+      show_more: Показати більше
+      title: Активні екземпляри
+      no_instances: Активних екземплярів ще немає. Щойно хтось додасть ваш плагін до плейлиста, тут з’являться дані про його стан і помилки.
     hidden_errors:
       create:
-        success: Hidden. It will not appear here or be emailed to you.
+        success: Повідомлення приховано. Ви більше не побачите його тут і не отримуватимете електронною поштою.
       destroy:
-        success: Shown again.
+        success: Повідомлення знову відображається.
     index:
       creator_fund: Creator Fund
-      meta_title: Analytics
-      title: Plugin Analytics
+      meta_title: Аналітика
+      title: Аналітика плагінів
     overview:
-      title: At a Glance
+      title: Огляд
     payout_by_plugin:
-      below_threshold: "%{count} below threshold"
-      current: current
-      during_period: during this period
-      eligible: eligible
-      ineligible: ineligible
-      ineligible_hint: needs %{count} more connections
-      live_days: "%{count} live days"
-      needs_more: needs %{count} more
-      of_community: "%{percent}% of community"
-      payout: Payout
-      pending: pending
-      pending_hint: Over the threshold — included in the next payout run
-      pending_next_payout: "%{count} pending next payout"
-      plugin: Plugin
-      points_captured: points captured
-      ranked: 'ranked #%{rank} in your portfolio'
-      score: Score
-      selected_plugin: Selected Plugin
-      selected_plugin_detail: Selected Plugin Detail
-      title: Payout by Plugin
+      below_threshold: "Нижче порога: %{count}"
+      current: зараз
+      during_period: за цей період
+      eligible: відповідає умовам
+      ineligible: не відповідає умовам
+      ineligible_hint: 'Бракує підключень: %{count}'
+      live_days: "Днів роботи: %{count}"
+      needs_more: 'Ще потрібно: %{count}'
+      of_community: "%{percent}% спільноти"
+      payout: Виплата
+      pending: очікує виплати
+      pending_hint: Поріг перевищено — враховано в наступній виплаті
+      pending_next_payout: "Очікують наступної виплати: %{count}"
+      plugin: Плагін
+      points_captured: отримано балів
+      ranked: 'Місце серед ваших плагінів: %{rank}'
+      score: Оцінка
+      selected_plugin: Вибраний плагін
+      selected_plugin_detail: Докладніше про вибраний плагін
+      title: Виплати за плагінами
     plugin_entry:
-      installs: "%{count} installs"
-      installs_and_forks: "%{installs} installs, %{forks} forks"
-      installs_hint: Installs render your current markup and settings, so your edits reach them. Forks are editable copies, taken once and never updated.
-      reset_errors: Reset Errors
-      sizes_hint: Screens running it at each size. A screen showing it more than one way appears in each, so these are counted separately from installs and forks.
-      sizes_html: Sizes &mdash; %{sizes}
-      never_run: Never run yet
-      no_new_data: No new data for %{time}
+      installs: "Установлень: %{count}"
+      installs_and_forks: "Установлень: %{installs}, копій: %{forks}"
+      installs_hint: Установлені плагіни використовують вашу поточну розмітку й налаштування, тому отримують ваші зміни. Копії можна редагувати окремо. Вони створюються один раз і не отримують оновлень.
+      reset_errors: Скинути помилки
+      sizes_hint: Кількість екранів, на яких плагін відображається в кожному розмірі. Якщо на одному екрані він має кілька розмірів, цей екран враховується для кожного з них. Тому ці дані підраховуються окремо від установлень і копій.
+      sizes_html: Розміри &mdash; %{sizes}
+      never_run: Запусків ще не було
+      no_new_data: Нових даних немає вже %{time}
     plugin_installs:
-      all_plugins: All Plugins
-      title: Installs over Time
+      all_plugins: Усі плагіни
+      title: Динаміка встановлень
     states:
-      degraded: Degraded
-      erroring: Erroring
-      healthy: Healthy
+      degraded: Працює з перебоями
+      erroring: Працює з помилками
+      healthy: Справний
     stats:
-      connections: Connections
-      pageviews: Pageviews (last 2 days)
-      published_plugins: Published Plugins
+      connections: Підключення
+      pageviews: Перегляди сторінок за останні 2 дні
+      published_plugins: Опубліковані плагіни
     total_installs:
-      title: Total Connections
+      title: Загальна кількість підключень
     uninstall_feedback:
-      title: Uninstall Feedback
-      window: "· Last %{count} days"
+      title: Відгуки про причини видалення
+      window: "· Період: останні %{count} дн."
   application:
-    throttled: Too many attempts. Please wait a few minutes and try again.
+    throttled: Забагато спроб. Зачекайте кілька хвилин і спробуйте ще раз.
   billing_portal:
     new:
-      incomplete: Please subscribe to continue.
-      success: Your Plus subscription is now active
+      incomplete: Щоб продовжити, оформте підписку.
+      success: Ваша підписка Plus тепер активна
   byod_trial_banner:
     message_html:
-      one: 'Free trial: <strong>%{count} day left</strong>'
-      other: 'Free trial: <strong>%{count} days left</strong>'
-    upgrade: Upgrade for $%{price}
+      one: 'Безкоштовний пробний період: <strong>залишився %{count} день</strong>'
+      other: 'Безкоштовний пробний період: <strong>залишилося %{count} дня</strong>'
+      few: 'Безкоштовний пробний період: <strong>залишилося %{count} дні</strong>'
+      many: 'Безкоштовний пробний період: <strong>залишилося %{count} днів</strong>'
+    upgrade: Перейти на платну версію за $%{price}
   code_example:
-    copied: Copied
+    copied: Скопійовано
   form_section_modal:
     configure: Configure
   plus:
@@ -8026,22 +8052,24 @@ uk:
     drafts: Drafts
   order_trackers:
     result:
-      not_found: This is not an X order, or something went wrong. Please try again.
-      queue_position_html: 'You are #%{position} in a queue of %{total} orders. See the latest updates in real time %{link}.'
-      shipped: Your order has been shipped! Check your email for tracking details.
-      updates_link: here
-      same_device_queue_position_html: 'You are #%{position} in line for the same device from the same warehouse, out of %{total} open orders. See the latest updates in real time %{link}.'
-      shipped_tracking: Your order has shipped. Follow it with the carrier here.
-      address_check: Your order is on hold because the shipping address could not be verified. If you received an email about your address, use its link. Otherwise reply to your order confirmation with your full address, including the house or unit number and postcode.
-      order_not_found: We could not find an order with this number. Check your order confirmation email and try again.
+      not_found: Це замовлення не стосується моделі X або сталася помилка. Спробуйте ще раз.
+      queue_position_html: 'Ваше місце в черзі — №%{position}. Усього замовлень — %{total}. Стежте за змінами в реальному часі %{link}.'
+      shipped: Ваше замовлення відправлено! Дані для відстеження надіслано електронною поштою.
+      updates_link: тут
+      same_device_queue_position_html: 'Ваше місце в черзі на цей пристрій на цьому складі — №%{position}. Усього відкритих замовлень — %{total}. Стежте за змінами в реальному часі %{link}.'
+      shipped_tracking: Ваше замовлення відправлено. Тут можна відстежити його на сайті перевізника.
+      address_check: Відправлення замовлення призупинено, оскільки не вдалося підтвердити адресу доставки. Якщо ви отримали лист щодо адреси, перейдіть за посиланням у ньому. В іншому разі у відповідь на лист із підтвердженням замовлення надішліть повну адресу з номером будинку чи квартири та поштовим індексом.
+      order_not_found: Замовлення з таким номером не знайдено. Перевірте номер у листі з підтвердженням замовлення й спробуйте ще раз.
       queued_html:
-        zero: Your order has not shipped yet. It is next in line at the warehouse it ships from.
-        one: Your order has not shipped yet. <b>1</b> older order for the same product is ahead of it at the warehouse it ships from.
-        other: Your order has not shipped yet. <b>%{count}</b> older orders for the same product are ahead of it at the warehouse it ships from.
+        zero: Ваше замовлення ще не відправлено. Воно наступне в черзі на відправлення зі складу.
+        one: Ваше замовлення ще не відправлено. На цьому складі перед ним у черзі ще <b>%{count}</b> раніше оформлене замовлення на той самий товар.
+        other: Ваше замовлення ще не відправлено. На цьому складі перед ним у черзі ще <b>%{count}</b> раніше оформленого замовлення на той самий товар.
+        few: Ваше замовлення ще не відправлено. На цьому складі перед ним у черзі ще <b>%{count}</b> раніше оформлені замовлення на той самий товар.
+        many: Ваше замовлення ще не відправлено. На цьому складі перед ним у черзі ще <b>%{count}</b> раніше оформлених замовлень на той самий товар.
     status:
-      checking: Checking your order…
+      checking: Перевіряємо ваше замовлення…
     create:
-      too_many: Too many lookups from your connection. Please wait a minute and try again.
+      too_many: З вашого з’єднання надійшло забагато запитів. Зачекайте хвилину й спробуйте ще раз.
   quotes:
     cancel:
       body: We will stop emailing you about this quote. You can request a new one any time.
@@ -8131,138 +8159,138 @@ uk:
     page_expired: This page has expired. Reload and try again.
   plugin_errors:
     ai_dashboard:
-      no_screen: The AI wrote no screen, only reasoning or text.
-      no_sources: Select at least one plugin for the AI Dashboard to read.
-      write_failed: 'The AI could not write a new screen: %{reason}'
-      out_of_credit: Out of AI credit. Reload credit to make a new screen.
-      out_of_credit_own_api_key_off: Out of AI credit. Reload credit, or turn on "Use my own AI key" in this plugin's settings.
+      no_screen: Замість екрана ШІ створив лише міркування або текст.
+      no_sources: Виберіть хоча б один плагін, з якого AI Dashboard отримуватиме дані.
+      write_failed: 'ШІ не вдалося створити новий екран: %{reason}'
+      out_of_credit: Закінчилися кредити ШІ. Щоб створити новий екран, поповніть баланс.
+      out_of_credit_own_api_key_off: Закінчилися кредити ШІ. Поповніть баланс або ввімкніть «Використовувати власний ключ ШІ» у налаштуваннях цього плагіна.
     asana:
-      task_list_failed: Failed to fetch user task list
-      task_list_replied: 'Failed to fetch user task list: %{code}'
-      tasks_failed: Failed to fetch tasks
-      tasks_replied: 'Failed to fetch tasks: %{code}'
+      task_list_failed: Не вдалося отримати список завдань користувача
+      task_list_replied: 'Не вдалося отримати список завдань користувача: %{code}'
+      tasks_failed: Не вдалося отримати завдання
+      tasks_replied: 'Не вдалося отримати завдання: %{code}'
     basecamp:
-      no_todoset: Basecamp project has no todoset
+      no_todoset: У проєкті Basecamp немає набору списків справ
     bitcoin_wallet_balance:
-      invalid_address: invalid address
+      invalid_address: некоректна адреса
     calendar:
-      companion_app_not_synced: Open the TRMNL Companion app on your iPhone to sync your calendars
-      no_usable_ics_feeds: No usable ICS feeds
+      companion_app_not_synced: Відкрийте застосунок TRMNL Companion на iPhone, щоб синхронізувати календарі
+      no_usable_ics_feeds: Немає придатних для використання стрічок ICS
     chatgpt:
-      unavailable: ChatGPT API unavailable
+      unavailable: API ChatGPT недоступний
     clicky:
-      unavailable: Clicky stats unavailable
+      unavailable: Статистика Clicky недоступна
     dates:
-      birthday_invalid: Birthday is not a valid date
-      date_format_invalid: Date Format is not a valid format
-      end_date_invalid: End Date is not a valid date
-      end_date_required: End Date is required
-      start_date_invalid: Start Date is not a valid date
-      start_date_required: Start Date is required
+      birthday_invalid: Некоректна дата народження
+      date_format_invalid: Указано некоректний формат дати
+      end_date_invalid: Некоректна дата завершення
+      end_date_required: Укажіть дату завершення
+      start_date_invalid: Некоректна дата початку
+      start_date_required: Укажіть дату початку
     eight_sleep:
-      auth_unavailable: Eight Sleep auth unavailable
-      metrics_unavailable: Eight Sleep metrics unavailable
-      unavailable: Eight Sleep unavailable
+      auth_unavailable: Автентифікація в Eight Sleep недоступна
+      metrics_unavailable: Показники Eight Sleep недоступні
+      unavailable: Сервіс Eight Sleep недоступний
     email_meter:
-      replied: 'Email Meter replied: %{error}'
+      replied: 'Відповідь Email Meter: %{error}'
     ethereum_wallet_balance:
-      exchange_rate_unavailable: Coinbase exchange rate unavailable
+      exchange_rate_unavailable: Курс обміну Coinbase недоступний
     fera:
-      metrics_unavailable: Fera metrics unavailable
-      reviews_unavailable: Fera reviews unavailable
+      metrics_unavailable: Показники Fera недоступні
+      reviews_unavailable: Відгуки Fera недоступні
     fetch:
-      server_unreachable: 'Could not reach the server: %{reason}'
-      timeout: The server did not answer in time
+      server_unreachable: 'Не вдалося підключитися до сервера: %{reason}'
+      timeout: Сервер не відповів вчасно
     homey:
-      no_homey: No Homey was found on this Athom account.
+      no_homey: У цьому акаунті Athom не знайдено жодного пристрою Homey.
     hubspot:
-      replied: HubSpot replied %{code}
-      unavailable: HubSpot API unavailable
+      replied: 'Код відповіді HubSpot: %{code}'
+      unavailable: API HubSpot недоступний
     huckleberry:
-      child_not_found: Child not found on this Huckleberry account — re-select it in settings
-      login_rejected: Huckleberry rejected your login (%{reason})
-      no_children: No children found on this Huckleberry account
-      unavailable: Huckleberry unavailable
+      child_not_found: У цьому акаунті Huckleberry не знайдено дитину. Виберіть її знову в налаштуваннях
+      login_rejected: Huckleberry відхилив запит на вхід (%{reason})
+      no_children: У цьому акаунті Huckleberry не знайдено жодної дитини
+      unavailable: Сервіс Huckleberry недоступний
     image_display:
-      address_required: Image Address is required
-      replied: The image address replied %{code}
+      address_required: Укажіть адресу зображення
+      replied: За адресою зображення отримано код відповіді %{code}
     kickstarter:
-      unavailable: Kickstarter unavailable
+      unavailable: Сервіс Kickstarter недоступний
     language_learning:
-      language_missing: Language is not set
+      language_missing: Мову не вибрано
     letterboxd:
-      credentials_missing: Letterboxd API credentials not configured
-      unavailable: Letterboxd unavailable
+      credentials_missing: Облікові дані для доступу до API Letterboxd не налаштовано
+      unavailable: Сервіс Letterboxd недоступний
     linkedin_page:
-      replied: 'LinkedIn replied %{code}: %{message}'
-      request_failed: 'LinkedIn request failed: %{reason}'
-      select_page: Select a LinkedIn Page in the plugin settings
+      replied: 'Відповідь LinkedIn з кодом %{code}: %{message}'
+      request_failed: 'Не вдалося виконати запит до LinkedIn: %{reason}'
+      select_page: Виберіть сторінку LinkedIn у налаштуваннях плагіна
     lunch_money:
-      token_invalid: Lunch Money access token is no longer valid
+      token_invalid: Токен доступу до Lunch Money більше не дійсний
     poetry_today:
-      no_short_poem: No poem short enough to display
+      no_short_poem: Не знайдено достатньо короткого вірша для показу
     private_plugin:
-      not_configured: 'Plugin is not configured — fill in: %{fields}'
-      payload_too_large: 'Large payload received (%{size} bytes), should be less than 100kb. Solution: Serverless VM, https://help.trmnl.com/en/articles/14130649-serverless'
-      transform_input_not_object: Transform input must be a JSON object
+      not_configured: 'Плагін не налаштовано. Заповніть поля: %{fields}'
+      payload_too_large: 'Отримано завеликий обсяг даних (%{size} Б). Допустимий обсяг — менш як 100 КБ. Скористайтеся Serverless VM — https://help.trmnl.com/en/articles/14130649-serverless'
+      transform_input_not_object: Вхідні дані для перетворення мають бути об’єктом JSON
     profit_well:
-      unavailable: ProfitWell metrics unavailable
+      unavailable: Показники ProfitWell недоступні
     readwise:
-      highlights_unavailable: Readwise highlights unavailable
-      token_invalid: Readwise token is invalid
+      highlights_unavailable: Виділені фрагменти з Readwise недоступні
+      token_invalid: Недійсний токен Readwise
     reddit:
-      no_posts: No Reddit posts found
-      unavailable: Reddit API unavailable
+      no_posts: Дописів на Reddit не знайдено
+      unavailable: API Reddit недоступний
     rss_feed:
-      http_error: RSS feed returned HTTP %{code}
-      invalid_url: RSS feed URL is not a valid URL
-      no_usable_response: RSS feed returned no usable response
+      http_error: RSS-стрічка повернула код HTTP %{code}
+      invalid_url: Некоректна URL-адреса RSS-стрічки
+      no_usable_response: Не вдалося отримати придатні для використання дані з RSS-стрічки
     screenshot:
-      url_required: URL is required
-      url_scheme: URL must start with http:// or https://
-      url_userinfo: URL cannot contain a username and password. Send them in the Headers field as an Authorization header instead
+      url_required: Укажіть URL-адресу
+      url_scheme: URL-адреса має починатися з http:// або https://
+      url_userinfo: URL-адреса не може містити ім’я користувача й пароль. Передайте їх у полі Headers як заголовок Authorization
     shopify:
-      credentials_refused: Shopify refused the store address, Client ID or Client Secret
-      store_not_found: Shopify store not found, or the access token is invalid
+      credentials_refused: Shopify відхилив адресу магазину, ідентифікатор клієнта (Client ID) або секретний ключ клієнта (Client Secret)
+      store_not_found: Магазин Shopify не знайдено або токен доступу недійсний
     statuspage:
-      unreadable_feeds: Couldn't read a status feed from %{feeds}.
+      unreadable_feeds: Не вдалося прочитати стрічку стану з %{feeds}.
     tempest_weather_station:
-      forecast_unavailable: Tempest forecast unavailable
-      location_invalid: Invalid Tempest lat/lon
-      location_required: Latitude/Longitude is required
-      stations_unavailable: Tempest stations unavailable
+      forecast_unavailable: Прогноз Tempest недоступний
+      location_invalid: Некоректна широта або довгота для Tempest
+      location_required: Укажіть широту й довготу
+      stations_unavailable: Станції Tempest недоступні
     the_office:
-      unavailable: The Office quote unavailable
+      unavailable: Цитата із серіалу «Офіс» недоступна
     third_party_plugin:
-      markup_unavailable: Plugin markup unavailable
+      markup_unavailable: Розмітка плагіна недоступна
     ticktick:
-      reconnect: TickTick no longer accepts this connection. Reconnect TickTick in the plugin settings.
-      replied: TickTick replied %{code}
+      reconnect: TickTick більше не приймає це підключення. Повторно підключіть TickTick у налаштуваннях плагіна.
+      replied: 'Код відповіді TickTick: %{code}'
     todoist:
-      project_not_found: Todoist no longer knows the chosen project. Choose your Todoist project again in the plugin settings.
-      reconnect: Todoist no longer accepts this connection. Reconnect Todoist in the plugin settings.
-      replied: Todoist replied %{code}
-      replied_with_error: 'Todoist replied %{code}: %{error}'
-      unavailable: Todoist tasks unavailable
+      project_not_found: Вибраний проєкт уже недоступний у Todoist. Знову виберіть проєкт Todoist у налаштуваннях плагіна.
+      reconnect: Todoist більше не приймає це підключення. Повторно підключіть Todoist у налаштуваннях плагіна.
+      replied: 'Код відповіді Todoist: %{code}'
+      replied_with_error: 'Відповідь Todoist з кодом %{code}: %{error}'
+      unavailable: Завдання Todoist недоступні
     unsplash:
-      unavailable: Unsplash image unavailable
+      unavailable: Зображення Unsplash недоступне
     upcoming_movies:
-      unavailable: Upcoming movies unavailable
+      unavailable: Інформація про майбутні кінопрем’єри недоступна
     weather:
-      api_unavailable: Weather API unavailable
-      forecast_unavailable: Weather forecast unavailable
+      api_unavailable: API погоди недоступний
+      forecast_unavailable: Прогноз погоди недоступний
     wiki_random_article:
-      no_featured_article: Wikipedia has no featured article for today
+      no_featured_article: У Вікіпедії немає вибраної статті на сьогодні
     withings:
-      unavailable: Withings API unavailable
+      unavailable: API Withings недоступний
     workflowy:
-      api_error: 'Workflowy API error: %{code} - %{message}'
+      api_error: 'Помилка API Workflowy: %{code} — %{message}'
     google_search_console:
-      replied: 'Google replied %{code}: %{message}'
-      request_failed: 'Search Console request failed: %{reason}'
-      select_site: Select a Search Console property in the plugin settings
+      replied: 'Відповідь Google з кодом %{code}: %{message}'
+      request_failed: 'Не вдалося виконати запит до Search Console: %{reason}'
+      select_site: Виберіть ресурс Search Console у налаштуваннях плагіна
     web_page_ai:
-      unreadable: Could not read the page at %{url}. The site may block automated readers.
+      unreadable: Не вдалося прочитати сторінку за адресою %{url}. Можливо, сайт блокує автоматичне зчитування.
   assistants:
     chat_list:
       label: Chats
@@ -8492,15 +8520,15 @@ uk:
       open_picture: Open the full-size picture
   saved_playlists:
     create:
-      success: Saved this playlist as %{name}.
-      updated: Updated %{name} with this playlist.
+      success: Цей плейлист збережено під назвою «%{name}».
+      updated: Вміст «%{name}» замінено вмістом цього плейлиста.
     restore:
-      success: Restored %{name} to %{device}.
-      running: A restore is still running on this device. Try again when it finishes.
+      success: Плейлист «%{name}» відновлено на пристрої %{device}.
+      running: На цьому пристрої ще триває відновлення. Спробуйте ще раз після його завершення.
     destroy:
-      success: Deleted the saved playlist %{name}.
+      success: Збережений плейлист «%{name}» видалено.
   advanced_section:
-    title: Advanced
+    title: Додаткові налаштування
   tv_pairings:
     sample_menu_name: Sample menu
     show:
@@ -8543,57 +8571,57 @@ uk:
       subscribe_monthly: Pay monthly · $%{total}
       subscribe_annual: Pay yearly · $%{total} (save $%{saving})
       manage: Manage billing
-  last_seen: Last seen %{ago}
-  never_checked_in: Never checked in
+  last_seen: Востаннє на зв’язку %{ago}
+  never_checked_in: Ще не виходив на зв’язок
   saved_playlist_switches:
     create:
-      pick_days: Pick at least one day.
-      pick_dates: Pick a start and an end date.
+      pick_days: Виберіть принаймні один день.
+      pick_dates: Виберіть дату початку й дату завершення.
   activemodel:
     errors:
       models:
         payout_method_form:
-          shop_account_not_found: We can't find a TRMNL shop account for your email. Contact support and we'll connect it.
-          shop_unreachable: We couldn't reach the TRMNL shop. Try again in a few minutes.
+          shop_account_not_found: Не вдалося знайти акаунт магазину TRMNL із вашою електронною адресою. Зверніться до служби підтримки, і ми підключимо його.
+          shop_unreachable: Не вдалося підключитися до магазину TRMNL. Спробуйте ще раз за кілька хвилин.
           attributes:
             payout_choice:
-              blank: Pick how you want to be paid.
-              plus_unavailable: TRMNL+ months can't be added to this account.
+              blank: Виберіть спосіб отримання виплат.
+              plus_unavailable: До цього акаунта не можна додати місяці підписки TRMNL+.
             paypal_email:
-              invalid: Enter the email address of your PayPal account. PayPal.me links and @usernames can't receive payouts.
+              invalid: Укажіть електронну адресу акаунта PayPal. Отримувати виплати за посиланнями PayPal.me або за іменами користувачів із символом @ неможливо.
             venmo_username:
-              invalid: 'Venmo usernames are 5 to 30 characters: letters, numbers, - and _.'
+              invalid: 'Ім’я користувача Venmo має містити від 5 до 30 символів. Дозволено літери, цифри, дефіс (-) і знак підкреслення (_).'
             payout_notes:
-              too_long: Notes can be up to %{count} characters.
-  undo: Undo
-  battery_level_unknown: Battery level unknown
+              too_long: Максимальна кількість символів у примітках — %{count}.
+  undo: Скасувати дію
+  battery_level_unknown: Рівень заряду батареї невідомий
   passkeys:
-    default_name: Passkey
-    browser_failed: The passkey did not work. Try again, or use your password.
+    default_name: Ключ доступу
+    browser_failed: Ключ доступу не спрацював. Спробуйте ще раз або скористайтеся паролем.
     sign_in:
-      button: Sign in with a passkey
-      failed: We did not recognize that passkey. Try again, or sign in with your password.
+      button: Увійти за допомогою ключа доступу
+      failed: Не вдалося розпізнати цей ключ доступу. Спробуйте ще раз або увійдіть за допомогою пароля.
     options:
-      invalid_password: That password is not right. Enter your current password to add a passkey.
+      invalid_password: Неправильний пароль. Щоб додати ключ доступу, введіть поточний пароль.
     create:
-      success: Passkey added.
-      failed: We could not add that passkey. Try again.
+      success: Ключ доступу додано.
+      failed: Не вдалося додати ключ доступу. Спробуйте ще раз.
     update:
-      success: Passkey renamed.
+      success: Ключ доступу перейменовано.
     destroy:
-      success: Passkey removed.
+      success: Ключ доступу видалено.
     section:
-      title: Passkeys
-      hint: Sign in with Touch ID, Face ID, Windows Hello or a security key instead of your password. Your password still works.
-      add: Add a passkey
-      current_password: Current password
-      name: Name
-      rename: Rename
-      remove: Remove
-      remove_confirm: Remove %{name}? You can still sign in with your password.
-      last_used: Last used %{time} ago
-      never_used: Not used yet
+      title: Ключі доступу
+      hint: Входьте за допомогою Touch ID, Face ID, Windows Hello або апаратного ключа безпеки замість пароля. Пароль і надалі діятиме.
+      add: Додати ключ доступу
+      current_password: Поточний пароль
+      name: Назва
+      rename: Перейменувати
+      remove: Видалити
+      remove_confirm: Видалити ключ «%{name}»? Ви й надалі зможете входити за допомогою пароля.
+      last_used: Останнє використання — %{time} тому
+      never_used: Ще не використовувався
   github_logins:
     create:
-      failed: GitHub did not confirm your login. Please try again.
-      verified: Verified as %{login} on GitHub.
+      failed: GitHub не підтвердив ваш вхід. Спробуйте ще раз.
+      verified: Підтверджено акаунт GitHub «%{login}».
