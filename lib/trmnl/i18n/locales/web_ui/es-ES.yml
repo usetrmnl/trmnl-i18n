@@ -386,6 +386,9 @@ es-ES:
       saved: Payouts saved.
       saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
       decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
+    current_password:
+      email_hint: You only need this to change your email address.
+      password_hint: You need this to set a new password.
   dashboard:
     index:
       title: Panel de control
@@ -1109,6 +1112,7 @@ es-ES:
       level: Nivel
       only_plugin: Solo registros de %{name}.
       show_all: Mostrar todos los registros
+      time_in_zone: Time (%{time_zone})
     log:
       expand: Expandir
   markups:
@@ -2216,6 +2220,8 @@ es-ES:
       removed_options_in_use:
         one: 'Se han guardado los cambios. 1 instalación sigue usando los valores que has quitado: %{values}. Su pantalla podría dejar de funcionar si la plantilla ya no admite esos valores.'
         other: 'Se han guardado los cambios. %{count} instalaciones siguen usando los valores que has quitado: %{values}. Sus pantallas podrían dejar de funcionar si la plantilla ya no admite esos valores.'
+      changed_since_page_opened: 'Nothing was saved, because these fields changed after you opened this page: %{fields}. Save again to use what is on this page, or reload the page to get the newer version.'
+      kept_newer_values: 'Saved. We kept the newer version of these fields, which changed after you opened this page: %{fields}.'
     add_to_playlist:
       added_to_device: Añadido a la lista de reproducción de «%{device}»
     remote_select:
@@ -2422,6 +2428,7 @@ es-ES:
       stored: 'Guardado: %{value}'
       xhr_endpoint_oauth_gap_html: Este desplegable usa <code>endpoint</code>, que se ejecuta en el navegador y no puede enviar tu token de OAuth. Para llamar a una API que requiere autenticación, usa un bloque <code>remote:</code>.
       optional: "(optional)"
+      hidden_from_staff: Hidden from TRMNL staff. Only the account owner can see or change it, and saving this form keeps it.
     google_photos:
       import_session:
         no_picked_media: No se ha encontrado ninguna foto seleccionada en esta sesión.
@@ -2536,6 +2543,13 @@ es-ES:
       message: Your photos look best on a color screen.
       frame: See TRMNL Frame
       bwry: See TRMNL BWRY
+    retired_recipe_banner:
+      message: 'This recipe no longer works: the service it read its data from has shut down. It no longer refreshes, and your devices skip it.'
+    webhook_url:
+      changed_by_us: Your webhook URL was changed on %{date} as a precaution. Your sender is still using the old one, so nothing new is arriving and this plugin shows the last data from before the change. To fix it, copy the new URL on this page and put it into whatever sends the data.
+      change: Change webhook URL
+      change_confirm: The old URL stops working at once. Nothing new arrives until you put the new URL into whatever sends the data. Change it?
+      changed: The webhook URL is changed. Copy the new one and put it into whatever sends the data.
   recipes:
     index:
       newest_to_oldest: más nuevas a más antiguas
@@ -5086,6 +5100,7 @@ es-ES:
         other: "%{count} fotos"
       og_description: Convierte un Kindle, Kobo, Boox, reMarkable, Raspberry Pi o una placa ESP32 en un panel TRMNL siempre encendido. Elige tu dispositivo para ver cómo configurarlo.
       link_to_section: Ir a %{name}
+      buy_license: Buy a license
     claim_a_device:
       meta_title: Vincular un dispositivo
       title: Vincula un dispositivo
@@ -6495,6 +6510,7 @@ es-ES:
       export_bundle: Descargar tema
       fit_to_screen: Ajustar a la pantalla
       sample_mashup: Mashup sample
+    not_accepted: 'must be one of: %{values}'
   timelines:
     trace:
       outcomes:
@@ -7004,9 +7020,9 @@ es-ES:
 
       Selecciona «Top» para ver los proyectos activos que más han recaudado o «Ending Soon» para ver las campañas que están a punto de terminar. Es el único ajuste.
     language_learning: |-
-      Una palabra en el idioma que estás aprendiendo en una pantalla TRMNL de tinta electrónica. Se muestra la palabra, su significado en inglés y una frase de ejemplo.
+      A word in the language you're learning, on a TRMNL ePaper display. The screen shows the word in that language, what it means, and an example sentence that uses it. Japanese words show their reading above the kanji, and Chinese words their pinyin.
 
-      Elige entre trece idiomas: portugués brasileño, danés, neerlandés, inglés, francés, griego, italiano, japonés, coreano, noruego, español, sueco o turco. Cada actualización avanza a la siguiente palabra de una lista de miles de términos cotidianos y TRMNL guarda tu progreso. Para estudiar una palabra durante más tiempo, reduce la frecuencia de actualización.
+      Pick from 14 languages: Brazilian Portuguese, Chinese, Danish, Dutch, English, French, Greek, Italian, Japanese, Korean, Norwegian, Spanish, Swedish or Turkish. Or paste your own words, or an Anki deck exported as plain text, and TRMNL shows those instead. Each refresh moves you to the next word, in order or shuffled, and TRMNL keeps your place. To test yourself, show the meaning one refresh later. Want to sit with 1 word for longer? Set a slower refresh rate.
     letterboxd: |-
       Tu diario de Letterboxd en una pantalla TRMNL de tinta electrónica. Inicia sesión y verás las películas registradas recientemente con fecha de visionado, año de estreno, valoración en estrellas, un corazón si te gustaron y una marca si las has vuelto a ver. Los diseños grandes añaden el cartel de la última película.
 
@@ -7383,6 +7399,7 @@ es-ES:
       unreachable: No se ha podido conectar con el servicio del que obtiene los datos. Lo intentamos de nuevo una vez al día y se reanudará la actualización automáticamente cuando responda.
       reselect: La selección de fotos ha caducado. Vuelve a elegirlas en los ajustes.
       workspace_blocked: El administrador de Google Workspace no ha autorizado TRMNL. Pídele que lo autorice y vuelve a conectar tu cuenta desde los ajustes.
+      companion_app_events_unused: Its calendar link does not work. The TRMNL Companion app has also sent events, but Data Provider is set to ICS Link. To show the app's events, change Data Provider to iPhone App in its settings. To keep using a link, paste a current one.
     ask_support: contactar con soporte
     error_label: Error
     retry_count: 'Reintentos: %{count}'
@@ -8065,6 +8082,15 @@ es-ES:
     calendar:
       companion_app_not_synced: Abre TRMNL Companion en tu iPhone para sincronizar los calendarios
       no_usable_ics_feeds: No hay calendarios ICS que se puedan usar
+      feed_connection_closed: The calendar server closed the connection before it sent the calendar
+      feed_server_not_found: TRMNL could not find the calendar server, so check the address in your calendar link
+      feed_server_unreachable: TRMNL could not connect to the calendar server, so check that it is online and open to the internet
+      feed_timed_out: The calendar server took too long to answer
+      feed_untrusted_certificate: The calendar server's security certificate is not trusted, so it must be renewed or replaced on that server
+      feed_without_secure_connection: TRMNL could not make a secure connection to the calendar server, so check that the calendar link opens in your browser
+      icloud_unavailable: iCloud did not send your calendars
+      feed_unreadable: One of your calendar links did not return a calendar TRMNL can read, so check that each link opens a calendar file
+      companion_app_events_unused: "%{reason}. The TRMNL Companion app has also sent events, but Data Provider is set to ICS Link. To show the app's events, change Data Provider to iPhone App"
     chatgpt:
       unavailable: La API de ChatGPT no está disponible
     clicky:
@@ -8106,7 +8132,7 @@ es-ES:
     kickstarter:
       unavailable: Kickstarter no está disponible
     language_learning:
-      language_missing: No se ha configurado el idioma
+      language_missing: Choose a language or add your own words
     letterboxd:
       credentials_missing: Faltan las credenciales de la API de Letterboxd
       unavailable: Letterboxd no está disponible
@@ -8148,6 +8174,7 @@ es-ES:
       location_invalid: La latitud o la longitud de Tempest no son válidas
       location_required: Indica la latitud y la longitud
       stations_unavailable: Las estaciones de Tempest no están disponibles
+      reconnect: Tempest no longer accepts this connection. Reconnect Tempest in the plugin settings.
     the_office:
       unavailable: No hay citas de The Office disponibles
     third_party_plugin:
@@ -8180,6 +8207,10 @@ es-ES:
       select_site: Selecciona una propiedad de Search Console en los ajustes del plugin
     web_page_ai:
       unreadable: Could not read the page at %{url}. The site may block automated readers.
+    notion:
+      reconnect: Notion no longer accepts this connection. Reconnect Notion in the plugin settings.
+    google_calendar:
+      select_calendar: No calendar is selected, so select at least one in the plugin settings
   assistants:
     chat_list:
       label: Chats
@@ -8235,6 +8266,23 @@ es-ES:
       clear_playlist_warning:
         one: Se eliminará el único elemento de la lista de reproducción de «%{device}».
         other: Se eliminarán los %{count} elementos de la lista de reproducción de «%{device}».
+      action_questions:
+        addDevicePlaylistItem: Add this plugin to the playlist?
+        bulkUpdateDevicePlaylist: Show or hide these playlist items?
+        createDeviceMashup: Add this screen to the playlist?
+        createPluginSetting: Add this plugin to your account?
+        deletePlaylistItem: Remove this item from the playlist?
+        deletePluginSetting: Delete this plugin and its settings, and remove it from every playlist?
+        identifyDevice: Show this device's ID on its screen?
+        installRecipe: Install this recipe?
+        reorderDevicePlaylist: Change the order of this playlist?
+        replacePlaylistItemSchedule: Change when this shows on the screen?
+        resetPluginSettingHealth: Clear this plugin's errors and start refreshing it again?
+        updateDevice: Change this device's settings?
+        updateMashup: Change this mashup?
+        updatePlaylistItem: Change this playlist item?
+        updatePluginSetting: Change this plugin?
+        updatePluginSettingFields: Change this plugin's settings?
     field_list:
       'yes': Sí
       'no': 'No'
@@ -8361,6 +8409,8 @@ es-ES:
     starter_prompts:
       add_plugin: Añade el plugin «%{name}»
       add_recipe: Añade la receta «%{name}»
+      add_plugin_to_device: Add the %{name} plugin to %{device}
+      add_recipe_to_device: Add the %{name} recipe to %{device}
     feed_card:
       new_plugins:
         title: Plugins nuevos
@@ -8393,6 +8443,7 @@ es-ES:
     friendly_id_example: "%{friendly_id}, p. ej., 2D319E"
     go_here: Mira dónde encontrarlo
     select_time_zone: Elige una zona horaria
+    add_tv_next: After you sign up, add your TV with the code on its screen.
   wall_shares:
     show:
       title: "%{name} en un TRMNL"
@@ -8514,3 +8565,108 @@ es-ES:
     create:
       failed: GitHub did not confirm your login. Please try again.
       verified: Verified as %{login} on GitHub.
+  shared_notes:
+    owner:
+      reset_link: Reset link
+      reset_link_confirm: The old link stops working at once. Anyone you gave it to needs the new one. Reset it?
+      reset_link_done: The link is reset. Share the new one.
+      pause: Pause
+      resume: Resume
+      paused: Paused. The screen keeps the note it shows now.
+      running: Notes take turns on the screen.
+      pause_done: Paused. The screen keeps this note.
+      resume_done: Notes take turns again.
+    page:
+      empty_waiting: Nothing to show right now. The notes below wait for their hours.
+      edit: Edit
+      edit_heading: Edit this note
+      keep_it_up: Keep it up
+      paused: Paused. This note stays on the screen until someone resumes.
+      resume: Resume
+      title: Send a note
+      eyebrow: Shared notes
+      heading: Send to %{name}
+      lede: What you send here shows on this TRMNL. It changes every %{minutes} minutes, and you can see and change the queue below.
+      now_heading: On the screen now
+      empty: Nothing yet. Send the first note below.
+      photo_alt: The photo on the screen now
+      photo_only: Photo
+      from: From %{name}.
+      showing_since: Showing since %{time}.
+      changes_at: Next change about %{time}.
+      send_heading: Send something
+      message: Message
+      message_hint: Up to %{count} characters.
+      photo: Photo
+      photo_hint: JPEG, PNG or WebP. It shows in black and white.
+      your_name: Your name
+      show_now: Show it now
+      send: Send
+      sending: Sending…
+      sent: Sent. The screen picks it up at its next check-in.
+      saved: Saved.
+      too_many: Too many notes in an hour. Try again later.
+      full: This screen already has %{count} notes waiting. Retire or delete one first.
+      next_heading: Up next
+      about: About %{time}
+      retired_at: Retired %{time}
+      next_empty: Nothing else is waiting.
+      show_now_action: Show now
+      change_order: Change order
+      order_heading: Change order
+      order_hint: Pick where this note goes. 1 shows next, after what is on the screen now.
+      order_place: Place in the queue
+      order_next: "%{place} · next"
+      order_last: "%{place} · last"
+      cancel: Cancel
+      delivered: On %{device} now.
+      last_check_in: Last check-in %{time}.
+      waiting: Waiting for the screen to check in.
+      when_summary: When should it show?
+      screen_hours: "%{device} shows notes %{hours}."
+      when_any: Any time
+      when_day: On a day
+      when_daily: Every day
+      when_date: Day
+      when_from: From
+      when_to: Until
+      window_day: "%{day}, %{from}–%{to}"
+      window_daily: Daily %{from}–%{to}
+      waits_for: Waits for %{window}
+      retire: Retire
+      retire_now: Retire what is on the screen now
+      kind_note: Write a note
+      kind_photo: Send a photo
+      rotate_summary: Changes every %{every}
+      retired_summary:
+        zero: Retired
+        one: Retired (1)
+        other: Retired (%{count})
+      rotate_heading: Change every
+      save: Save
+      every:
+        m15: 15 min
+        m30: 30 min
+        m60: 1 hour
+        m120: 2 hours
+        m240: 4 hours
+        m720: 12 hours
+        m1440: Day
+      retired_empty: Retired notes stay here, so you can bring them back.
+      restore: Bring back
+      delete: Delete
+      private_link: Anyone with this link can send and change notes. Keep it to the people you trust.
+  admin:
+    second_factor:
+      set_one_up: Admins need a second factor. Set up an authenticator app to open the admin.
+      use_it_to_sign_in: Sign in with your passkey or authenticator code to open the admin.
+      use_it_to_change: Sign in with your passkey or authenticator code to change your second factor.
+  email_confirmations:
+    api_keys_wait: You can create API keys once you confirm your email address. We sent a link to %{email}.
+    banner:
+      message: We sent a link to %{email}. Open it to confirm your email address.
+      resend: Send it again
+    link_invalid: This confirmation link no longer works. Sign in to send a new one.
+    required: Please confirm your email address to use developer tools. We sent a link to %{email}.
+    resent: We sent a new link to %{email}.
+    too_many: We already sent a few links. Check your spam folder, or try again in an hour.
