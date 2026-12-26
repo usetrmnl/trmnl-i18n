@@ -386,6 +386,9 @@ raw:
       saved: account.payouts.saved
       saved_and_emailed: account.payouts.saved_and_emailed
       decline_body: account.payouts.decline_body
+    current_password:
+      email_hint: account.current_password.email_hint
+      password_hint: account.current_password.password_hint
   dashboard:
     index:
       title: dashboard.index.title
@@ -1109,6 +1112,7 @@ raw:
       level: logs.index.level
       only_plugin: logs.index.only_plugin
       show_all: logs.index.show_all
+      time_in_zone: logs.index.time_in_zone
     log:
       expand: logs.log.expand
   markups:
@@ -2216,6 +2220,8 @@ raw:
       removed_options_in_use:
         one: plugin_settings.update.removed_options_in_use.one
         other: plugin_settings.update.removed_options_in_use.other
+      changed_since_page_opened: plugin_settings.update.changed_since_page_opened
+      kept_newer_values: plugin_settings.update.kept_newer_values
     add_to_playlist:
       added_to_device: plugin_settings.add_to_playlist.added_to_device
     remote_select:
@@ -2422,6 +2428,7 @@ raw:
       stored: plugin_settings.field.stored
       xhr_endpoint_oauth_gap_html: plugin_settings.field.xhr_endpoint_oauth_gap_html
       optional: plugin_settings.field.optional
+      hidden_from_staff: plugin_settings.field.hidden_from_staff
     google_photos:
       import_session:
         no_picked_media: plugin_settings.google_photos.import_session.no_picked_media
@@ -2536,6 +2543,13 @@ raw:
       message: plugin_settings.upsell_color_device_nudge.message
       frame: plugin_settings.upsell_color_device_nudge.frame
       bwry: plugin_settings.upsell_color_device_nudge.bwry
+    retired_recipe_banner:
+      message: plugin_settings.retired_recipe_banner.message
+    webhook_url:
+      changed_by_us: plugin_settings.webhook_url.changed_by_us
+      change: plugin_settings.webhook_url.change
+      change_confirm: plugin_settings.webhook_url.change_confirm
+      changed: plugin_settings.webhook_url.changed
   recipes:
     index:
       newest_to_oldest: recipes.index.newest_to_oldest
@@ -5063,6 +5077,7 @@ raw:
         other: pages.byod.submissions.other
       og_description: pages.byod.og_description
       link_to_section: pages.byod.link_to_section
+      buy_license: pages.byod.buy_license
     claim_a_device:
       meta_title: pages.claim_a_device.meta_title
       title: pages.claim_a_device.title
@@ -6467,6 +6482,7 @@ raw:
       export_bundle: user_themes.form.export_bundle
       fit_to_screen: user_themes.form.fit_to_screen
       sample_mashup: user_themes.form.sample_mashup
+    not_accepted: user_themes.not_accepted
   timelines:
     trace:
       outcomes:
@@ -7054,6 +7070,7 @@ raw:
       unreachable: health_status_banner.next_steps.unreachable
       reselect: health_status_banner.next_steps.reselect
       workspace_blocked: health_status_banner.next_steps.workspace_blocked
+      companion_app_events_unused: health_status_banner.next_steps.companion_app_events_unused
     ask_support: health_status_banner.ask_support
     error_label: health_status_banner.error_label
     retry_count: health_status_banner.retry_count
@@ -7736,6 +7753,15 @@ raw:
     calendar:
       companion_app_not_synced: plugin_errors.calendar.companion_app_not_synced
       no_usable_ics_feeds: plugin_errors.calendar.no_usable_ics_feeds
+      feed_connection_closed: plugin_errors.calendar.feed_connection_closed
+      feed_server_not_found: plugin_errors.calendar.feed_server_not_found
+      feed_server_unreachable: plugin_errors.calendar.feed_server_unreachable
+      feed_timed_out: plugin_errors.calendar.feed_timed_out
+      feed_untrusted_certificate: plugin_errors.calendar.feed_untrusted_certificate
+      feed_without_secure_connection: plugin_errors.calendar.feed_without_secure_connection
+      icloud_unavailable: plugin_errors.calendar.icloud_unavailable
+      feed_unreadable: plugin_errors.calendar.feed_unreadable
+      companion_app_events_unused: plugin_errors.calendar.companion_app_events_unused
     chatgpt:
       unavailable: plugin_errors.chatgpt.unavailable
     clicky:
@@ -7819,6 +7845,7 @@ raw:
       location_invalid: plugin_errors.tempest_weather_station.location_invalid
       location_required: plugin_errors.tempest_weather_station.location_required
       stations_unavailable: plugin_errors.tempest_weather_station.stations_unavailable
+      reconnect: plugin_errors.tempest_weather_station.reconnect
     the_office:
       unavailable: plugin_errors.the_office.unavailable
     third_party_plugin:
@@ -7851,6 +7878,10 @@ raw:
       select_site: plugin_errors.google_search_console.select_site
     web_page_ai:
       unreadable: plugin_errors.web_page_ai.unreadable
+    notion:
+      reconnect: plugin_errors.notion.reconnect
+    google_calendar:
+      select_calendar: plugin_errors.google_calendar.select_calendar
   assistants:
     chat_list:
       label: assistants.chat_list.label
@@ -7906,6 +7937,23 @@ raw:
       clear_playlist_warning:
         one: assistants.event.clear_playlist_warning.one
         other: assistants.event.clear_playlist_warning.other
+      action_questions:
+        addDevicePlaylistItem: assistants.event.action_questions.addDevicePlaylistItem
+        bulkUpdateDevicePlaylist: assistants.event.action_questions.bulkUpdateDevicePlaylist
+        createDeviceMashup: assistants.event.action_questions.createDeviceMashup
+        createPluginSetting: assistants.event.action_questions.createPluginSetting
+        deletePlaylistItem: assistants.event.action_questions.deletePlaylistItem
+        deletePluginSetting: assistants.event.action_questions.deletePluginSetting
+        identifyDevice: assistants.event.action_questions.identifyDevice
+        installRecipe: assistants.event.action_questions.installRecipe
+        reorderDevicePlaylist: assistants.event.action_questions.reorderDevicePlaylist
+        replacePlaylistItemSchedule: assistants.event.action_questions.replacePlaylistItemSchedule
+        resetPluginSettingHealth: assistants.event.action_questions.resetPluginSettingHealth
+        updateDevice: assistants.event.action_questions.updateDevice
+        updateMashup: assistants.event.action_questions.updateMashup
+        updatePlaylistItem: assistants.event.action_questions.updatePlaylistItem
+        updatePluginSetting: assistants.event.action_questions.updatePluginSetting
+        updatePluginSettingFields: assistants.event.action_questions.updatePluginSettingFields
     field_list:
       'yes': assistants.field_list.yes
       'no': assistants.field_list.no
@@ -8032,6 +8080,8 @@ raw:
     starter_prompts:
       add_plugin: assistants.starter_prompts.add_plugin
       add_recipe: assistants.starter_prompts.add_recipe
+      add_plugin_to_device: assistants.starter_prompts.add_plugin_to_device
+      add_recipe_to_device: assistants.starter_prompts.add_recipe_to_device
     feed_card:
       new_plugins:
         title: assistants.feed_card.new_plugins.title
@@ -8064,6 +8114,7 @@ raw:
     friendly_id_example: signup.friendly_id_example
     go_here: signup.go_here
     select_time_zone: signup.select_time_zone
+    add_tv_next: signup.add_tv_next
   wall_shares:
     show:
       title: wall_shares.show.title
@@ -8185,3 +8236,108 @@ raw:
     create:
       failed: github_logins.create.failed
       verified: github_logins.create.verified
+  shared_notes:
+    owner:
+      reset_link: shared_notes.owner.reset_link
+      reset_link_confirm: shared_notes.owner.reset_link_confirm
+      reset_link_done: shared_notes.owner.reset_link_done
+      pause: shared_notes.owner.pause
+      resume: shared_notes.owner.resume
+      paused: shared_notes.owner.paused
+      running: shared_notes.owner.running
+      pause_done: shared_notes.owner.pause_done
+      resume_done: shared_notes.owner.resume_done
+    page:
+      empty_waiting: shared_notes.page.empty_waiting
+      edit: shared_notes.page.edit
+      edit_heading: shared_notes.page.edit_heading
+      keep_it_up: shared_notes.page.keep_it_up
+      paused: shared_notes.page.paused
+      resume: shared_notes.page.resume
+      title: shared_notes.page.title
+      eyebrow: shared_notes.page.eyebrow
+      heading: shared_notes.page.heading
+      lede: shared_notes.page.lede
+      now_heading: shared_notes.page.now_heading
+      empty: shared_notes.page.empty
+      photo_alt: shared_notes.page.photo_alt
+      photo_only: shared_notes.page.photo_only
+      from: shared_notes.page.from
+      showing_since: shared_notes.page.showing_since
+      changes_at: shared_notes.page.changes_at
+      send_heading: shared_notes.page.send_heading
+      message: shared_notes.page.message
+      message_hint: shared_notes.page.message_hint
+      photo: shared_notes.page.photo
+      photo_hint: shared_notes.page.photo_hint
+      your_name: shared_notes.page.your_name
+      show_now: shared_notes.page.show_now
+      send: shared_notes.page.send
+      sending: shared_notes.page.sending
+      sent: shared_notes.page.sent
+      saved: shared_notes.page.saved
+      too_many: shared_notes.page.too_many
+      full: shared_notes.page.full
+      next_heading: shared_notes.page.next_heading
+      about: shared_notes.page.about
+      retired_at: shared_notes.page.retired_at
+      next_empty: shared_notes.page.next_empty
+      show_now_action: shared_notes.page.show_now_action
+      change_order: shared_notes.page.change_order
+      order_heading: shared_notes.page.order_heading
+      order_hint: shared_notes.page.order_hint
+      order_place: shared_notes.page.order_place
+      order_next: shared_notes.page.order_next
+      order_last: shared_notes.page.order_last
+      cancel: shared_notes.page.cancel
+      delivered: shared_notes.page.delivered
+      last_check_in: shared_notes.page.last_check_in
+      waiting: shared_notes.page.waiting
+      when_summary: shared_notes.page.when_summary
+      screen_hours: shared_notes.page.screen_hours
+      when_any: shared_notes.page.when_any
+      when_day: shared_notes.page.when_day
+      when_daily: shared_notes.page.when_daily
+      when_date: shared_notes.page.when_date
+      when_from: shared_notes.page.when_from
+      when_to: shared_notes.page.when_to
+      window_day: shared_notes.page.window_day
+      window_daily: shared_notes.page.window_daily
+      waits_for: shared_notes.page.waits_for
+      retire: shared_notes.page.retire
+      retire_now: shared_notes.page.retire_now
+      kind_note: shared_notes.page.kind_note
+      kind_photo: shared_notes.page.kind_photo
+      rotate_summary: shared_notes.page.rotate_summary
+      retired_summary:
+        zero: shared_notes.page.retired_summary.zero
+        one: shared_notes.page.retired_summary.one
+        other: shared_notes.page.retired_summary.other
+      rotate_heading: shared_notes.page.rotate_heading
+      save: shared_notes.page.save
+      every:
+        m15: shared_notes.page.every.m15
+        m30: shared_notes.page.every.m30
+        m60: shared_notes.page.every.m60
+        m120: shared_notes.page.every.m120
+        m240: shared_notes.page.every.m240
+        m720: shared_notes.page.every.m720
+        m1440: shared_notes.page.every.m1440
+      retired_empty: shared_notes.page.retired_empty
+      restore: shared_notes.page.restore
+      delete: shared_notes.page.delete
+      private_link: shared_notes.page.private_link
+  admin:
+    second_factor:
+      set_one_up: admin.second_factor.set_one_up
+      use_it_to_sign_in: admin.second_factor.use_it_to_sign_in
+      use_it_to_change: admin.second_factor.use_it_to_change
+  email_confirmations:
+    api_keys_wait: email_confirmations.api_keys_wait
+    banner:
+      message: email_confirmations.banner.message
+      resend: email_confirmations.banner.resend
+    link_invalid: email_confirmations.link_invalid
+    required: email_confirmations.required
+    resent: email_confirmations.resent
+    too_many: email_confirmations.too_many

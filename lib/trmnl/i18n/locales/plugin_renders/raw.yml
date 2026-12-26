@@ -96,6 +96,8 @@ raw:
         good: renders.netatmo_weather_station.air.good
         elevated: renders.netatmo_weather_station.air.elevated
         high: renders.netatmo_weather_station.air.high
+      no_readings: renders.netatmo_weather_station.no_readings
+      no_readings_hint: renders.netatmo_weather_station.no_readings_hint
     parcel:
       delivery_by: parcel.delivery_by
       empty: parcel.empty
@@ -428,6 +430,7 @@ raw:
       today: renders.days_left_until.today
       target: renders.days_left_until.target
       title: renders.days_left_until.title
+      days_ago: renders.days_left_until.days_ago
     home_assistant:
       no_area: renders.home_assistant.no_area
       lights_on: renders.home_assistant.lights_on
@@ -893,3 +896,20 @@ raw:
         query: renders.google_search_console.columns.query
         page: renders.google_search_console.columns.page
       no_rows: renders.google_search_console.no_rows
+    shared_notes:
+      title: renders.shared_notes.title
+      from: renders.shared_notes.from
+      empty: renders.shared_notes.empty
+      waiting: renders.shared_notes.waiting
+    guest_welcome:
+      title: renders.guest_welcome.title
+      welcome: renders.guest_welcome.welcome
+      welcome_name: renders.guest_welcome.welcome_name
+      scan_to_join: renders.guest_welcome.scan_to_join
+      wifi: renders.guest_welcome.wifi
+      checkout: renders.guest_welcome.checkout
+      host: renders.guest_welcome.host
+      checkout_today: renders.guest_welcome.checkout_today
+      bins_tonight: renders.guest_welcome.bins_tonight
+      bins_today: renders.guest_welcome.bins_today
+      bins_next: renders.guest_welcome.bins_next

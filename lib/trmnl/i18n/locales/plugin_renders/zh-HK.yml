@@ -96,6 +96,8 @@ zh-HK:
         good: 空氣清新
         elevated: 建議開窗
         high: 立即通風
+      no_readings: No readings from Netatmo
+      no_readings_hint: Check your station in the Netatmo app
     parcel:
       delivery_by: 預計送達時間
       empty: 沒有任何包裹
@@ -428,6 +430,7 @@ zh-HK:
       today: 今日：%{date}
       target: 目標：%{date}
       title: 距離目標還餘⋯
+      days_ago: Days Ago
     home_assistant:
       no_area: 未分區域
       lights_on: 亮起的燈
@@ -748,7 +751,7 @@ zh-HK:
       fulfilled_orders: 已完成訂單
       pending_orders: 待處理訂單
       total_sales: 總銷售額
-      versus: （對比%{amount}）
+      versus: "（對比%{amount}）"
     shopping_list:
       title: 購物清單
     square_pos:
@@ -893,3 +896,20 @@ zh-HK:
         query: 查詢
         page: 網頁
       no_rows: 這段時間沒有資料可顯示
+    shared_notes:
+      title: Shared notes
+      from: from %{name}
+      empty: Nothing here yet. Share the send link from this plugin's settings.
+      waiting: No note right now. The next one shows at its time.
+    guest_welcome:
+      title: Guest Welcome
+      welcome: Welcome
+      welcome_name: Welcome, %{name}
+      scan_to_join: Scan to join the Wi-Fi
+      wifi: Wi-Fi
+      checkout: Check-out
+      host: 'Host: %{contact}'
+      checkout_today: Check-out today by %{time}
+      bins_tonight: 'Bins out tonight: %{names}'
+      bins_today: 'Bin day today: %{names}'
+      bins_next: 'Next bin day: %{day}, %{names}'

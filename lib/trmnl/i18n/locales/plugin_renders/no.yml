@@ -96,6 +96,8 @@
         good: Fresh
         elevated: Open a window
         high: Air it out
+      no_readings: No readings from Netatmo
+      no_readings_hint: Check your station in the Netatmo app
     parcel:
       delivery_by: Delivery by
       empty: There are no deliveries
@@ -428,6 +430,7 @@
       today: 'Today: %{date}'
       target: 'Target: %{date}'
       title: Days Left Until...
+      days_ago: Days Ago
     home_assistant:
       no_area: No area
       lights_on: Lights on
@@ -893,3 +896,20 @@
         query: Query
         page: Page
       no_rows: Nothing to show for this period
+    shared_notes:
+      title: Shared notes
+      from: from %{name}
+      empty: Nothing here yet. Share the send link from this plugin's settings.
+      waiting: No note right now. The next one shows at its time.
+    guest_welcome:
+      title: Guest Welcome
+      welcome: Welcome
+      welcome_name: Welcome, %{name}
+      scan_to_join: Scan to join the Wi-Fi
+      wifi: Wi-Fi
+      checkout: Check-out
+      host: 'Host: %{contact}'
+      checkout_today: Check-out today by %{time}
+      bins_tonight: 'Bins out tonight: %{names}'
+      bins_today: 'Bin day today: %{names}'
+      bins_next: 'Next bin day: %{day}, %{names}'
