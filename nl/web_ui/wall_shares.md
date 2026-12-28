@@ -1,0 +1,18 @@
+# `nl` · web_ui · `wall_shares`
+
+[`nl`](../README.md) · [All locales](../../README.md) · 12 of 12 left
+
+| Key | English | Now | Where |
+|---|---|---|---|
+| `wall_shares.show.title` | %{name} on a TRMNL | English | [line 8381](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8381) |
+| `wall_shares.show.title_without_name` | A screen on a TRMNL | English | [line 8382](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8382) |
+| `wall_shares.show.description` | A TRMNL owner's screen, shown on a TRMNL ePaper display. See how it is made and get your … | English | [line 8383](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8383) |
+| `wall_shares.show.how_it_is_made` | See how it is made | English | [line 8384](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8384) |
+| `wall_shares.show.get_a_trmnl` | Get a TRMNL | English | [line 8385](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8385) |
+| `wall_shares.show.owner_hint` | Only you see this row. This page is public, and search engines may index it. | English | [line 8386](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8386) |
+| `wall_shares.show.copy_link` | Copy link | English | [line 8387](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8387) |
+| `wall_shares.show.download` | Download picture | English | [line 8388](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8388) |
+| `wall_shares.show.delete` | Delete link | English | [line 8389](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8389) |
+| `wall_shares.show.delete_confirm` | Delete this link? Anyone who has it will see a missing page. | English | [line 8390](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8390) |
+| `wall_shares.show.made_by` | Made by %{name} | English | [line 8391](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8391) |
+| `wall_shares.show.open_picture` | Open the full-size picture | English | [line 8392](https://github.com/usetrmnl/trmnl-i18n/blob/main/lib/trmnl/i18n/locales/web_ui/nl.yml#L8392) |
