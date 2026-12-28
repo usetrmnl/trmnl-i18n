@@ -156,10 +156,6 @@ raw:
       explore_apps_hint: account.index.explore_apps_hint
       manage_themes: account.index.manage_themes
       plus_subscription_lifetime: account.index.plus_subscription_lifetime
-      delete_account: account.index.delete_account
-      delete_account_button: account.index.delete_account_button
-      delete_account_confirm: account.index.delete_account_confirm
-      delete_account_hint: account.index.delete_account_hint
       delete_trial_device: account.index.delete_trial_device
       delete_trial_device_confirm: account.index.delete_trial_device_confirm
       delete_trial_device_hint: account.index.delete_trial_device_hint
@@ -341,9 +337,6 @@ raw:
       upgrade: account.api_keys.upgrade
       home_assistant_hint: account.api_keys.home_assistant_hint
     destroy:
-      account_deleted: account.destroy.account_deleted
-      account_deleted_refunded: account.destroy.account_deleted_refunded
-      not_eligible: account.destroy.not_eligible
       trial_device_deleted: account.destroy.trial_device_deleted
       trial_device_deleted_refunded: account.destroy.trial_device_deleted_refunded
     cli_hint: account.cli_hint
@@ -1094,7 +1087,6 @@ raw:
       dump: logs.index.dump
       private_plugins: logs.index.private_plugins
       source: logs.index.source
-      time: logs.index.time
       activity: logs.index.activity
       device: logs.index.device
       plugins: logs.index.plugins
@@ -6935,7 +6927,6 @@ raw:
       claim_license: byod_trials.ended.claim_license
       no_trial_device: byod_trials.ended.no_trial_device
       delete_account: byod_trials.ended.delete_account
-      delete_account_confirm: byod_trials.ended.delete_account_confirm
       description_html: byod_trials.ended.description_html
       pay_html: byod_trials.ended.pay_html
       title: byod_trials.ended.title
@@ -7899,7 +7890,6 @@ raw:
         connected: assistants.event.answers.connected
         not_connected: assistants.event.answers.not_connected
       send_privately: assistants.event.send_privately
-      private_target_html: assistants.event.private_target_html
       playlist_item_on_device: assistants.event.playlist_item_on_device
       confirm_all: assistants.event.confirm_all
       sent: assistants.event.sent
