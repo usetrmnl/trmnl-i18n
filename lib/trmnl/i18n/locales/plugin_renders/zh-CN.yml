@@ -88,14 +88,14 @@ zh-CN:
         data_retrieval_failed: 无法获取天气数据。请稍后再试。
         session_expired: 会话已过期。请在设置中重新连接您的 Netatmo 账户。
         indoor_module_missing: 未找到所选的室内模块。请在设置中重新配置。
-      humidity: Humidity
-      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
-      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
-      same_as_outdoors: Same as outdoors
+      humidity: 湿度
+      warmer_than_outdoors: "比室外高 %{degrees}°"
+      cooler_than_outdoors: "比室外低 %{degrees}°"
+      same_as_outdoors: 与室外同温
       air:
-        good: Fresh
-        elevated: Open a window
-        high: Air it out
+        good: 空气清新
+        elevated: 建议开窗
+        high: 请尽快通风
     parcel:
       delivery_by: 送达日期
       empty: 暂时没有快递
@@ -183,44 +183,44 @@ zh-CN:
           day: 阴天
           night: 阴天
         - code: 1012
-          day: Haze
-          night: Haze
+          day: 霾
+          night: 霾
         - code: 1015
-          day: Dust Haze
-          night: Dust Haze
+          day: 浮尘
+          night: 浮尘
         - code: 1018
-          day: Blowing Dust
-          night: Blowing Dust
+          day: 扬尘
+          night: 扬尘
         - code: 1021
-          day: Dust Storm
-          night: Dust Storm
+          day: 尘暴
+          night: 尘暴
         - code: 1024
-          day: Sandstorm
-          night: Sandstorm
+          day: 沙尘暴
+          night: 沙尘暴
         - code: 1027
-          day: Severe Sandstorm
-          night: Severe Sandstorm
+          day: 强沙尘暴
+          night: 强沙尘暴
         - code: 1030
           day: 雾
           night: 雾
         - code: 1033
-          day: Smoke
-          night: Smoke
+          day: 烟雾
+          night: 烟雾
         - code: 1036
-          day: Smoky Haze
-          night: Smoky Haze
+          day: 烟霾
+          night: 烟霾
         - code: 1039
-          day: Smog
-          night: Smog
+          day: 雾霾
+          night: 雾霾
         - code: 1042
-          day: Severe Smog
-          night: Severe Smog
+          day: 重度雾霾
+          night: 重度雾霾
         - code: 1045
-          day: Saharan Dust
-          night: Saharan Dust
+          day: 撒哈拉沙尘
+          night: 撒哈拉沙尘
         - code: 1048
-          day: Dust
-          night: Dust
+          day: 沙尘
+          night: 沙尘
         - code: 1063
           day: 小雨
           night: 小雨
@@ -785,8 +785,8 @@ zh-CN:
       no_tasks: 没有要显示的任务
       tasks: 任务
       days_overdue:
-        one: "%{count} day ago"
-        other: "%{count} days ago"
+        one: "%{count} 天前"
+        other: "%{count} 天前"
     upcoming_movies:
       release_date: 上映日期：%{date}
       title: 电影
@@ -888,8 +888,8 @@ zh-CN:
         impressions: 展示次数
         ctr: 点击率
         position: 平均排名
-        change: Change
+        change: 变化
       columns:
         query: 查询
         page: 网页
-      no_rows: Nothing to show for this period
+      no_rows: 该时段暂无数据
