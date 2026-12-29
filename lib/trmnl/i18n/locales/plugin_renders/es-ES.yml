@@ -88,14 +88,14 @@ es-ES:
         data_retrieval_failed: Error al obtener datos. Inténtalo más tarde.
         session_expired: Sesión caducada. Por favor, reconecta tu cuenta Netatmo en ajustes.
         indoor_module_missing: No se ha encontrado el módulo interior seleccionado. Vuelve a configurarlo en los ajustes.
-      humidity: Humidity
-      warmer_than_outdoors: "%{degrees}° warmer than outdoors"
-      cooler_than_outdoors: "%{degrees}° cooler than outdoors"
-      same_as_outdoors: Same as outdoors
+      humidity: Humedad
+      warmer_than_outdoors: "%{degrees}° más que fuera"
+      cooler_than_outdoors: "%{degrees}° menos que fuera"
+      same_as_outdoors: Igual que fuera
       air:
-        good: Fresh
-        elevated: Open a window
-        high: Air it out
+        good: Aire fresco
+        elevated: Abre una ventana
+        high: Ventila ahora
     parcel:
       delivery_by: Entrega Prevista
       empty: No hay envíos
@@ -183,44 +183,44 @@ es-ES:
           day: Cubierto
           night: Cubierto
         - code: 1012
-          day: Haze
-          night: Haze
+          day: Calima
+          night: Calima
         - code: 1015
-          day: Dust Haze
-          night: Dust Haze
+          day: Polvo en suspensión
+          night: Polvo en suspensión
         - code: 1018
-          day: Blowing Dust
-          night: Blowing Dust
+          day: Polvareda
+          night: Polvareda
         - code: 1021
-          day: Dust Storm
-          night: Dust Storm
+          day: Tormenta de polvo
+          night: Tormenta de polvo
         - code: 1024
-          day: Sandstorm
-          night: Sandstorm
+          day: Tormenta de arena
+          night: Tormenta de arena
         - code: 1027
-          day: Severe Sandstorm
-          night: Severe Sandstorm
+          day: Tormenta de arena intensa
+          night: Tormenta de arena intensa
         - code: 1030
           day: Neblina
           night: Neblina
         - code: 1033
-          day: Smoke
-          night: Smoke
+          day: Humo
+          night: Humo
         - code: 1036
-          day: Smoky Haze
-          night: Smoky Haze
+          day: Bruma de humo
+          night: Bruma de humo
         - code: 1039
-          day: Smog
-          night: Smog
+          day: Esmog
+          night: Esmog
         - code: 1042
-          day: Severe Smog
-          night: Severe Smog
+          day: Esmog intenso
+          night: Esmog intenso
         - code: 1045
-          day: Saharan Dust
-          night: Saharan Dust
+          day: Polvo sahariano
+          night: Polvo sahariano
         - code: 1048
-          day: Dust
-          night: Dust
+          day: Polvo
+          night: Polvo
         - code: 1063
           day: Lluvia Ligera
           night: Lluvia Ligera
@@ -785,8 +785,8 @@ es-ES:
       no_tasks: No hay tareas que mostrar
       tasks: Tareas
       days_overdue:
-        one: "%{count} day ago"
-        other: "%{count} days ago"
+        one: "Hace %{count} día"
+        other: "Hace %{count} días"
     upcoming_movies:
       release_date: 'Fecha de estreno: %{date}'
       title: Películas
@@ -888,8 +888,8 @@ es-ES:
         impressions: Impresiones
         ctr: CTR
         position: Posición media
-        change: Change
+        change: Variación
       columns:
         query: Consulta
         page: Página
-      no_rows: Nothing to show for this period
+      no_rows: Sin datos en este periodo
