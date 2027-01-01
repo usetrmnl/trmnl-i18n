@@ -428,6 +428,12 @@ raw:
       today: renders.days_left_until.today
       target: renders.days_left_until.target
       title: renders.days_left_until.title
+      days_passed:
+        one: renders.days_left_until.days_passed.one
+        other: renders.days_left_until.days_passed.other
+      days_left:
+        one: renders.days_left_until.days_left.one
+        other: renders.days_left_until.days_left.other
     home_assistant:
       no_area: renders.home_assistant.no_area
       lights_on: renders.home_assistant.lights_on
