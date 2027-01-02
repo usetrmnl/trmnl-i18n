@@ -205,6 +205,9 @@ raw:
           hint: account.index.sections.payouts.hint
           not_set: account.index.sections.payouts.not_set
           needs_update: account.index.sections.payouts.needs_update
+        delete:
+          title: account.index.sections.delete.title
+          hint: account.index.sections.delete.hint
       author_digest: account.index.author_digest
       author_digest_hint: account.index.author_digest_hint
       community_emails: account.index.community_emails
@@ -379,6 +382,35 @@ raw:
       saved: account.payouts.saved
       saved_and_emailed: account.payouts.saved_and_emailed
       decline_body: account.payouts.decline_body
+      second_factor_needed: account.payouts.second_factor_needed
+    delete:
+      intro: account.delete.intro
+      removes_data: account.delete.removes_data
+      unlinks_devices: account.delete.unlinks_devices
+      ends_licenses: account.delete.ends_licenses
+      ends_subscriptions: account.delete.ends_subscriptions
+      deletes_developer_apps: account.delete.deletes_developer_apps
+      refunds_trial: account.delete.refunds_trial
+      keeps_records: account.delete.keeps_records
+      password_hint: account.delete.password_hint
+      button: account.delete.button
+      confirm: account.delete.confirm
+      scheduled: account.delete.scheduled
+      scheduled_badge: account.delete.scheduled_badge
+      scheduled_hint: account.delete.scheduled_hint
+      undo: account.delete.undo
+      undone: account.delete.undone
+      blocked: account.delete.blocked
+      contact_support_html: account.delete.contact_support_html
+      chat: account.delete.chat
+      chat_prompt: account.delete.chat_prompt
+      refused:
+        staff: account.delete.refused.staff
+        unpaid_payout: account.delete.refused.unpaid_payout
+        recipes: account.delete.refused.recipes
+    current_password:
+      email_hint: account.current_password.email_hint
+      password_hint: account.current_password.password_hint
   dashboard:
     index:
       title: dashboard.index.title
@@ -703,6 +735,7 @@ raw:
         other: devices.edit.guest_mode_missing_from_saved_playlists.other
       offline_email_notification: devices.edit.offline_email_notification
       offline_email_notification_hint: devices.edit.offline_email_notification_hint
+      mac_address_blank_keeps_saved: devices.edit.mac_address_blank_keeps_saved
     discover_persona:
       label: devices.discover_persona.label
       disabled_hint: devices.discover_persona.disabled_hint
@@ -1101,6 +1134,7 @@ raw:
       level: logs.index.level
       only_plugin: logs.index.only_plugin
       show_all: logs.index.show_all
+      time_in_zone: logs.index.time_in_zone
     log:
       expand: logs.log.expand
   markups:
@@ -1689,6 +1723,7 @@ raw:
       zoom_in_hint: markups.markup_editor.zoom_in_hint
       phone_panel: markups.markup_editor.phone_panel
       phone_panel_preview: markups.markup_editor.phone_panel_preview
+      tools: markups.markup_editor.tools
   mfa:
     disable_otp:
       success: mfa.disable_otp.success
@@ -1711,6 +1746,22 @@ raw:
       reset_hint: mfa.verify_otp.reset_hint
       reset_pending: mfa.verify_otp.reset_pending
       no_device: mfa.verify_otp.no_device
+    backup_codes:
+      title: mfa.backup_codes.title
+      hint: mfa.backup_codes.hint
+      save_now: mfa.backup_codes.save_now
+      copy: mfa.backup_codes.copy
+      generate: mfa.backup_codes.generate
+      use: mfa.backup_codes.use
+      disable_hint: mfa.backup_codes.disable_hint
+      remaining:
+        zero: mfa.backup_codes.remaining.zero
+        one: mfa.backup_codes.remaining.one
+        other: mfa.backup_codes.remaining.other
+      used:
+        zero: mfa.backup_codes.used.zero
+        one: mfa.backup_codes.used.one
+        other: mfa.backup_codes.used.other
   playlist_items:
     index:
       title: playlists.index.title
@@ -1976,6 +2027,10 @@ raw:
         featured_image: plugins.my.form.featured_image
         featured_image_hint: plugins.my.form.featured_image_hint
         name_placeholder: plugins.my.form.name_placeholder
+      destroy:
+        still_installed: plugins.my.destroy.still_installed
+      edit:
+        delete_confirm: plugins.my.edit.delete_confirm
     new:
       title: plugins.new.title
       tagline: plugins.new.tagline
@@ -2028,6 +2083,9 @@ raw:
       recipe_lander:
         available_settings: plugins.recipes.recipe_lander.available_settings
         fork_warning: plugins.recipes.recipe_lander.fork_warning
+      second_factor:
+        needed_to_publish: plugins.recipes.second_factor.needed_to_publish
+        published_without_one: plugins.recipes.second_factor.published_without_one
     show:
       full_view_not_available: plugins.show.full_view_not_available
       half_horizontal_view_not_available: plugins.show.half_horizontal_view_not_available
@@ -2189,6 +2247,7 @@ raw:
       account_disconnected: plugin_settings.form.account_disconnected
       lat_lon_unavailable: plugin_settings.form.lat_lon_unavailable
       back_to_dashboard: plugin_settings.form.back_to_dashboard
+      plus_refresh_owner_only: plugin_settings.form.plus_refresh_owner_only
     import:
       archive_too_large: plugin_settings.import.archive_too_large
       missing_entry: plugin_settings.import.missing_entry
@@ -2208,6 +2267,12 @@ raw:
       removed_options_in_use:
         one: plugin_settings.update.removed_options_in_use.one
         other: plugin_settings.update.removed_options_in_use.other
+      changed_since_page_opened: plugin_settings.update.changed_since_page_opened
+      kept_newer_values: plugin_settings.update.kept_newer_values
+      hidden_field_kept: plugin_settings.update.hidden_field_kept
+      oauth_server_kept: plugin_settings.update.oauth_server_kept
+      polling_destination_kept: plugin_settings.update.polling_destination_kept
+      remote_list_kept: plugin_settings.update.remote_list_kept
     add_to_playlist:
       added_to_device: plugin_settings.add_to_playlist.added_to_device
     remote_select:
@@ -2414,6 +2479,8 @@ raw:
       stored: plugin_settings.field.stored
       xhr_endpoint_oauth_gap_html: plugin_settings.field.xhr_endpoint_oauth_gap_html
       optional: plugin_settings.field.optional
+      hidden_from_staff: plugin_settings.field.hidden_from_staff
+      remove_saved_secret: plugin_settings.field.remove_saved_secret
     google_photos:
       import_session:
         no_picked_media: plugin_settings.google_photos.import_session.no_picked_media
@@ -2528,6 +2595,14 @@ raw:
       message: plugin_settings.upsell_color_device_nudge.message
       frame: plugin_settings.upsell_color_device_nudge.frame
       bwry: plugin_settings.upsell_color_device_nudge.bwry
+    retired_recipe_banner:
+      message: plugin_settings.retired_recipe_banner.message
+    webhook_url:
+      changed_by_us: plugin_settings.webhook_url.changed_by_us
+      change: plugin_settings.webhook_url.change
+      change_confirm: plugin_settings.webhook_url.change_confirm
+      changed: plugin_settings.webhook_url.changed
+    stock_symbols_without_price: plugin_settings.stock_symbols_without_price
   recipes:
     index:
       newest_to_oldest: recipes.index.newest_to_oldest
@@ -3164,6 +3239,9 @@ raw:
         interval: apps.room_booking.billing.interval
         monthly_html: apps.room_booking.billing.monthly_html
         trade_in_trial_total: apps.room_booking.billing.trade_in_trial_total
+        added_owner_subscribes: apps.room_booking.billing.added_owner_subscribes
+        locked_for_member: apps.room_booking.billing.locked_for_member
+        owner_only: apps.room_booking.billing.owner_only
       tagline: apps.room_booking.tagline
       sync_failure_email:
         subject: apps.room_booking.sync_failure_email.subject
@@ -4322,6 +4400,7 @@ raw:
       firmware_version: apps.fleet.firmware_version
     bookings:
       read_only_booking_error: apps.bookings.read_only_booking_error
+      microsoft_mailbox_unavailable: apps.bookings.microsoft_mailbox_unavailable
     chess:
       tagline: apps.chess.tagline
       back_to_matches: apps.chess.back_to_matches
@@ -4689,6 +4768,7 @@ raw:
       posts: shared.rss_feeds.posts
     header:
       logo: shared.header.logo
+      language: shared.header.language
     nav:
       contact: shared.nav.contact
       sidebar: shared.nav.sidebar
@@ -4719,6 +4799,8 @@ raw:
       switched: account_switches.create.switched
     revoked: account_switches.revoked
     own_account_only: account_switches.own_account_only
+    billing_owner_only: account_switches.billing_owner_only
+    credit_owner_only: account_switches.credit_owner_only
   pages:
     flash_firmware:
       linux_warning: pages.flash_firmware.linux_warning
@@ -4777,6 +4859,11 @@ raw:
       x_restart_button: pages.flash_firmware.x_restart_button
       x_restart_sent: pages.flash_firmware.x_restart_sent
       x_screen_frozen: pages.flash_firmware.x_screen_frozen
+      zectrix_flash: pages.flash_firmware.zectrix_flash
+      zectrix_flash_wake: pages.flash_firmware.zectrix_flash_wake
+      zectrix_flash_reset: pages.flash_firmware.zectrix_flash_reset
+      zectrix_restart_wait: pages.flash_firmware.zectrix_restart_wait
+      zectrix_restart_fallback: pages.flash_firmware.zectrix_restart_fallback
     home:
       hero:
         title: pages.home.hero.title
@@ -5055,6 +5142,7 @@ raw:
         other: pages.byod.submissions.other
       og_description: pages.byod.og_description
       link_to_section: pages.byod.link_to_section
+      buy_license: pages.byod.buy_license
     claim_a_device:
       meta_title: pages.claim_a_device.meta_title
       title: pages.claim_a_device.title
@@ -6459,6 +6547,7 @@ raw:
       export_bundle: user_themes.form.export_bundle
       fit_to_screen: user_themes.form.fit_to_screen
       sample_mashup: user_themes.form.sample_mashup
+    not_accepted: user_themes.not_accepted
   timelines:
     trace:
       outcomes:
@@ -6782,6 +6871,9 @@ raw:
       coral_edition: ai_allowance.sources.coral_edition
       admin: ai_allowance.sources.admin
       topup: ai_allowance.sources.topup
+    used_up_owner_only: ai_allowance.used_up_owner_only
+    no_key_owner_only: ai_allowance.no_key_owner_only
+    model_key_owner_only: ai_allowance.model_key_owner_only
   integration_overviews:
     alias: integration_overviews.alias
     apple_calendar: integration_overviews.apple_calendar
@@ -6930,6 +7022,7 @@ raw:
       description_html: byod_trials.ended.description_html
       pay_html: byod_trials.ended.pay_html
       title: byod_trials.ended.title
+      description_owner_only: byod_trials.ended.description_owner_only
     convert:
       no_trial_device: byod_trials.convert.no_trial_device
       success: byod_trials.convert.success
@@ -7011,6 +7104,7 @@ raw:
     finish_setup: missing_devices.finish_setup
     byod_license_html: missing_devices.byod_license_html
     byod_license_link: missing_devices.byod_license_link
+    linked_to_another_account: missing_devices.linked_to_another_account
   appearance:
     default_theme: appearance.default_theme
     orientations:
@@ -7045,6 +7139,7 @@ raw:
       unreachable: health_status_banner.next_steps.unreachable
       reselect: health_status_banner.next_steps.reselect
       workspace_blocked: health_status_banner.next_steps.workspace_blocked
+      companion_app_events_unused: health_status_banner.next_steps.companion_app_events_unused
     ask_support: health_status_banner.ask_support
     error_label: health_status_banner.error_label
     retry_count: health_status_banner.retry_count
@@ -7727,6 +7822,15 @@ raw:
     calendar:
       companion_app_not_synced: plugin_errors.calendar.companion_app_not_synced
       no_usable_ics_feeds: plugin_errors.calendar.no_usable_ics_feeds
+      feed_connection_closed: plugin_errors.calendar.feed_connection_closed
+      feed_server_not_found: plugin_errors.calendar.feed_server_not_found
+      feed_server_unreachable: plugin_errors.calendar.feed_server_unreachable
+      feed_timed_out: plugin_errors.calendar.feed_timed_out
+      feed_untrusted_certificate: plugin_errors.calendar.feed_untrusted_certificate
+      feed_without_secure_connection: plugin_errors.calendar.feed_without_secure_connection
+      icloud_unavailable: plugin_errors.calendar.icloud_unavailable
+      feed_unreadable: plugin_errors.calendar.feed_unreadable
+      companion_app_events_unused: plugin_errors.calendar.companion_app_events_unused
     chatgpt:
       unavailable: plugin_errors.chatgpt.unavailable
     clicky:
@@ -7810,6 +7914,7 @@ raw:
       location_invalid: plugin_errors.tempest_weather_station.location_invalid
       location_required: plugin_errors.tempest_weather_station.location_required
       stations_unavailable: plugin_errors.tempest_weather_station.stations_unavailable
+      reconnect: plugin_errors.tempest_weather_station.reconnect
     the_office:
       unavailable: plugin_errors.the_office.unavailable
     third_party_plugin:
@@ -7842,6 +7947,10 @@ raw:
       select_site: plugin_errors.google_search_console.select_site
     web_page_ai:
       unreadable: plugin_errors.web_page_ai.unreadable
+    notion:
+      reconnect: plugin_errors.notion.reconnect
+    google_calendar:
+      select_calendar: plugin_errors.google_calendar.select_calendar
   assistants:
     chat_list:
       label: assistants.chat_list.label
@@ -7896,6 +8005,24 @@ raw:
       clear_playlist_warning:
         one: assistants.event.clear_playlist_warning.one
         other: assistants.event.clear_playlist_warning.other
+      action_questions:
+        addDevicePlaylistItem: assistants.event.action_questions.addDevicePlaylistItem
+        bulkUpdateDevicePlaylist: assistants.event.action_questions.bulkUpdateDevicePlaylist
+        createDeviceMashup: assistants.event.action_questions.createDeviceMashup
+        createPluginSetting: assistants.event.action_questions.createPluginSetting
+        deletePlaylistItem: assistants.event.action_questions.deletePlaylistItem
+        deletePluginSetting: assistants.event.action_questions.deletePluginSetting
+        identifyDevice: assistants.event.action_questions.identifyDevice
+        installRecipe: assistants.event.action_questions.installRecipe
+        reorderDevicePlaylist: assistants.event.action_questions.reorderDevicePlaylist
+        replacePlaylistItemSchedule: assistants.event.action_questions.replacePlaylistItemSchedule
+        resetPluginSettingHealth: assistants.event.action_questions.resetPluginSettingHealth
+        updateDevice: assistants.event.action_questions.updateDevice
+        updateMashup: assistants.event.action_questions.updateMashup
+        updatePlaylistItem: assistants.event.action_questions.updatePlaylistItem
+        updatePluginSetting: assistants.event.action_questions.updatePluginSetting
+        updatePluginSettingFields: assistants.event.action_questions.updatePluginSettingFields
+        deleteMyPlugin: assistants.event.action_questions.deleteMyPlugin
     field_list:
       'yes': assistants.field_list.yes
       'no': assistants.field_list.no
@@ -8022,6 +8149,8 @@ raw:
     starter_prompts:
       add_plugin: assistants.starter_prompts.add_plugin
       add_recipe: assistants.starter_prompts.add_recipe
+      add_plugin_to_device: assistants.starter_prompts.add_plugin_to_device
+      add_recipe_to_device: assistants.starter_prompts.add_recipe_to_device
     feed_card:
       new_plugins:
         title: assistants.feed_card.new_plugins.title
@@ -8054,6 +8183,8 @@ raw:
     friendly_id_example: signup.friendly_id_example
     go_here: signup.go_here
     select_time_zone: signup.select_time_zone
+    add_tv_next: signup.add_tv_next
+    did_you_mean: signup.did_you_mean
   wall_shares:
     show:
       title: wall_shares.show.title
@@ -8121,6 +8252,8 @@ raw:
       subscribe_monthly: signage_billing.show.subscribe_monthly
       subscribe_annual: signage_billing.show.subscribe_annual
       manage: signage_billing.show.manage
+    paused_plugin: signage_billing.paused_plugin
+    paused_plugin_owner_only: signage_billing.paused_plugin_owner_only
   last_seen: last_seen
   never_checked_in: never_checked_in
   saved_playlist_switches:
@@ -8175,3 +8308,115 @@ raw:
     create:
       failed: github_logins.create.failed
       verified: github_logins.create.verified
+  shared_notes:
+    owner:
+      reset_link: shared_notes.owner.reset_link
+      reset_link_confirm: shared_notes.owner.reset_link_confirm
+      reset_link_done: shared_notes.owner.reset_link_done
+      pause: shared_notes.owner.pause
+      resume: shared_notes.owner.resume
+      paused: shared_notes.owner.paused
+      running: shared_notes.owner.running
+      pause_done: shared_notes.owner.pause_done
+      resume_done: shared_notes.owner.resume_done
+    page:
+      empty_waiting: shared_notes.page.empty_waiting
+      edit: shared_notes.page.edit
+      edit_heading: shared_notes.page.edit_heading
+      keep_it_up: shared_notes.page.keep_it_up
+      paused: shared_notes.page.paused
+      resume: shared_notes.page.resume
+      title: shared_notes.page.title
+      eyebrow: shared_notes.page.eyebrow
+      heading: shared_notes.page.heading
+      lede: shared_notes.page.lede
+      now_heading: shared_notes.page.now_heading
+      empty: shared_notes.page.empty
+      photo_alt: shared_notes.page.photo_alt
+      photo_only: shared_notes.page.photo_only
+      from: shared_notes.page.from
+      showing_since: shared_notes.page.showing_since
+      changes_at: shared_notes.page.changes_at
+      send_heading: shared_notes.page.send_heading
+      message: shared_notes.page.message
+      message_hint: shared_notes.page.message_hint
+      photo: shared_notes.page.photo
+      photo_hint: shared_notes.page.photo_hint
+      your_name: shared_notes.page.your_name
+      show_now: shared_notes.page.show_now
+      send: shared_notes.page.send
+      sending: shared_notes.page.sending
+      sent: shared_notes.page.sent
+      saved: shared_notes.page.saved
+      too_many: shared_notes.page.too_many
+      full: shared_notes.page.full
+      next_heading: shared_notes.page.next_heading
+      about: shared_notes.page.about
+      retired_at: shared_notes.page.retired_at
+      next_empty: shared_notes.page.next_empty
+      show_now_action: shared_notes.page.show_now_action
+      change_order: shared_notes.page.change_order
+      order_heading: shared_notes.page.order_heading
+      order_hint: shared_notes.page.order_hint
+      order_place: shared_notes.page.order_place
+      order_next: shared_notes.page.order_next
+      order_last: shared_notes.page.order_last
+      cancel: shared_notes.page.cancel
+      delivered: shared_notes.page.delivered
+      last_check_in: shared_notes.page.last_check_in
+      waiting: shared_notes.page.waiting
+      when_summary: shared_notes.page.when_summary
+      screen_hours: shared_notes.page.screen_hours
+      when_any: shared_notes.page.when_any
+      when_day: shared_notes.page.when_day
+      when_daily: shared_notes.page.when_daily
+      when_date: shared_notes.page.when_date
+      when_from: shared_notes.page.when_from
+      when_to: shared_notes.page.when_to
+      window_day: shared_notes.page.window_day
+      window_daily: shared_notes.page.window_daily
+      waits_for: shared_notes.page.waits_for
+      retire: shared_notes.page.retire
+      retire_now: shared_notes.page.retire_now
+      kind_note: shared_notes.page.kind_note
+      kind_photo: shared_notes.page.kind_photo
+      rotate_summary: shared_notes.page.rotate_summary
+      retired_summary:
+        zero: shared_notes.page.retired_summary.zero
+        one: shared_notes.page.retired_summary.one
+        other: shared_notes.page.retired_summary.other
+      rotate_heading: shared_notes.page.rotate_heading
+      save: shared_notes.page.save
+      every:
+        m15: shared_notes.page.every.m15
+        m30: shared_notes.page.every.m30
+        m60: shared_notes.page.every.m60
+        m120: shared_notes.page.every.m120
+        m240: shared_notes.page.every.m240
+        m720: shared_notes.page.every.m720
+        m1440: shared_notes.page.every.m1440
+      retired_empty: shared_notes.page.retired_empty
+      restore: shared_notes.page.restore
+      delete: shared_notes.page.delete
+      private_link: shared_notes.page.private_link
+  admin:
+    second_factor:
+      set_one_up: admin.second_factor.set_one_up
+      use_it_to_sign_in: admin.second_factor.use_it_to_sign_in
+      use_it_to_change: admin.second_factor.use_it_to_change
+    impersonation:
+      second_factor: admin.impersonation.second_factor
+      approve_app: admin.impersonation.approve_app
+      lasting_access: admin.impersonation.lasting_access
+  email_confirmations:
+    api_keys_wait: email_confirmations.api_keys_wait
+    banner:
+      message: email_confirmations.banner.message
+      resend: email_confirmations.banner.resend
+    link_invalid: email_confirmations.link_invalid
+    required: email_confirmations.required
+    resent: email_confirmations.resent
+    too_many: email_confirmations.too_many
+  devise:
+    failure:
+      account_locked: devise.failure.account_locked

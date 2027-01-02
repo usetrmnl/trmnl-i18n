@@ -205,6 +205,9 @@ es-ES:
           hint: How we pay your Creator Fund and referral earnings
           not_set: Not set
           needs_update: Needs update
+        delete:
+          title: Delete account
+          hint: Permanently remove your account and its data
       author_digest: Resumen para autores
       author_digest_hint: Un correo semanal sobre tus plugins publicados que solo se envía cuando hay novedades.
       community_emails: Correos de la comunidad
@@ -379,6 +382,35 @@ es-ES:
       saved: Payouts saved.
       saved_and_emailed: Payouts saved. We sent a confirmation to %{email}.
       decline_body: We don't pay you while this is on, and we don't keep the earnings for later. Your Creator Fund share goes to the other authors.
+      second_factor_needed: To keep your Creator Fund earnings safe, please add two-factor authentication (2FA) or a passkey before the January 2027 payout. If you need more time, your earnings are saved and we pay them once it is on. __Set one up__
+    delete:
+      intro: You can undo this for %{count} days. After that, we will
+      removes_data: Delete your plugins, playlists, screens, saved connections and chats.
+      unlinks_devices: Unlink your TRMNL devices, so you or someone else can set them up again.
+      ends_licenses: Delete your BYOD and virtual devices, and their licenses.
+      ends_subscriptions: Cancel your subscriptions, including TRMNL+, Room Booking and Signage. If one renews before then, cancel it first.
+      deletes_developer_apps: Delete your developer apps. Anyone who connected one to their TRMNL account loses that connection.
+      refunds_trial: Refund your $1 trial fee.
+      keeps_records: Shop orders, support conversations and past payouts are kept separately.
+      password_hint: Enter your password to confirm it's you.
+      button: Delete my account
+      confirm: Delete your account and all its data?
+      scheduled: Your account will be deleted after %{date}
+      scheduled_badge: Deleted after %{date}
+      scheduled_hint: Everything keeps working until then. Change your mind any time before that date.
+      undo: Keep my account
+      undone: Your account won't be deleted.
+      blocked: This account can't be deleted yet
+      contact_support_html: Chat with us or write to %{email}, and we'll help you sort it out.
+      chat: Chat with us
+      chat_prompt: I'd like to delete my account, but the page says it can't be deleted yet.
+      refused:
+        staff: Staff accounts can't be deleted here.
+        unpaid_payout: This account has a payout we haven't sent yet. It has to be paid first.
+        recipes: These recipes or plugins are published, unlisted, in review or used by other people. They have to be handled first, then the account can be deleted.
+    current_password:
+      email_hint: You only need this to change your email address.
+      password_hint: You need this to set a new password.
   dashboard:
     index:
       title: Panel de control
@@ -703,6 +735,7 @@ es-ES:
         other: "%{playlists} don't have this screen. Guest Mode resets when this device switches to them."
       offline_email_notification: Offline Email Notification
       offline_email_notification_hint: Get an email when your device stops checking in, 12 hours after it was due.
+      mac_address_blank_keeps_saved: Leave blank to keep the saved address
     discover_persona:
       label: Persona y Descubrir
       disabled_hint: No disponible en los TRMNL en modo espejo. Gestiona las recomendaciones desde el dispositivo principal.
@@ -1101,6 +1134,7 @@ es-ES:
       level: Nivel
       only_plugin: Solo registros de %{name}.
       show_all: Mostrar todos los registros
+      time_in_zone: Time (%{time_zone})
     log:
       expand: Expandir
   markups:
@@ -1689,6 +1723,7 @@ es-ES:
       zoom_in_hint: Amplía la vista para empezar
       phone_panel: Mostrar la vista previa o el código
       phone_panel_preview: Vista previa
+      tools: Tools
   mfa:
     disable_otp:
       success: 2FA deshabilitado
@@ -1705,12 +1740,28 @@ es-ES:
     verify_otp:
       verify: Verificar
       reset: Restablecer MFA
-      reset_instructions: Pulsa el botón en la parte trasera de tu TRMNL para generar un código de reinicio
+      reset_instructions: Press the button on your TRMNL to show a reset code. On a TRMNL X, tap the middle of the touchbar, then choose Next Screen if a menu opens.
       success: 2FA exitoso
       error: Código OTP inválido
       reset_hint: "¿Has perdido el acceso a tu aplicación de autenticación? Podemos mostrarte un código de un solo uso en tu TRMNL."
       reset_pending: Se ha enviado un código de un solo uso a tu TRMNL. Aparecerá la próxima vez que se conecte. Mientras tanto, puedes seguir usando tu aplicación de autenticación.
       no_device: Ninguno de tus TRMNL se ha conectado recientemente, así que no podemos mostrarte un código de restablecimiento. Contacta con soporte.
+    backup_codes:
+      title: Backup codes
+      hint: Use a backup code to sign in when you do not have your authenticator app. Each code works once.
+      save_now: Save these codes now, for example in your password manager. We show them only once. Codes you made earlier no longer work.
+      copy: Copy codes
+      generate: Generate new codes
+      use: Use a backup code
+      disable_hint: A backup code also works as the OTP.
+      remaining:
+        zero: You have no backup codes. Enter your password and a code from your authenticator app to make some.
+        one: You have 1 backup code left.
+        other: You have %{count} backup codes left.
+      used:
+        zero: You signed in with your last backup code. Generate new codes, or turn off 2FA with a TRMNL reset code if you lost your authenticator.
+        one: You signed in with a backup code. You have 1 left.
+        other: You signed in with a backup code. You have %{count} left.
   playlist_items:
     index:
       title: Lista de reproducción
@@ -1976,6 +2027,10 @@ es-ES:
         featured_image: Imagen destacada
         featured_image_hint: Instala este plugin y, desde sus ajustes, elige la pantalla actual como imagen destacada.
         name_placeholder: Horarios del metro
+      destroy:
+        still_installed: This plugin is still installed. Delete every install first, then delete the plugin.
+      edit:
+        delete_confirm: Delete this plugin? Its client ID and secret stop working. This cannot be undone.
     new:
       title: Crear plugin
       tagline: Otros usuarios podrán instalar tu plugin.
@@ -2028,6 +2083,9 @@ es-ES:
       recipe_lander:
         available_settings: Ajustes disponibles
         fork_warning: 'Al hacer un fork, creas una copia de la receta que puedes editar. Los cambios del autor ya no llegan solos a tu copia: en los ajustes de tu plugin verás cuándo cambia la receta y podrás incorporar esos cambios desde allí.'
+      second_factor:
+        needed_to_publish: Publishing needs two-factor authentication (2FA) or a passkey on your account, because other people will install your recipe. Set one up on the Security page of your account, then submit again.
+        published_without_one: Your account has no two-factor authentication (2FA) or passkey. This recipe stays live and you can still edit it, but you need one to publish another recipe. __Set one up__
     show:
       full_view_not_available: Vista completa no disponible
       half_horizontal_view_not_available: Mitad horizontal no disponible
@@ -2189,6 +2247,7 @@ es-ES:
       account_disconnected: Ya no está conectada
       lat_lon_unavailable: Location search is not working right now. Paste coordinates like 33.74,-84.38 instead.
       back_to_dashboard: Back to Dashboard
+      plus_refresh_owner_only: Rates shown in gray need TRMNL+. Only the account owner can add it.
     import:
       archive_too_large: El archivo ZIP es demasiado grande (%{max_mb} MB máximo)
       missing_entry: El archivo ZIP no contiene %{filename}
@@ -2204,10 +2263,16 @@ es-ES:
     update:
       success: Configuración del plugin actualizada con éxito
       required_fields_missing: Rellena %{fields} para terminar de configurar este plugin.
-      oauth_disconnected: Se han guardado los ajustes. Como han cambiado los permisos, se ha interrumpido la conexión por OAuth. Vuelve a conectarla.
+      oauth_disconnected: Settings saved. OAuth was disconnected because the Client ID or scopes changed. Please reconnect.
       removed_options_in_use:
         one: 'Se han guardado los cambios. 1 instalación sigue usando los valores que has quitado: %{values}. Su pantalla podría dejar de funcionar si la plantilla ya no admite esos valores.'
         other: 'Se han guardado los cambios. %{count} instalaciones siguen usando los valores que has quitado: %{values}. Sus pantallas podrían dejar de funcionar si la plantilla ya no admite esos valores.'
+      changed_since_page_opened: 'Nothing was saved, because these fields changed after you opened this page: %{fields}. Save again to use what is on this page, or reload the page to get the newer version.'
+      kept_newer_values: 'Saved. We kept the newer version of these fields, which changed after you opened this page: %{fields}.'
+      hidden_field_kept: Only the account owner can change a form field that holds a hidden value.
+      oauth_server_kept: Only the account owner can move an OAuth token URL to another server.
+      polling_destination_kept: This plugin sends hidden values to its polling URL. Only the account owner can change the URL's server, port or http and https, or add Liquid to it.
+      remote_list_kept: This plugin holds hidden values. Only the account owner can add or change a remote list in its form fields.
     add_to_playlist:
       added_to_device: Añadido a la lista de reproducción de «%{device}»
     remote_select:
@@ -2414,6 +2479,8 @@ es-ES:
       stored: 'Guardado: %{value}'
       xhr_endpoint_oauth_gap_html: Este desplegable usa <code>endpoint</code>, que se ejecuta en el navegador y no puede enviar tu token de OAuth. Para llamar a una API que requiere autenticación, usa un bloque <code>remote:</code>.
       optional: "(optional)"
+      hidden_from_staff: Only the account owner can see or change it, and saving this form keeps it.
+      remove_saved_secret: Remove the saved secret when I save. Some providers, such as Google, still need it with PKCE.
     google_photos:
       import_session:
         no_picked_media: No se ha encontrado ninguna foto seleccionada en esta sesión.
@@ -2528,6 +2595,14 @@ es-ES:
       message: Your photos look best on a color screen.
       frame: See TRMNL Frame
       bwry: See TRMNL BWRY
+    retired_recipe_banner:
+      message: This recipe has been discontinued. It no longer refreshes, and your devices skip it.
+    webhook_url:
+      changed_by_us: Your webhook URL was changed on %{date} as a precaution. Your sender is still using the old one, so nothing new is arriving and this plugin shows the last data from before the change. To fix it, copy the new URL on this page and put it into whatever sends the data.
+      change: Change webhook URL
+      change_confirm: The old URL stops working at once. Nothing new arrives until you put the new URL into whatever sends the data. Change it?
+      changed: The webhook URL is changed. Copy the new one and put it into whatever sends the data.
+    stock_symbols_without_price: TRMNL has no price for %{symbols}. Correct or remove it, then save again. For another exchange, end the ticker with .ETR, .NSE, .LON or .TSE. For an index, use an ETF such as SPY.
   recipes:
     index:
       newest_to_oldest: más nuevas a más antiguas
@@ -3164,6 +3239,9 @@ es-ES:
         interval: Periodo de facturación
         monthly_html: Mensual &mdash; $%{price}/recurso
         trade_in_trial_total: 'Estimated first annual charge after the trial with your trade-in credit: %{total} before taxes or other discounts.'
+        added_owner_subscribes: Added. It appears on the screen once the account owner sets up billing.
+        locked_for_member: Nothing was changed. The account owner must set up billing first.
+        owner_only: Only the account owner can manage billing.
       tagline: Horarios de salas en tus pantallas, con reservas mediante código QR de TRMNL.
       sync_failure_email:
         subject: No se ha podido sincronizar el calendario «%{name}» de Reservas
@@ -4345,6 +4423,7 @@ es-ES:
       firmware_version: Firmware %{version}
     bookings:
       read_only_booking_error: Este calendario es de solo lectura. La cuenta de Google conectada necesita permisos para realizar cambios y gestionar las reservas.
+      microsoft_mailbox_unavailable: Microsoft says this account has no active mailbox. Ask your Microsoft 365 admin to check that Exchange Online is turned on for it.
     chess:
       tagline: Juega al ajedrez por turnos en tu TRMNL con un amigo, esté al otro lado de la ciudad o sentado a la mesa de la cocina.
       back_to_matches: Volver a partidas
@@ -4712,6 +4791,7 @@ es-ES:
       posts: 'TRMNL: Publicaciones'
     header:
       logo: Logo
+      language: Language
     nav:
       contact: Contacto
       sidebar: Barra lateral
@@ -4742,6 +4822,8 @@ es-ES:
       switched: Ahora gestionas la cuenta de %{name}
     revoked: Se ha revocado tu acceso a esa cuenta
     own_account_only: Primero vuelve a tu propia cuenta
+    billing_owner_only: Only the account owner can manage billing.
+    credit_owner_only: Only the account owner can add it.
   pages:
     flash_firmware:
       linux_warning: El flasheo desde Linux suele fallar porque Chrome no puede abrir el puerto serie. Añade tu usuario al grupo dialout (sudo usermod -aG dialout $USER), cierra sesión y vuelve a iniciarla antes de reintentarlo. Si sigue sin funcionar, utiliza Chrome o Edge en un Mac o PC con Windows.
@@ -4800,6 +4882,11 @@ es-ES:
       x_restart_button: Reiniciar mi X
       x_restart_sent: Se ha enviado la orden de reinicio. La pantalla cambiará en unos segundos.
       x_screen_frozen: Si la pantalla no cambia en 2 minutos o ya estaba bloqueada antes de instalar el firmware, puede que el X siga en modo de instalación. Deja conectado el cable, espera 2 minutos y pulsa el botón de abajo.
+      zectrix_flash: You usually don't need to press anything. Keep the USB-C cable in and go to Step 4.
+      zectrix_flash_wake: If the device isn't in the list in Step 4, hold the round button on the front until it appears, then let go.
+      zectrix_flash_reset: If it still doesn't connect, hold the round button, press the reset pinhole on the left side once, then let go of the round button. Try Step 4 again.
+      zectrix_restart_wait: Wait about 20 seconds after the install. The device restarts by itself.
+      zectrix_restart_fallback: If the screen still doesn't change, press the reset pinhole on the left side once.
     home:
       hero:
         title: En el móvil nunca miras una sola cosa
@@ -5078,6 +5165,7 @@ es-ES:
         other: "%{count} fotos"
       og_description: Convierte un Kindle, Kobo, Boox, reMarkable, Raspberry Pi o una placa ESP32 en un panel TRMNL siempre encendido. Elige tu dispositivo para ver cómo configurarlo.
       link_to_section: Ir a %{name}
+      buy_license: Buy a license
     claim_a_device:
       meta_title: Vincular un dispositivo
       title: Vincula un dispositivo
@@ -6487,6 +6575,7 @@ es-ES:
       export_bundle: Descargar tema
       fit_to_screen: Ajustar a la pantalla
       sample_mashup: Mashup sample
+    not_accepted: 'must be one of: %{values}'
   timelines:
     trace:
       outcomes:
@@ -6810,6 +6899,9 @@ es-ES:
       coral_edition: Edición Coral
       admin: Del equipo de TRMNL
       topup: Comprados
+    used_up_owner_only: All usage credits are used up. Only the account owner can add more.
+    no_key_owner_only: This account has no AI key. Only the account owner can add one.
+    model_key_owner_only: This model needs an AI key. Only the account owner can add one.
   integration_overviews:
     alias: |-
       Tu propia imagen en una pantalla TRMNL de tinta electrónica. Alias está pensado para quienes ya generan sus pantallas en otro lugar, como un script en un servidor doméstico. Pega la URL completa de la imagen y el dispositivo la obtendrá directamente de esa dirección. También sirve una URL local como http://localhost:4567/image.png.
@@ -6996,9 +7088,9 @@ es-ES:
 
       Selecciona «Top» para ver los proyectos activos que más han recaudado o «Ending Soon» para ver las campañas que están a punto de terminar. Es el único ajuste.
     language_learning: |-
-      Una palabra en el idioma que estás aprendiendo en una pantalla TRMNL de tinta electrónica. Se muestra la palabra, su significado en inglés y una frase de ejemplo.
+      A word in the language you're learning, on a TRMNL ePaper display. The screen shows the word in that language, what it means, and an example sentence that uses it. Japanese words show their reading above the kanji, and Chinese words their pinyin.
 
-      Elige entre trece idiomas: portugués brasileño, danés, neerlandés, inglés, francés, griego, italiano, japonés, coreano, noruego, español, sueco o turco. Cada actualización avanza a la siguiente palabra de una lista de miles de términos cotidianos y TRMNL guarda tu progreso. Para estudiar una palabra durante más tiempo, reduce la frecuencia de actualización.
+      Pick from 14 languages: Brazilian Portuguese, Chinese, Danish, Dutch, English, French, Greek, Italian, Japanese, Korean, Norwegian, Spanish, Swedish or Turkish. Or paste your own words, or an Anki deck exported as plain text, and TRMNL shows those instead. Each refresh moves you to the next word, in order or shuffled, and TRMNL keeps your place. To test yourself, show the meaning one refresh later. Want to sit with 1 word for longer? Set a slower refresh rate.
     letterboxd: |-
       Tu diario de Letterboxd en una pantalla TRMNL de tinta electrónica. Inicia sesión y verás las películas registradas recientemente con fecha de visionado, año de estreno, valoración en estrellas, un corazón si te gustaron y una marca si las has vuelto a ver. Los diseños grandes añaden el cartel de la última película.
 
@@ -7252,6 +7344,7 @@ es-ES:
       description_html: Pásate a una licencia de por vida por %{price} (se descuenta el $1 de la prueba) o elimina tu cuenta y tus datos. Si eliminas la cuenta o activas una licencia comprada en la tienda, te devolvemos $1.
       pay_html: Pagar %{amount}
       title: Tu prueba gratis de BYOD ha terminado
+      description_owner_only: Only the account owner can pay for a lifetime license or delete the account.
     convert:
       no_trial_device: Tu cuenta no tiene ningún dispositivo de prueba BYOD que convertir, así que no se te ha cobrado nada.
       success: "¡Te damos la bienvenida! Ya tienes una licencia BYOD permanente."
@@ -7340,6 +7433,7 @@ es-ES:
     finish_setup: Este TRMNL no ha terminado de configurar el Wi-Fi. Conéctalo a una red Wi-Fi para que muestre su Friendly ID en pantalla. Si no consigue conectarse, contacta con soporte.
     byod_license_html: Un kit de montaje propio u otro dispositivo BYOD necesita una %{link} para poder detectarse.
     byod_license_link: Licencia BYOD
+    linked_to_another_account: This TRMNL is linked to another account. If that account is yours, log in to it. If not, contact support.
   appearance:
     default_theme: Predeterminado
     orientations:
@@ -7374,6 +7468,7 @@ es-ES:
       unreachable: No se ha podido conectar con el servicio del que obtiene los datos. Lo intentamos de nuevo una vez al día y se reanudará la actualización automáticamente cuando responda.
       reselect: La selección de fotos ha caducado. Vuelve a elegirlas en los ajustes.
       workspace_blocked: El administrador de Google Workspace no ha autorizado TRMNL. Pídele que lo autorice y vuelve a conectar tu cuenta desde los ajustes.
+      companion_app_events_unused: Its calendar link does not work. The TRMNL Companion app has also sent events, but Data Provider is set to ICS Link. To show the app's events, change Data Provider to iPhone App in its settings. To keep using a link, paste a current one.
     ask_support: contactar con soporte
     error_label: Error
     retry_count: 'Reintentos: %{count}'
@@ -8056,6 +8151,15 @@ es-ES:
     calendar:
       companion_app_not_synced: Abre TRMNL Companion en tu iPhone para sincronizar los calendarios
       no_usable_ics_feeds: No hay calendarios ICS que se puedan usar
+      feed_connection_closed: The calendar server closed the connection before it sent the calendar
+      feed_server_not_found: TRMNL could not find the calendar server, so check the address in your calendar link
+      feed_server_unreachable: TRMNL could not connect to the calendar server, so check that it is online and open to the internet
+      feed_timed_out: The calendar server took too long to answer
+      feed_untrusted_certificate: The calendar server's security certificate is not trusted, so it must be renewed or replaced on that server
+      feed_without_secure_connection: TRMNL could not make a secure connection to the calendar server, so check that the calendar link opens in your browser
+      icloud_unavailable: iCloud did not send your calendars
+      feed_unreadable: One of your calendar links did not return a calendar TRMNL can read, so check that each link opens a calendar file
+      companion_app_events_unused: "%{reason}. The TRMNL Companion app has also sent events, but Data Provider is set to ICS Link. To show the app's events, change Data Provider to iPhone App"
     chatgpt:
       unavailable: La API de ChatGPT no está disponible
     clicky:
@@ -8097,7 +8201,7 @@ es-ES:
     kickstarter:
       unavailable: Kickstarter no está disponible
     language_learning:
-      language_missing: No se ha configurado el idioma
+      language_missing: Choose a language or add your own words
     letterboxd:
       credentials_missing: Faltan las credenciales de la API de Letterboxd
       unavailable: Letterboxd no está disponible
@@ -8139,6 +8243,7 @@ es-ES:
       location_invalid: La latitud o la longitud de Tempest no son válidas
       location_required: Indica la latitud y la longitud
       stations_unavailable: Las estaciones de Tempest no están disponibles
+      reconnect: Tempest no longer accepts this connection. Reconnect Tempest in the plugin settings.
     the_office:
       unavailable: No hay citas de The Office disponibles
     third_party_plugin:
@@ -8171,6 +8276,10 @@ es-ES:
       select_site: Selecciona una propiedad de Search Console en los ajustes del plugin
     web_page_ai:
       unreadable: Could not read the page at %{url}. The site may block automated readers.
+    notion:
+      reconnect: Notion no longer accepts this connection. Reconnect Notion in the plugin settings.
+    google_calendar:
+      select_calendar: No calendar is selected, so select at least one in the plugin settings
   assistants:
     chat_list:
       label: Chats
@@ -8225,6 +8334,24 @@ es-ES:
       clear_playlist_warning:
         one: Se eliminará el único elemento de la lista de reproducción de «%{device}».
         other: Se eliminarán los %{count} elementos de la lista de reproducción de «%{device}».
+      action_questions:
+        addDevicePlaylistItem: Add this plugin to the playlist?
+        bulkUpdateDevicePlaylist: Show or hide these playlist items?
+        createDeviceMashup: Add this screen to the playlist?
+        createPluginSetting: Add this plugin to your account?
+        deletePlaylistItem: Remove this item from the playlist?
+        deletePluginSetting: Delete this plugin and its settings, and remove it from every playlist?
+        identifyDevice: Show this device's ID on its screen?
+        installRecipe: Install this recipe?
+        reorderDevicePlaylist: Change the order of this playlist?
+        replacePlaylistItemSchedule: Change when this shows on the screen?
+        resetPluginSettingHealth: Clear this plugin's errors and start refreshing it again?
+        updateDevice: Change this device's settings?
+        updateMashup: Change this mashup?
+        updatePlaylistItem: Change this playlist item?
+        updatePluginSetting: Change this plugin?
+        updatePluginSettingFields: Change this plugin's settings?
+        deleteMyPlugin: Delete this plugin? Its client ID and secret stop working. This cannot be undone.
     field_list:
       'yes': Sí
       'no': 'No'
@@ -8351,6 +8478,8 @@ es-ES:
     starter_prompts:
       add_plugin: Añade el plugin «%{name}»
       add_recipe: Añade la receta «%{name}»
+      add_plugin_to_device: Add the %{name} plugin to %{device}
+      add_recipe_to_device: Add the %{name} recipe to %{device}
     feed_card:
       new_plugins:
         title: Plugins nuevos
@@ -8383,6 +8512,8 @@ es-ES:
     friendly_id_example: "%{friendly_id}, p. ej., 2D319E"
     go_here: Mira dónde encontrarlo
     select_time_zone: Elige una zona horaria
+    add_tv_next: After you sign up, add your TV with the code on its screen.
+    did_you_mean: Did you mean %{email}?
   wall_shares:
     show:
       title: "%{name} en un TRMNL"
@@ -8450,6 +8581,8 @@ es-ES:
       subscribe_monthly: Pagar al mes · $%{total}
       subscribe_annual: Pagar al año · $%{total} (ahorras $%{saving})
       manage: Gestionar facturación
+    paused_plugin: This plugin stopped updating when your TV trial or subscription ended. Subscribe to start it again.
+    paused_plugin_owner_only: This plugin stopped updating when the TV trial or subscription ended. It starts again once the account owner subscribes.
   last_seen: 'Última conexión: %{ago}'
   never_checked_in: Aún no se ha conectado
   saved_playlist_switches:
@@ -8504,3 +8637,115 @@ es-ES:
     create:
       failed: GitHub did not confirm your login. Please try again.
       verified: Verified as %{login} on GitHub.
+  shared_notes:
+    owner:
+      reset_link: Reset link
+      reset_link_confirm: The old link stops working at once. Anyone you gave it to needs the new one. Reset it?
+      reset_link_done: The link is reset. Share the new one.
+      pause: Pause
+      resume: Resume
+      paused: Paused. The screen keeps the note it shows now.
+      running: Notes take turns on the screen.
+      pause_done: Paused. The screen keeps this note.
+      resume_done: Notes take turns again.
+    page:
+      empty_waiting: Nothing to show right now. The notes below wait for their hours.
+      edit: Edit
+      edit_heading: Edit this note
+      keep_it_up: Keep it up
+      paused: Paused. This note stays on the screen until someone resumes.
+      resume: Resume
+      title: Send a note
+      eyebrow: Shared notes
+      heading: Send to %{name}
+      lede: What you send here shows on this TRMNL. It changes every %{minutes} minutes, and you can see and change the queue below.
+      now_heading: On the screen now
+      empty: Nothing yet. Send the first note below.
+      photo_alt: The photo on the screen now
+      photo_only: Photo
+      from: From %{name}.
+      showing_since: Showing since %{time}.
+      changes_at: Next change about %{time}.
+      send_heading: Send something
+      message: Message
+      message_hint: Up to %{count} characters.
+      photo: Photo
+      photo_hint: JPEG, PNG or WebP. It shows in black and white.
+      your_name: Your name
+      show_now: Show it now
+      send: Send
+      sending: Sending…
+      sent: Sent. The screen picks it up at its next check-in.
+      saved: Saved.
+      too_many: Too many notes in an hour. Try again later.
+      full: This screen already has %{count} notes waiting. Retire or delete one first.
+      next_heading: Up next
+      about: About %{time}
+      retired_at: Retired %{time}
+      next_empty: Nothing else is waiting.
+      show_now_action: Show now
+      change_order: Change order
+      order_heading: Change order
+      order_hint: Pick where this note goes. 1 shows next, after what is on the screen now.
+      order_place: Place in the queue
+      order_next: "%{place} · next"
+      order_last: "%{place} · last"
+      cancel: Cancel
+      delivered: On %{device} now.
+      last_check_in: Last check-in %{time}.
+      waiting: Waiting for the screen to check in.
+      when_summary: When should it show?
+      screen_hours: "%{device} shows notes %{hours}."
+      when_any: Any time
+      when_day: On a day
+      when_daily: Every day
+      when_date: Day
+      when_from: From
+      when_to: Until
+      window_day: "%{day}, %{from}–%{to}"
+      window_daily: Daily %{from}–%{to}
+      waits_for: Waits for %{window}
+      retire: Retire
+      retire_now: Retire what is on the screen now
+      kind_note: Write a note
+      kind_photo: Send a photo
+      rotate_summary: Changes every %{every}
+      retired_summary:
+        zero: Retired
+        one: Retired (1)
+        other: Retired (%{count})
+      rotate_heading: Change every
+      save: Save
+      every:
+        m15: 15 min
+        m30: 30 min
+        m60: 1 hour
+        m120: 2 hours
+        m240: 4 hours
+        m720: 12 hours
+        m1440: Day
+      retired_empty: Retired notes stay here, so you can bring them back.
+      restore: Bring back
+      delete: Delete
+      private_link: Anyone with this link can send and change notes. Keep it to the people you trust.
+  admin:
+    second_factor:
+      set_one_up: Admins need a second factor. Set up an authenticator app to open the admin.
+      use_it_to_sign_in: Sign in with your passkey or authenticator code to open the admin.
+      use_it_to_change: Sign in with your passkey or authenticator code to change your second factor.
+    impersonation:
+      second_factor: Only the user can set up two-factor or make backup codes. To turn it off for them, go back to the admin and click Disable 2FA on their page.
+      approve_app: Go back to the admin first. An app you approve here keeps access to this user's account.
+      lasting_access: Only the user can do this. It gives access to the account that stays after you go back to the admin.
+  email_confirmations:
+    api_keys_wait: You can create API keys once you confirm your email address. We sent a link to %{email}.
+    banner:
+      message: We sent a link to %{email}. Open it to confirm your email address.
+      resend: Send it again
+    link_invalid: This confirmation link no longer works. Sign in to send a new one.
+    required: Please confirm your email address to use developer tools. We sent a link to %{email}.
+    resent: We sent a new link to %{email}.
+    too_many: We already sent a few links. Check your spam folder, or try again in an hour.
+  devise:
+    failure:
+      account_locked: This account is locked. Write to support@trmnl.com and we'll help you get back in.

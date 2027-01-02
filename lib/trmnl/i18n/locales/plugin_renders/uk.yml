@@ -89,13 +89,15 @@ uk:
         session_expired: Сеанс завершився. Підключіть акаунт Netatmo повторно в налаштуваннях.
         indoor_module_missing: Вибраний внутрішній модуль не знайдено. Налаштуйте його повторно.
       humidity: Вологість
-      warmer_than_outdoors: "На %{degrees}° тепліше, ніж надворі"
-      cooler_than_outdoors: "На %{degrees}° прохолодніше, ніж надворі"
+      warmer_than_outdoors: На %{degrees}° тепліше, ніж надворі
+      cooler_than_outdoors: На %{degrees}° прохолодніше, ніж надворі
       same_as_outdoors: Як надворі
       air:
         good: Свіже повітря
         elevated: Відчиніть вікно
         high: Провітріть кімнату
+      no_readings: No readings from Netatmo
+      no_readings_hint: Check your station in the Netatmo app
     parcel:
       delivery_by: Доставка до
       empty: Немає відправлень
@@ -438,6 +440,7 @@ uk:
       today: 'Сьогодні: %{date}'
       target: 'Цільова дата: %{date}'
       title: Днів до…
+      days_ago: Days Ago
     home_assistant:
       no_area: Без зони
       lights_on: Світло ввімкнено
@@ -448,8 +451,8 @@ uk:
       no_message: Повідомлень ще немає
       no_message_hint: Тут з’являться повідомлення з Home Assistant
       states:
-        'on': 'Увімкнено'
-        'off': 'Вимкнено'
+        'on': Увімкнено
+        'off': Вимкнено
         open: Відчинено
         closed: Зачинено
         locked: Замкнено
@@ -660,7 +663,7 @@ uk:
       sleeping: Спить
     kickstarter:
       from_country: 'Країна: %{country}'
-      funded: "Зібрано %{amount}"
+      funded: Зібрано %{amount}
     letterboxd:
       empty:
         diary: У щоденнику ще немає записів. Додайте фільм у Letterboxd, щоб побачити його тут.
@@ -685,10 +688,10 @@ uk:
       assets: Активи
       liabilities: Зобов’язання
       month_change:
-        one: "Зміна за %{count} місяць"
-        other: "Зміна за %{count} місяця"
-        few: "Зміна за %{count} місяці"
-        many: "Зміна за %{count} місяців"
+        one: Зміна за %{count} місяць
+        other: Зміна за %{count} місяця
+        few: Зміна за %{count} місяці
+        many: Зміна за %{count} місяців
       net_worth: Чисті активи
     mailchimp_analytics:
       clicks: Кліки
@@ -718,7 +721,7 @@ uk:
         other: "%{comments} коментаря"
         few: "%{comments} коментарі"
         many: "%{comments} коментарів"
-      volume_bet: "Сума ставок: %{volume}"
+      volume_bet: 'Сума ставок: %{volume}'
     postmark_analytics:
       bounce_rate: Частка недоставлених листів
       bounced: Не доставлено
@@ -729,7 +732,7 @@ uk:
       spam_complaints: Скарги на спам
       unique_opens: Унікальні відкриття
     private_plugin:
-      view_not_available: "Режим перегляду «%{view}» недоступний."
+      view_not_available: Режим перегляду «%{view}» недоступний.
     product_hunt:
       votes:
         one: "%{votes} голос"
@@ -754,7 +757,7 @@ uk:
         other: За цей період доступно лише %{count} допису
         few: За цей період доступні лише %{count} дописи
         many: За цей період доступно лише %{count} дописів
-      sorted_posts: "Дописи: %{sort}"
+      sorted_posts: 'Дописи: %{sort}'
       via_author: від u/%{author}
       votes:
         one: "%{votes} голос"
@@ -848,7 +851,7 @@ uk:
       subscribers_gained: Нові підписники
       view_through_rate: Частка переглядів
       views: Перегляди
-      watched: "Час перегляду (%{unit})"
+      watched: Час перегляду (%{unit})
       subscribers: Підписники
       total_views: Усього переглядів
     system_screens:
@@ -903,7 +906,7 @@ uk:
         visitors: Відвідувачі
       visitors_option: Відвідувачі (активні користувачі)
     plugin_stopped:
-      title: "Оновлення %{name} зупинено"
+      title: Оновлення %{name} зупинено
       message: 'Останнє оновлення: %{date}. Усуньте проблему на trmnl.com'
       message_undated: Дані на екрані застаріли. Усуньте проблему на trmnl.com
     google_search_console:
@@ -917,3 +920,21 @@ uk:
         query: Запит
         page: Сторінка
       no_rows: Немає даних за цей період
+    shared_notes:
+      title: Shared notes
+      from: from %{name}
+      empty: Nothing here yet. Share the send link from this plugin's settings.
+      waiting: No note right now. The next one shows at its time.
+    guest_welcome:
+      title: Guest Welcome
+      welcome: Welcome
+      welcome_name: Welcome, %{name}
+      scan_to_join: Scan to join the Wi-Fi
+      wifi: Wi-Fi
+      checkout: Check-out
+      host: 'Host: %{contact}'
+      checkout_today: Check-out today by %{time}
+      bins_tonight: 'Bins out tonight: %{names}'
+      bins_today: 'Bin day today: %{names}'
+      bins_next: 'Next bin day: %{day}, %{names}'
+      scan_before_you_leave: Scan before you leave
